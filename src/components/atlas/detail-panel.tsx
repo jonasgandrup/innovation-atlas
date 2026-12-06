@@ -7,6 +7,7 @@ import type { Innovation, Person } from "@/lib/types";
 import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { cn, fmtInt, fmtYear, fmtYearShort, haversineKm, personAwards } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { SharePopover } from "./share-popover";
 
 function lifespan(p: Person) {
   if (p.born == null && p.died == null) return null;
@@ -106,7 +107,7 @@ function PersonCard({ person, inv, data, onSelect }: { person: Person; inv: Inno
 }
 
 export function DetailPanel({
-  inv, data, isMobile, onClose, onSelect, onPrev, onNext, onBackToList, position, count,
+  inv, data, isMobile, onClose, onSelect, onPrev, onNext, onBackToList, position, count, shareUrl,
 }: {
   inv: Innovation;
   data: AtlasData;
@@ -118,6 +119,7 @@ export function DetailPanel({
   onBackToList: () => void;
   position: number;
   count: number;
+  shareUrl: (withSelection?: boolean) => string;
 }) {
   const cat = CATEGORY_BY_ID[inv.category];
   const Icon = cat?.icon ?? MapPin;
@@ -164,9 +166,12 @@ export function DetailPanel({
             </>
           )}
         </div>
-        <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close details">
-          <X className="size-4" />
-        </Button>
+        <div className="flex items-center gap-1">
+          <SharePopover getUrl={() => shareUrl(true)} label="Share this innovation" variant="ghost" size="icon-sm" />
+          <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close details">
+            <X className="size-4" />
+          </Button>
+        </div>
       </div>
 
       <div className="thin-scroll flex-1 overflow-y-auto overscroll-contain px-5 pt-2 pb-6">

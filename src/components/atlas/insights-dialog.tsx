@@ -43,13 +43,16 @@ function Section({ title, note, children }: { title: string; note?: string; chil
 }
 
 export function InsightsDialog({
-  open, onOpenChange, dots, visible, filtersActive, onSelect,
+  open, onOpenChange, dots, visible, visibleAll, filtersActive, hasWomen, onSelect,
 }: {
   open: boolean;
   onOpenChange: (o: boolean) => void;
   dots: Dot[];
   visible: Uint8Array;
+  /** Visibility ignoring the women filter (for the share-of-women chart). */
+  visibleAll: Uint8Array;
   filtersActive: boolean;
+  hasWomen: boolean;
   onSelect: (id: string) => void;
 }) {
   const [tip, setTip] = useState<Tip>(null);
@@ -57,7 +60,8 @@ export function InsightsDialog({
   const s = useMemo(() => {
     if (!open) return null;
     const vis = dots.filter((d) => visible[d.index]);
-    const eras = ERAS.filter((e) => e.id !== "all").map((e) => ({ ...e, counts: new Array<number>(GROUPS.length).fill(0), away: 0, n: 0 }));
+    const eras = ERAS.filter((e) => e.id !== "all").map((e) => ({ ...e, counts: new Array<number>(GROUPS.length).fill(0), away: 0, n: 0, named: 0, women: 0 }));
+    const byPerson = new Map<string, { d: Dot; ids: Set<string> }>();
     const places = new Map<string, Counts>();
     const prize = new Array<number>(GROUPS.length).fill(0);
     const prizePeople = new Set<string>();
@@ -69,7 +73,15 @@ export function InsightsDialog({
       innovations.add(inv.id);
       const era = eras.find((e) => inv.year >= e.from && inv.year <= e.to);
       const isAway = inv.location.iso2 !== p.heritage.iso2;
-      if (era) { era.counts[d.groupOrder]++; era.n++; if (isAway) era.away++; }
+      if (era) {
+        era.counts[d.groupOrder]++; era.n++;
+        if (isAway) era.away++;
+      }
+      if (inv.attribution !== "culture") {
+        const e = byPerson.get(p.name) ?? { d, ids: new Set<string>() };
+        e.ids.add(inv.id);
+        byPerson.set(p.name, e);
+      }
       if (isAway) away++;
       if (p.birthplace) { withBirth++; if (p.birthplace.iso2 !== p.heritage.iso2) bornAway++; }
       const pl = places.get(inv.location.country) ?? new Array<number>(GROUPS.length).fill(0);
@@ -87,11 +99,18 @@ export function InsightsDialog({
     }
     const topPlaces = [...places.entries()].map(([country, c]) => ({ country, c, n: sum(c) })).sort((a, b) => b.n - a.n).slice(0, 10);
     const longest = [...journeys.values()].sort((a, b) => b.km - a.km).slice(0, 8);
+    const prolific = [...byPerson.values()].filter((e) => e.ids.size > 1).sort((a, b) => b.ids.size - a.ids.size || a.d.innovation.year - b.d.innovation.year).slice(0, 8);
+    for (const d of dots) {
+      if (!visibleAll[d.index] || d.innovation.attribution === "culture") continue;
+      const era = eras.find((e) => d.innovation.year >= e.from && d.innovation.year <= e.to);
+      if (era) { era.named++; if (d.person.woman) era.women++; }
+    }
+    const named = eras.reduce((a, e) => a + e.named, 0), womenTotal = eras.reduce((a, e) => a + e.women, 0);
     return {
       people: vis.length, innovations: innovations.size, away, bornAway, withBirth,
-      eras: eras.filter((e) => e.n > 0), topPlaces, longest, prize, prizeTotal: prizePeople.size,
+      eras: eras.filter((e) => e.n > 0), womenEras: eras.filter((e) => e.named > 0), topPlaces, longest, prize, prizeTotal: prizePeople.size, prolific, named, womenTotal,
     };
-  }, [open, dots, visible]);
+  }, [open, dots, visible, visibleAll]);
 
   const placeMax = s ? Math.max(1, ...s.topPlaces.map((p) => p.n)) : 1;
   const prizeMax = s ? Math.max(1, ...s.prize) : 1;
@@ -217,6 +236,47 @@ export function InsightsDialog({
                   <p className="text-[13px] text-muted-foreground">Widen the time range to the 20th century or later.</p>
                 </Section>
               )}
+            </div>
+
+            <div className="grid gap-4 md:grid-cols-2">
+              {hasWomen && (
+                <Section title="Women credited" note={`${fmtInt(s.womenTotal)} of ${fmtInt(s.named)} named people in view (${pct(s.womenTotal, s.named)}%). Share by era:`}>
+                  <div className="space-y-2.5">
+                    {s.womenEras.map((e) => {
+                      const p = e.named ? (e.women / e.named) * 100 : 0;
+                      return (
+                        <div key={e.id} className="grid grid-cols-[92px_1fr_40px] items-center gap-3">
+                          <span className="text-[13px]">{e.label}</span>
+                          <div className="h-3 rounded-[4px] bg-[var(--fill)]" title={`${e.label}: ${fmtInt(e.women)} of ${fmtInt(e.named)} named people`}>
+                            <div className="h-full rounded-[4px] bg-foreground/70" style={{ width: `${Math.max(p, 0.5)}%` }} />
+                          </div>
+                          <span className="text-right text-[12px] text-muted-foreground tabular">{Math.round(p)}%</span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </Section>
+              )}
+              <Section title="Most credited people" note="People credited with more than one innovation in view.">
+                {s.prolific.length === 0 ? (
+                  <p className="text-[13px] text-muted-foreground">No one appears more than once in this view.</p>
+                ) : (
+                  <ol className="-mx-2">
+                    {s.prolific.map(({ d, ids }) => (
+                      <li key={d.person.name}>
+                        <button onClick={() => onSelect(d.innovation.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left hover:bg-[var(--fill-strong)]">
+                          <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${d.group})` }} />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-[13px] font-medium">{d.person.name}</span>
+                            <span className="block truncate text-[12px] text-muted-foreground">{d.person.ethnicity}</span>
+                          </span>
+                          <span className="shrink-0 text-[12px] text-muted-foreground tabular">{ids.size} innovations</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+              </Section>
             </div>
 
             <p className="px-1 text-[12px] leading-relaxed text-muted-foreground">

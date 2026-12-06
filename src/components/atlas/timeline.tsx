@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
-import type { Dot, Innovation } from "@/lib/types";
-import { ERAS, GROUPS, type GroupId } from "@/lib/taxonomy";
+import type { Dot } from "@/lib/types";
+import { ERAS, GROUPS } from "@/lib/taxonomy";
 import { AXIS_TICKS, MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
 import { cn, fmtInt, fmtYearShort as yearShort } from "@/lib/utils";
 import { Slider } from "@/components/ui/slider";
@@ -13,12 +13,11 @@ const BINS = 110;
 
 
 export function Timeline({
-  dots, groups, match, range, onRange, playing, onPlay, stats, rightInset, isMobile,
+  dots, match, range, onRange, playing, onPlay, stats, rightInset, isMobile,
 }: {
   dots: Dot[];
-  groups: Set<GroupId>;
-  /** Every filter except time (fields, awards). */
-  match: (inv: Innovation) => boolean;
+  /** Every filter except time. */
+  match: (d: Dot) => boolean;
   range: [number, number];
   onRange: (r: [number, number]) => void;
   playing: boolean;
@@ -31,14 +30,14 @@ export function Timeline({
   const { bins, max } = useMemo(() => {
     const bins = Array.from({ length: BINS }, () => new Array<number>(GROUPS.length).fill(0));
     for (const d of dots) {
-      if (!groups.has(d.group) || !match(d.innovation)) continue;
+      if (!match(d)) continue;
       const b = Math.min(BINS - 1, Math.floor(yearToT(d.innovation.year) * BINS));
       bins[b][d.groupOrder]++;
     }
     let max = 1;
     for (const b of bins) max = Math.max(max, b.reduce((a, c) => a + c, 0));
     return { bins, max };
-  }, [dots, groups, match]);
+  }, [dots, match]);
 
   const axisRef = useRef<HTMLDivElement>(null);
   const [axisW, setAxisW] = useState(800);

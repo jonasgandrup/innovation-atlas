@@ -19,6 +19,8 @@ export type Person = {
   heritage: HeritagePlace;
   heritageNote?: string;
   group: GroupId;
+  /** Set when the person is documented as a woman (data/people/women.json). */
+  woman?: true;
 };
 
 export type Award = { prize: PrizeId; year: number; laureates?: string[] };

@@ -109,6 +109,11 @@ const applyCorrections = (r) => {
 };
 
 // Award tags for records that already exist: data/awards/*.json, [{ id, prize, year, laureates? }]
+// women among the credited people, by exact name (data/people/women.json: [{ name, note }])
+const WOMEN_FILE = path.resolve(RAW, "../people/women.json");
+const women = new Set(fs.existsSync(WOMEN_FILE) ? JSON.parse(fs.readFileSync(WOMEN_FILE, "utf8")).map((w) => w.name) : []);
+const womenSeen = new Set();
+
 const AWARDS_DIR = path.resolve(RAW, "../awards");
 const awardTags = fs.existsSync(AWARDS_DIR)
   ? fs.readdirSync(AWARDS_DIR).filter((f) => f.endsWith(".json")).sort().flatMap((f) => JSON.parse(fs.readFileSync(path.join(AWARDS_DIR, f), "utf8")))
@@ -148,6 +153,8 @@ for (const f of files) {
       ...((r.awards?.length || tagsById.has(r.id)) ? { awards: mergeAwards(r.awards, tagsById.get(r.id)) } : {}),
       people: r.people.map((p) => {
         const { group, how } = groupFor(p);
+        const woman = r.attribution !== "culture" && women.has(p.name);
+        if (woman) womenSeen.add(p.name);
         if (how !== "iso") report.fallbacks.push(`${r.id} / ${p.name}: "${p.ethnicity}" -> ${group} via ${how}`);
 
         return {
@@ -155,6 +162,7 @@ for (const f of files) {
           birthplace: p.birthplace ? cleanPlace(p.birthplace) : null,
           ethnicity: p.ethnicity, heritage: cleanPlace(p.heritage), group,
           ...(p.heritageNote ? { heritageNote: p.heritageNote } : {}),
+          ...(woman ? { woman: true } : {}),
         };
       }),
     };
@@ -163,6 +171,8 @@ for (const f of files) {
     all.push(rec);
   }
 }
+const unknownWomen = [...women].filter((n) => !womenSeen.has(n));
+if (unknownWomen.length) report.skipped.push(...unknownWomen.map((n) => `women.json name not found in any record: "${n}"`));
 const unknownTags = awardTags.filter((t) => !byId.has(t.id));
 if (unknownTags.length) report.skipped.push(...unknownTags.map((t) => `award tag for unknown record "${t.id}" (${t.prize} ${t.year})`));
 
@@ -187,6 +197,7 @@ if (corrections.length) console.log(`${corrections.length} corrections from ${CO
 console.log(`${all.length} innovations, ${people} people from ${files.length} files -> ${path.relative(process.cwd(), OUT)} (${(fs.statSync(OUT).size / 1024).toFixed(0)} KB)`);
 console.log("people per group:", groups);
 const awarded = all.filter((r) => r.awards);
+if (women.size) console.log(`${womenSeen.size} women among the credited people (data/people/women.json)`);
 if (awarded.length) console.log(`${awarded.length} records carry awards (${awardTags.length} from data/awards tags)`);
 if (report.dupes.length) console.log(`\n${report.dupes.length} duplicates dropped:\n  ` + report.dupes.join("\n  "));
 if (report.fallbacks.length) console.log(`\n${report.fallbacks.length} group assignments not taken directly from the heritage country:\n  ` + report.fallbacks.join("\n  "));

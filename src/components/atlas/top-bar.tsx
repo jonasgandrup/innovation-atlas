@@ -7,10 +7,11 @@ import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Segmented } from "./segmented";
+import { SharePopover } from "./share-popover";
 import type { Stats } from "./atlas";
 
 export function TopBar({
-  mode, onMode, stats, total, isMobile, onSearch, onList, listOpen, onAbout, onInsights, onSurprise,
+  mode, onMode, stats, total, isMobile, onSearch, onList, listOpen, onAbout, onInsights, onSurprise, shareUrl,
 }: {
   mode: Mode;
   onMode: (m: Mode) => void;
@@ -23,6 +24,7 @@ export function TopBar({
   onAbout: () => void;
   onInsights: () => void;
   onSurprise: () => void;
+  shareUrl: (withSelection?: boolean) => string;
 }) {
   const brand = (
     <div className="glass pointer-events-auto min-w-0 justify-self-start rounded-2xl px-3.5 py-1.5 sm:px-4 sm:py-2">
@@ -71,6 +73,7 @@ export function TopBar({
         </TooltipTrigger>
         <TooltipContent>List view</TooltipContent>
       </Tooltip>
+      {!isMobile && <SharePopover getUrl={() => shareUrl(false)} label="Share this view" />}
       <Tooltip>
         <TooltipTrigger asChild>
           <Button variant="glass" size="icon" onClick={onAbout} aria-label="About this map">

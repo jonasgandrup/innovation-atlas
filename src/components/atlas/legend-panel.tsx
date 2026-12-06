@@ -1,5 +1,5 @@
 "use client";
-import { Award, Check, ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
+import { Award, Check, ChevronDown, RotateCcw, SlidersHorizontal, Venus } from "lucide-react";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { cn, fmtInt } from "@/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
@@ -15,6 +15,9 @@ type Common = {
   award: AwardFilterId;
   onAward: (a: AwardFilterId) => void;
   awardCounts: Record<AwardFilterId, number>;
+  women: boolean;
+  onWomen: (w: boolean) => void;
+  womenCount: number;
   filtersActive: boolean;
   onReset: () => void;
 };
@@ -85,7 +88,7 @@ export function AwardsFilter({ award, onAward, counts, compact }: { award: Award
           title="Show only prize-winning work"
         >
           <Award className={cn("size-3.5", !on && "text-muted-foreground")} />
-          {compact || on ? (on ? (award === "any" ? "Prizes" : current.label.replace(" & Abel Prize", " & Abel")) : "Prizes") : null}
+          {on ? (award === "any" ? "Prizes" : current.label.replace(" & Abel Prize", " & Abel")) : "Prizes"}
           {compact && <ChevronDown className="size-3.5 opacity-60" />}
         </Button>
       </PopoverTrigger>
@@ -108,6 +111,24 @@ export function AwardsFilter({ award, onAward, counts, compact }: { award: Award
         ))}
       </PopoverContent>
     </Popover>
+  );
+}
+
+export function WomenToggle({ women, onWomen, count, compact }: { women: boolean; onWomen: (w: boolean) => void; count: number; compact?: boolean }) {
+  if (!count) return null;
+  return (
+    <Button
+      variant={women ? "default" : compact ? "glass" : "subtle"}
+      size="sm"
+      aria-pressed={women}
+      aria-label="Show only women"
+      title={`Show only the ${count} women credited in the atlas`}
+      className={cn("gap-1.5", compact && "h-9")}
+      onClick={() => onWomen(!women)}
+    >
+      <Venus className={cn("size-3.5", !women && "text-muted-foreground")} />
+      Women
+    </Button>
   );
 }
 
@@ -152,16 +173,17 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
           );
         })}
       </ul>
-      <div className="mt-1.5 flex items-center gap-1.5 border-t border-[var(--hairline)] px-1 pt-2">
-        <div className="min-w-0 flex-1">
-          <FieldsFilter cats={p.cats} onCats={p.onCats} />
+      <div className="mt-1.5 space-y-1.5 border-t border-[var(--hairline)] px-1 pt-2">
+        <FieldsFilter cats={p.cats} onCats={p.onCats} />
+        <div className="flex items-center gap-1.5">
+          <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} />
+          <WomenToggle women={p.women} onWomen={p.onWomen} count={p.womenCount} />
+          {p.filtersActive && (
+            <Button variant="ghost" size="sm" onClick={p.onReset} className="ml-auto gap-1.5 text-muted-foreground hover:text-foreground" title="Reset filters">
+              <RotateCcw className="size-3.5" /> Reset
+            </Button>
+          )}
         </div>
-        <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} />
-        {p.filtersActive && (
-          <Button variant="ghost" size="icon-sm" onClick={p.onReset} aria-label="Reset filters" title="Reset filters">
-            <RotateCcw className="size-3.5" />
-          </Button>
-        )}
       </div>
     </aside>
   );
@@ -172,6 +194,7 @@ export function LegendChips(p: Common) {
     <div className="absolute inset-x-0 top-[max(136px,calc(env(safe-area-inset-top)+124px))] z-10 flex gap-1.5 overflow-x-auto px-3 pb-2 scrollbar-none" aria-label="Heritage filters">
       <FieldsFilter cats={p.cats} onCats={p.onCats} compact />
       <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} compact />
+      <WomenToggle women={p.women} onWomen={p.onWomen} count={p.womenCount} compact />
       {GROUPS.map((g) => {
         const on = p.groups.has(g.id);
         return (

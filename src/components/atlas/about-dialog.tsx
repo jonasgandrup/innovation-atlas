@@ -4,7 +4,7 @@ import { fmtInt } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/ui/kbd";
 
-export function AboutDialog({ open, onOpenChange, total, people }: { open: boolean; onOpenChange: (o: boolean) => void; total: number; people: number }) {
+export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { open: boolean; onOpenChange: (o: boolean) => void; total: number; people: number; onIntro: () => void }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="thin-scroll max-h-[86vh] max-w-2xl overflow-y-auto p-7 sm:p-8">
@@ -44,6 +44,8 @@ export function AboutDialog({ open, onOpenChange, total, people }: { open: boole
             <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
               <li>The timeline runs from 3.3 million years ago to today. Deep time is compressed so recent centuries get room. Before 10,000 BCE dates read in years ago.</li>
               <li>Work recognised with a Nobel Prize in physics, chemistry or medicine, the Turing Award, the Fields Medal or the Abel Prize carries a medal. The prize filter beside “All fields” shows only that work.</li>
+              <li>The Women filter shows only the women credited in the atlas, and Insights tracks their share in each era.</li>
+              <li>The link button copies a link to exactly what you see: view, filters, time range and the open innovation.</li>
               <li>Insights charts who was credited in each era, who worked away from their heritage country, where the work happened and the longest journeys. They follow your filters.</li>
             </ul>
           </section>
@@ -85,10 +87,11 @@ export function AboutDialog({ open, onOpenChange, total, people }: { open: boole
               <span><Kbd>1</Kbd> <Kbd>2</Kbd> <Kbd>3</Kbd> switch view</span>
               <span><Kbd>←</Kbd> <Kbd>→</Kbd> previous or next</span>
               <span><Kbd>J</Kbd> journeys · <Kbd>I</Kbd> insights</span>
-              <span><Kbd>R</Kbd> surprise me</span>
+              <span><Kbd>R</Kbd> surprise me · <Kbd>?</Kbd> this page</span>
               <span><Kbd>⌥</Kbd>-click a colour to show only that group</span>
             </div>
           </section>
+          <button onClick={onIntro} className="text-[14px] font-medium text-[var(--accent)] hover:underline">Show the welcome tour again</button>
         </div>
       </DialogContent>
     </Dialog>

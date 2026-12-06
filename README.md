@@ -16,6 +16,10 @@ Also:
 - **Prizes**: medals on prize-winning work and laureates, and a filter for Nobel, Turing, Fields and Abel.
 - **Insights**: who was credited in each era, who worked away from their heritage country, where the work happened,
   the longest journeys and prize winners by heritage. All charts follow the current filters.
+- **Women** filter (women are listed by name in `data/people/women.json`), with their share per era in Insights.
+- **Shareable links**: the URL hash holds the view, filters, time range and open innovation
+  (`#v=birthplace&t=1900,1950&f=physics&p=nobel&w=1&i=transistor`); the link button copies it.
+- **Welcome tour** on the first visit (reopen it from About).
 - **Surprise me** opens a random innovation; each person card links to their other work in the atlas, and every
   innovation links to Wikipedia.
 
@@ -38,7 +42,8 @@ npm run dev          # http://localhost:3000
 | Static build plus a self-contained folder that works from any sub-path | `npm run artifact` | `out/`, `artifact/` |
 
 Research records live in `data/raw/*.json`, one array per file. Prize tags for records that already exist live in
-`data/awards/*.json` (`{ id, prize, year, laureates }`) and are merged in by `npm run data`. The schema and the heritage rules are documented in
+`data/awards/*.json` (`{ id, prize, year, laureates }`) and are merged in by `npm run data`. `data/people/women.json`
+lists the women among the credited people by exact name; `npm run data` reports any name it can't find. The schema and the heritage rules are documented in
 `data/BRIEF.md`, and `npm run check` validates every record. `npm run data` also re-validates records after applying corrections.
 
 `npm run audit` checks the merged data for what the schema can't see: heritage in a settler country for someone who
@@ -81,5 +86,5 @@ fix a record in `data/raw`, or add a correction entry.
 
 ## Keyboard
 
-`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `←` `→` previous or next · `Esc` close ·
+`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `?` about · `←` `→` previous or next · `Esc` close ·
 ⌥-click a legend row to show only that group.

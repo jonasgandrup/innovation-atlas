@@ -7,6 +7,7 @@ import type { Dot, Innovation, Mode } from "@/lib/types";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
 import { awardMatches, fmtYearShort } from "@/lib/utils";
+import { decodeHash, encodeState, type ViewState } from "@/lib/url-state";
 import { usePalette } from "@/hooks/use-palette";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { MapCanvas, type Insets, type MapHandle } from "./map-canvas";
@@ -19,6 +20,7 @@ import { HoverCard } from "./hover-card";
 import { SearchDialog } from "./search-dialog";
 import { AboutDialog } from "./about-dialog";
 import { InsightsDialog } from "./insights-dialog";
+import { IntroDialog, introSeen } from "./intro-dialog";
 import { MapControls } from "./map-controls";
 import { LoadingScreen } from "./loading-screen";
 import { Hint } from "./hint";
@@ -46,6 +48,7 @@ export function Atlas() {
   const [groups, setGroups] = useState<Set<GroupId>>(() => new Set(ALL_GROUPS));
   const [cats, setCats] = useState<Set<CategoryId>>(() => new Set(ALL_CATS));
   const [award, setAward] = useState<AwardFilterId>("all");
+  const [women, setWomen] = useState(false);
   const [emphasis, setEmphasis] = useState<GroupId | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [panel, setPanel] = useState<"detail" | "list" | null>(null);
@@ -53,6 +56,7 @@ export function Atlas() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [insightsOpen, setInsightsOpen] = useState(false);
+  const [introOpen, setIntroOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [journeys, setJourneys] = useState(false);
   const mapRef = useRef<MapHandle>(null);
@@ -82,9 +86,21 @@ export function Atlas() {
   const visible = useMemo(() => {
     if (!data) return new Uint8Array(0);
     const v = new Uint8Array(data.dots.length);
+    for (const d of data.dots) v[d.index] = inFilter(d.innovation) && groups.has(d.group) && (!women || d.person.woman) ? 1 : 0;
+    return v;
+  }, [data, inFilter, groups, women]);
+
+  // the same without the women filter, so Insights can compare women with everyone
+  const visibleAll = useMemo(() => {
+    if (!data || !women) return visible;
+    const v = new Uint8Array(data.dots.length);
     for (const d of data.dots) v[d.index] = inFilter(d.innovation) && groups.has(d.group) ? 1 : 0;
     return v;
-  }, [data, inFilter, groups]);
+  }, [data, inFilter, groups, women, visible]);
+
+  // the timeline histogram applies every filter except time
+  const dotMatch = useCallback((d: Dot) => groups.has(d.group) && (!women || !!d.person.woman) && inFilterNoTime(d.innovation), [groups, women, inFilterNoTime]);
+  const womenCount = useMemo(() => new Set(data?.dots.filter((d) => d.person.woman).map((d) => d.person.name)).size, [data]);
 
   const stats: Stats = useMemo(() => {
     const perGroup = Object.fromEntries(ALL_GROUPS.map((g) => [g, 0])) as Record<GroupId, number>;
@@ -92,7 +108,7 @@ export function Atlas() {
     const invs = new Set<string>();
     if (data) {
       for (const d of data.dots) {
-        if (!inFilter(d.innovation)) continue;
+        if (!inFilter(d.innovation) || (women && !d.person.woman)) continue;
         perGroup[d.group]++;
         totalInRange++;
         if (groups.has(d.group)) {
@@ -102,12 +118,12 @@ export function Atlas() {
       }
     }
     return { innovations: invs.size, people, perGroup, totalInRange };
-  }, [data, inFilter, groups]);
+  }, [data, inFilter, groups, women]);
 
   const visibleInnovations = useMemo(() => {
     if (!data) return [] as Innovation[];
-    return data.innovations.filter((inv) => inFilter(inv) && inv.people.some((p) => groups.has(p.group)));
-  }, [data, inFilter, groups]);
+    return data.innovations.filter((inv) => inFilter(inv) && inv.people.some((p) => groups.has(p.group) && (!women || p.woman)));
+  }, [data, inFilter, groups, women]);
 
   // ---- selection ---------------------------------------------------------------------------
   const select = useCallback(
@@ -116,7 +132,6 @@ export function Atlas() {
       setHover(null);
       if (!id || !data) {
         setPanel((p) => (p === "detail" ? null : p));
-        try { history.replaceState(null, "", location.pathname + location.search); } catch {}
         return;
       }
       const inv = data.byId.get(id);
@@ -126,25 +141,56 @@ export function Atlas() {
         if (!cats.has(inv.category)) setCats(new Set(ALL_CATS));
         if (!awardMatches(inv, awardFamilies)) setAward("all");
         if (!inv.people.some((p) => groups.has(p.group))) setGroups(new Set(ALL_GROUPS));
+        if (women && !inv.people.some((p) => p.woman)) setWomen(false);
       }
       setPanel("detail");
-      try { history.replaceState(null, "", "#" + id); } catch {}
       if (opts.fly) requestAnimationFrame(() => mapRef.current?.flyToInnovation(inv));
     },
-    [data, range, cats, groups, awardFamilies],
+    [data, range, cats, groups, awardFamilies, women],
   );
 
-  // deep link: #innovation-id
+  // ---- the view lives in the URL hash, so it can be shared or bookmarked ----------------------
+  const viewState: ViewState = useMemo(
+    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId }),
+    [mode, range, cats, groups, award, women, selectedId],
+  );
+  const shareUrl = useCallback(
+    (withSelection = true) => {
+      const h = encodeState(withSelection ? viewState : { ...viewState, id: null });
+      return location.href.split("#")[0] + (h ? "#" + h : "");
+    },
+    [viewState],
+  );
+  const hydrated = useRef(false);
   useEffect(() => {
     if (!data) return;
-    const fromHash = () => {
-      const id = decodeURIComponent(location.hash.slice(1));
-      if (id && data.byId.has(id) && id !== selectedId) select(id, { fly: true, ensureVisible: true });
+    const apply = () => {
+      const s = decodeHash(location.hash);
+      const legacy = !!s.id && Object.keys(s).length === 1; // an old #id link: make sure it can be seen
+      if (s.mode) setMode(s.mode);
+      if (s.range) setRange(s.range);
+      if (s.cats) setCats(new Set(s.cats));
+      if (s.groups) setGroups(new Set(s.groups));
+      if (s.award) setAward(s.award);
+      if (s.women !== undefined) setWomen(s.women);
+      if (s.id && data.byId.has(s.id)) select(s.id, { fly: true, ensureVisible: legacy });
+      return Object.keys(s).length > 0;
     };
-    fromHash();
-    window.addEventListener("hashchange", fromHash);
-    return () => window.removeEventListener("hashchange", fromHash);
+    const hadState = apply();
+    hydrated.current = true;
+    // first visit (and not arriving on a shared link): welcome, once the map has drawn
+    const intro = !hadState && !introSeen() ? setTimeout(() => setIntroOpen(true), 500) : undefined;
+    window.addEventListener("hashchange", apply);
+    return () => { clearTimeout(intro); window.removeEventListener("hashchange", apply); };
   }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!hydrated.current) return;
+    const t = setTimeout(() => {
+      const h = encodeState(viewState);
+      try { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); } catch {}
+    }, 350);
+    return () => clearTimeout(t);
+  }, [viewState]);
 
   // step through visible innovations chronologically
   const step = useCallback(
@@ -173,7 +219,7 @@ export function Atlas() {
         setSearchOpen((o) => !o);
         return;
       }
-      if (typing || searchOpen || aboutOpen || insightsOpen) return;
+      if (typing || searchOpen || aboutOpen || insightsOpen || introOpen) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (e.key === "Escape") { if (selectedId) select(null); else if (panel) setPanel(null); }
       else if (e.key === "ArrowRight" && selectedId) step(1);
@@ -184,10 +230,11 @@ export function Atlas() {
       else if (e.key.toLowerCase() === "j") setJourneys((j) => !j);
       else if (e.key.toLowerCase() === "r" && !e.metaKey && !e.ctrlKey) surprise();
       else if (e.key.toLowerCase() === "i" && !e.metaKey && !e.ctrlKey) setInsightsOpen(true);
+      else if (e.key === "?") setAboutOpen(true);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [searchOpen, aboutOpen, insightsOpen, selectedId, panel, select, step, surprise]);
+  }, [searchOpen, aboutOpen, insightsOpen, introOpen, selectedId, panel, select, step, surprise]);
 
   // ---- play through time ---------------------------------------------------------------------
   const rangeRef = useRef(range);
@@ -240,9 +287,10 @@ export function Atlas() {
     setCats(new Set(ALL_CATS));
     setRange([MIN_YEAR, MAX_YEAR]);
     setAward("all");
+    setWomen(false);
   }, []);
 
-  const filtersActive = groups.size !== ALL_GROUPS.length || cats.size !== ALL_CATS.length || award !== "all" || range[0] !== MIN_YEAR || range[1] !== MAX_YEAR;
+  const filtersActive = groups.size !== ALL_GROUPS.length || cats.size !== ALL_CATS.length || award !== "all" || women || range[0] !== MIN_YEAR || range[1] !== MAX_YEAR;
 
   if (error) return <LoadingScreen error={error} bytes={bytes} />;
   if (!data || !palette) return <LoadingScreen bytes={bytes} />;
@@ -277,11 +325,12 @@ export function Atlas() {
           listOpen={panel === "list"}
           onAbout={() => setAboutOpen(true)}
           onInsights={() => setInsightsOpen(true)}
+          shareUrl={shareUrl}
           onSurprise={surprise}
         />
 
         {isMobile ? (
-          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} award={award} onAward={setAward} awardCounts={awardCounts} filtersActive={filtersActive} onReset={resetFilters} />
+          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} award={award} onAward={setAward} awardCounts={awardCounts} women={women} onWomen={setWomen} womenCount={womenCount} filtersActive={filtersActive} onReset={resetFilters} />
         ) : (
           <LegendPanel
             groups={groups}
@@ -294,6 +343,9 @@ export function Atlas() {
             award={award}
             onAward={setAward}
             awardCounts={awardCounts}
+            women={women}
+            onWomen={setWomen}
+            womenCount={womenCount}
             filtersActive={filtersActive}
             onReset={resetFilters}
           />
@@ -311,8 +363,7 @@ export function Atlas() {
 
         <Timeline
           dots={data.dots}
-          groups={groups}
-          match={inFilterNoTime}
+          match={dotMatch}
           range={range}
           onRange={(r) => { setPlaying(false); setRange(r); }}
           playing={playing}
@@ -334,6 +385,7 @@ export function Atlas() {
               onPrev={() => step(-1)}
               onNext={() => step(1)}
               onBackToList={() => setPanel("list")}
+              shareUrl={shareUrl}
               position={visibleInnovations.findIndex((i) => i.id === selected.id)}
               count={visibleInnovations.length}
             />
@@ -350,7 +402,7 @@ export function Atlas() {
           )}
         </AnimatePresence>
 
-        <Hint hidden={!!selectedId || !!panel || playing} isMobile={isMobile} />
+        <Hint hidden={!!selectedId || !!panel || playing || introOpen} isMobile={isMobile} />
 
         {hover && !isMobile && <HoverCard dot={hover.dot} x={hover.x} y={hover.y} mode={mode} />}
 
@@ -367,9 +419,18 @@ export function Atlas() {
           dots={data.dots}
           visible={visible}
           filtersActive={filtersActive}
+          hasWomen={womenCount > 0}
+          visibleAll={visibleAll}
           onSelect={(id) => { setInsightsOpen(false); select(id, { fly: true, ensureVisible: true }); }}
         />
-        <AboutDialog open={aboutOpen} onOpenChange={setAboutOpen} total={data.innovations.length} people={data.dots.length} />
+        <IntroDialog
+          open={introOpen}
+          onOpenChange={setIntroOpen}
+          total={data.innovations.length}
+          people={data.dots.length}
+          onSurprise={() => { setIntroOpen(false); setTimeout(surprise, 250); }}
+        />
+        <AboutDialog onIntro={() => { setAboutOpen(false); setIntroOpen(true); }} open={aboutOpen} onOpenChange={setAboutOpen} total={data.innovations.length} people={data.dots.length} />
       </main>
     </TooltipProvider>
   );

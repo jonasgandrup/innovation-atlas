@@ -1,0 +1,782 @@
+[
+  {
+    "name": "Ada Lovelace",
+    "note": "English mathematician who wrote the first published computer program"
+  },
+  {
+    "name": "Ada Yonath",
+    "note": "Israeli crystallographer, Nobel laureate for the structure of the ribosome"
+  },
+  {
+    "name": "Agnes Pockels",
+    "note": "German chemist who pioneered surface science with her film trough"
+  },
+  {
+    "name": "Aletta Jacobs",
+    "note": "Dutch physician and suffragist who opened the first birth-control clinic"
+  },
+  {
+    "name": "Alice Ball",
+    "note": "African American chemist who developed an injectable leprosy treatment"
+  },
+  {
+    "name": "Alice Catherine Evans",
+    "note": "American microbiologist who showed raw milk spreads brucellosis"
+  },
+  {
+    "name": "Alice H. Parker",
+    "note": "African American inventor of a zoned gas central heating furnace"
+  },
+  {
+    "name": "Andrea Ghez",
+    "note": "American astronomer, Nobel laureate for the Galactic Centre black hole"
+  },
+  {
+    "name": "Ángela Ruiz Robles",
+    "note": "Spanish teacher who invented a mechanical encyclopedia, an e-reader forerunner"
+  },
+  {
+    "name": "Angélique du Coudray",
+    "note": "French midwife who invented an obstetric training mannequin"
+  },
+  {
+    "name": "Anna Atkins",
+    "note": "English botanist and photographer, first photographically illustrated book"
+  },
+  {
+    "name": "Anna Mani",
+    "note": "Indian physicist and meteorologist who built ozone and weather instruments"
+  },
+  {
+    "name": "Anne L'Huillier",
+    "note": "French-Swedish physicist, Nobel laureate for attosecond light pulses"
+  },
+  {
+    "name": "Anne McLaren",
+    "note": "English developmental biologist whose work paved the way for IVF"
+  },
+  {
+    "name": "Annie Jump Cannon",
+    "note": "American astronomer who devised the Harvard stellar classification scheme"
+  },
+  {
+    "name": "Annie Maunder",
+    "note": "Irish-born astronomer who co-developed the sunspot butterfly diagram"
+  },
+  {
+    "name": "Asima Chatterjee",
+    "note": "Indian organic chemist who developed anticonvulsant and antimalarial drugs"
+  },
+  {
+    "name": "Ayah Bdeir",
+    "note": "Lebanese-Canadian engineer and entrepreneur, founder of littleBits"
+  },
+  {
+    "name": "Barbara Liskov",
+    "note": "American computer scientist, Turing laureate for data abstraction"
+  },
+  {
+    "name": "Barbara Low",
+    "note": "English-born biochemist and crystallographer who determined penicillin's structure"
+  },
+  {
+    "name": "Barbara McClintock",
+    "note": "American cytogeneticist who discovered transposable elements"
+  },
+  {
+    "name": "Beatrice Shilling",
+    "note": "English aeronautical engineer who fixed the Merlin engine carburettor flaw"
+  },
+  {
+    "name": "Bertha Benz",
+    "note": "German automobile pioneer who made the first long-distance car journey"
+  },
+  {
+    "name": "Carol Greider",
+    "note": "American molecular biologist, Nobel laureate for discovering telomerase"
+  },
+  {
+    "name": "Caroline Herschel",
+    "note": "German-British astronomer who discovered several comets"
+  },
+  {
+    "name": "Carolyn Bertozzi",
+    "note": "American chemist, Nobel laureate who founded bioorthogonal chemistry"
+  },
+  {
+    "name": "Cecilia Payne-Gaposchkin",
+    "note": "British-American astronomer who showed stars are mostly hydrogen"
+  },
+  {
+    "name": "Charlotte Auerbach",
+    "note": "German-born Scottish geneticist who discovered chemical mutagenesis"
+  },
+  {
+    "name": "Chieko Asakawa",
+    "note": "Blind Japanese computer scientist who built an accessible talking web browser"
+  },
+  {
+    "name": "Chien-Shiung Wu",
+    "note": "Chinese-American experimental physicist who demonstrated parity violation"
+  },
+  {
+    "name": "Christiane Nüsslein-Volhard",
+    "note": "German developmental biologist, Nobel laureate for embryo patterning genes"
+  },
+  {
+    "name": "Cicely Saunders",
+    "note": "English nurse and physician who founded the modern hospice movement"
+  },
+  {
+    "name": "Concepción Campa",
+    "note": "Cuban biochemist who led development of a meningococcal B vaccine"
+  },
+  {
+    "name": "Donna Strickland",
+    "note": "Canadian physicist, Nobel laureate for chirped pulse amplification"
+  },
+  {
+    "name": "Dorothy Crowfoot Hodgkin",
+    "note": "British chemist who determined structures by X-ray crystallography"
+  },
+  {
+    "name": "Dorothy Hansine Andersen",
+    "note": "American pathologist who first identified cystic fibrosis"
+  },
+  {
+    "name": "E. K. Janaki Ammal",
+    "note": "Indian botanist and cytogeneticist who bred hybrid sugarcane"
+  },
+  {
+    "name": "Edith Clarke",
+    "note": "American electrical engineer who invented the Clarke calculator"
+  },
+  {
+    "name": "Eliza Lucas Pinckney",
+    "note": "Colonial South Carolina planter who developed indigo cultivation"
+  },
+  {
+    "name": "Elizabeth Blackburn",
+    "note": "Australian-American molecular biologist, Nobel laureate for discovering telomerase"
+  },
+  {
+    "name": "Elizabeth Lee Hazen",
+    "note": "American microbiologist who co-discovered the antifungal nystatin"
+  },
+  {
+    "name": "Ellen Swallow Richards",
+    "note": "American chemist, pioneer of water quality and home economics"
+  },
+  {
+    "name": "Elsie Widdowson",
+    "note": "English nutritionist, co-author of The Chemical Composition of Foods"
+  },
+  {
+    "name": "Émilie du Châtelet",
+    "note": "French mathematician and physicist who translated Newton's Principia"
+  },
+  {
+    "name": "Emily Warren Roebling",
+    "note": "American engineer who oversaw completion of the Brooklyn Bridge"
+  },
+  {
+    "name": "Emmanuelle Charpentier",
+    "note": "French microbiologist, Nobel laureate for CRISPR-Cas9 genome editing"
+  },
+  {
+    "name": "Emmy Noether",
+    "note": "German mathematician who proved Noether's theorem in abstract algebra and physics"
+  },
+  {
+    "name": "Empress Shōtoku (Kōken)",
+    "note": "Japanese empress who commissioned the Hyakumantō Darani mass printing"
+  },
+  {
+    "name": "Erika Cremer",
+    "note": "German physical chemist who pioneered gas chromatography"
+  },
+  {
+    "name": "Esther Lederberg",
+    "note": "American microbiologist who discovered bacteriophage lambda"
+  },
+  {
+    "name": "Eunice Newton Foote",
+    "note": "American scientist who showed carbon dioxide absorbs heat"
+  },
+  {
+    "name": "Eva Ekeblad",
+    "note": "Swedish agronomist who made flour and spirits from potatoes"
+  },
+  {
+    "name": "Evelyn Berezin",
+    "note": "American computer designer who built an early electronic word processor"
+  },
+  {
+    "name": "Fabiola Gianotti",
+    "note": "Italian particle physicist who announced the Higgs discovery, later CERN Director-General"
+  },
+  {
+    "name": "Fanny Hesse",
+    "note": "American-born lab technician who proposed agar as a culture medium"
+  },
+  {
+    "name": "Fei-Fei Li",
+    "note": "Chinese-American computer scientist who created the ImageNet dataset"
+  },
+  {
+    "name": "Florence Nightingale",
+    "note": "English nurse, statistician and founder of modern nursing"
+  },
+  {
+    "name": "Florence Seibert",
+    "note": "American biochemist who developed the purified tuberculin skin test"
+  },
+  {
+    "name": "Flossie Wong-Staal",
+    "note": "Chinese-American virologist who cloned and mapped HIV"
+  },
+  {
+    "name": "Frances Arnold",
+    "note": "American chemical engineer, Nobel laureate for directed evolution of enzymes"
+  },
+  {
+    "name": "Frances E. Allen",
+    "note": "American computer scientist, Turing laureate for compiler optimization"
+  },
+  {
+    "name": "Françoise Barré-Sinoussi",
+    "note": "French virologist, Nobel laureate for co-discovering HIV"
+  },
+  {
+    "name": "Gertrude B. Elion",
+    "note": "American pharmacologist and Nobel laureate who pioneered rational drug design"
+  },
+  {
+    "name": "Gerty Cori",
+    "note": "Czech-American biochemist, co-discoverer of the Cori cycle"
+  },
+  {
+    "name": "Gladys West",
+    "note": "African American mathematician whose Earth modelling underpinned GPS"
+  },
+  {
+    "name": "Grace Eldering",
+    "note": "American bacteriologist who co-developed the whooping cough vaccine"
+  },
+  {
+    "name": "Grace Hopper",
+    "note": "American computer scientist and naval officer who built early compilers"
+  },
+  {
+    "name": "Harriet Chick",
+    "note": "English nutritionist who showed sunlight and cod-liver oil cure rickets"
+  },
+  {
+    "name": "Harriet Creighton",
+    "note": "American botanist who gave cytological proof of genetic crossing-over"
+  },
+  {
+    "name": "He Zehui",
+    "note": "Chinese nuclear physicist who co-discovered ternary fission of uranium"
+  },
+  {
+    "name": "Hedy Lamarr",
+    "note": "Austrian-American actress and co-inventor of frequency-hopping spread spectrum"
+  },
+  {
+    "name": "Helen B. Taussig",
+    "note": "American paediatric cardiologist, co-developer of the blue-baby shunt"
+  },
+  {
+    "name": "Henrietta Swan Leavitt",
+    "note": "American astronomer who discovered the Cepheid period-luminosity relation"
+  },
+  {
+    "name": "Hertha Ayrton",
+    "note": "British engineer and physicist who explained the hissing electric arc"
+  },
+  {
+    "name": "Hertha Wambacher",
+    "note": "Austrian physicist who co-discovered cosmic-ray disintegration stars"
+  },
+  {
+    "name": "Hilde Mangold",
+    "note": "German embryologist, co-discoverer of the Spemann-Mangold organizer"
+  },
+  {
+    "name": "Hildegard of Bingen",
+    "note": "German Benedictine abbess, mystic, composer and medical writer"
+  },
+  {
+    "name": "Huang Daopo",
+    "note": "Yuan dynasty Chinese textile pioneer who improved cotton processing"
+  },
+  {
+    "name": "Huda Zoghbi",
+    "note": "Lebanese-American geneticist who linked MECP2 to Rett syndrome"
+  },
+  {
+    "name": "Ida Noddack",
+    "note": "German chemist and physicist who co-discovered rhenium"
+  },
+  {
+    "name": "Inge Lehmann",
+    "note": "Danish seismologist who discovered Earth's solid inner core"
+  },
+  {
+    "name": "Ingeborg Hochmair",
+    "note": "Austrian electrical engineer who co-developed the multichannel cochlear implant"
+  },
+  {
+    "name": "Ingrid Daubechies",
+    "note": "Belgian mathematician and physicist known for compactly supported wavelets"
+  },
+  {
+    "name": "Irène Joliot-Curie",
+    "note": "French chemist who co-discovered artificial radioactivity"
+  },
+  {
+    "name": "Jane Cooke Wright",
+    "note": "African American oncologist who pioneered chemotherapy drug testing"
+  },
+  {
+    "name": "Jane Goodall",
+    "note": "English primatologist who observed chimpanzee tool-making"
+  },
+  {
+    "name": "Jane Luu",
+    "note": "Vietnamese-American astronomer, co-discoverer of the Kuiper belt"
+  },
+  {
+    "name": "Janet Rowley",
+    "note": "American geneticist who linked chromosome translocations to leukaemia"
+  },
+  {
+    "name": "Jean Purdy",
+    "note": "English nurse and embryologist, member of the team behind IVF"
+  },
+  {
+    "name": "Jennifer Doudna",
+    "note": "American biochemist, Nobel laureate for CRISPR-Cas9 genome editing"
+  },
+  {
+    "name": "Jocelyn Bell Burnell",
+    "note": "Northern Irish astrophysicist who discovered the first radio pulsars"
+  },
+  {
+    "name": "Johanna Döbereiner",
+    "note": "Czech-born Brazilian agronomist who studied nitrogen-fixing bacteria in crops"
+  },
+  {
+    "name": "Josephine Cochrane",
+    "note": "American inventor of the first commercially successful mechanical dishwasher"
+  },
+  {
+    "name": "Joy Buolamwini",
+    "note": "Computer scientist who exposed racial and gender bias in face analysis"
+  },
+  {
+    "name": "Julia Robinson",
+    "note": "American mathematician who contributed to solving Hilbert's tenth problem"
+  },
+  {
+    "name": "Juliana Rotich",
+    "note": "Kenyan technologist, co-founder of Ushahidi crowdmapping platform"
+  },
+  {
+    "name": "June Almeida",
+    "note": "Scottish virologist who first imaged a human coronavirus"
+  },
+  {
+    "name": "Karen Spärck Jones",
+    "note": "British computer scientist who introduced inverse document frequency"
+  },
+  {
+    "name": "Katalin Karikó",
+    "note": "Hungarian-American biochemist, Nobel laureate for nucleoside-modified mRNA"
+  },
+  {
+    "name": "Kateryna Yushchenko",
+    "note": "Ukrainian computer scientist who created the Address programming language"
+  },
+  {
+    "name": "Katharine Burr Blodgett",
+    "note": "American physicist and chemist who invented non-reflective glass"
+  },
+  {
+    "name": "Kathleen Booth",
+    "note": "English computer scientist who invented assembly language"
+  },
+  {
+    "name": "Kathleen Lonsdale",
+    "note": "Irish-born British crystallographer who proved the benzene ring is flat"
+  },
+  {
+    "name": "Katsuko Saruhashi",
+    "note": "Japanese geochemist who measured carbonic acid and fallout in seawater"
+  },
+  {
+    "name": "Klára Dán von Neumann",
+    "note": "Hungarian-American programmer who coded Monte Carlo simulations on ENIAC"
+  },
+  {
+    "name": "Krisana Kraisintu",
+    "note": "Thai pharmaceutical scientist who developed affordable generic HIV drugs"
+  },
+  {
+    "name": "Lady Mary Wortley Montagu",
+    "note": "English aristocrat and writer who promoted smallpox inoculation in Britain"
+  },
+  {
+    "name": "Lina Stern",
+    "note": "Soviet biochemist and physiologist who studied the blood-brain barrier"
+  },
+  {
+    "name": "Linda Buck",
+    "note": "American neuroscientist, Nobel laureate for odorant receptor genes"
+  },
+  {
+    "name": "Lise Meitner",
+    "note": "Austrian-Swedish physicist who explained nuclear fission"
+  },
+  {
+    "name": "Lizzie Magie",
+    "note": "American game designer who created The Landlord's Game"
+  },
+  {
+    "name": "Louise Bourgeois Boursier",
+    "note": "French royal midwife who published an influential midwifery treatise"
+  },
+  {
+    "name": "Lourdes J. Cruz",
+    "note": "Filipino biochemist who co-discovered conotoxins from cone-snail venom"
+  },
+  {
+    "name": "Lucy Wills",
+    "note": "English haematologist who discovered the Wills factor (folate)"
+  },
+  {
+    "name": "Lynn Margulis",
+    "note": "American biologist who championed endosymbiotic theory"
+  },
+  {
+    "name": "Madam C. J. Walker",
+    "note": "African American entrepreneur and hair-care pioneer, self-made millionaire"
+  },
+  {
+    "name": "Margaret Burbidge",
+    "note": "British-American astrophysicist, co-author of stellar nucleosynthesis theory"
+  },
+  {
+    "name": "Margaret E. Knight",
+    "note": "American inventor of the flat-bottomed paper bag machine"
+  },
+  {
+    "name": "Margaret Hamilton",
+    "note": "American software engineer who led Apollo on-board flight software"
+  },
+  {
+    "name": "Margaret Oakley Dayhoff",
+    "note": "American physical chemist and founder of bioinformatics"
+  },
+  {
+    "name": "Margarete Schütte-Lihotzky",
+    "note": "Austrian architect who designed the Frankfurt kitchen"
+  },
+  {
+    "name": "Marguerite Perey",
+    "note": "French physicist who discovered the element francium"
+  },
+  {
+    "name": "Maria Gaetana Agnesi",
+    "note": "Italian mathematician who wrote an influential calculus textbook"
+  },
+  {
+    "name": "Maria Goeppert Mayer",
+    "note": "German-American physicist, Nobel laureate for the nuclear shell model"
+  },
+  {
+    "name": "Maria Margaretha Kirch",
+    "note": "German astronomer, first woman to discover a comet"
+  },
+  {
+    "name": "Maria Martinez",
+    "note": "Tewa Pueblo potter who created black-on-black pottery"
+  },
+  {
+    "name": "Maria Mitchell",
+    "note": "American astronomer who discovered a comet in 1847"
+  },
+  {
+    "name": "María Orosa",
+    "note": "Filipino food technologist and chemist who invented banana ketchup"
+  },
+  {
+    "name": "Maria Sibylla Merian",
+    "note": "German naturalist and illustrator of insect metamorphosis"
+  },
+  {
+    "name": "Mária Telkes",
+    "note": "Hungarian-American scientist and solar-energy pioneer, designer of the Dover Sun House"
+  },
+  {
+    "name": "Maria the Jewess",
+    "note": "Hellenistic alchemist credited with the bain-marie and still"
+  },
+  {
+    "name": "Marie Skłodowska-Curie",
+    "note": "Polish-French physicist and chemist, discoverer of polonium and radium"
+  },
+  {
+    "name": "Marie Tharp",
+    "note": "American geologist and oceanographic cartographer who mapped the ocean floor"
+  },
+  {
+    "name": "Marie Van Brittan Brown",
+    "note": "African American nurse who invented a closed-circuit home security system"
+  },
+  {
+    "name": "Marie-Anne Paulze Lavoisier",
+    "note": "French chemist, illustrator and translator, collaborator in modern chemistry"
+  },
+  {
+    "name": "Marietta Blau",
+    "note": "Austrian physicist who developed nuclear emulsion particle detection"
+  },
+  {
+    "name": "Marilyn Hughes Gaston",
+    "note": "African American physician whose study led to sickle-cell newborn screening"
+  },
+  {
+    "name": "Marion Donovan",
+    "note": "American inventor of the waterproof diaper cover"
+  },
+  {
+    "name": "Marjorie Joyner",
+    "note": "African American beautician who invented a permanent wave machine"
+  },
+  {
+    "name": "Marta Weinstock-Rosin",
+    "note": "Israeli pharmacologist who developed the Alzheimer's drug rivastigmine"
+  },
+  {
+    "name": "Marthe Gautier",
+    "note": "French physician who discovered the trisomy 21 cause of Down syndrome"
+  },
+  {
+    "name": "Mary Anderson",
+    "note": "American real-estate developer who invented the windshield wiper"
+  },
+  {
+    "name": "Mary Anning",
+    "note": "English fossil collector and palaeontologist of Lyme Regis"
+  },
+  {
+    "name": "Mary Cartwright",
+    "note": "English mathematician who pioneered the study of chaotic dynamics"
+  },
+  {
+    "name": "Mary Kenner",
+    "note": "African American inventor of the adjustable sanitary belt"
+  },
+  {
+    "name": "Mary Leakey",
+    "note": "British palaeoanthropologist who found the Zinjanthropus skull"
+  },
+  {
+    "name": "Mary Lyon",
+    "note": "English geneticist who proposed X-chromosome inactivation"
+  },
+  {
+    "name": "Mary-Claire King",
+    "note": "American geneticist who located the BRCA1 breast-cancer gene"
+  },
+  {
+    "name": "Maryam Mirzakhani",
+    "note": "Iranian mathematician, first woman to win the Fields Medal"
+  },
+  {
+    "name": "May-Britt Moser",
+    "note": "Norwegian neuroscientist, Nobel laureate for discovering grid cells"
+  },
+  {
+    "name": "Melitta Bentz",
+    "note": "German entrepreneur who invented the paper coffee filter"
+  },
+  {
+    "name": "Michiyo Tsujimura",
+    "note": "Japanese agricultural biochemist who isolated catechin from green tea"
+  },
+  {
+    "name": "Mildred Dresselhaus",
+    "note": "American physicist known as the queen of carbon science"
+  },
+  {
+    "name": "Nettie Stevens",
+    "note": "American geneticist who discovered sex chromosomes determine sex"
+  },
+  {
+    "name": "Nicole Le Douarin",
+    "note": "French developmental biologist who invented the quail-chick chimera marker"
+  },
+  {
+    "name": "Nicole-Reine Lepaute",
+    "note": "French astronomer and computer who helped predict Halley's comet return"
+  },
+  {
+    "name": "Niki Parmar",
+    "note": "Indian-born AI researcher, co-author of the Transformer paper"
+  },
+  {
+    "name": "Nise da Silveira",
+    "note": "Brazilian psychiatrist who pioneered art therapy for psychiatric patients"
+  },
+  {
+    "name": "Ory Okolloh",
+    "note": "Kenyan activist and lawyer, co-founder of Ushahidi"
+  },
+  {
+    "name": "Özlem Türeci",
+    "note": "Turkish-German physician and co-founder of BioNTech"
+  },
+  {
+    "name": "Pardis Sabeti",
+    "note": "Iranian-American computational geneticist who studies natural selection and viruses"
+  },
+  {
+    "name": "Patricia Bath",
+    "note": "African American ophthalmologist who invented laser cataract surgery (Laserphaco)"
+  },
+  {
+    "name": "Pearl Kendrick",
+    "note": "American bacteriologist who co-developed the whooping cough vaccine"
+  },
+  {
+    "name": "Rachel Fuller Brown",
+    "note": "American chemist who co-discovered the antifungal nystatin"
+  },
+  {
+    "name": "Radia Perlman",
+    "note": "American network engineer who invented the Spanning Tree Protocol"
+  },
+  {
+    "name": "Rita Levi-Montalcini",
+    "note": "Italian neurobiologist who co-discovered nerve growth factor"
+  },
+  {
+    "name": "Rosalind Franklin",
+    "note": "British chemist whose X-ray images revealed DNA's structure"
+  },
+  {
+    "name": "Rosalyn Yalow",
+    "note": "American medical physicist, Nobel laureate for radioimmunoassay"
+  },
+  {
+    "name": "Ruth Arnon",
+    "note": "Israeli immunologist who co-developed the multiple sclerosis drug Copaxone"
+  },
+  {
+    "name": "Ruth Handler",
+    "note": "American businesswoman who created the Barbie doll"
+  },
+  {
+    "name": "Ruth Nussenzweig",
+    "note": "Austrian-born Brazilian-American immunologist who pioneered malaria vaccine research"
+  },
+  {
+    "name": "Sarah Boone",
+    "note": "African American dressmaker who patented an improved ironing board"
+  },
+  {
+    "name": "Sarah E. Goode",
+    "note": "African American inventor patented a folding cabinet bed in 1885"
+  },
+  {
+    "name": "Sipra Guha-Mukherjee",
+    "note": "Indian plant biologist who produced haploid plants by anther culture"
+  },
+  {
+    "name": "Sofia Kovalevskaya",
+    "note": "Russian mathematician, first woman doctorate in mathematics in modern Europe"
+  },
+  {
+    "name": "Sophie Germain",
+    "note": "French mathematician who worked on Fermat's Last Theorem and elasticity"
+  },
+  {
+    "name": "Sophie Wilson",
+    "note": "English computer scientist who designed the ARM instruction set"
+  },
+  {
+    "name": "Sossina M. Haile",
+    "note": "Ethiopian-American materials scientist who developed solid acid fuel cells"
+  },
+  {
+    "name": "Stephanie Kwolek",
+    "note": "American chemist who invented Kevlar"
+  },
+  {
+    "name": "Sumita Mitra",
+    "note": "Indian-American chemist who developed nanocomposite dental filling materials"
+  },
+  {
+    "name": "Svetlana Mojsov",
+    "note": "Macedonian-American chemist who identified the active form of GLP-1"
+  },
+  {
+    "name": "Tan Yunxian",
+    "note": "Ming dynasty Chinese physician who wrote Sayings of a Female Doctor"
+  },
+  {
+    "name": "Tapputi-Belatekallim",
+    "note": "Mesopotamian perfume maker, earliest recorded chemist"
+  },
+  {
+    "name": "Teruko Ishizaka",
+    "note": "Japanese immunologist, co-discoverer of immunoglobulin E"
+  },
+  {
+    "name": "Timnit Gebru",
+    "note": "Eritrean-Ethiopian computer scientist and AI ethics researcher"
+  },
+  {
+    "name": "Trota of Salerno",
+    "note": "Medieval Salernitan woman physician associated with the Trotula texts"
+  },
+  {
+    "name": "Tsuneko Okazaki",
+    "note": "Japanese molecular biologist, co-discoverer of Okazaki fragments"
+  },
+  {
+    "name": "Tu Youyou",
+    "note": "Chinese pharmaceutical chemist, Nobel laureate who discovered artemisinin"
+  },
+  {
+    "name": "Valentina Tereshkova",
+    "note": "Soviet cosmonaut, first woman in space"
+  },
+  {
+    "name": "Vera Rubin",
+    "note": "American astronomer whose galaxy rotation curves revealed dark matter"
+  },
+  {
+    "name": "Virginia Apgar",
+    "note": "American anaesthesiologist who created the Apgar newborn score"
+  },
+  {
+    "name": "Williamina Fleming",
+    "note": "Scottish-American astronomer at Harvard who catalogued stars and nebulae"
+  },
+  {
+    "name": "Xiaowei Zhuang",
+    "note": "Chinese-American biophysicist who invented STORM super-resolution microscopy"
+  },
+  {
+    "name": "Yvonne Brill",
+    "note": "Canadian-American rocket engineer who invented the hydrazine resistojet thruster"
+  },
+  {
+    "name": "Yvonne Choquet-Bruhat",
+    "note": "French mathematician and physicist who proved well-posedness of Einstein's equations"
+  }
+]
