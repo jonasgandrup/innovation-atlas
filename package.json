@@ -10,7 +10,7 @@
     "geo": "node scripts/build-geo.mjs",
     "data": "node scripts/build-data.mjs",
     "artifact": "next build && node scripts/package-artifact.mjs",
-    "check": "node data/validate.mjs data/raw/*.json",
+    "check": "node data/validate.mjs data/raw/*.json $(ls data/awards/*.json 2>/dev/null)",
     "audit": "node scripts/audit-data.mjs"
   },
   "dependencies": {

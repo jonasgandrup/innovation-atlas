@@ -70,3 +70,20 @@ For a country-level heritage, use a point inside the country (e.g. England 52.36
 - Only include innovations whose `year` falls inside your assigned range — other agents cover the other eras.
 - Don't touch other agents' files.
 - Final reply (short): number of records, files written, and up to 5 judgment calls a reviewer should know about.
+
+## Deep time (before 10,000 BCE)
+The atlas reaches back to the first stone tools, about 3.3 million years ago. For anything older than 10,000 BCE:
+- `year` = 2000 − years ago, as an integer (75,000 years ago → `-73000`; 1.76 million years ago → `-1758000`). The minimum is `-3300000`.
+- `yearLabel` reads in years ago: "c. 75,000 years ago", "c. 1.76 million years ago".
+- `attribution` is `culture`, with one person entry named for the population or industry ("Early Homo (Acheulean toolmakers)",
+  "Neanderthals", "Middle Stone Age people of the southern Cape"), `ethnicity` naming the species or population
+  ("Homo erectus", "Neanderthal", "Homo sapiens (Middle Stone Age)"), and heritage at the find site (precision `region`).
+- Use the earliest well-dated archaeological evidence, and say in the summary when a date or attribution is debated.
+
+## Awards
+A record can carry the major awards its work received: `awards: [{ "prize": "nobel-physics", "year": 1956, "laureates": ["John Bardeen", "Walter Brattain", "William Shockley"] }]`.
+- `prize` is one of `nobel-physics`, `nobel-chemistry`, `nobel-medicine`, `turing`, `fields`, `abel`; `year` is the award year.
+- `laureates` lists the winners by name, spelled exactly as in `people` where they appear there.
+- The record's own `year` stays the year of the discovery or invention, not the award year.
+- To tag a record that already exists, don't copy it: add `{ "id": "<existing id>", "prize": "…", "year": …, "laureates": [ … ] }`
+  to a file in `data/awards/`. `npm run check` validates both kinds of file.

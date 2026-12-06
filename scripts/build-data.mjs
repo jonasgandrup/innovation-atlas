@@ -108,6 +108,23 @@ const applyCorrections = (r) => {
   return r.people.length ? r : null;
 };
 
+// Award tags for records that already exist: data/awards/*.json, [{ id, prize, year, laureates? }]
+const AWARDS_DIR = path.resolve(RAW, "../awards");
+const awardTags = fs.existsSync(AWARDS_DIR)
+  ? fs.readdirSync(AWARDS_DIR).filter((f) => f.endsWith(".json")).sort().flatMap((f) => JSON.parse(fs.readFileSync(path.join(AWARDS_DIR, f), "utf8")))
+  : [];
+const tagsById = new Map();
+for (const t of awardTags) tagsById.set(t.id, [...(tagsById.get(t.id) || []), { prize: t.prize, year: t.year, ...(t.laureates ? { laureates: t.laureates } : {}) }]);
+const mergeAwards = (own = [], tags = []) => {
+  const out = [];
+  for (const a of [...own, ...tags]) {
+    const prior = out.find((o) => o.prize === a.prize && o.year === a.year);
+    if (prior) prior.laureates = [...new Set([...(prior.laureates || []), ...(a.laureates || [])])];
+    else out.push({ prize: a.prize, year: a.year, ...(a.laureates?.length ? { laureates: [...a.laureates] } : {}) });
+  }
+  return out.sort((a, b) => a.year - b.year);
+};
+
 const files = fs.existsSync(RAW) ? fs.readdirSync(RAW).filter((f) => f.endsWith(".json")).sort() : [];
 const all = [];
 const corrected = []; // raw-schema records after corrections, re-validated below
@@ -128,6 +145,7 @@ for (const f of files) {
     const rec = {
       id: r.id, title: r.title, year: r.year, yearLabel: r.yearLabel, category: r.category,
       summary: r.summary, attribution: r.attribution, location: cleanPlace(r.location),
+      ...((r.awards?.length || tagsById.has(r.id)) ? { awards: mergeAwards(r.awards, tagsById.get(r.id)) } : {}),
       people: r.people.map((p) => {
         const { group, how } = groupFor(p);
         if (how !== "iso") report.fallbacks.push(`${r.id} / ${p.name}: "${p.ethnicity}" -> ${group} via ${how}`);
@@ -145,6 +163,9 @@ for (const f of files) {
     all.push(rec);
   }
 }
+const unknownTags = awardTags.filter((t) => !byId.has(t.id));
+if (unknownTags.length) report.skipped.push(...unknownTags.map((t) => `award tag for unknown record "${t.id}" (${t.prize} ${t.year})`));
+
 // corrections bypass the research validator, so re-validate the corrected records
 const VALIDATOR = [path.resolve(process.cwd(), "data/validate.mjs"), path.resolve(RAW, "../validate.mjs")].find((f) => fs.existsSync(f));
 if (corrections.length && VALIDATOR) {
@@ -165,6 +186,8 @@ for (const r of all) for (const p of r.people) groups[p.group] = (groups[p.group
 if (corrections.length) console.log(`${corrections.length} corrections from ${CORR_FILES.map((f) => path.relative(process.cwd(), f)).join(", ")}`);
 console.log(`${all.length} innovations, ${people} people from ${files.length} files -> ${path.relative(process.cwd(), OUT)} (${(fs.statSync(OUT).size / 1024).toFixed(0)} KB)`);
 console.log("people per group:", groups);
+const awarded = all.filter((r) => r.awards);
+if (awarded.length) console.log(`${awarded.length} records carry awards (${awardTags.length} from data/awards tags)`);
 if (report.dupes.length) console.log(`\n${report.dupes.length} duplicates dropped:\n  ` + report.dupes.join("\n  "));
 if (report.fallbacks.length) console.log(`\n${report.fallbacks.length} group assignments not taken directly from the heritage country:\n  ` + report.fallbacks.join("\n  "));
 if (report.conflicts.length) console.log(`\n${report.conflicts.length} ethnicity/heritage-country conflicts (review):\n  ` + report.conflicts.join("\n  "));
