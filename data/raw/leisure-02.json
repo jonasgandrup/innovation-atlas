@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "chovgan-polo",
+    "title": "Polo (chovgan)",
+    "year": -247,
+    "yearLabel": "by the Parthian era (247 BCE–224 CE)",
+    "category": "everyday",
+    "summary": "Horsemen of greater Iran played chovgan, driving a ball with mallets between goals; patronised by Parthian and Sasanian kings, it spread across Asia; its modern form developed in India and was adopted in the West.",
+    "location": {
+      "place": "Iranian plateau",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.43,
+      "lng": 53.69
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Iranian peoples of Parthian Persia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian (Iranian)",
+        "heritage": {
+          "place": "Iranian plateau",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Polo"
+  },
+  {
+    "id": "hawaiian-surfing",
+    "title": "Stand-up surfing",
+    "year": 400,
+    "yearLabel": "c. 400 CE onwards",
+    "category": "everyday",
+    "summary": "Polynesian settlers brought board riding to Hawaii from about 400 CE, and Hawaiians developed riding waves standing on long wooden boards; Europeans first described it in 1767–1779, and it became a world sport.",
+    "location": {
+      "place": "Hawaiian Islands",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 19.6,
+      "lng": -155.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Native Hawaiians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Native Hawaiian (Polynesian)",
+        "heritage": {
+          "place": "Hawaiian Islands",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 19.6,
+          "lng": -155.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Surfing"
+  },
+  {
+    "id": "lacrosse",
+    "title": "Lacrosse",
+    "year": 1100,
+    "yearLabel": "c. 1100 CE",
+    "category": "everyday",
+    "summary": "Indigenous nations of eastern North America played a stick-and-ball game, often with hundreds of players and ceremonial meaning; Jesuit Jean de Brébeuf saw Wendat players in 1637 and named it la crosse.",
+    "location": {
+      "place": "Great Lakes and St. Lawrence region",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 44.6,
+      "lng": -79.9
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Indigenous peoples of the Eastern Woodlands",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous North American (Haudenosaunee, Wendat and others)",
+        "heritage": {
+          "place": "Great Lakes and St. Lawrence region",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.6,
+          "lng": -79.9,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Lacrosse"
+  },
+  {
+    "id": "australian-rules-football",
+    "title": "Australian rules football",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "everyday",
+    "summary": "Cricketer Tom Wills called in 1858 for a winter football code, and in 1859 he and Melbourne Football Club colleagues wrote its first rules; Australian rules football became the country's most-watched sport.",
+    "location": {
+      "place": "Melbourne",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tom Wills",
+        "born": 1835,
+        "died": 1880,
+        "birthplace": {
+          "place": "Molonglo Plain, near Canberra",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -35.3,
+          "lng": 149.2
+        },
+        "ethnicity": "Australian (English and Irish convict descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandfather Edward Wills was an English convict transported in 1799; mother's parents were Irish.",
+        "wiki": "Tom Wills"
+      }
+    ],
+    "wiki": "Australian rules football"
+  },
+  {
+    "id": "snooker",
+    "title": "Snooker",
+    "year": 1875,
+    "yearLabel": "1875",
+    "category": "everyday",
+    "summary": "British army officer Neville Chamberlain, stationed in India, combined black pool and pyramids into a new billiards game with 15 reds and six colours; snooker became a major televised sport.",
+    "location": {
+      "place": "Jabalpur",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 23.17,
+      "lng": 79.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Neville Chamberlain",
+        "born": 1856,
+        "died": 1944,
+        "birthplace": {
+          "place": "Upton Park, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": 0.04
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Upton Park, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": 0.04,
+          "precision": "city"
+        },
+        "wiki": "Neville Chamberlain (police officer)"
+      }
+    ],
+    "wiki": "Snooker"
+  },
+  {
+    "id": "american-football-scrimmage",
+    "title": "American football (line of scrimmage and downs)",
+    "year": 1880,
+    "yearLabel": "1880–1882",
+    "category": "everyday",
+    "summary": "At rules conventions Yale's Walter Camp replaced rugby's scrum with a line of scrimmage (1880) and added downs and yards to gain (1882), turning rugby football into American football.",
+    "location": {
+      "place": "New Haven, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.31,
+      "lng": -72.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Camp",
+        "born": 1859,
+        "died": 1925,
+        "birthplace": {
+          "place": "New Britain, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.68,
+          "lng": -72.79
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from Nicholas Camp of Nazeing, Essex, who settled in New England in 1630.",
+        "wiki": "Walter Camp"
+      }
+    ],
+    "wiki": "Walter Camp"
+  },
+  {
+    "id": "olympic-games-revival",
+    "title": "Modern Olympic Games",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "everyday",
+    "summary": "Pierre de Coubertin founded the International Olympic Committee at a congress in Paris, reviving the ancient Games as an international multi-sport event; the first modern Olympics were held in Athens in 1896.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre de Coubertin",
+        "born": 1863,
+        "died": 1937,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Pierre de Coubertin"
+      }
+    ],
+    "wiki": "Olympic Games"
+  },
+  {
+    "id": "volleyball",
+    "title": "Volleyball",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "everyday",
+    "summary": "YMCA physical-education director William G. Morgan devised 'mintonette', a less strenuous indoor alternative to basketball played over a net; as volleyball it spread worldwide and became an Olympic sport in 1964.",
+    "location": {
+      "place": "Holyoke, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.2,
+      "lng": -72.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William G. Morgan",
+        "born": 1870,
+        "died": 1942,
+        "birthplace": {
+          "place": "Lockport, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.17,
+          "lng": -78.69
+        },
+        "ethnicity": "American (Welsh descent)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William G. Morgan"
+      }
+    ],
+    "wiki": "Volleyball"
+  },
+  {
+    "id": "paralympic-games",
+    "title": "Paralympic Games",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "everyday",
+    "summary": "Neurologist Ludwig Guttmann used sport in the rehabilitation of spinal-injured veterans and held the Stoke Mandeville Games for wheelchair athletes in 1948; they grew into the Paralympics, first held in Rome in 1960.",
+    "location": {
+      "place": "Stoke Mandeville",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.79,
+      "lng": -0.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludwig Guttmann",
+        "born": 1899,
+        "died": 1980,
+        "birthplace": {
+          "place": "Toszek (Tost), Upper Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.46,
+          "lng": 18.52
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Toszek (Tost), Upper Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.46,
+          "lng": 18.52,
+          "precision": "city"
+        },
+        "heritageNote": "German Jewish family of Upper Silesia; he fled Nazi Germany for Britain in 1939.",
+        "wiki": "Ludwig Guttmann"
+      }
+    ],
+    "wiki": "Paralympic Games"
+  },
+  {
+    "id": "lyres-of-ur",
+    "title": "Lyres of Ur (oldest surviving string instruments)",
+    "year": -2500,
+    "yearLabel": "c. 2550–2450 BCE",
+    "category": "everyday",
+    "summary": "Three lyres and a harp from the Royal Cemetery at Ur, with wooden sound boxes inlaid with shell and gold, are the world's oldest surviving stringed instruments and show a mature tradition of Sumerian music.",
+    "location": {
+      "place": "Ur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 30.96,
+      "lng": 46.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Ur, Sumer",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 30.96,
+          "lng": 46.1,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Lyres of Ur"
+  },
+  {
+    "id": "sheng-free-reed",
+    "title": "Sheng (free-reed mouth organ)",
+    "year": -1100,
+    "yearLabel": "c. 1100 BCE",
+    "category": "everyday",
+    "summary": "A Chinese mouth organ of bamboo pipes, each sounded by a vibrating free reed, which can play chords. Depicted from about 1100 BCE, its free-reed principle later reached Europe in the harmonica, accordion and reed organ.",
+    "location": {
+      "place": "Central Plain, Zhou China",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shang–Zhou Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Sheng (instrument)"
+  },
+  {
+    "id": "zambezi-mbira",
+    "title": "Mbira (metal-tined lamellophone)",
+    "year": 700,
+    "yearLabel": "c. 1,300 years ago",
+    "category": "everyday",
+    "summary": "Plucked lamellophones with metal tongues appeared in the Zambezi valley about 1,300 years ago and spread across Africa; the Shona mbira of Zimbabwe is the best-known form, central to ceremonies.",
+    "location": {
+      "place": "Zambezi River valley",
+      "country": "Zimbabwe",
+      "iso2": "ZW",
+      "lat": -16,
+      "lng": 30
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Bantu-speaking peoples of the Zambezi valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Southern African (Bantu-speaking; ancestors of the Shona)",
+        "heritage": {
+          "place": "Zambezi River valley",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -16,
+          "lng": 30,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Mbira"
+  },
+  {
+    "id": "didgeridoo",
+    "title": "Didgeridoo",
+    "year": 1000,
+    "yearLabel": "at least 1,000 years ago",
+    "category": "everyday",
+    "summary": "A long wooden drone trumpet, made from termite-hollowed eucalyptus and played with circular breathing, developed by Aboriginal peoples of northern Australia; in Yolŋu languages it is the yiḏaki.",
+    "location": {
+      "place": "Arnhem Land",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -12.5,
+      "lng": 134.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aboriginal peoples of northern Australia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aboriginal Australian (Yolŋu and others)",
+        "heritage": {
+          "place": "Arnhem Land",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -12.5,
+          "lng": 134.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Didgeridoo"
+  },
+  {
+    "id": "petrucci-printed-polyphony",
+    "title": "Printed polyphonic music (Odhecaton)",
+    "year": 1501,
+    "yearLabel": "1501",
+    "category": "communication",
+    "summary": "Ottaviano Petrucci's Harmonice Musices Odhecaton was the first book of polyphonic music printed from movable type, using multiple impressions for staves and notes; it spread Josquin's generation across Europe.",
+    "location": {
+      "place": "Venice",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.44,
+      "lng": 12.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ottaviano Petrucci",
+        "born": 1466,
+        "died": 1539,
+        "birthplace": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81,
+          "precision": "city"
+        },
+        "wiki": "Ottaviano Petrucci"
+      }
+    ],
+    "wiki": "Ottaviano Petrucci"
+  },
+  {
+    "id": "tuning-fork",
+    "title": "Tuning fork",
+    "year": 1711,
+    "yearLabel": "1711",
+    "category": "everyday",
+    "summary": "John Shore, sergeant trumpeter and lutenist at the English royal court, made a two-pronged steel fork that rings at one fixed, pure pitch; it became the standard reference for tuning and later a tool of acoustics and medicine.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Shore",
+        "born": 1662,
+        "died": 1752,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Court musician from a family of royal trumpeters; birthplace not documented.",
+        "wiki": "John Shore (trumpeter)"
+      }
+    ],
+    "wiki": "Tuning fork"
+  },
+  {
+    "id": "metronome",
+    "title": "Metronome",
+    "year": 1814,
+    "yearLabel": "1814–1815",
+    "category": "everyday",
+    "summary": "Dietrich Nikolaus Winkel in Amsterdam found that a pendulum weighted on both sides of the pivot keeps slow, steady time; Johann Maelzel copied the design and patented it in 1815, giving composers a precise tempo mark.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dietrich Nikolaus Winkel",
+        "born": 1777,
+        "died": 1826,
+        "birthplace": {
+          "place": "Lippstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.67,
+          "lng": 8.35
+        },
+        "ethnicity": "German (settled in Amsterdam)",
+        "heritage": {
+          "place": "Lippstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.67,
+          "lng": 8.35,
+          "precision": "city"
+        },
+        "wiki": "Dietrich Nikolaus Winkel"
+      },
+      {
+        "name": "Johann Nepomuk Maelzel",
+        "born": 1772,
+        "died": 1838,
+        "birthplace": {
+          "place": "Regensburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.02,
+          "lng": 12.08
+        },
+        "ethnicity": "German (Bavarian)",
+        "heritage": {
+          "place": "Regensburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.02,
+          "lng": 12.08,
+          "precision": "city"
+        },
+        "wiki": "Johann Nepomuk Maelzel"
+      }
+    ],
+    "wiki": "Metronome"
+  },
+  {
+    "id": "music-box-comb",
+    "title": "Comb music box",
+    "year": 1796,
+    "yearLabel": "1796",
+    "category": "everyday",
+    "summary": "Swiss watchmaker Antoine Favre-Salomon fitted a pocket watch with a tuned steel comb plucked by a pinned cylinder, the first 'comb' music box; Swiss workshops then made musical boxes for the world.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antoine Favre-Salomon",
+        "born": 1734,
+        "died": 1820,
+        "birthplace": null,
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Swiss watchmaker; birthplace not documented.",
+        "wiki": "Antoine Favre-Salomon"
+      }
+    ],
+    "wiki": "Antoine Favre-Salomon"
+  },
+  {
+    "id": "accordion-demian",
+    "title": "Accordion",
+    "year": 1829,
+    "yearLabel": "1829",
+    "category": "everyday",
+    "summary": "Organ and piano maker Cyrill Demian and his sons patented a bellows-driven free-reed instrument whose buttons sounded whole chords; the accordion spread into folk and popular music worldwide.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cyrill Demian",
+        "born": 1772,
+        "died": 1849,
+        "birthplace": {
+          "place": "Gherla, Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.02,
+          "lng": 23.9
+        },
+        "ethnicity": "Armenian (Transylvanian)",
+        "heritage": {
+          "place": "Gherla, Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.02,
+          "lng": 23.9,
+          "precision": "city"
+        },
+        "wiki": "Cyrill Demian",
+        "heritageNote": "Armenian family of Gherla (Armenopolis), the centre of Transylvania's Armenians."
+      }
+    ],
+    "wiki": "Accordion"
+  },
+  {
+    "id": "telharmonium",
+    "title": "Telharmonium",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "everyday",
+    "summary": "Thaddeus Cahill's Dynamophone generated tones electrically with spinning tonewheels and sent music to listeners over telephone wires; the first electromechanical instrument, it foreshadowed the Hammond organ.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thaddeus Cahill",
+        "born": 1867,
+        "died": 1934,
+        "birthplace": {
+          "place": "Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42,
+          "lng": -93
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Thaddeus Cahill"
+      }
+    ],
+    "wiki": "Telharmonium"
+  },
+  {
+    "id": "moving-coil-loudspeaker",
+    "title": "Moving-coil loudspeaker",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "communication",
+    "summary": "Chester W. Rice and Edward W. Kellogg at General Electric built a practical direct-radiator loudspeaker with a coil-driven paper cone, the basis of nearly all later speakers; Edward Wente at Bell Labs developed one independently.",
+    "location": {
+      "place": "Schenectady, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.81,
+      "lng": -73.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chester W. Rice",
+        "born": 1888,
+        "died": 1951,
+        "birthplace": {
+          "place": "Lynn, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.47,
+          "lng": -70.95
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Chester Williams Rice"
+      },
+      {
+        "name": "Edward W. Kellogg",
+        "born": 1883,
+        "died": 1960,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward W. Kellogg"
+      }
+    ],
+    "wiki": "Loudspeaker"
+  },
+  {
+    "id": "frying-pan-electric-guitar",
+    "title": "Electric guitar (magnetic pickup)",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "everyday",
+    "summary": "George Beauchamp and Adolph Rickenbacker made the 'Frying Pan', a lap-steel guitar whose electromagnetic pickup turned string vibration into an amplified signal; it was the first mass-produced electric guitar.",
+    "location": {
+      "place": "Los Angeles",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George Beauchamp",
+        "born": 1899,
+        "died": 1941,
+        "birthplace": {
+          "place": "Coleman County, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 31.77,
+          "lng": -99.45
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "George Beauchamp"
+      },
+      {
+        "name": "Adolph Rickenbacker",
+        "born": 1887,
+        "died": 1976,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "wiki": "Adolph Rickenbacker"
+      }
+    ],
+    "wiki": "Electric guitar"
+  },
+  {
+    "id": "stereophonic-sound-blumlein",
+    "title": "Stereophonic sound",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "communication",
+    "summary": "EMI engineer Alan Blumlein patented 'binaural' sound: paired microphones, two-channel recording, a single-groove stereo record and loudspeaker playback that place sounds in space; stereo LPs reached the market in the late 1950s.",
+    "location": {
+      "place": "Hayes, Middlesex",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alan Blumlein",
+        "born": 1903,
+        "died": 1942,
+        "birthplace": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.55,
+          "lng": -0.17
+        },
+        "ethnicity": "British (German-Jewish father, Scottish mother)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Father Semmy Blumlein was German-born, of Jewish descent; mother Jessie Dower was Scottish.",
+        "wiki": "Alan Blumlein"
+      }
+    ],
+    "wiki": "Stereophonic sound"
+  },
+  {
+    "id": "hammond-organ",
+    "title": "Hammond organ",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "everyday",
+    "summary": "Laurens Hammond and John M. Hanert built an electric organ that made its tones with rotating tonewheels and pickups, mixed by drawbars; sold to churches as a cheap pipe-organ substitute, it became a voice of jazz, gospel and rock.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Laurens Hammond",
+        "born": 1895,
+        "died": 1973,
+        "birthplace": {
+          "place": "Evanston, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.05,
+          "lng": -87.69
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Laurens Hammond"
+      }
+    ],
+    "wiki": "Hammond organ"
+  },
+  {
+    "id": "vocoder",
+    "title": "Vocoder",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "communication",
+    "summary": "Homer Dudley at Bell Labs analysed speech into slowly changing band energies and resynthesised it, compressing voice for transmission; it was used for secure wartime telephone links and later became a musical effect.",
+    "location": {
+      "place": "Bell Labs, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.74,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Homer Dudley",
+        "born": 1896,
+        "died": 1987,
+        "birthplace": {
+          "place": "Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.5,
+          "lng": -79
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Homer Dudley"
+      }
+    ],
+    "wiki": "Vocoder"
+  },
+  {
+    "id": "lp-record",
+    "title": "Long-playing (LP) record",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "communication",
+    "summary": "Peter Goldmark's team at Columbia developed a 12-inch vinyl microgroove disc turning at 33⅓ rpm, holding over 20 minutes a side; launched in 1948, the LP became the standard album format.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Carl Goldmark",
+        "born": 1906,
+        "died": 1977,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "wiki": "Peter Carl Goldmark"
+      }
+    ],
+    "wiki": "LP record"
+  },
+  {
+    "id": "solid-body-electric-guitar",
+    "title": "Solid-body electric guitar",
+    "year": 1950,
+    "yearLabel": "1941–1950",
+    "category": "everyday",
+    "summary": "Les Paul's 'Log' (1941) showed that a solid body gives a sustained tone free of feedback; Leo Fender's Esquire/Broadcaster of 1950, later the Telecaster, was the first mass-produced solid-body electric guitar.",
+    "location": {
+      "place": "Fullerton, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.87,
+      "lng": -117.92
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Leo Fender",
+        "born": 1909,
+        "died": 1991,
+        "birthplace": {
+          "place": "Anaheim, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.84,
+          "lng": -117.89
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line descends from German immigrant Hans Finter; the family name became Fender.",
+        "wiki": "Leo Fender"
+      },
+      {
+        "name": "Les Paul",
+        "born": 1915,
+        "died": 2009,
+        "birthplace": {
+          "place": "Waukesha, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.01,
+          "lng": -88.23
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born Lester Polsfuss to parents of German ancestry; Polsfuss is a Prussian family name.",
+        "wiki": "Les Paul"
+      }
+    ],
+    "wiki": "Fender Telecaster",
+    "sources": [
+      {
+        "title": "Leo Fender: the guitar genius who couldn't play a note (Guitar.com)",
+        "url": "https://www.guitar.com/features/interviews/leo-fender-the-guitar-genius-who-couldnt-play-a-note/"
+      }
+    ]
+  },
+  {
+    "id": "moog-synthesizer",
+    "title": "Voltage-controlled modular synthesizer",
+    "year": 1964,
+    "yearLabel": "1963–1964",
+    "category": "everyday",
+    "summary": "Robert Moog in New York State and Don Buchla in Berkeley independently built modular synthesizers whose oscillators, filters and amplifiers are controlled by voltages; the Moog was the first commercial synthesizer.",
+    "location": {
+      "place": "Trumansburg, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.54,
+      "lng": -76.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Moog",
+        "born": 1934,
+        "died": 2005,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (German and Polish-Jewish descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Father of German descent; mother of Polish-Jewish descent.",
+        "wiki": "Robert Moog"
+      },
+      {
+        "name": "Don Buchla",
+        "born": 1937,
+        "died": 2016,
+        "birthplace": {
+          "place": "South Gate, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.94,
+          "lng": -118.2
+        },
+        "ethnicity": "American (Czech descent)",
+        "heritage": {
+          "place": "Czech Republic",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.82,
+          "lng": 15.47,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Don Buchla"
+      }
+    ],
+    "wiki": "Moog synthesizer"
+  },
+  {
+    "id": "dolby-noise-reduction",
+    "title": "Dolby noise reduction",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "communication",
+    "summary": "Ray Dolby's Dolby A system boosted quiet sounds before recording and cut them back on playback, lowering tape hiss; the consumer Dolby B (1968) made the cassette a high-fidelity medium.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ray Dolby",
+        "born": 1933,
+        "died": 2013,
+        "birthplace": {
+          "place": "Portland, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ray Dolby"
+      }
+    ],
+    "wiki": "Dolby noise-reduction system"
+  },
+  {
+    "id": "karaoke",
+    "title": "Karaoke machine",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "everyday",
+    "summary": "Club band manager Daisuke Inoue rented machines with taped backing tracks and an amplifier to bars in Kobe; Filipino inventor Roberto del Rosario's Sing-Along System is a rival claim. Karaoke became a global pastime.",
+    "location": {
+      "place": "Kobe",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.69,
+      "lng": 135.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daisuke Inoue",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        },
+        "wiki": "Daisuke Inoue"
+      },
+      {
+        "name": "Roberto del Rosario",
+        "born": 1919,
+        "died": 2003,
+        "birthplace": {
+          "place": "Pasay",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 14.54,
+          "lng": 121
+        },
+        "ethnicity": "Filipino",
+        "heritage": {
+          "place": "Pasay",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 14.54,
+          "lng": 121,
+          "precision": "city"
+        },
+        "wiki": "Roberto del Rosario"
+      }
+    ],
+    "wiki": "Karaoke"
+  },
+  {
+    "id": "midi",
+    "title": "MIDI",
+    "year": 1983,
+    "yearLabel": "1983",
+    "category": "communication",
+    "summary": "Roland's Ikutaro Kakehashi and Sequential Circuits' Dave Smith led the creation of a common digital interface so instruments and computers from any maker could control each other; it remains the standard for electronic music.",
+    "location": {
+      "place": "Osaka (Roland), with Sequential Circuits in California",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.69,
+      "lng": 135.5
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ikutaro Kakehashi",
+        "born": 1930,
+        "died": 2017,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        },
+        "wiki": "Ikutaro Kakehashi"
+      },
+      {
+        "name": "Dave Smith",
+        "born": 1950,
+        "died": 2022,
+        "birthplace": {
+          "place": "San Francisco",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.77,
+          "lng": -122.42
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Dave Smith (engineer)"
+      }
+    ],
+    "wiki": "MIDI"
+  },
+  {
+    "id": "autotune",
+    "title": "Auto-Tune pitch correction",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "communication",
+    "summary": "Signal-processing engineer Andy Hildebrand found a fast way to compute autocorrelation, letting software detect and correct the pitch of singing; used overtly on Cher's 'Believe', it reshaped the sound of pop.",
+    "location": {
+      "place": "Scotts Valley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.05,
+      "lng": -122.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andy Hildebrand",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line. Birth details not documented."
+      }
+    ],
+    "wiki": "AutoTune"
+  }
+]

@@ -1,0 +1,1528 @@
+[
+  {
+    "id": "r-7-semyorka-rocket",
+    "title": "R-7 Semyorka rocket",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "astronomy",
+    "summary": "The first intercontinental ballistic missile, a core stage with four strap-on boosters, first flown in 1957; it launched Sputnik and Vostok, and its Soyuz descendants are the most-launched rocket family.",
+    "location": {
+      "place": "OKB-1, Kaliningrad (now Korolyov), Moscow Oblast",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.92,
+      "lng": 37.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      },
+      {
+        "name": "Mikhail Tikhonravov",
+        "born": 1900,
+        "died": 1974,
+        "birthplace": {
+          "place": "Vladimir",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.13,
+          "lng": 40.41
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Vladimir",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.13,
+          "lng": 40.41,
+          "precision": "city"
+        },
+        "wiki": "Mikhail Tikhonravov"
+      },
+      {
+        "name": "Valentin Glushko",
+        "born": 1908,
+        "died": 1989,
+        "birthplace": {
+          "place": "Odesa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Odesa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Odesa to a Ukrainian Cossack father and a Russian mother.",
+        "wiki": "Valentin Glushko"
+      }
+    ],
+    "wiki": "R-7 Semyorka"
+  },
+  {
+    "id": "luna-2-lunar-impact",
+    "title": "Luna 2, first spacecraft to reach the Moon",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "astronomy",
+    "summary": "On 13 September 1959 the Soviet probe Luna 2 struck the Moon east of Mare Imbrium, the first human-made object to reach another celestial body; it also confirmed that the Moon has no significant magnetic field.",
+    "location": {
+      "place": "Baikonur Cosmodrome",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      }
+    ],
+    "wiki": "Luna 2"
+  },
+  {
+    "id": "luna-3-far-side-photographs",
+    "title": "Luna 3 photographs of the Moon's far side",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "astronomy",
+    "summary": "In October 1959 Luna 3 looped around the Moon and returned the first pictures of its far side, revealing a mountainous hemisphere with few dark maria; its path used the Moon's gravity, the first gravity-assist manoeuvre.",
+    "location": {
+      "place": "Baikonur Cosmodrome",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      }
+    ],
+    "wiki": "Luna 3"
+  },
+  {
+    "id": "first-spacewalk-voskhod-2",
+    "title": "First spacewalk (Voskhod 2)",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "astronomy",
+    "summary": "On 18 March 1965 Alexei Leonov left Voskhod 2 through an inflatable airlock and floated outside for about 12 minutes, the first extravehicular activity; his ballooning suit nearly stopped him getting back in.",
+    "location": {
+      "place": "Baikonur Cosmodrome",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexei Leonov",
+        "born": 1934,
+        "died": 2019,
+        "birthplace": {
+          "place": "Listvyanka, Kemerovo Oblast",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.93,
+          "lng": 88.21
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Listvyanka, Kemerovo Oblast",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.93,
+          "lng": 88.21,
+          "precision": "city"
+        },
+        "wiki": "Alexei Leonov"
+      },
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      }
+    ],
+    "wiki": "Voskhod 2"
+  },
+  {
+    "id": "luna-9-lunar-soft-landing",
+    "title": "Luna 9, first soft landing on the Moon",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "astronomy",
+    "summary": "On 3 February 1966 Luna 9 made the first soft landing on another world and sent back panoramic photos of the lunar surface, showing that the ground could support a lander rather than swallowing it in dust.",
+    "location": {
+      "place": "Lavochkin Design Bureau, Khimki",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.89,
+      "lng": 37.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      },
+      {
+        "name": "Georgy Babakin",
+        "born": 1914,
+        "died": 1971,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Georgy Babakin"
+      }
+    ],
+    "wiki": "Luna 9"
+  },
+  {
+    "id": "soyuz-spacecraft",
+    "title": "Soyuz spacecraft",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "astronomy",
+    "summary": "A three-module crewed spacecraft designed by Korolev's bureau and first flown in 1967; upgraded versions have made more than 140 flights, making it the longest-serving crewed spacecraft and the main ferry to space stations.",
+    "location": {
+      "place": "OKB-1, Kaliningrad (now Korolyov), Moscow Oblast",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.92,
+      "lng": 37.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine.",
+        "wiki": "Sergei Korolev"
+      }
+    ],
+    "wiki": "Soyuz (spacecraft)"
+  },
+  {
+    "id": "luna-16-robotic-sample-return",
+    "title": "Luna 16 robotic sample return",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "astronomy",
+    "summary": "In September 1970 Luna 16 landed in Mare Fecunditatis, drilled up about 100 grams of lunar soil and flew it back to Earth, the first sample returned from another world by a robot rather than astronauts.",
+    "location": {
+      "place": "Lavochkin Design Bureau, Khimki",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.89,
+      "lng": 37.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Georgy Babakin",
+        "born": 1914,
+        "died": 1971,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Georgy Babakin"
+      }
+    ],
+    "wiki": "Luna 16"
+  },
+  {
+    "id": "venera-7-venus-landing",
+    "title": "Venera 7, first landing on another planet",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "astronomy",
+    "summary": "On 15 December 1970 Venera 7 became the first spacecraft to land softly on another planet and transmit from its surface, measuring a temperature of about 475 °C and a crushing atmospheric pressure on Venus.",
+    "location": {
+      "place": "Lavochkin Design Bureau, Khimki",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.89,
+      "lng": 37.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Georgy Babakin",
+        "born": 1914,
+        "died": 1971,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Georgy Babakin"
+      }
+    ],
+    "wiki": "Venera 7"
+  },
+  {
+    "id": "salyut-1-space-station",
+    "title": "Salyut 1, first space station",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "astronomy",
+    "summary": "Launched in April 1971, Salyut 1 joined Chelomey's Almaz station hull with Soyuz systems in just 16 months; the Soyuz 11 crew lived aboard for 23 days but died during their return when their capsule lost pressure.",
+    "location": {
+      "place": "Baikonur Cosmodrome",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vladimir Chelomey",
+        "born": 1914,
+        "died": 1984,
+        "birthplace": {
+          "place": "Siedlce",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.18,
+          "lng": 22.28
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born to a Ukrainian family in Siedlce (then Russian Empire); raised in Poltava and Kyiv.",
+        "wiki": "Vladimir Chelomey"
+      }
+    ],
+    "wiki": "Salyut 1"
+  },
+  {
+    "id": "explorer-1-van-allen-belts",
+    "title": "Explorer 1 and the Van Allen radiation belts",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "astronomy",
+    "summary": "The first US satellite, launched on 31 January 1958, carried James Van Allen's cosmic-ray detector, whose saturated readings revealed belts of charged particles trapped by Earth's magnetic field.",
+    "location": {
+      "place": "University of Iowa, Iowa City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.66,
+      "lng": -91.54
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Van Allen",
+        "born": 1914,
+        "died": 2006,
+        "birthplace": {
+          "place": "Mount Pleasant, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.97,
+          "lng": -91.55
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "James Van Allen"
+      },
+      {
+        "name": "William Hayward Pickering",
+        "born": 1910,
+        "died": 2004,
+        "birthplace": {
+          "place": "Wellington",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -41.29,
+          "lng": 174.78
+        },
+        "ethnicity": "New Zealand-born American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in New Zealand; ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Bill Pickering (rocket scientist)"
+      },
+      {
+        "name": "Wernher von Braun",
+        "born": 1912,
+        "died": 1977,
+        "birthplace": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27,
+          "precision": "city"
+        },
+        "heritageNote": "Prussian noble family; born in Wirsitz, then Germany (now Poland).",
+        "wiki": "Wernher von Braun"
+      }
+    ],
+    "wiki": "Explorer 1"
+  },
+  {
+    "id": "saturn-v-rocket",
+    "title": "Saturn V rocket",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "astronomy",
+    "summary": "The three-stage, 110-metre Saturn V, first flown in November 1967, is the only rocket to have carried people beyond low Earth orbit and still holds the record for the heaviest payload lifted to orbit.",
+    "location": {
+      "place": "Marshall Space Flight Center, Huntsville, Alabama",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.63,
+      "lng": -86.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wernher von Braun",
+        "born": 1912,
+        "died": 1977,
+        "birthplace": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27,
+          "precision": "city"
+        },
+        "heritageNote": "Prussian noble family; born in Wirsitz, then Germany (now Poland).",
+        "wiki": "Wernher von Braun"
+      },
+      {
+        "name": "Arthur Rudolph",
+        "born": 1906,
+        "died": 1996,
+        "birthplace": {
+          "place": "Stepfershausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.6,
+          "lng": 10.3
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stepfershausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.6,
+          "lng": 10.3,
+          "precision": "city"
+        },
+        "wiki": "Arthur Rudolph"
+      }
+    ],
+    "wiki": "Saturn V"
+  },
+  {
+    "id": "apollo-guidance-computer",
+    "title": "Apollo Guidance Computer",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "computing",
+    "summary": "The compact digital computer that navigated the Apollo command and lunar modules, built at MIT from silicon integrated circuits, an early large-scale use of the chips that helped create the market for them.",
+    "location": {
+      "place": "MIT Instrumentation Laboratory, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Stark Draper",
+        "born": 1901,
+        "died": 1987,
+        "birthplace": {
+          "place": "Windsor, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.53,
+          "lng": -93.52
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Stark Draper"
+      },
+      {
+        "name": "Eldon C. Hall",
+        "born": 1923,
+        "died": 2022,
+        "birthplace": {
+          "place": "Payette, Idaho",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.08,
+          "lng": -116.93
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Eldon C. Hall"
+      }
+    ],
+    "wiki": "Apollo Guidance Computer"
+  },
+  {
+    "id": "lunar-orbit-rendezvous",
+    "title": "Lunar orbit rendezvous",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "astronomy",
+    "summary": "Leaving the main spacecraft in lunar orbit and sending a small lander down to meet it again, a plan sketched by Kondratyuk around 1919 and pressed on NASA by Houbolt in 1961; it made the 1969 Moon landing feasible with one Saturn V.",
+    "location": {
+      "place": "NASA Langley Research Center, Hampton, Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.09,
+      "lng": -76.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yuri Kondratyuk",
+        "born": 1897,
+        "died": 1942,
+        "birthplace": {
+          "place": "Poltava",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.59,
+          "lng": 34.55
+        },
+        "ethnicity": "Ukrainian (Jewish and Baltic German ancestry)",
+        "heritage": {
+          "place": "Poltava",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.59,
+          "lng": 34.55,
+          "precision": "city"
+        },
+        "heritageNote": "Born Aleksandr Shargei in Poltava; father a Jewish convert to Catholicism, mother from the Baltic German Schlippenbach family.",
+        "wiki": "Yuri Kondratyuk"
+      },
+      {
+        "name": "John Houbolt",
+        "born": 1919,
+        "died": 2014,
+        "birthplace": {
+          "place": "Altoona, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.65,
+          "lng": -93.47
+        },
+        "ethnicity": "Dutch-American",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Iowa to first-generation Dutch immigrant parents.",
+        "wiki": "John Houbolt"
+      }
+    ],
+    "wiki": "Lunar orbit rendezvous"
+  },
+  {
+    "id": "hohmann-transfer-orbit",
+    "title": "Hohmann transfer orbit",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "astronomy",
+    "summary": "In his 1925 book on reaching the celestial bodies, engineer Walter Hohmann showed that the most fuel-efficient path between two circular orbits is a half-ellipse touching both, still the basis of interplanetary mission planning.",
+    "location": {
+      "place": "Essen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.46,
+      "lng": 7.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Hohmann",
+        "born": 1880,
+        "died": 1945,
+        "birthplace": {
+          "place": "Hardheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.61,
+          "lng": 9.47
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hardheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.61,
+          "lng": 9.47,
+          "precision": "city"
+        },
+        "wiki": "Walter Hohmann"
+      }
+    ],
+    "wiki": "Hohmann transfer orbit"
+  },
+  {
+    "id": "oberth-rocket-into-interplanetary-space",
+    "title": "Die Rakete zu den Planetenräumen",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "astronomy",
+    "summary": "Hermann Oberth's 1923 book worked out how liquid-fuelled, multistage rockets could reach space and carry people; it inspired the German rocket societies in which von Braun and others began their careers.",
+    "location": {
+      "place": "University of Cluj, Cluj",
+      "country": "Romania",
+      "iso2": "RO",
+      "lat": 46.77,
+      "lng": 23.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Oberth",
+        "born": 1894,
+        "died": 1989,
+        "birthplace": {
+          "place": "Hermannstadt (now Sibiu)",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 45.8,
+          "lng": 24.15
+        },
+        "ethnicity": "Transylvanian Saxon (German)",
+        "heritage": {
+          "place": "Hermannstadt (now Sibiu)",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 45.8,
+          "lng": 24.15,
+          "precision": "city"
+        },
+        "heritageNote": "Transylvanian Saxon, from the German community settled in Transylvania since the Middle Ages.",
+        "wiki": "Hermann Oberth"
+      }
+    ],
+    "wiki": "Hermann Oberth"
+  },
+  {
+    "id": "blunt-body-reentry",
+    "title": "Blunt-body re-entry design",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "astronomy",
+    "summary": "H. Julian Allen showed in 1952 that a blunt nose pushes a shock wave ahead of a re-entering vehicle, so most of the heat goes into the air instead of the craft; every crewed capsule and warhead since has used the idea.",
+    "location": {
+      "place": "NASA Ames Research Center, Moffett Field, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.41,
+      "lng": -122.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "H. Julian Allen",
+        "born": 1910,
+        "died": 1977,
+        "birthplace": {
+          "place": "Maywood, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.84
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harry Julian Allen"
+      }
+    ],
+    "wiki": "Harry Julian Allen"
+  },
+  {
+    "id": "gridded-ion-thruster",
+    "title": "Gridded electrostatic ion thruster",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "astronomy",
+    "summary": "Harold Kaufman built the first broad-beam electron-bombardment ion engine at NASA Lewis around 1959–60, accelerating ions through grids for very efficient thrust; it was flight-tested on SERT-1 in 1964 and later drove Deep Space 1 and Dawn.",
+    "location": {
+      "place": "NASA Lewis (now Glenn) Research Center, Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.41,
+      "lng": -81.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harold R. Kaufman",
+        "born": 1926,
+        "died": 2018,
+        "birthplace": {
+          "place": "Audubon, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.72,
+          "lng": -94.93
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harold R. Kaufman"
+      }
+    ],
+    "wiki": "Ion thruster"
+  },
+  {
+    "id": "sojourner-mars-rover",
+    "title": "Sojourner, first rover on Mars",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "astronomy",
+    "summary": "Landed by Mars Pathfinder on airbags in July 1997, the 10.6-kg Sojourner was the first wheeled vehicle to rove on another planet, analysing rocks in Ares Vallis and proving a low-cost approach to planetary landing.",
+    "location": {
+      "place": "Jet Propulsion Laboratory, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Donna Shirley",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Pauls Valley, Oklahoma",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.74,
+          "lng": -97.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Donna Shirley"
+      },
+      {
+        "name": "Jacob Matijevic",
+        "born": 1947,
+        "died": 2012,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Croatian-American",
+        "heritage": {
+          "place": "Croatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.1,
+          "lng": 15.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born and raised in Chicago; of Croatian origin.",
+        "wiki": "Jacob Matijevic"
+      },
+      {
+        "name": "Tony Spear",
+        "born": 1936,
+        "died": 2024,
+        "birthplace": {
+          "place": "Martins Ferry, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.1,
+          "lng": -80.72
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Tony Spear"
+      }
+    ],
+    "wiki": "Sojourner (rover)"
+  },
+  {
+    "id": "mars-exploration-rovers-water",
+    "title": "Spirit and Opportunity find signs of past water on Mars",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "astronomy",
+    "summary": "The twin Mars Exploration Rovers landed in January 2004; Opportunity found layered rocks and hematite spherules formed in water at Meridiani Planum, and planned for 90 days, it drove for more than 14 years.",
+    "location": {
+      "place": "Jet Propulsion Laboratory, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Steve Squyres",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40,
+          "lng": -74.5
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Steve Squyres"
+      }
+    ],
+    "wiki": "Mars Exploration Rover"
+  },
+  {
+    "id": "ingenuity-mars-helicopter",
+    "title": "Ingenuity Mars helicopter",
+    "year": 2021,
+    "yearLabel": "2021",
+    "category": "astronomy",
+    "summary": "On 19 April 2021 the 1.8-kg Ingenuity, carried by the Perseverance rover, made the first powered, controlled flight on another planet in Mars's thin air; planned for five flights, it made 72.",
+    "location": {
+      "place": "Jet Propulsion Laboratory, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "MiMi Aung",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40,
+          "lng": -89.25
+        },
+        "ethnicity": "Burmese-American",
+        "heritage": {
+          "place": "Myanmar",
+          "country": "Myanmar",
+          "iso2": "MM",
+          "lat": 21.91,
+          "lng": 95.96,
+          "precision": "country"
+        },
+        "heritageNote": "Born in the US to Burmese parents studying there; raised in Myanmar and Malaysia.",
+        "wiki": "MiMi Aung"
+      },
+      {
+        "name": "Bob Balaram",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.8,
+          "lng": 83
+        },
+        "ethnicity": "Indian-American",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.8,
+          "lng": 83,
+          "precision": "country"
+        },
+        "heritageNote": "Indian-born; his birthplace within India is not documented.",
+        "wiki": "Bob Balaram"
+      }
+    ],
+    "wiki": "Ingenuity (helicopter)"
+  },
+  {
+    "id": "kepler-space-telescope",
+    "title": "Kepler space telescope",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "astronomy",
+    "summary": "Launched in 2009, Kepler watched about 150,000 stars for the tiny dips in brightness caused by transiting planets, finding over 2,600 confirmed exoplanets and showing that small, rocky planets are common.",
+    "location": {
+      "place": "NASA Ames Research Center, Moffett Field, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.41,
+      "lng": -122.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William J. Borucki",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American (Polish descent)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William J. Borucki"
+      }
+    ],
+    "wiki": "Kepler space telescope"
+  },
+  {
+    "id": "james-webb-space-telescope",
+    "title": "James Webb Space Telescope",
+    "year": 2021,
+    "yearLabel": "2021",
+    "category": "astronomy",
+    "summary": "A 6.5-metre segmented, folding infrared telescope launched on 25 December 2021 to the Sun–Earth L2 point; it sees galaxies formed a few hundred million years after the Big Bang and analyses exoplanet atmospheres.",
+    "location": {
+      "place": "Goddard Space Flight Center, Greenbelt, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -76.85
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John C. Mather",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Roanoke, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.27,
+          "lng": -79.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John C. Mather"
+      }
+    ],
+    "wiki": "James Webb Space Telescope"
+  },
+  {
+    "id": "new-horizons-pluto-flyby",
+    "title": "New Horizons flyby of Pluto",
+    "year": 2015,
+    "yearLabel": "2015",
+    "category": "astronomy",
+    "summary": "Launched in 2006, New Horizons flew past Pluto on 14 July 2015, revealing nitrogen-ice glaciers and a hazy atmosphere, then visited the Kuiper belt object Arrokoth in 2019, the most distant object yet explored.",
+    "location": {
+      "place": "Johns Hopkins Applied Physics Laboratory, Laurel, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.16,
+      "lng": -76.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alan Stern",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "New Orleans",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.98,
+          "lng": -90.08
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born to Jewish parents in New Orleans; the family's origin before migration is not documented.",
+        "wiki": "Alan Stern"
+      }
+    ],
+    "wiki": "New Horizons"
+  },
+  {
+    "id": "telstar-1-satellite-television",
+    "title": "Telstar 1 transatlantic satellite television",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "communication",
+    "summary": "Launched on 10 July 1962, Bell Labs' Telstar 1 was the first satellite to relay live television across the Atlantic and to amplify signals on board rather than merely reflect them, using a travelling-wave-tube amplifier.",
+    "location": {
+      "place": "Bell Labs, Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John R. Pierce",
+        "born": 1910,
+        "died": 2002,
+        "birthplace": {
+          "place": "Des Moines, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.59,
+          "lng": -93.62
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John R. Pierce"
+      },
+      {
+        "name": "Rudolf Kompfner",
+        "born": 1909,
+        "died": 1977,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "wiki": "Rudolf Kompfner"
+      }
+    ],
+    "wiki": "Telstar 1"
+  },
+  {
+    "id": "syncom-geosynchronous-satellite",
+    "title": "Syncom geosynchronous satellites",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "communication",
+    "summary": "Hughes's small spin-stabilised Syncom 2 reached the first geosynchronous orbit in 1963, and Syncom 3 the first geostationary one in 1964, relaying the Tokyo Olympics to the US; the design led to Intelsat I (Early Bird).",
+    "location": {
+      "place": "Hughes Aircraft, Culver City, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.02,
+      "lng": -118.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harold Rosen",
+        "born": 1926,
+        "died": 2017,
+        "birthplace": {
+          "place": "New Orleans",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.98,
+          "lng": -90.08
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born in New Orleans to a Jewish family (as was his brother Ben Rosen); origin before migration not documented.",
+        "wiki": "Harold Rosen (electrical engineer)"
+      }
+    ],
+    "wiki": "Syncom"
+  },
+  {
+    "id": "landsat-multispectral-scanner",
+    "title": "Landsat multispectral scanner",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "astronomy",
+    "summary": "Virginia Norwood designed the Multispectral Scanner flown on Landsat 1 in 1972, imaging the whole Earth in several visible and infrared bands; it began the continuous satellite record of land use, crops and forests.",
+    "location": {
+      "place": "Hughes Aircraft, Culver City, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.02,
+      "lng": -118.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Virginia Norwood",
+        "born": 1927,
+        "died": 2023,
+        "birthplace": {
+          "place": "Fort Totten, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.79,
+          "lng": -73.78
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Virginia Norwood"
+      }
+    ],
+    "wiki": "Landsat 1"
+  },
+  {
+    "id": "spin-scan-cloud-camera",
+    "title": "Spin-scan cloud camera for weather satellites",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "astronomy",
+    "summary": "Verner Suomi's spin-scan camera, flown on ATS-1 in 1966, used a spinning geostationary satellite to sweep out full-disc pictures of Earth every 20 minutes, giving the cloud animations of weather forecasts.",
+    "location": {
+      "place": "University of Wisconsin–Madison",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.08,
+      "lng": -89.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Verner Suomi",
+        "born": 1915,
+        "died": 1995,
+        "birthplace": {
+          "place": "Eveleth, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.46,
+          "lng": -92.54
+        },
+        "ethnicity": "Finnish-American (Swedish-speaking Finn)",
+        "heritage": {
+          "place": "Åland Islands",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.18,
+          "lng": 19.92,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Swedish-speaking Finns who emigrated from the Åland Islands in 1902.",
+        "wiki": "Verner E. Suomi"
+      }
+    ],
+    "wiki": "Verner E. Suomi"
+  },
+  {
+    "id": "cubesat",
+    "title": "CubeSat standard",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "astronomy",
+    "summary": "In 1999 Jordi Puig-Suari and Bob Twiggs defined a 10-cm, roughly 1-kg cube satellite with a standard launcher pod, letting universities and small countries build spacecraft cheaply; thousands have since flown.",
+    "location": {
+      "place": "Cal Poly, San Luis Obispo, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.3,
+      "lng": -120.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jordi Puig-Suari",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Spain",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.46,
+          "lng": -3.75,
+          "precision": "country"
+        },
+        "heritageNote": "Spanish-American; birth year and town not documented.",
+        "wiki": "Jordi Puig-Suari"
+      },
+      {
+        "name": "Bob Twiggs",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Blackfoot, Idaho",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.19,
+          "lng": -112.35
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Bob Twiggs"
+      }
+    ],
+    "wiki": "CubeSat"
+  },
+  {
+    "id": "hubble-deep-field",
+    "title": "Hubble Deep Field",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "astronomy",
+    "summary": "Robert Williams used his director's time to point Hubble at an empty-looking patch of sky for ten days in December 1995; the image showed about 3,000 galaxies, many seen when the universe was young.",
+    "location": {
+      "place": "Space Telescope Science Institute, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.33,
+      "lng": -76.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Williams",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Dunsmuir, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.22,
+          "lng": -122.27
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Robert Williams (astronomer)"
+      }
+    ],
+    "wiki": "Hubble Deep Field"
+  }
+]

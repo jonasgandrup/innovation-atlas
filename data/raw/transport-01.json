@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "car-airbag",
+    "title": "Automobile airbag",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "transport",
+    "summary": "A cushion that inflates in milliseconds in a crash to protect car occupants. John Hetrick in the US and Walter Linderer in Germany patented compressed-air versions independently in 1951–53; crash sensors and gas generators made airbags practical in the 1970s.",
+    "location": {
+      "place": "Newport, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.48,
+      "lng": -77.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John W. Hetrick",
+        "born": 1918,
+        "died": 1999,
+        "birthplace": {
+          "place": "Newport, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.48,
+          "lng": -77.13
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John W. Hetrick"
+      }
+    ],
+    "wiki": "Airbag"
+  },
+  {
+    "id": "parking-meter",
+    "title": "Parking meter",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "transport",
+    "summary": "A coin-operated timer that charges for kerbside parking. Commissioned by Carl Magee and built by Oklahoma State engineers Holger Thuesen and Gerald Hale, the first meters went into service in Oklahoma City on 16 July 1935.",
+    "location": {
+      "place": "Oklahoma City, Oklahoma",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.47,
+      "lng": -97.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Magee",
+        "born": 1872,
+        "died": 1946,
+        "birthplace": {
+          "place": "Fayette County, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.86,
+          "lng": -91.84
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Carl Magee"
+      }
+    ],
+    "wiki": "Parking meter"
+  },
+  {
+    "id": "electric-self-starter",
+    "title": "Electric self-starter for cars",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "transport",
+    "summary": "Kettering's Delco starter used a small motor briefly overloaded to crank the engine, ending dangerous hand-cranking. Fitted to the 1912 Cadillac, it made cars far easier to drive and widened their appeal; earlier electric starters had not caught on.",
+    "location": {
+      "place": "Dayton, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.76,
+      "lng": -84.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles F. Kettering",
+        "born": 1876,
+        "died": 1958,
+        "birthplace": {
+          "place": "Loudonville, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.64,
+          "lng": -82.23
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles F. Kettering"
+      }
+    ],
+    "wiki": "Starter (engine)"
+  },
+  {
+    "id": "hydra-matic-automatic-transmission",
+    "title": "Hydra-Matic automatic transmission",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "transport",
+    "summary": "The first mass-produced fully automatic car gearbox, pairing a hydraulically shifted planetary gearset with a fluid coupling. Developed by a General Motors team led by Earl Thompson, it went on sale on 1940-model Oldsmobiles in 1939.",
+    "location": {
+      "place": "Detroit, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.33,
+      "lng": -83.05
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Earl A. Thompson",
+        "born": 1891,
+        "died": 1967,
+        "birthplace": {
+          "place": "Elgin, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.57,
+          "lng": -117.92
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Earl A. Thompson"
+      }
+    ],
+    "wiki": "Hydramatic"
+  },
+  {
+    "id": "crumple-zone",
+    "title": "Crumple zone and rigid safety cell",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "transport",
+    "summary": "Barényi's Mercedes-Benz patent split a car body into a rigid passenger cell with front and rear zones built to deform and absorb crash energy, overturning the idea that a safe car must be rigid. It first appeared on the 1959 Mercedes W111.",
+    "location": {
+      "place": "Sindelfingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.71,
+      "lng": 9.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Béla Barényi",
+        "born": 1907,
+        "died": 1997,
+        "birthplace": {
+          "place": "Hirtenberg",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.93,
+          "lng": 16.18
+        },
+        "ethnicity": "Hungarian-Austrian",
+        "heritage": {
+          "place": "Hungary",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.16,
+          "lng": 19.5,
+          "precision": "country"
+        },
+        "heritageNote": "Father Jenő Barényi was a Hungarian army officer; mother Austrian.",
+        "wiki": "Béla Barényi"
+      }
+    ],
+    "wiki": "Crumple zone"
+  },
+  {
+    "id": "cruise-control",
+    "title": "Cruise control",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "transport",
+    "summary": "A device that holds a car at a set speed without the driver's foot on the pedal. Blind engineer Ralph Teetor conceived it in 1948 and patented it in 1950; Chrysler first offered it in 1958 as the 'Auto-Pilot'.",
+    "location": {
+      "place": "Hagerstown, Indiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.91,
+      "lng": -85.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ralph Teetor",
+        "born": 1890,
+        "died": 1982,
+        "birthplace": {
+          "place": "Hagerstown, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.91,
+          "lng": -85.16
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ralph Teetor"
+      }
+    ],
+    "wiki": "Cruise control"
+  },
+  {
+    "id": "lancia-lambda-unibody",
+    "title": "Unitary car body (Lancia Lambda)",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "transport",
+    "summary": "The Lancia Lambda was the first car with a load-bearing unitary body instead of a separate chassis, and it also pioneered independent front suspension. Unibody construction later became the norm for passenger cars.",
+    "location": {
+      "place": "Turin",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.07,
+      "lng": 7.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vincenzo Lancia",
+        "born": 1881,
+        "died": 1937,
+        "birthplace": {
+          "place": "Fobello",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.89,
+          "lng": 8.16
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Fobello",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.89,
+          "lng": 8.16,
+          "precision": "city"
+        },
+        "wiki": "Vincenzo Lancia"
+      }
+    ],
+    "wiki": "Lancia Lambda"
+  },
+  {
+    "id": "hydropneumatic-suspension",
+    "title": "Hydropneumatic suspension",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "transport",
+    "summary": "Citroën employee Paul Magès, who had no formal engineering training, devised a self-levelling suspension of gas-and-oil spheres. Used on all four wheels of the 1955 Citroën DS, it gave an exceptionally smooth ride and was later licensed to Rolls-Royce.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Magès",
+        "born": 1908,
+        "died": 1999,
+        "birthplace": {
+          "place": "Aussois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.23,
+          "lng": 6.74
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Aussois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.23,
+          "lng": 6.74,
+          "precision": "city"
+        },
+        "wiki": "Paul Magès"
+      }
+    ],
+    "wiki": "Hydropneumatic suspension"
+  },
+  {
+    "id": "mini-transverse-engine",
+    "title": "Mini (transverse front-wheel-drive layout)",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "transport",
+    "summary": "Issigonis fitted the Mini's engine sideways with the gearbox in its sump, driving the front wheels, so that 80% of a 3-metre car was cabin. The layout became the standard for small and mid-sized cars worldwide.",
+    "location": {
+      "place": "Longbridge, Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.39,
+      "lng": -1.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alec Issigonis",
+        "born": 1906,
+        "died": 1988,
+        "birthplace": {
+          "place": "Smyrna (now İzmir)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.41,
+          "lng": 27.14
+        },
+        "ethnicity": "Greek-British",
+        "heritage": {
+          "place": "Paros",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.08,
+          "lng": 25.15,
+          "precision": "region"
+        },
+        "heritageNote": "Paternal grandfather moved from the Greek island of Paros to Smyrna in the 1830s; mother of Württemberg German descent.",
+        "wiki": "Alec Issigonis"
+      }
+    ],
+    "wiki": "Mini (Mark I)"
+  },
+  {
+    "id": "toyota-prius-hybrid",
+    "title": "Mass-produced hybrid car (Toyota Prius)",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "transport",
+    "summary": "The Prius combined a petrol engine, electric motors and a battery with regenerative braking; launched in Japan in December 1997, it was the first mass-produced petrol-electric hybrid car. Uchiyamada led its development.",
+    "location": {
+      "place": "Toyota City, Aichi",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.08,
+      "lng": 137.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Takeshi Uchiyamada",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Nagoya",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.18,
+          "lng": 136.91
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nagoya",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.18,
+          "lng": 136.91,
+          "precision": "city"
+        },
+        "wiki": "Takeshi Uchiyamada"
+      }
+    ],
+    "wiki": "Toyota Prius"
+  },
+  {
+    "id": "autostrada-dei-laghi",
+    "title": "Motorway (Autostrada dei Laghi)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "transport",
+    "summary": "Puricelli's toll road from Milan to the lakes of Como and Maggiore, opened from 1924, was the world's first road reserved for fast motor traffic. Its 'autostrada' concept led to motorway networks across Europe and beyond.",
+    "location": {
+      "place": "Milan",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.47,
+      "lng": 9.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Piero Puricelli",
+        "born": 1883,
+        "died": 1951,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.47,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.47,
+          "lng": 9.19,
+          "precision": "city"
+        },
+        "wiki": "Piero Puricelli"
+      }
+    ],
+    "wiki": "Autostrada A8 (Italy)"
+  },
+  {
+    "id": "carrosses-a-cinq-sols",
+    "title": "Public omnibus (carrosses à cinq sols)",
+    "year": 1662,
+    "yearLabel": "1662",
+    "category": "transport",
+    "summary": "Pascal's 'five-sol coaches' ran fixed routes across Paris on a timetable at a set fare for any passenger, the first modern public transport service. The venture did not last, but the idea returned with the omnibuses of the 1820s.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Blaise Pascal",
+        "born": 1623,
+        "died": 1662,
+        "birthplace": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08,
+          "precision": "city"
+        },
+        "wiki": "Blaise Pascal"
+      }
+    ],
+    "wiki": "Carrosses à cinq sols"
+  },
+  {
+    "id": "vespa-scooter",
+    "title": "Vespa motor scooter",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "transport",
+    "summary": "Aeronautical engineer D'Ascanio designed Piaggio's Vespa with a step-through stressed-steel body, enclosed engine and single-sided front fork. Cheap and easy to ride, it motorised post-war Italy and popularised the scooter worldwide.",
+    "location": {
+      "place": "Pontedera",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.66,
+      "lng": 10.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Corradino D'Ascanio",
+        "born": 1891,
+        "died": 1981,
+        "birthplace": {
+          "place": "Popoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 42.17,
+          "lng": 13.83
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Popoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 42.17,
+          "lng": 13.83,
+          "precision": "city"
+        },
+        "wiki": "Corradino D'Ascanio"
+      }
+    ],
+    "wiki": "Vespa"
+  },
+  {
+    "id": "paris-metro",
+    "title": "Paris Métro",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "transport",
+    "summary": "Paris's electric underground railway opened its first line in July 1900, built largely by cut-and-cover under the streets to plans by engineer Fulgence Bienvenüe. Its dense network of closely spaced stations became a model for urban metros.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fulgence Bienvenüe",
+        "born": 1852,
+        "died": 1936,
+        "birthplace": {
+          "place": "Uzel",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.28,
+          "lng": -2.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Uzel",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.28,
+          "lng": -2.84,
+          "precision": "city"
+        },
+        "wiki": "Fulgence Bienvenüe"
+      }
+    ],
+    "wiki": "Paris Metro"
+  },
+  {
+    "id": "deep-level-electric-tube",
+    "title": "Deep-level electric tube railway",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "transport",
+    "summary": "London's City and South London Railway, opened in 1890, was the first deep-level 'tube' line and the first major electric underground railway. Its tunnels were bored with James Greathead's cylindrical shield, the basis of later tube tunnelling.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Henry Greathead",
+        "born": 1844,
+        "died": 1896,
+        "birthplace": {
+          "place": "Grahamstown (now Makhanda)",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -33.3,
+          "lng": 26.53
+        },
+        "ethnicity": "South African (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Of English descent; his grandfather emigrated to South Africa in 1820.",
+        "wiki": "James Henry Greathead"
+      }
+    ],
+    "wiki": "City and South London Railway"
+  },
+  {
+    "id": "electric-streetcar-sprague",
+    "title": "Electric streetcar system",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "transport",
+    "summary": "Sprague's Richmond Union Passenger Railway, opened in 1888, was the first large, reliable electric street-railway system, with trolley-pole current collection and nose-suspended motors. Within a few years electric trams replaced horsecars in cities worldwide.",
+    "location": {
+      "place": "Richmond, Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.54,
+      "lng": -77.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank J. Sprague",
+        "born": 1857,
+        "died": 1934,
+        "birthplace": {
+          "place": "Milford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.22,
+          "lng": -73.06
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Frank J. Sprague"
+      }
+    ],
+    "wiki": "Richmond Union Passenger Railway"
+  },
+  {
+    "id": "railway-interlocking",
+    "title": "Railway signal interlocking",
+    "year": 1856,
+    "yearLabel": "1856",
+    "category": "transport",
+    "summary": "Saxby linked points and signals mechanically so that a signalman could not clear a signal for a route that conflicted with another. First installed in 1856, interlocking became the foundation of safe railway signalling.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.49,
+      "lng": -0.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Saxby",
+        "born": 1821,
+        "died": 1913,
+        "birthplace": {
+          "place": "Brighton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.82,
+          "lng": -0.14
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Brighton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.82,
+          "lng": -0.14,
+          "precision": "city"
+        },
+        "wiki": "John Saxby"
+      }
+    ],
+    "wiki": "Interlocking"
+  },
+  {
+    "id": "bus-rapid-transit-curitiba",
+    "title": "Bus rapid transit (Curitiba)",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "transport",
+    "summary": "Curitiba's Rede Integrada de Transporte, opened in 1974, was the first bus rapid transit system: express buses on dedicated lanes along planned growth corridors, later with prepaid boarding tubes. Led by architect-mayor Jaime Lerner, it was copied by cities worldwide.",
+    "location": {
+      "place": "Curitiba",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -25.43,
+      "lng": -49.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jaime Lerner",
+        "born": 1937,
+        "died": 2021,
+        "birthplace": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27
+        },
+        "ethnicity": "Ashkenazi Jewish (Brazilian)",
+        "heritage": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Curitiba to a Jewish family that emigrated from Łódź, Poland.",
+        "wiki": "Jaime Lerner"
+      }
+    ],
+    "wiki": "Rede Integrada de Transporte"
+  },
+  {
+    "id": "automotive-catalytic-converter",
+    "title": "Automotive catalytic converter",
+    "year": 1973,
+    "yearLabel": "1950s–1973",
+    "category": "transport",
+    "summary": "A platinum-group catalyst in the exhaust that converts carbon monoxide, unburnt fuel and nitrogen oxides into less harmful gases. Eugène Houdry patented an exhaust converter in the 1950s; Carl Keith and John Mooney at Engelhard built the first production unit in 1973 and the three-way converter.",
+    "location": {
+      "place": "Iselin, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.57,
+      "lng": -74.32
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eugène Houdry",
+        "born": 1892,
+        "died": 1962,
+        "birthplace": {
+          "place": "Domont",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.03,
+          "lng": 2.33
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Domont",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.03,
+          "lng": 2.33,
+          "precision": "city"
+        },
+        "heritageNote": "French-born engineer who moved his work to the United States in 1930.",
+        "wiki": "Eugene Houdry"
+      },
+      {
+        "name": "Carl D. Keith",
+        "born": 1920,
+        "died": 2008,
+        "birthplace": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not recorded in sources checked. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Carl D. Keith"
+      },
+      {
+        "name": "John J. Mooney",
+        "born": 1930,
+        "died": 2020,
+        "birthplace": {
+          "place": "Paterson, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.92,
+          "lng": -74.17
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John J. Mooney"
+      }
+    ],
+    "wiki": "Catalytic converter"
+  },
+  {
+    "id": "escalator",
+    "title": "Escalator",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "transport",
+    "summary": "A moving staircase. Jesse Reno installed the first working one, an inclined belt with cleats, at Coney Island in 1896; Charles Seeberger's flat-step design, built by Otis and shown at the 1900 Paris Exposition, gave the escalator its modern form and name.",
+    "location": {
+      "place": "Coney Island, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.57,
+      "lng": -73.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jesse W. Reno",
+        "born": 1861,
+        "died": 1947,
+        "birthplace": {
+          "place": "Fort Leavenworth, Kansas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.35,
+          "lng": -94.92
+        },
+        "ethnicity": "American (French Huguenot descent)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Son of General Jesse L. Reno, whose Huguenot ancestors (Reynaud) came from France in 1770.",
+        "wiki": "Jesse W. Reno"
+      },
+      {
+        "name": "Charles Seeberger",
+        "born": 1857,
+        "died": 1931,
+        "birthplace": {
+          "place": "Oskaloosa, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.29,
+          "lng": -92.64
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Seeberger"
+      }
+    ],
+    "wiki": "Escalator"
+  },
+  {
+    "id": "maglev-train",
+    "title": "Maglev train",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "transport",
+    "summary": "Trains that float on magnetic fields, free of wheel friction. Hermann Kemper filed a German patent for magnetically levitated wheelless vehicles in 1934; Eric Laithwaite's linear motors led to the first commercial maglev at Birmingham in 1984, and Shanghai's (2004) was the first high-speed line.",
+    "location": {
+      "place": "Germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.17,
+      "lng": 10.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Kemper",
+        "born": 1892,
+        "died": 1977,
+        "birthplace": {
+          "place": "Nortrup",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.6,
+          "lng": 7.88
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Nortrup",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.6,
+          "lng": 7.88,
+          "precision": "city"
+        },
+        "wiki": "Hermann Kemper"
+      },
+      {
+        "name": "Eric Laithwaite",
+        "born": 1921,
+        "died": 1997,
+        "birthplace": {
+          "place": "Atherton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.52,
+          "lng": -2.5
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Atherton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.52,
+          "lng": -2.5,
+          "precision": "city"
+        },
+        "wiki": "Eric Laithwaite"
+      }
+    ],
+    "wiki": "Maglev",
+    "sources": [
+      {
+        "title": "DE643316C: Schwebebahn (Kemper patent, filed 1934)",
+        "url": "https://patents.google.com/patent/DE643316C/en"
+      }
+    ]
+  },
+  {
+    "id": "battery-electric-locomotive",
+    "title": "Electric locomotive (Davidson's Galvani)",
+    "year": 1842,
+    "yearLabel": "1842",
+    "category": "transport",
+    "summary": "Aberdeen chemist Robert Davidson, who had built small electric motors since 1837, made the first known electric locomotive in 1842, powered by batteries. Too costly to run against steam, it nonetheless foreshadowed electric traction.",
+    "location": {
+      "place": "Aberdeen",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 57.15,
+      "lng": -2.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Davidson",
+        "born": 1804,
+        "died": 1894,
+        "birthplace": {
+          "place": "Aberdeen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.15,
+          "lng": -2.1
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Aberdeen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.15,
+          "lng": -2.1,
+          "precision": "city"
+        },
+        "wiki": "Robert Davidson (inventor)"
+      }
+    ],
+    "wiki": "Robert Davidson (inventor)"
+  },
+  {
+    "id": "rack-railway",
+    "title": "Rack (cog) railway",
+    "year": 1868,
+    "yearLabel": "1868–1871",
+    "category": "transport",
+    "summary": "A toothed rack between the rails, engaged by a cog on the locomotive, lets trains climb gradients far too steep for adhesion. Sylvester Marsh's Mount Washington Cog Railway (patented 1861, opened 1868–69) and Niklaus Riggenbach's Vitznau–Rigi line (1871) launched the type.",
+    "location": {
+      "place": "Mount Washington, New Hampshire",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.27,
+      "lng": -71.3
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sylvester Marsh",
+        "born": 1803,
+        "died": 1884,
+        "birthplace": {
+          "place": "Campton, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.87,
+          "lng": -71.64
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Sylvester Marsh"
+      },
+      {
+        "name": "Niklaus Riggenbach",
+        "born": 1817,
+        "died": 1899,
+        "birthplace": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Alsace to a Swiss family from Basel; Swiss citizen.",
+        "wiki": "Niklaus Riggenbach"
+      }
+    ],
+    "wiki": "Rack railway"
+  },
+  {
+    "id": "track-circuit",
+    "title": "Railway track circuit",
+    "year": 1872,
+    "yearLabel": "1872",
+    "category": "transport",
+    "summary": "Robinson's closed track circuit passes a current through the rails, so a train's wheels short it and set signals to danger automatically; a broken rail or failure also shows danger. Patented in 1872, it underpins automatic block signalling.",
+    "location": {
+      "place": "Kinzua, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.78,
+      "lng": -78.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Robinson",
+        "born": 1840,
+        "died": 1921,
+        "birthplace": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "city"
+        },
+        "heritageNote": "Irish-born; emigrated to the United States as a child. Exact birthplace not documented.",
+        "wiki": "William Robinson (inventor)"
+      }
+    ],
+    "wiki": "Track circuit"
+  },
+  {
+    "id": "painted-road-centre-line",
+    "title": "Painted road centre line",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "transport",
+    "summary": "A painted line dividing opposing lanes of traffic. Wayne County, Michigan, under road commissioner Edward Hines, painted centre lines from 1911; California credits physician June McCarroll with a 1917 stripe near Indio. Lane markings became a worldwide standard.",
+    "location": {
+      "place": "Wayne County, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward N. Hines",
+        "born": 1870,
+        "died": 1938,
+        "birthplace": {
+          "place": "St. Louis, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.63,
+          "lng": -90.2
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward N. Hines"
+      },
+      {
+        "name": "June McCarroll",
+        "born": 1867,
+        "died": 1954,
+        "birthplace": {
+          "place": "Lewis County, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.79,
+          "lng": -75.45
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born June Whittelsey; ancestry not documented, inferred from the paternal surname line.",
+        "wiki": "June McCarroll"
+      }
+    ],
+    "wiki": "Road surface marking"
+  },
+  {
+    "id": "breathalyzer",
+    "title": "Breathalyzer",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "transport",
+    "summary": "Indiana State Police officer and scientist Robert Borkenstein invented a portable device that estimates blood alcohol from a breath sample by a chemical colour change. It made drink-driving laws enforceable at the roadside.",
+    "location": {
+      "place": "Bloomington, Indiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.17,
+      "lng": -86.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Frank Borkenstein",
+        "born": 1912,
+        "died": 2002,
+        "birthplace": {
+          "place": "Fort Wayne, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.08,
+          "lng": -85.14
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Robert Frank Borkenstein"
+      }
+    ],
+    "wiki": "Breathalyzer"
+  },
+  {
+    "id": "modern-roundabout",
+    "title": "Modern roundabout",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "transport",
+    "summary": "A circular junction where entering traffic gives way to traffic already circulating, with kerbs that deflect and slow approaching cars. Developed at Britain's Road Research Laboratory under Frank Blackmore, who also invented the mini-roundabout, it became mandatory for new UK roundabouts in 1966.",
+    "location": {
+      "place": "Crowthorne, Berkshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.37,
+      "lng": -0.79
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frank Blackmore",
+        "born": 1916,
+        "died": 2008,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not documented in sources checked; British engineer, heritage inferred from the paternal surname line.",
+        "wiki": "Frank Blackmore"
+      }
+    ],
+    "wiki": "Roundabout"
+  }
+]
