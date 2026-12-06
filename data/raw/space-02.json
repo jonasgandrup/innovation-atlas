@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "gaia-galaxy-census",
+    "title": "Gaia 3D map of the Milky Way",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "astronomy",
+    "summary": "Proposed by Lennart Lindegren and Michael Perryman in 1993 and launched by ESA in 2013, Gaia measures the positions, distances and motions of nearly two billion stars, the most detailed map of our galaxy yet made.",
+    "location": {
+      "place": "ESTEC, Noordwijk",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.22,
+      "lng": 4.42
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lennart Lindegren",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 61,
+          "lng": 15
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 61,
+          "lng": 15,
+          "precision": "country"
+        },
+        "heritageNote": "Swedish-born; birth town not documented.",
+        "wiki": "Lennart Lindegren"
+      },
+      {
+        "name": "Michael Perryman",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Luton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.88,
+          "lng": -0.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Luton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.88,
+          "lng": -0.42,
+          "precision": "city"
+        },
+        "wiki": "Michael Perryman"
+      }
+    ],
+    "wiki": "Gaia (spacecraft)"
+  },
+  {
+    "id": "rosetta-philae-comet-landing",
+    "title": "Rosetta comet orbiter and Philae lander",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "astronomy",
+    "summary": "ESA's Rosetta became the first spacecraft to orbit a comet, 67P/Churyumov–Gerasimenko, in August 2014, and on 12 November its Philae lander made the first landing on a comet nucleus.",
+    "location": {
+      "place": "ESOC, Darmstadt",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.87,
+      "lng": 8.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gerhard Schwehm",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Ludwigshafen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.48,
+          "lng": 8.44
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Ludwigshafen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.48,
+          "lng": 8.44,
+          "precision": "city"
+        },
+        "wiki": "Gerhard Schwehm"
+      }
+    ],
+    "wiki": "Rosetta (spacecraft)"
+  },
+  {
+    "id": "change-4-far-side-landing",
+    "title": "Chang'e 4 landing on the far side of the Moon",
+    "year": 2019,
+    "yearLabel": "2019",
+    "category": "astronomy",
+    "summary": "On 3 January 2019 China's Chang'e 4 made the first soft landing on the Moon's far side, in Von Kármán crater, relaying its signals to Earth through the Queqiao satellite; its Yutu-2 rover explored the basin.",
+    "location": {
+      "place": "Xichang Satellite Launch Center",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 28.25,
+      "lng": 102.03
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wu Weiren",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Pingchang County, Sichuan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.57,
+          "lng": 107.1
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Pingchang County, Sichuan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.57,
+          "lng": 107.1,
+          "precision": "city"
+        },
+        "wiki": "Wu Weiren"
+      }
+    ],
+    "wiki": "Chang'e 4"
+  },
+  {
+    "id": "hayabusa-asteroid-sample-return",
+    "title": "Hayabusa asteroid sample return",
+    "year": 2010,
+    "yearLabel": "2010",
+    "category": "astronomy",
+    "summary": "Japan's ion-engine probe Hayabusa touched asteroid Itokawa in 2005 and, despite fuel leaks and engine failures, brought a capsule of its dust back to Earth in June 2010, the first sample returned from an asteroid.",
+    "location": {
+      "place": "ISAS, Sagamihara",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.56,
+      "lng": 139.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Junichiro Kawaguchi",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Aomori Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 40.82,
+          "lng": 140.74
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Aomori Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 40.82,
+          "lng": 140.74,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Hayabusa",
+    "sources": [
+      {
+        "title": "Junichiro Kawaguchi (The Schools' Observatory)",
+        "url": "https://www.schoolsobservatory.org/careers/interested/exploring/junichiro-kawaguchi"
+      }
+    ]
+  },
+  {
+    "id": "thumba-rocket-launches-sarabhai",
+    "title": "Thumba rocket station and the Indian space programme",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "astronomy",
+    "summary": "On 21 November 1963 India launched its first sounding rocket from Thumba, near the magnetic equator, a site chosen by Vikram Sarabhai, whose space research committee became ISRO in 1969.",
+    "location": {
+      "place": "Thumba, Thiruvananthapuram",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 8.53,
+      "lng": 76.87
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vikram Sarabhai",
+        "born": 1919,
+        "died": 1971,
+        "birthplace": {
+          "place": "Ahmedabad",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.02,
+          "lng": 72.58
+        },
+        "ethnicity": "Gujarati",
+        "heritage": {
+          "place": "Ahmedabad",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.02,
+          "lng": 72.58,
+          "precision": "city"
+        },
+        "wiki": "Vikram Sarabhai"
+      }
+    ],
+    "wiki": "Thumba Equatorial Rocket Launching Station"
+  },
+  {
+    "id": "chandrayaan-1-lunar-water",
+    "title": "Chandrayaan-1 detection of water on the Moon",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "astronomy",
+    "summary": "India's first lunar probe, launched in 2008, carried NASA's Moon Mineralogy Mapper, which in 2009 found water and hydroxyl molecules spread across the lunar surface, overturning the idea of a bone-dry Moon.",
+    "location": {
+      "place": "Bengaluru (ISRO)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 13.03,
+      "lng": 77.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mylswamy Annadurai",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "Kothavadi, Coimbatore district, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.81,
+          "lng": 77.05
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Kothavadi, Coimbatore district, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.81,
+          "lng": 77.05,
+          "precision": "city"
+        },
+        "wiki": "Mylswamy Annadurai"
+      },
+      {
+        "name": "Carle Pieters",
+        "born": 1943,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line. Birthplace not documented.",
+        "wiki": "Carle M. Pieters"
+      }
+    ],
+    "wiki": "Chandrayaan-1"
+  },
+  {
+    "id": "mars-orbiter-mission",
+    "title": "Mars Orbiter Mission (Mangalyaan)",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "astronomy",
+    "summary": "ISRO's low-cost Mangalyaan entered Mars orbit on 24 September 2014, making India the first Asian nation to reach Mars and the first country to do so on its first attempt.",
+    "location": {
+      "place": "Bengaluru (ISRO)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 13.03,
+      "lng": 77.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "K. Radhakrishnan",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Irinjalakuda, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.33,
+          "lng": 76.23
+        },
+        "ethnicity": "Malayali",
+        "heritage": {
+          "place": "Irinjalakuda, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.33,
+          "lng": 76.23,
+          "precision": "city"
+        },
+        "wiki": "Koppillil Radhakrishnan"
+      },
+      {
+        "name": "Mylswamy Annadurai",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "Kothavadi, Coimbatore district, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.81,
+          "lng": 77.05
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Kothavadi, Coimbatore district, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.81,
+          "lng": 77.05,
+          "precision": "city"
+        },
+        "wiki": "Mylswamy Annadurai"
+      }
+    ],
+    "wiki": "Mars Orbiter Mission"
+  },
+  {
+    "id": "pencil-rocket-itokawa",
+    "title": "Pencil rocket and Japanese rocketry",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "astronomy",
+    "summary": "In 1955 Hideo Itokawa's team at the University of Tokyo test-fired 23-cm 'Pencil' rockets horizontally in Kokubunji, the start of the programme that put Japan's first satellite, Ohsumi, in orbit in 1970.",
+    "location": {
+      "place": "Kokubunji, Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.7,
+      "lng": 139.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hideo Itokawa",
+        "born": 1912,
+        "died": 1999,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        },
+        "wiki": "Hideo Itokawa"
+      }
+    ],
+    "wiki": "Hideo Itokawa"
+  },
+  {
+    "id": "first-black-hole-image-eht",
+    "title": "First image of a black hole (Event Horizon Telescope)",
+    "year": 2019,
+    "yearLabel": "2019",
+    "category": "astronomy",
+    "summary": "Linking radio dishes worldwide into an Earth-sized telescope, the Event Horizon Telescope released in April 2019 the first image of a black hole's shadow, in galaxy M87, as Heino Falcke had proposed two decades earlier.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Heino Falcke",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        },
+        "wiki": "Heino Falcke"
+      },
+      {
+        "name": "Katie Bouman",
+        "born": 1989,
+        "died": null,
+        "birthplace": {
+          "place": "West Lafayette, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -86.91
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Katie Bouman"
+      }
+    ],
+    "wiki": "Event Horizon Telescope"
+  },
+  {
+    "id": "hydrogen-21-cm-line",
+    "title": "21-cm hydrogen line",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "astronomy",
+    "summary": "Radio emission at 21 cm from cold neutral hydrogen, predicted by Hendrik van de Hulst in 1944 and detected by Harold Ewen and Edward Purcell in 1951; it lets astronomers map the gas and spiral arms of galaxies.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hendrik C. van de Hulst",
+        "born": 1918,
+        "died": 2000,
+        "birthplace": {
+          "place": "Utrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.12
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Utrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.12,
+          "precision": "city"
+        },
+        "wiki": "Hendrik C. van de Hulst"
+      },
+      {
+        "name": "Harold Ewen",
+        "born": 1922,
+        "died": 2015,
+        "birthplace": {
+          "place": "Chicopee, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.15,
+          "lng": -72.61
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harold Irving Ewen"
+      },
+      {
+        "name": "Edward Mills Purcell",
+        "born": 1912,
+        "died": 1997,
+        "birthplace": {
+          "place": "Taylorville, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.55,
+          "lng": -89.29
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward Mills Purcell"
+      }
+    ],
+    "wiki": "Hydrogen line"
+  },
+  {
+    "id": "reber-parabolic-radio-telescope",
+    "title": "Parabolic-dish radio telescope",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "astronomy",
+    "summary": "Amateur Grote Reber built a 9-metre parabolic dish in his Illinois back yard in 1937 and made the first radio maps of the sky, showing the Milky Way's emission; for years it was the world's only radio telescope.",
+    "location": {
+      "place": "Wheaton, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.86,
+      "lng": -88.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Grote Reber",
+        "born": 1911,
+        "died": 2002,
+        "birthplace": {
+          "place": "Wheaton, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.86,
+          "lng": -88.11
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Grote Reber"
+      }
+    ],
+    "wiki": "Grote Reber"
+  },
+  {
+    "id": "shapley-galactic-centre",
+    "title": "Size of the Milky Way and the Sun's off-centre position",
+    "year": 1918,
+    "yearLabel": "1918",
+    "category": "astronomy",
+    "summary": "From the distribution of globular clusters, Harlow Shapley showed in 1918 that the Milky Way is far larger than thought and that the Sun lies far from its centre, towards Sagittarius.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harlow Shapley",
+        "born": 1885,
+        "died": 1972,
+        "birthplace": {
+          "place": "Nashville, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.37,
+          "lng": -94.49
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harlow Shapley"
+      }
+    ],
+    "wiki": "Harlow Shapley"
+  },
+  {
+    "id": "galaxies-beyond-milky-way",
+    "title": "Galaxies beyond the Milky Way",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "astronomy",
+    "summary": "Finding Cepheid variable stars in the Andromeda 'nebula' in 1924, Edwin Hubble used Leavitt's period–luminosity law to show it lies far outside the Milky Way, settling that spiral nebulae are separate galaxies.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Hubble",
+        "born": 1889,
+        "died": 1953,
+        "birthplace": {
+          "place": "Marshfield, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.34,
+          "lng": -92.91
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edwin Hubble"
+      }
+    ],
+    "wiki": "Andromeda Galaxy"
+  },
+  {
+    "id": "friedmann-equations",
+    "title": "Friedmann equations of an expanding universe",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "astronomy",
+    "summary": "In 1922 Alexander Friedmann found solutions of Einstein's general relativity describing a universe that expands or contracts, the mathematical basis of Big Bang cosmology; Einstein at first thought them wrong.",
+    "location": {
+      "place": "Petrograd (now Saint Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Friedmann",
+        "born": 1888,
+        "died": 1925,
+        "birthplace": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.95,
+          "lng": 30.32
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.95,
+          "lng": 30.32,
+          "precision": "city"
+        },
+        "wiki": "Alexander Friedmann"
+      }
+    ],
+    "wiki": "Friedmann equations"
+  },
+  {
+    "id": "supernovae-and-neutron-stars",
+    "title": "Supernovae and neutron stars",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "astronomy",
+    "summary": "In 1934 Walter Baade and Fritz Zwicky coined 'supernova' for a class of stellar explosions and proposed that they turn ordinary stars into tiny, dense neutron stars and produce cosmic rays; pulsars confirmed this in 1967.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Walter Baade",
+        "born": 1893,
+        "died": 1960,
+        "birthplace": {
+          "place": "Schröttinghausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.33,
+          "lng": 8.47
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schröttinghausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.33,
+          "lng": 8.47,
+          "precision": "city"
+        },
+        "wiki": "Walter Baade"
+      },
+      {
+        "name": "Fritz Zwicky",
+        "born": 1898,
+        "died": 1974,
+        "birthplace": {
+          "place": "Varna",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 43.21,
+          "lng": 27.91
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Mollis, Glarus",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.09,
+          "lng": 9.07,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Bulgaria to a Swiss father from Mollis, Glarus; kept Swiss citizenship all his life.",
+        "wiki": "Fritz Zwicky"
+      }
+    ],
+    "wiki": "Neutron star"
+  },
+  {
+    "id": "solar-wind",
+    "title": "Solar wind",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "astronomy",
+    "summary": "Eugene Parker predicted in 1958 that the Sun's hot corona must stream outwards as a supersonic wind of charged particles; the idea was widely doubted until Mariner 2 measured the wind in 1962.",
+    "location": {
+      "place": "University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugene Parker",
+        "born": 1927,
+        "died": 2022,
+        "birthplace": {
+          "place": "Houghton, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.12,
+          "lng": -88.57
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Eugene Parker"
+      }
+    ],
+    "wiki": "Solar wind"
+  },
+  {
+    "id": "magnetars",
+    "title": "Magnetars",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "astronomy",
+    "summary": "In 1998 Chryssa Kouveliotou's team measured a soft gamma repeater slowing its spin, confirming magnetars, neutron stars with fields a thousand trillion times Earth's that had been proposed theoretically in 1992.",
+    "location": {
+      "place": "Marshall Space Flight Center, Huntsville, Alabama",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.63,
+      "lng": -86.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chryssa Kouveliotou",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73,
+          "precision": "city"
+        },
+        "wiki": "Chryssa Kouveliotou"
+      }
+    ],
+    "wiki": "Magnetar"
+  },
+  {
+    "id": "volcanism-on-io",
+    "title": "Active volcanoes on Io",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "astronomy",
+    "summary": "In March 1979 Linda Morabito spotted a plume rising from Io in a Voyager 1 navigation image, the first active volcano seen beyond Earth, just days after Stanton Peale and colleagues predicted tidal heating there.",
+    "location": {
+      "place": "Jet Propulsion Laboratory, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Linda Morabito",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Vancouver",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 49.26,
+          "lng": -123.11
+        },
+        "ethnicity": "Canadian-American (Italian descent)",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Linda A. Morabito"
+      },
+      {
+        "name": "Stanton J. Peale",
+        "born": 1937,
+        "died": 2015,
+        "birthplace": {
+          "place": "Indianapolis",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.77,
+          "lng": -86.16
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Stanton J. Peale"
+      }
+    ],
+    "wiki": "Volcanism on Io"
+  },
+  {
+    "id": "enceladus-water-plumes",
+    "title": "Water plumes of Enceladus",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "astronomy",
+    "summary": "In 2005 the Cassini spacecraft found jets of water vapour and ice erupting from cracks near the south pole of Saturn's moon Enceladus, first hinted by Michele Dougherty's magnetometer and imaged by Carolyn Porco's team.",
+    "location": {
+      "place": "Space Science Institute, Boulder, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.01,
+      "lng": -105.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carolyn Porco",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.85,
+          "lng": -73.87
+        },
+        "ethnicity": "American (Italian descent)",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Carolyn Porco"
+      },
+      {
+        "name": "Michele Dougherty",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "South Africa",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -29,
+          "lng": 24
+        },
+        "ethnicity": "South African-British",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Born in South Africa; ancestry not documented; inferred from the (Irish) paternal surname line.",
+        "wiki": "Michele Dougherty"
+      }
+    ],
+    "wiki": "Enceladus"
+  },
+  {
+    "id": "comet-shoemaker-levy-9",
+    "title": "Comet Shoemaker–Levy 9 and its impact on Jupiter",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "astronomy",
+    "summary": "Discovered at Palomar in March 1993 already torn into fragments, the comet struck Jupiter in July 1994, the first collision between Solar System bodies ever observed, leaving dark scars larger than Earth.",
+    "location": {
+      "place": "Palomar Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.36,
+      "lng": -116.86
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carolyn Shoemaker",
+        "born": 1929,
+        "died": 2021,
+        "birthplace": {
+          "place": "Gallup, New Mexico",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.52,
+          "lng": -108.73
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born Carolyn Spellmann; ancestry not documented; inferred from her paternal surname line.",
+        "wiki": "Carolyn S. Shoemaker"
+      },
+      {
+        "name": "Eugene Shoemaker",
+        "born": 1928,
+        "died": 1997,
+        "birthplace": {
+          "place": "Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Eugene Merle Shoemaker"
+      },
+      {
+        "name": "David H. Levy",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Montreal",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.59
+        },
+        "ethnicity": "Ashkenazi Jewish (Canadian)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Canadian Jewish family; origin before migration not documented.",
+        "wiki": "David H. Levy"
+      }
+    ],
+    "wiki": "Comet Shoemaker–Levy 9"
+  },
+  {
+    "id": "giant-impact-hypothesis",
+    "title": "Giant-impact origin of the Moon",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "astronomy",
+    "summary": "William Hartmann and Donald Davis proposed in 1975 that the Moon formed from debris thrown out when a Mars-sized body hit the young Earth; after Apollo rock studies it became the leading theory.",
+    "location": {
+      "place": "Planetary Science Institute, Tucson, Arizona",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.25,
+      "lng": -110.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William K. Hartmann",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "New Kensington, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.57,
+          "lng": -79.76
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Kenneth Hartmann"
+      }
+    ],
+    "wiki": "Giant-impact hypothesis"
+  },
+  {
+    "id": "discovery-of-eris",
+    "title": "Discovery of Eris",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "astronomy",
+    "summary": "Mike Brown's team found Eris, a body beyond Neptune about as large as Pluto, in images taken at Palomar; announced in 2005, it led the IAU to define 'dwarf planet' and reclassify Pluto in 2006.",
+    "location": {
+      "place": "Palomar Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.36,
+      "lng": -116.86
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael E. Brown",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Huntsville, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.71,
+          "lng": -86.59
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Michael E. Brown"
+      }
+    ],
+    "wiki": "Eris (dwarf planet)"
+  },
+  {
+    "id": "cfa2-great-wall",
+    "title": "Great Wall of galaxies",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "astronomy",
+    "summary": "Margaret Geller and John Huchra's redshift survey revealed in 1989 a sheet of galaxies over 500 million light-years long, showing that galaxies lie on walls and filaments around vast empty voids.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Margaret Geller",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Ithaca, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.44,
+          "lng": -76.5
+        },
+        "ethnicity": "American (Jewish descent)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Ancestry not documented; the Geller surname line is Ashkenazi Jewish, so the Pale of Settlement point is used.",
+        "wiki": "Margaret Geller"
+      },
+      {
+        "name": "John Huchra",
+        "born": 1948,
+        "died": 2010,
+        "birthplace": {
+          "place": "Jersey City, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.06
+        },
+        "ethnicity": "American (Polish descent)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Huchra"
+      }
+    ],
+    "wiki": "CfA2 Great Wall"
+  },
+  {
+    "id": "galaxy-evolution-tinsley",
+    "title": "Models of galaxy evolution",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "astronomy",
+    "summary": "Beatrice Tinsley's computer models from 1967–68 showed how a galaxy's colour and brightness change as its stars age, so distant galaxies cannot be used as fixed yardsticks; they founded the study of galaxy evolution.",
+    "location": {
+      "place": "University of Texas at Austin",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 30.29,
+      "lng": -97.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Beatrice Tinsley",
+        "born": 1941,
+        "died": 1981,
+        "birthplace": {
+          "place": "Chester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.2,
+          "lng": -2.88
+        },
+        "ethnicity": "English-born New Zealander",
+        "heritage": {
+          "place": "Chester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.2,
+          "lng": -2.88,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Chester, England; her family emigrated to New Zealand after the Second World War.",
+        "wiki": "Beatrice Tinsley"
+      }
+    ],
+    "wiki": "Beatrice Tinsley"
+  },
+  {
+    "id": "maury-spectral-classification",
+    "title": "Stellar classification by line width",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "astronomy",
+    "summary": "In her 1897 Harvard catalogue Antonia Maury classed stars also by the sharpness of their spectral lines; Ejnar Hertzsprung used her 'c' stars to separate giants from dwarfs, leading to luminosity classes.",
+    "location": {
+      "place": "Harvard College Observatory, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antonia Maury",
+        "born": 1866,
+        "died": 1952,
+        "birthplace": {
+          "place": "Cold Spring, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.42,
+          "lng": -73.95
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Antonia Maury"
+      }
+    ],
+    "wiki": "Antonia Maury"
+  },
+  {
+    "id": "payne-scott-solar-radio-interferometry",
+    "title": "Radio interferometry of solar bursts",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "astronomy",
+    "summary": "Ruby Payne-Scott led 1946 sea-cliff interferometer observations at Dover Heights, Sydney, linking solar radio bursts to sunspots, one of the first uses of interferometry in radio astronomy.",
+    "location": {
+      "place": "Dover Heights, Sydney",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -33.87,
+      "lng": 151.28
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ruby Payne-Scott",
+        "born": 1912,
+        "died": 1981,
+        "birthplace": {
+          "place": "Grafton, New South Wales",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -29.68,
+          "lng": 152.93
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ruby Payne-Scott"
+      }
+    ],
+    "wiki": "Ruby Payne-Scott"
+  },
+  {
+    "id": "lyot-coronagraph",
+    "title": "Coronagraph",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "astronomy",
+    "summary": "Bernard Lyot's coronagraph, tested at Pic du Midi in 1930–31, blocks the Sun's disc and suppresses scattered light so the faint corona can be studied without waiting for a total eclipse.",
+    "location": {
+      "place": "Pic du Midi Observatory",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 42.94,
+      "lng": 0.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernard Lyot",
+        "born": 1897,
+        "died": 1952,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Bernard Lyot"
+      }
+    ],
+    "wiki": "Coronagraph"
+  },
+  {
+    "id": "schmidt-camera",
+    "title": "Schmidt camera",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "astronomy",
+    "summary": "Bernhard Schmidt's 1930 telescope design pairs a spherical mirror with a thin corrector plate, giving sharp images over a very wide field; Schmidt cameras made the great photographic sky surveys possible.",
+    "location": {
+      "place": "Hamburg Observatory, Bergedorf",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.48,
+      "lng": 10.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernhard Schmidt",
+        "born": 1879,
+        "died": 1935,
+        "birthplace": {
+          "place": "Naissaar",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.57,
+          "lng": 24.52
+        },
+        "ethnicity": "Baltic German",
+        "heritage": {
+          "place": "Naissaar",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.57,
+          "lng": 24.52,
+          "precision": "city"
+        },
+        "heritageNote": "Born on the Estonian island of Naissaar into the Baltic German community; worked in Germany.",
+        "wiki": "Bernhard Schmidt"
+      }
+    ],
+    "wiki": "Schmidt camera"
+  },
+  {
+    "id": "adaptive-optics",
+    "title": "Adaptive optics",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "astronomy",
+    "summary": "Horace Babcock proposed in 1953 that a telescope could measure atmospheric distortion and cancel it with a deformable optical element; realised from the 1970s–90s, adaptive optics now sharpens most large telescopes.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Horace W. Babcock",
+        "born": 1912,
+        "died": 2003,
+        "birthplace": {
+          "place": "Pasadena, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.15,
+          "lng": -118.14
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Horace W. Babcock"
+      }
+    ],
+    "wiki": "Adaptive optics"
+  },
+  {
+    "id": "sunspot-magnetic-fields-hale",
+    "title": "Magnetic fields in sunspots",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "astronomy",
+    "summary": "Using the Zeeman splitting of spectral lines, George Ellery Hale showed in 1908 that sunspots hold strong magnetic fields, the first detection of a magnetic field beyond Earth.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Ellery Hale",
+        "born": 1868,
+        "died": 1938,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "George Ellery Hale"
+      }
+    ],
+    "wiki": "George Ellery Hale"
+  },
+  {
+    "id": "carrington-solar-flare",
+    "title": "First observed solar flare",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "astronomy",
+    "summary": "On 1 September 1859 Richard Carrington saw a brilliant white-light flare on the Sun; within a day a huge geomagnetic storm hit Earth, linking solar activity to space weather.",
+    "location": {
+      "place": "Redhill, Surrey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.24,
+      "lng": -0.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Carrington",
+        "born": 1826,
+        "died": 1875,
+        "birthplace": {
+          "place": "Chelsea, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.17
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chelsea, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.17,
+          "precision": "city"
+        },
+        "wiki": "Richard Christopher Carrington"
+      }
+    ],
+    "wiki": "Carrington Event"
+  },
+  {
+    "id": "sunspot-cycle-schwabe",
+    "title": "Sunspot cycle",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "astronomy",
+    "summary": "After 17 years of daily counts, Heinrich Schwabe reported in 1843 that the number of sunspots rises and falls over about ten years, the first sign of the Sun's activity cycle (now known to average 11 years).",
+    "location": {
+      "place": "Dessau",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.83,
+      "lng": 12.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heinrich Schwabe",
+        "born": 1789,
+        "died": 1875,
+        "birthplace": {
+          "place": "Dessau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.83,
+          "lng": 12.25
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Dessau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.83,
+          "lng": 12.25,
+          "precision": "city"
+        },
+        "wiki": "Heinrich Schwabe"
+      }
+    ],
+    "wiki": "Solar cycle"
+  },
+  {
+    "id": "huggins-stellar-spectroscopy",
+    "title": "Spectra of nebulae and radial velocities of stars",
+    "year": 1864,
+    "yearLabel": "1864",
+    "category": "astronomy",
+    "summary": "William Huggins showed in 1864 that some nebulae give emission-line spectra of glowing gas, and in 1868 used Doppler shifts to measure a star's motion along the line of sight, founding astrophysics.",
+    "location": {
+      "place": "Tulse Hill, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.44,
+      "lng": -0.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Huggins",
+        "born": 1824,
+        "died": 1910,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "William Huggins"
+      }
+    ],
+    "wiki": "William Huggins"
+  },
+  {
+    "id": "secchi-stellar-classes",
+    "title": "Secchi classes of stellar spectra",
+    "year": 1866,
+    "yearLabel": "1866",
+    "category": "astronomy",
+    "summary": "Surveying thousands of stars by spectroscope at the Collegio Romano in the 1860s, Angelo Secchi sorted them into a few spectral classes, the first stellar classification scheme.",
+    "location": {
+      "place": "Collegio Romano Observatory, Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.48
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Angelo Secchi",
+        "born": 1818,
+        "died": 1878,
+        "birthplace": {
+          "place": "Reggio Emilia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.7,
+          "lng": 10.63
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Reggio Emilia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.7,
+          "lng": 10.63,
+          "precision": "city"
+        },
+        "wiki": "Angelo Secchi"
+      }
+    ],
+    "wiki": "Angelo Secchi"
+  },
+  {
+    "id": "selenographia-hevelius",
+    "title": "Selenographia lunar atlas",
+    "year": 1647,
+    "yearLabel": "1647",
+    "category": "astronomy",
+    "summary": "Johannes Hevelius's Selenographia (1647), drawn from years of telescope observations at his Danzig rooftop observatory, was the first detailed atlas of the Moon, including its libration.",
+    "location": {
+      "place": "Danzig (now Gdańsk)",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 54.35,
+      "lng": 18.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Hevelius",
+        "born": 1611,
+        "died": 1687,
+        "birthplace": {
+          "place": "Danzig (now Gdańsk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.35,
+          "lng": 18.65
+        },
+        "ethnicity": "German (Danzig burgher)",
+        "heritage": {
+          "place": "Danzig (now Gdańsk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.35,
+          "lng": 18.65,
+          "precision": "city"
+        },
+        "wiki": "Johannes Hevelius"
+      }
+    ],
+    "wiki": "Selenographia, sive Lunae descriptio"
+  },
+  {
+    "id": "urania-propitia-cunitz",
+    "title": "Urania Propitia astronomical tables",
+    "year": 1650,
+    "yearLabel": "1650",
+    "category": "astronomy",
+    "summary": "Maria Cunitz's Urania Propitia (1650) simplified and corrected Kepler's Rudolphine Tables for computing planetary positions, one of the first scientific works published by a woman in early modern Europe.",
+    "location": {
+      "place": "Łubnice, Silesia",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 51.07,
+      "lng": 18.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Cunitz",
+        "born": 1610,
+        "died": 1664,
+        "birthplace": {
+          "place": "Wohlau (now Wołów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.34,
+          "lng": 16.64
+        },
+        "ethnicity": "Silesian German",
+        "heritage": {
+          "place": "Wohlau (now Wołów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.34,
+          "lng": 16.64,
+          "precision": "city"
+        },
+        "wiki": "Maria Cunitz"
+      }
+    ],
+    "wiki": "Urania Propitia"
+  },
+  {
+    "id": "riccioli-lunar-nomenclature",
+    "title": "Lunar nomenclature",
+    "year": 1651,
+    "yearLabel": "1651",
+    "category": "astronomy",
+    "summary": "In his Almagestum Novum (1651) Giovanni Riccioli, with Francesco Grimaldi's map, named lunar craters after astronomers and the dark plains as seas, the system still used today.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giovanni Battista Riccioli",
+        "born": 1598,
+        "died": 1671,
+        "birthplace": {
+          "place": "Ferrara",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.84,
+          "lng": 11.62
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Ferrara",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.84,
+          "lng": 11.62,
+          "precision": "city"
+        },
+        "wiki": "Giovanni Battista Riccioli"
+      }
+    ],
+    "wiki": "Giovanni Battista Riccioli"
+  },
+  {
+    "id": "aberration-of-starlight",
+    "title": "Aberration of starlight",
+    "year": 1729,
+    "yearLabel": "1729",
+    "category": "astronomy",
+    "summary": "Trying to measure stellar parallax, James Bradley found in 1725–28 that stars shift because of Earth's orbital motion combined with the finite speed of light; published in 1729, it gave the first direct proof that Earth moves.",
+    "location": {
+      "place": "Kew, Surrey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.48,
+      "lng": -0.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Bradley",
+        "born": 1693,
+        "died": 1762,
+        "birthplace": {
+          "place": "Sherborne, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.84,
+          "lng": -1.75
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sherborne, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.84,
+          "lng": -1.75,
+          "precision": "city"
+        },
+        "wiki": "James Bradley"
+      }
+    ],
+    "wiki": "Aberration (astronomy)"
+  },
+  {
+    "id": "project-ozma-seti",
+    "title": "Project Ozma, first SETI search",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "astronomy",
+    "summary": "In 1960 Frank Drake used a 26-metre radio dish at Green Bank to listen for artificial signals from two nearby Sun-like stars, the first scientific search for extraterrestrial intelligence.",
+    "location": {
+      "place": "Green Bank, West Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.43,
+      "lng": -79.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Drake",
+        "born": 1930,
+        "died": 2022,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Frank Drake"
+      }
+    ],
+    "wiki": "Project Ozma"
+  },
+  {
+    "id": "first-transiting-exoplanet",
+    "title": "First transiting exoplanet (HD 209458 b)",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "astronomy",
+    "summary": "In 1999 David Charbonneau and colleagues saw the star HD 209458 dim as its giant planet crossed it, the first exoplanet transit, which gave the planet's size and opened the way to studying exoplanet atmospheres.",
+    "location": {
+      "place": "High Altitude Observatory, Boulder, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.04,
+      "lng": -105.25
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David Charbonneau",
+        "born": 1974,
+        "died": null,
+        "birthplace": {
+          "place": "Ottawa",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.43,
+          "lng": -75.7
+        },
+        "ethnicity": "French-Canadian",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "David Charbonneau"
+      }
+    ],
+    "wiki": "HD 209458 b"
+  }
+]
