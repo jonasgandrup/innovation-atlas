@@ -1,0 +1,31 @@
+[
+  {
+    "id": "aharonov-bohm-effect",
+    "person": "Yakir Aharonov",
+    "set": {
+      "ethnicity": "Ashkenazi Jewish (Israeli)",
+      "heritage": { "place": "Pale of Settlement (ancestral, approximate)", "country": "Belarus", "iso2": "BY", "lat": 53.0, "lng": 27.5, "precision": "region" },
+      "heritageNote": "Parents immigrated in the early 1920s, his father from Russia and his mother from Lithuania; the Pale is used as an approximate ancestral region."
+    },
+    "reason": "Pre-migration homeland is documented: in his oral-history interview (Aharonov & Hetzroni, arXiv:2610.30998) he says his father came from Russia and his mother from Lithuania in the early 1920s. Israelis follow the Jewish-diaspora rule (paternal line), so the 'not documented, birth country used' placement in Israel is wrong."
+  },
+  {
+    "id": "bacteriophage-lambda",
+    "person": "Esther Lederberg",
+    "set": {
+      "heritage": { "place": "Romania", "country": "Romania", "iso2": "RO", "lat": 45.94, "lng": 24.97, "precision": "country" },
+      "heritageNote": "Father David Zimmer, who ran a print shop in the Bronx, was a Jewish immigrant from Romania."
+    },
+    "reason": "Her paternal homeland is documented: biographies (National Women's History Museum; the Esther M. Zimmer Lederberg memorial site) say her father David Zimmer was an immigrant from Romania. Romania was not in the Pale of Settlement, so the Belarus placement and the 'not documented' note are wrong."
+  },
+  {
+    "id": "tanguis-cotton",
+    "person": "Fermín Tangüis",
+    "set": {
+      "ethnicity": "Puerto Rican (French father)",
+      "heritage": { "place": "France", "country": "France", "iso2": "FR", "lat": 46.23, "lng": 2.21, "precision": "country" },
+      "heritageNote": "Born in San Juan to Henri Tangüis, a French immigrant, and Puerto Rican Justa Uncal; he later settled in Peru."
+    },
+    "reason": "Ancestry is documented, not unknown: his biography (Wikipedia, 'Fermín Tangüis') says his father Henri Tangüis emigrated from France to San Juan. A child of an immigrant takes the parent's homeland (paternal line), as with Santos-Dumont, Houssay and Finlay in this dataset."
+  }
+]

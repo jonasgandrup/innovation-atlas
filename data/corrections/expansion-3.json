@@ -1,0 +1,48 @@
+[
+  {
+    "id": "vcsel",
+    "person": "Kenichi Iga",
+    "set": {
+      "birthplace": {
+        "place": "Kure, Hiroshima Prefecture",
+        "country": "Japan",
+        "iso2": "JP",
+        "lat": 34.25,
+        "lng": 132.57
+      },
+      "heritage": {
+        "place": "Kure, Hiroshima Prefecture",
+        "country": "Japan",
+        "iso2": "JP",
+        "lat": 34.25,
+        "lng": 132.57,
+        "precision": "city"
+      }
+    },
+    "reason": "Tokyo Tech's official profile says he was born in 1940 in Kure, Hiroshima Prefecture, not in Hiroshima city."
+  },
+  {
+    "id": "ncar-general-circulation-model",
+    "person": "Warren M. Washington",
+    "set": {
+      "died": 2024
+    },
+    "reason": "Died in 2024 (NSF NCAR/UCAR obituary; AMS tribute 'Warren Washington (1936–2024)'). The record lists him as living."
+  },
+  {
+    "id": "ncar-general-circulation-model",
+    "person": "Akira Kasahara",
+    "set": {
+      "died": 2022
+    },
+    "reason": "Died on 30 March 2022 (UCAR news: 'NCAR and UCAR mourn passing of pioneering scientist Akira Kasahara'). The record lists him as living."
+  },
+  {
+    "id": "floating-gate-memory",
+    "person": "Simon Min Sze",
+    "set": {
+      "died": 2023
+    },
+    "reason": "Died in the United States on 6 November 2023, aged 87 (Academia Sinica newsletter; NYCU obituary). The record lists him as living."
+  }
+]

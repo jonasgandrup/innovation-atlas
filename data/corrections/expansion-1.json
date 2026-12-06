@@ -1,0 +1,29 @@
+[
+  {
+    "id": "soyombo-script",
+    "person": "Zanabazar",
+    "set": {
+      "birthplace": {
+        "place": "Yesönzüil, Övörkhangai Province",
+        "country": "Mongolia",
+        "iso2": "MN",
+        "lat": 46.76,
+        "lng": 103.52
+      }
+    },
+    "reason": "Birthplace coordinates (46.26, 102.78) are those of Arvaikheer, the provincial capital; Yesönzüil sum centre is at about 46.76 N, 103.52 E (Wikipedia, Who's On First), roughly 80 km away."
+  },
+  {
+    "id": "charaka-samhita",
+    "set": {
+      "location": {
+        "place": "Northern India",
+        "country": "India",
+        "iso2": "IN",
+        "lat": 28.0,
+        "lng": 78.0
+      }
+    },
+    "reason": "Location is labelled 'Northern India' but its coordinates (20.59, 78.96) are India's centroid near Nagpur in central India; moved to a point in the northern plains."
+  }
+]
