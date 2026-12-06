@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "mercury-trajectories-katherine-johnson",
+    "title": "Trajectory calculations for Project Mercury",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "astronomy",
+    "summary": "Katherine Johnson calculated trajectories, launch windows and emergency return paths for the first US crewed spaceflights, including Alan Shepard's 1961 flight and John Glenn's 1962 orbital mission.",
+    "location": {
+      "place": "Langley Research Center, Hampton, Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.09,
+      "lng": -76.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Katherine Johnson",
+        "wiki": "Katherine Johnson",
+        "born": 1918,
+        "died": 2020,
+        "birthplace": {
+          "place": "White Sulphur Springs, West Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.79,
+          "lng": -80.3
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in White Sulphur Springs, West Virginia; specific African origin not documented."
+      }
+    ],
+    "wiki": "Katherine Johnson"
+  },
+  {
+    "id": "dynamic-instruction-scheduling-conway",
+    "title": "Dynamic instruction scheduling (out-of-order issue)",
+    "year": 1966,
+    "yearLabel": "c. 1966",
+    "category": "computing",
+    "summary": "For IBM's ACS-1 supercomputer design, Lynn Conway devised a bit-matrix scheme that let a processor issue several instructions per cycle out of program order as soon as their data were ready, an idea behind today's out-of-order processors.",
+    "location": {
+      "place": "IBM Advanced Computing Systems, Sunnyvale, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.37,
+      "lng": -122.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lynn Conway",
+        "wiki": "Lynn Conway",
+        "born": 1938,
+        "died": 2024,
+        "birthplace": {
+          "place": "Mount Vernon, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.91,
+          "lng": -73.83
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (born into the Savage family)."
+      }
+    ],
+    "wiki": "IBM Advanced Computer Systems project"
+  },
+  {
+    "id": "mead-conway-vlsi-design",
+    "title": "Mead–Conway VLSI chip design method",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "computing",
+    "summary": "Carver Mead and Lynn Conway's simplified design rules, textbook and shared multi-project chip runs let students and small teams design their own VLSI microchips, separating design from fabrication and spurring electronic design automation.",
+    "location": {
+      "place": "Xerox PARC, Palo Alto, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.4,
+      "lng": -122.15
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carver Mead",
+        "wiki": "Carver Mead",
+        "born": 1934,
+        "died": null,
+        "birthplace": {
+          "place": "Bakersfield, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.37,
+          "lng": -119.02
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Lynn Conway",
+        "wiki": "Lynn Conway",
+        "born": 1938,
+        "died": 2024,
+        "birthplace": {
+          "place": "Mount Vernon, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.91,
+          "lng": -73.83
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (born into the Savage family)."
+      }
+    ],
+    "wiki": "Mead–Conway VLSI chip design revolution"
+  },
+  {
+    "id": "liskov-substitution-principle",
+    "title": "Liskov substitution principle",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "computing",
+    "summary": "Barbara Liskov's rule for behavioural subtyping: an object of a subtype must be usable anywhere its supertype is expected without breaking the program. Stated in a 1987 keynote and formalised with Jeannette Wing in 1994.",
+    "location": {
+      "place": "MIT, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Barbara Liskov",
+        "wiki": "Barbara Liskov",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "wiki": "Liskov substitution principle"
+  },
+  {
+    "id": "probabilistic-encryption",
+    "title": "Probabilistic encryption and semantic security",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "computing",
+    "summary": "Shafi Goldwasser and Silvio Micali showed that public-key encryption must use randomness to hide every partial fact about a message, defined this 'semantic security' and gave the first scheme that provably achieves it.",
+    "location": {
+      "place": "University of California, Berkeley",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Shafi Goldwasser",
+        "wiki": "Shafi Goldwasser",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Born in New York to Israeli parents on a work stay and raised in Tel Aviv; the family's earlier homeland is not documented."
+      },
+      {
+        "name": "Silvio Micali",
+        "wiki": "Silvio Micali",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Palermo, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 38.12,
+          "lng": 13.36
+        },
+        "ethnicity": "Italian (Sicilian)",
+        "heritage": {
+          "place": "Palermo, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 38.12,
+          "lng": 13.36,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Probabilistic encryption"
+  },
+  {
+    "id": "proof-of-work-dwork-naor",
+    "title": "Proof of work",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "computing",
+    "summary": "Cynthia Dwork and Moni Naor proposed making a requester solve a moderately hard computational puzzle before a service accepts its message, to deter spam and denial-of-service abuse; the idea was later used in Hashcash and Bitcoin mining.",
+    "location": {
+      "place": "IBM Almaden Research Center, San Jose, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.21,
+      "lng": -121.81
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Cynthia Dwork",
+        "wiki": "Cynthia Dwork",
+        "born": 1958,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American (Ashkenazi Jewish descent)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (Jewish)."
+      },
+      {
+        "name": "Moni Naor",
+        "wiki": "Moni Naor",
+        "born": 1961,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Israeli",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli; birthplace and the family's homeland before Israel are not documented."
+      }
+    ],
+    "wiki": "Proof of work"
+  },
+  {
+    "id": "formac-sammet",
+    "title": "FORMAC symbolic mathematics language",
+    "year": 1962,
+    "yearLabel": "1962–64",
+    "category": "computing",
+    "summary": "Jean Sammet's team at IBM extended FORTRAN with commands for manipulating algebraic formulas symbolically; FORMAC was the first computer algebra system to see significant use.",
+    "location": {
+      "place": "IBM Boston Advanced Programming Department, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean E. Sammet",
+        "wiki": "Jean E. Sammet",
+        "born": 1928,
+        "died": 2017,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "FORMAC"
+  },
+  {
+    "id": "sort-merge-generator-holberton",
+    "title": "Sort-Merge Generator",
+    "year": 1951,
+    "yearLabel": "1951–52",
+    "category": "computing",
+    "summary": "Betty Holberton's program for UNIVAC I took a description of files and sort keys and produced the sorting routine for them; Grace Hopper credited it as the first use of a computer to write programs, inspiring early compilers.",
+    "location": {
+      "place": "Eckert–Mauchly division of Remington Rand, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Betty Holberton",
+        "wiki": "Betty Holberton",
+        "born": 1917,
+        "died": 2001,
+        "birthplace": {
+          "place": "Philadelphia, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.16
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born Frances Elizabeth Snyder; ancestry not documented, inferred from the paternal surname line (Snyder)."
+      }
+    ],
+    "wiki": "Sort Merge Generator",
+    "sources": [
+      {
+        "title": "IEEE Computer Society: Frances Elizabeth (Betty) Snyder Holberton",
+        "url": "https://history.computer.org/pioneers/holberton.html"
+      }
+    ]
+  },
+  {
+    "id": "telephone-switch-overload-control-hoover",
+    "title": "Overload control for stored-program telephone exchanges",
+    "year": 1967,
+    "yearLabel": "1967 (patented 1971)",
+    "category": "communication",
+    "summary": "Erna Schneider Hoover's feedback method let a computer-controlled telephone exchange monitor incoming call traffic and favour call handling over tasks such as billing, so switches no longer froze at peak load. Her 1971 patent was among the first software patents.",
+    "location": {
+      "place": "Bell Laboratories, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.06,
+      "lng": -74.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Erna Schneider Hoover",
+        "wiki": "Erna Schneider Hoover",
+        "born": 1926,
+        "died": null,
+        "birthplace": {
+          "place": "Irvington, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.72,
+          "lng": -74.23
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born Erna Schneider; ancestry not documented, inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Erna Schneider Hoover"
+  },
+  {
+    "id": "text-to-donate-croak",
+    "title": "Text-message charitable donations",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "communication",
+    "summary": "After Hurricane Katrina, Marian Croak and Hossein Eslambolchi at AT&T developed and patented a way for mobile phone users to pledge donations by text message; after the 2010 Haiti earthquake it raised over $43 million.",
+    "location": {
+      "place": "AT&T, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.06,
+      "lng": -74.41
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marian Croak",
+        "wiki": "Marian Croak",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in New York City; specific African origin not documented."
+      },
+      {
+        "name": "Hossein Eslambolchi",
+        "wiki": "Hossein Eslambolchi",
+        "born": 1957,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Iranian American",
+        "heritage": {
+          "place": "Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "country"
+        },
+        "heritageNote": "Iranian-American; birthplace not documented."
+      }
+    ],
+    "wiki": "Marian Croak"
+  },
+  {
+    "id": "illusion-transmitter",
+    "title": "Illusion transmitter",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "communication",
+    "summary": "Valerie Thomas patented an optical system that uses concave mirrors to produce a real, three-dimensional image that appears to float in space and can be relayed to another location; NASA adopted the device.",
+    "location": {
+      "place": "Goddard Space Flight Center, Greenbelt, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -76.85
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Valerie Thomas",
+        "wiki": "Valerie Thomas",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.62
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Baltimore, Maryland; specific African origin not documented."
+      }
+    ],
+    "wiki": "Valerie Thomas"
+  },
+  {
+    "id": "autogenic-feedback-training-cowings",
+    "title": "Autogenic-feedback training against space motion sickness",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "medicine",
+    "summary": "Patricia Cowings' patented training system teaches people to control up to 24 bodily responses voluntarily within six hours; first tested in orbit on Spacelab 3 in 1985, it was used against astronauts' motion sickness.",
+    "location": {
+      "place": "Ames Research Center, Moffett Field, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.41,
+      "lng": -122.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Patricia S. Cowings",
+        "wiki": "Patricia S. Cowings",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in the Bronx, New York City; specific African origin not documented."
+      }
+    ],
+    "wiki": "Patricia S. Cowings"
+  },
+  {
+    "id": "self-feeding-device-blount",
+    "title": "Electric self-feeding device for amputees",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "medicine",
+    "summary": "Bessie Blount built a device that delivered single bites of food through a tube each time the user bit down, letting amputees feed themselves; part of it was patented in 1948, and she gave the rights to the French government in 1952.",
+    "location": {
+      "place": "Bronx Hospital, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.84,
+      "lng": -73.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bessie Blount Griffin",
+        "wiki": "Bessie Blount Griffin",
+        "born": 1914,
+        "died": 2009,
+        "birthplace": {
+          "place": "Chesapeake, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.77,
+          "lng": -76.29
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Virginia; specific African origin not documented."
+      }
+    ],
+    "wiki": "Bessie Blount Griffin"
+  },
+  {
+    "id": "cable-sheath-polymer-hawkins",
+    "title": "Long-life plastic sheathing for telephone cables",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "engineering",
+    "summary": "W. Lincoln Hawkins and Vincent Lanza at Bell Labs developed stabilising additives that kept polyethylene cable sheathing from turning brittle, giving a cheap, decades-long replacement for lead that helped bring telephones to rural areas.",
+    "location": {
+      "place": "Bell Laboratories, Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Walter Lincoln Hawkins",
+        "wiki": "Walter Lincoln Hawkins",
+        "born": 1911,
+        "died": 1992,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Washington, D.C., the grandson of an enslaved man; specific African origin not documented."
+      }
+    ],
+    "wiki": "Walter Lincoln Hawkins"
+  },
+  {
+    "id": "safety-hood-morgan",
+    "title": "Safety hood (smoke protection device)",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "engineering",
+    "summary": "Garrett Morgan's hood filtered smoke through a moist sponge and drew air through a tube hanging near the floor, where the air in a fire stays most breathable; he applied for the patent in 1912 and founded a company to sell it in 1914.",
+    "location": {
+      "place": "Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Garrett Morgan",
+        "wiki": "Garrett Morgan",
+        "born": 1877,
+        "died": 1963,
+        "birthplace": {
+          "place": "Paris, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.21,
+          "lng": -84.25
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Kentucky to formerly enslaved parents; specific African origin not documented."
+      }
+    ],
+    "wiki": "Garrett Morgan"
+  },
+  {
+    "id": "soy-sterol-hormone-synthesis-julian",
+    "title": "Hormones synthesised from soybean sterols",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "chemistry",
+    "summary": "At the Glidden Company, Percy Julian isolated the plant sterols stigmasterol and sitosterol from soybean oil with a foam process he patented and converted them into progesterone, estrogen and testosterone on an industrial scale.",
+    "location": {
+      "place": "Glidden Company, Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Percy Lavon Julian",
+        "wiki": "Percy Lavon Julian",
+        "born": 1899,
+        "died": 1975,
+        "birthplace": {
+          "place": "Montgomery, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.37,
+          "lng": -86.3
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Montgomery, Alabama; specific African origin not documented."
+      }
+    ],
+    "wiki": "Percy Lavon Julian"
+  },
+  {
+    "id": "ayrton-anti-gas-fan",
+    "title": "Ayrton fan against poison gas",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "engineering",
+    "summary": "After chlorine attacks at Ypres, Hertha Ayrton used her studies of air vortices to design a folding canvas fan that soldiers could beat to drive gas out of trenches; the British Army issued over 100,000, though their usefulness was disputed.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hertha Ayrton",
+        "wiki": "Hertha Ayrton",
+        "born": 1854,
+        "died": 1923,
+        "birthplace": {
+          "place": "Portsea, Hampshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.8,
+          "lng": -1.1
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Daughter of Levi Marks, a Polish-Jewish watchmaker who settled in Portsea."
+      }
+    ],
+    "wiki": "Hertha Ayrton"
+  },
+  {
+    "id": "bobbin-free-sewing-machine-henry",
+    "title": "Bobbin-free sewing machine",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "engineering",
+    "summary": "Beulah Louise Henry's double-chain-stitch sewing machine did away with the bobbin, so the lower thread no longer needed frequent rewinding or tangled; faster adapted versions are still used in factories. She held 49 patents in all.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Beulah Louise Henry",
+        "wiki": "Beulah Louise Henry",
+        "born": 1887,
+        "died": 1973,
+        "birthplace": {
+          "place": "Raleigh, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.78,
+          "lng": -78.64
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Henry line; described as a direct descendant of Patrick Henry, whose father was Scottish. Inferred from the surname line."
+      }
+    ],
+    "wiki": "Beulah Louise Henry"
+  },
+  {
+    "id": "rio-yellow-fever-campaign-oswaldo-cruz",
+    "title": "Public-health campaigns against yellow fever and plague in Rio de Janeiro",
+    "year": 1903,
+    "yearLabel": "1903–06",
+    "category": "medicine",
+    "summary": "As Brazil's public health chief, Oswaldo Cruz fought yellow fever in Rio de Janeiro by destroying mosquitoes and their breeding sites, fumigating houses and isolating the sick, and plague by killing rats and using serum; despite fierce opposition the campaigns succeeded.",
+    "location": {
+      "place": "Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.91,
+      "lng": -43.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Oswaldo Cruz",
+        "wiki": "Oswaldo Cruz",
+        "born": 1872,
+        "died": 1917,
+        "birthplace": {
+          "place": "São Luiz do Paraitinga, São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.22,
+          "lng": -45.31
+        },
+        "ethnicity": "Brazilian (Portuguese descent)",
+        "heritage": {
+          "place": "Portugal",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 39.4,
+          "lng": -8.22,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Oswaldo Cruz"
+  },
+  {
+    "id": "wireless-telephony-landell-de-moura",
+    "title": "Early wireless voice transmission experiments",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "communication",
+    "summary": "Brazilian priest Roberto Landell de Moura built devices to send the human voice over a distance by light beams and, he claimed, radio waves; a newspaper reported a public demonstration in São Paulo in June 1900. His priority claims remain debated.",
+    "location": {
+      "place": "São Paulo",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -23.55,
+      "lng": -46.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roberto Landell de Moura",
+        "wiki": "Roberto Landell de Moura",
+        "born": 1861,
+        "died": 1928,
+        "birthplace": {
+          "place": "Porto Alegre",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -30.03,
+          "lng": -51.23
+        },
+        "ethnicity": "Brazilian (Portuguese descent)",
+        "heritage": {
+          "place": "Portugal",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 39.4,
+          "lng": -8.22,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (Moura)."
+      }
+    ],
+    "wiki": "Roberto Landell de Moura"
+  },
+  {
+    "id": "hypatia-mathematical-commentaries",
+    "title": "Hypatia's commentaries on Diophantus and Apollonius",
+    "year": 400,
+    "yearLabel": "c. 400",
+    "category": "mathematics",
+    "summary": "Hypatia of Alexandria wrote commentaries on Diophantus's Arithmetica, perhaps partly preserved within its text, and on Apollonius's Conics, and probably edited the surviving text of Ptolemy's Almagest. She is the first woman mathematician whose life is reasonably well recorded.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hypatia",
+        "wiki": "Hypatia",
+        "born": 360,
+        "died": 415,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.89
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Greek of Roman-era Alexandria (born c. 350–370); plotted at the Greek homeland as her family's origin."
+      }
+    ],
+    "wiki": "Hypatia"
+  },
+  {
+    "id": "arterial-switch-operation-jatene",
+    "title": "Arterial switch operation",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "medicine",
+    "summary": "Adib Jatene's open-heart operation corrects transposition of the great arteries in newborns by switching the aorta and pulmonary artery back to their proper ventricles; it is still used to correct this defect.",
+    "location": {
+      "place": "São Paulo",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -23.55,
+      "lng": -46.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adib Jatene",
+        "wiki": "Adib Jatene",
+        "born": 1929,
+        "died": 2014,
+        "birthplace": {
+          "place": "Xapuri, Acre",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -10.65,
+          "lng": -68.5
+        },
+        "ethnicity": "Brazilian (Lebanese descent)",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Brazil into a family of Lebanese background."
+      }
+    ],
+    "wiki": "Arterial switch operation"
+  },
+  {
+    "id": "balloon-expandable-stent-palmaz",
+    "title": "Balloon-expandable stent",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "medicine",
+    "summary": "Julio Palmaz's expandable metal tube, mounted on a balloon catheter and opened inside a narrowed artery to hold it open, became the first widely used intravascular stent; his patent was filed in 1985.",
+    "location": {
+      "place": "University of Texas Health Science Center, San Antonio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.51,
+      "lng": -98.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Julio Palmaz",
+        "wiki": "Julio Palmaz",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "La Plata",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.93,
+          "lng": -57.95
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Argentina",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -38.42,
+          "lng": -63.62,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; plotted at his birth country."
+      }
+    ],
+    "wiki": "Stent"
+  },
+  {
+    "id": "paulet-liquid-rocket-engine-claim",
+    "title": "Liquid-propellant rocket engine (Paulet's claim)",
+    "year": 1895,
+    "yearLabel": "1890s (claimed)",
+    "category": "astronomy",
+    "summary": "Peruvian chemist Pedro Paulet later stated that in the 1890s he had built and tested a liquid-propellant rocket engine in Paris, and he designed a rocket-driven 'Avión Torpedo'. Some early rocket experts called him a pioneer, but his experiments were never independently verified.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pedro Paulet",
+        "wiki": "Pedro Paulet",
+        "born": 1874,
+        "died": 1945,
+        "birthplace": {
+          "place": "Tiabaya, Arequipa",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -16.4,
+          "lng": -71.54
+        },
+        "ethnicity": "Peruvian",
+        "heritage": {
+          "place": "Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -9.19,
+          "lng": -75.02,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; plotted at his birth country."
+      }
+    ],
+    "wiki": "Pedro Paulet"
+  },
+  {
+    "id": "paracoccidioidomycosis-lutz",
+    "title": "Paracoccidioidomycosis (South American blastomycosis) described",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "medicine",
+    "summary": "Adolfo Lutz first described a fungal infection of the mouth, skin and lungs common in rural Brazil; Alfonso Splendore and Floriano de Almeida later characterised its agent, and the disease is also named Lutz–Splendore–de Almeida disease.",
+    "location": {
+      "place": "São Paulo",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -23.55,
+      "lng": -46.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolfo Lutz",
+        "wiki": "Adolfo Lutz",
+        "born": 1855,
+        "died": 1940,
+        "birthplace": {
+          "place": "Rio de Janeiro",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.91,
+          "lng": -43.21
+        },
+        "ethnicity": "Brazilian (Swiss descent)",
+        "heritage": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Rio de Janeiro to Gustav Lutz and Mathilde Oberteuffer, a family from Bern."
+      }
+    ],
+    "wiki": "Paracoccidioidomycosis"
+  }
+]

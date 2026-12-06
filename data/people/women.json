@@ -866,5 +866,49 @@
   {
     "name": "Mari Matsunaga",
     "note": "Co-developer of i-mode"
+  },
+  {
+    "name": "Katherine Johnson",
+    "note": "NASA mathematician who computed Project Mercury trajectories"
+  },
+  {
+    "name": "Lynn Conway",
+    "note": "Computer scientist behind dynamic instruction scheduling and VLSI design"
+  },
+  {
+    "name": "Jean E. Sammet",
+    "note": "Computer scientist who created FORMAC"
+  },
+  {
+    "name": "Betty Holberton",
+    "note": "ENIAC programmer who wrote the Sort-Merge Generator"
+  },
+  {
+    "name": "Erna Schneider Hoover",
+    "note": "Inventor of overload control for telephone switching"
+  },
+  {
+    "name": "Marian Croak",
+    "note": "Engineer behind VoIP and text-to-donate"
+  },
+  {
+    "name": "Valerie Thomas",
+    "note": "NASA scientist who invented the illusion transmitter"
+  },
+  {
+    "name": "Patricia S. Cowings",
+    "note": "Psychophysiologist who developed autogenic-feedback training"
+  },
+  {
+    "name": "Bessie Blount Griffin",
+    "note": "Inventor of a self-feeding device for amputees"
+  },
+  {
+    "name": "Beulah Louise Henry",
+    "note": "Prolific inventor of the bobbin-free sewing machine"
+  },
+  {
+    "name": "Hypatia",
+    "note": "Alexandrian mathematician and astronomer"
   }
 ]
