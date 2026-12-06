@@ -1,0 +1,709 @@
+[
+  {
+    "id": "crescograph",
+    "title": "Crescograph",
+    "year": 1918,
+    "yearLabel": "c. 1918",
+    "category": "biology",
+    "summary": "Jagadish Chandra Bose's clockwork crescograph magnified and recorded the tiny movements of a growing plant tip on smoked glass, letting him measure how growth responds to light, heat, chemicals and electricity.",
+    "location": {
+      "place": "Calcutta (now Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jagadish Chandra Bose",
+        "born": 1858,
+        "died": 1937,
+        "birthplace": {
+          "place": "Mymensingh, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.75,
+          "lng": 90.41
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Mymensingh, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.75,
+          "lng": 90.41,
+          "precision": "city"
+        },
+        "wiki": "Jagadish Chandra Bose"
+      }
+    ],
+    "wiki": "Crescograph",
+    "sources": [
+      {
+        "title": "J. C. Bose, Life Movements in Plants (1918), Project Gutenberg",
+        "url": "https://gutenberg.org/ebooks/48280"
+      }
+    ]
+  },
+  {
+    "id": "bhatnagar-mathur-magnetic-balance",
+    "title": "Bhatnagar–Mathur magnetic interference balance",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "chemistry",
+    "summary": "Shanti Swarup Bhatnagar and K. N. Mathur built an interference balance at Lahore that measured the magnetic susceptibility of substances with great sensitivity, a key instrument for magnetochemistry.",
+    "location": {
+      "place": "Lahore",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 31.55,
+      "lng": 74.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Shanti Swarup Bhatnagar",
+        "born": 1894,
+        "died": 1955,
+        "birthplace": {
+          "place": "Bhera, Punjab",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 32.48,
+          "lng": 72.91
+        },
+        "ethnicity": "Punjabi",
+        "heritage": {
+          "place": "Bhera, Punjab",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 32.48,
+          "lng": 72.91,
+          "precision": "city"
+        },
+        "wiki": "Shanti Swarup Bhatnagar"
+      },
+      {
+        "name": "K. N. Mathur",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Bhatnagar's colleague at Lahore; birth details are not documented."
+      }
+    ],
+    "wiki": "Shanti Swarup Bhatnagar"
+  },
+  {
+    "id": "operation-flood",
+    "title": "Operation Flood (White Revolution)",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "agriculture",
+    "summary": "India's National Dairy Development Board, led by Verghese Kurien, linked village milk cooperatives on the Amul model to city markets; India went from milk shortage to the world's largest milk producer.",
+    "location": {
+      "place": "Anand, Gujarat",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.56,
+      "lng": 72.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Verghese Kurien",
+        "born": 1921,
+        "died": 2012,
+        "birthplace": {
+          "place": "Calicut (now Kozhikode), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.25,
+          "lng": 75.78
+        },
+        "ethnicity": "Malayali (Syrian Christian)",
+        "heritage": {
+          "place": "Calicut (now Kozhikode), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.25,
+          "lng": 75.78,
+          "precision": "city"
+        },
+        "wiki": "Verghese Kurien"
+      }
+    ],
+    "wiki": "White revolution (India)"
+  },
+  {
+    "id": "buffalo-milk-spray-dryer",
+    "title": "Spray-dried buffalo milk powder",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "engineering",
+    "summary": "H. M. Dalaya built at Amul dairy the world's first spray-dryer for buffalo milk, so cooperatives could turn the monsoon surplus into skimmed milk powder; the technique underpinned the Amul model and Operation Flood.",
+    "location": {
+      "place": "Anand, Gujarat",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.56,
+      "lng": 72.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harichand Megha Dalaya",
+        "born": 1921,
+        "died": 2004,
+        "birthplace": {
+          "place": "Karachi",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 24.86,
+          "lng": 67.01
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Mathura",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 27.49,
+          "lng": 77.67,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Karachi to a dairy-farming family that came from Mathura.",
+        "wiki": "Harichand Megha Dalaya"
+      }
+    ],
+    "wiki": "Harichand Megha Dalaya"
+  },
+  {
+    "id": "cytochrome-c-in-plants",
+    "title": "Cytochrome c in plant cells",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "biology",
+    "summary": "Studying potato tissue at Cambridge, Kamala Sohonie found that cytochrome c, an electron carrier of cellular respiration, occurs in plant cells; she became the first Indian woman to earn a PhD in science.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kamala Sohonie",
+        "born": 1911,
+        "died": 1998,
+        "birthplace": {
+          "place": "Indore",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.72,
+          "lng": 75.86
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Indore",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.72,
+          "lng": 75.86,
+          "precision": "city"
+        },
+        "wiki": "Kamala Sohonie"
+      }
+    ],
+    "wiki": "Kamala Sohonie"
+  },
+  {
+    "id": "cosmic-ray-meson-emulsion-bose-chowdhuri",
+    "title": "Meson tracks in photographic emulsion",
+    "year": 1940,
+    "yearLabel": "1939–1942",
+    "category": "physics",
+    "summary": "Exposing photographic plates to cosmic rays in Darjeeling, D. M. Bose and Bibha Chowdhuri recorded particles about 200 times the electron's mass, an early use of the emulsion method that Cecil Powell refined to find the pion.",
+    "location": {
+      "place": "Calcutta (now Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Debendra Mohan Bose",
+        "born": 1885,
+        "died": 1975,
+        "birthplace": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.37
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.37,
+          "precision": "city"
+        },
+        "wiki": "Debendra Mohan Bose"
+      },
+      {
+        "name": "Bibha Chowdhuri",
+        "born": 1913,
+        "died": 1991,
+        "birthplace": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.37
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.37,
+          "precision": "city"
+        },
+        "wiki": "Bibha Chowdhuri"
+      }
+    ],
+    "wiki": "Debendra Mohan Bose"
+  },
+  {
+    "id": "unique-games-conjecture",
+    "title": "Unique games conjecture",
+    "year": 2002,
+    "yearLabel": "2002",
+    "category": "computing",
+    "summary": "Subhash Khot conjectured that approximating the value of 'unique games' is NP-hard; if true, it fixes the best possible approximation ratio for many optimisation problems, and it reshaped hardness-of-approximation research.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Subhash Khot",
+        "born": 1978,
+        "died": null,
+        "birthplace": {
+          "place": "Ichalkaranji, Maharashtra",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.7,
+          "lng": 74.47
+        },
+        "ethnicity": "Marathi",
+        "heritage": {
+          "place": "Ichalkaranji, Maharashtra",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.7,
+          "lng": 74.47,
+          "precision": "city"
+        },
+        "wiki": "Subhash Khot"
+      }
+    ],
+    "wiki": "Unique games conjecture"
+  },
+  {
+    "id": "human-development-index",
+    "title": "Human Development Index",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "mathematics",
+    "summary": "Mahbub ul Haq devised for the UN Development Programme a composite index of life expectancy, schooling and income per head, shifting the measure of national progress away from income alone.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.75,
+      "lng": -73.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mahbub ul Haq",
+        "born": 1934,
+        "died": 1998,
+        "birthplace": {
+          "place": "Gurdaspur, Punjab",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 32.03,
+          "lng": 75.4
+        },
+        "ethnicity": "Punjabi (Pakistani)",
+        "heritage": {
+          "place": "Gurdaspur, Punjab",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 32.03,
+          "lng": 75.4,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Gurdaspur in undivided Punjab; later a Pakistani economist and minister.",
+        "wiki": "Mahbub ul Haq"
+      }
+    ],
+    "wiki": "Human Development Index"
+  },
+  {
+    "id": "ganita-kaumudi",
+    "title": "Ganita Kaumudi combinatorics",
+    "year": 1356,
+    "yearLabel": "1356",
+    "category": "mathematics",
+    "summary": "Narayana Pandita's Ganita Kaumudi treated the counting and listing of arrangements far more systematically than earlier works, anticipating later combinatorics; it is ranked the major Sanskrit mathematical text after Bhaskara II.",
+    "location": {
+      "place": "India",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 20.59,
+      "lng": 78.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Narayana Pandita",
+        "born": 1340,
+        "died": 1400,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace and region of work are not documented.",
+        "wiki": "Narayana Pandita (mathematician)"
+      }
+    ],
+    "wiki": "Narayana Pandita (mathematician)"
+  },
+  {
+    "id": "pancasiddhantika",
+    "title": "Pañcasiddhāntikā",
+    "year": 575,
+    "yearLabel": "c. 575",
+    "category": "astronomy",
+    "summary": "Varāhamihira's compendium summarised five earlier astronomical systems, two of them derived from Greek astronomy, with methods for computing sine tables; it is the main surviving record of early Indian astronomy.",
+    "location": {
+      "place": "Ujjain",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 23.18,
+      "lng": 75.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Varāhamihira",
+        "born": 505,
+        "died": 587,
+        "birthplace": {
+          "place": "Ujjain (probably)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.18,
+          "lng": 75.78
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Ujjain (probably)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.18,
+          "lng": 75.78,
+          "precision": "city"
+        },
+        "heritageNote": "Lived and worked in Ujjain; his exact birthplace is uncertain.",
+        "wiki": "Varāhamihira"
+      }
+    ],
+    "wiki": "Varāhamihira"
+  },
+  {
+    "id": "sound-blaster",
+    "title": "Sound Blaster sound card",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "computing",
+    "summary": "Singapore's Creative Technology launched a PC sound card combining FM music synthesis with digital audio; it became the de facto standard for sound on IBM-compatible PCs, selling over 15 million units by 1995.",
+    "location": {
+      "place": "Singapore",
+      "country": "Singapore",
+      "iso2": "SG",
+      "lat": 1.29,
+      "lng": 103.85
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sim Wong Hoo",
+        "born": 1955,
+        "died": 2023,
+        "birthplace": {
+          "place": "Singapore",
+          "country": "Singapore",
+          "iso2": "SG",
+          "lat": 1.3,
+          "lng": 103.85
+        },
+        "ethnicity": "Singaporean Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Singaporean of Chinese descent; the family's ancestral home in China is not documented.",
+        "wiki": "Sim Wong Hoo"
+      }
+    ],
+    "wiki": "Sound Blaster"
+  },
+  {
+    "id": "mango-flower-induction",
+    "title": "Chemical induction of mango flowering",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "agriculture",
+    "summary": "Ramon Barba showed that spraying mango trees with potassium nitrate makes them flower out of season, so Philippine orchards could fruit several times a year; he let farmers use the method royalty-free.",
+    "location": {
+      "place": "San Jose del Monte, Bulacan",
+      "country": "Philippines",
+      "iso2": "PH",
+      "lat": 14.81,
+      "lng": 121.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ramon Barba",
+        "born": 1939,
+        "died": 2021,
+        "birthplace": {
+          "place": "San Nicolas, Ilocos Norte",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 18.17,
+          "lng": 120.59
+        },
+        "ethnicity": "Filipino",
+        "heritage": {
+          "place": "San Nicolas, Ilocos Norte",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 18.17,
+          "lng": 120.59,
+          "precision": "city"
+        },
+        "wiki": "Ramon Barba"
+      }
+    ],
+    "wiki": "Ramon Barba"
+  },
+  {
+    "id": "pc-at-compatible-chipset",
+    "title": "Chipset for IBM PC-compatible computers",
+    "year": 1985,
+    "yearLabel": "mid-1980s",
+    "category": "computing",
+    "summary": "Dado Banatao is credited with the first system-logic chipset for IBM's PC/XT and PC/AT designs, which put a motherboard's glue logic into a few chips and made cheap PC clones possible.",
+    "location": {
+      "place": "Silicon Valley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.37,
+      "lng": -122.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dado Banatao",
+        "born": 1946,
+        "died": 2025,
+        "birthplace": {
+          "place": "Iguig, Cagayan",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 17.75,
+          "lng": 121.74
+        },
+        "ethnicity": "Filipino",
+        "heritage": {
+          "place": "Iguig, Cagayan",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 17.75,
+          "lng": 121.74,
+          "precision": "city"
+        },
+        "wiki": "Dado Banatao"
+      }
+    ],
+    "wiki": "Dado Banatao"
+  },
+  {
+    "id": "vietnamese-latin-alphabet",
+    "title": "Vietnamese Latin alphabet (chữ Quốc ngữ)",
+    "year": 1620,
+    "yearLabel": "1620s–1651",
+    "category": "communication",
+    "summary": "Portuguese Jesuit Francisco de Pina and fellow missionaries devised a Latin-based spelling for Vietnamese with tone diacritics; Alexandre de Rhodes's 1651 dictionary fixed it, and it became Vietnam's official script.",
+    "location": {
+      "place": "Cochinchina (Quảng Nam, central Vietnam)",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "lat": 15.88,
+      "lng": 108.33
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Francisco de Pina",
+        "born": 1585,
+        "died": 1625,
+        "birthplace": {
+          "place": "Guarda",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.54,
+          "lng": -7.27
+        },
+        "ethnicity": "Portuguese",
+        "heritage": {
+          "place": "Guarda",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.54,
+          "lng": -7.27,
+          "precision": "city"
+        },
+        "wiki": "Francisco de Pina"
+      },
+      {
+        "name": "Alexandre de Rhodes",
+        "born": 1591,
+        "died": 1660,
+        "birthplace": {
+          "place": "Avignon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.95,
+          "lng": 4.81
+        },
+        "ethnicity": "French (Avignonese)",
+        "heritage": {
+          "place": "Avignon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.95,
+          "lng": 4.81,
+          "precision": "city"
+        },
+        "wiki": "Alexandre de Rhodes"
+      }
+    ],
+    "wiki": "Vietnamese alphabet"
+  },
+  {
+    "id": "chu-nom-script",
+    "title": "Chữ Nôm script",
+    "year": 1200,
+    "yearLabel": "c. 12th–13th century",
+    "category": "communication",
+    "summary": "Vietnamese scholars adapted the structure of Chinese characters, creating new phono-semantic characters to write their own language; chữ Nôm carried Vietnamese vernacular literature such as The Tale of Kiều.",
+    "location": {
+      "place": "Thăng Long (now Hanoi)",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "lat": 21.03,
+      "lng": 105.85
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Vietnamese literati",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Vietnamese (Kinh)",
+        "heritage": {
+          "place": "Red River Delta",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 21.03,
+          "lng": 105.85,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chữ Nôm"
+  },
+  {
+    "id": "thai-script",
+    "title": "Thai script with tone marks",
+    "year": 1292,
+    "yearLabel": "13th century",
+    "category": "communication",
+    "summary": "Adapted from Old Khmer script in the Sukhothai kingdom, the Thai abugida added tone marks to record a tonal language; the Ram Khamhaeng inscription dated 1292 is often cited as its first appearance, though its authenticity is debated.",
+    "location": {
+      "place": "Sukhothai",
+      "country": "Thailand",
+      "iso2": "TH",
+      "lat": 17.01,
+      "lng": 99.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sukhothai Thai scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Thai",
+        "heritage": {
+          "place": "Sukhothai",
+          "country": "Thailand",
+          "iso2": "TH",
+          "lat": 17.01,
+          "lng": 99.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Thai script"
+  }
+]
