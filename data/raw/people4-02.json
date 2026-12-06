@@ -1,0 +1,403 @@
+[
+  {
+    "id": "tryparsamide-sleeping-sickness-trial",
+    "title": "Tryparsamide trial against sleeping sickness",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "medicine",
+    "summary": "Louise Pearce of the Rockefeller Institute designed and ran the human trial in the Belgian Congo that set the safety, effectiveness and dosage of tryparsamide, an arsenic drug her team developed; it cured about 80% of sleeping-sickness cases.",
+    "location": {
+      "place": "Léopoldville (now Kinshasa)",
+      "country": "DR Congo",
+      "iso2": "CD",
+      "lat": -4.32,
+      "lng": 15.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louise Pearce",
+        "wiki": "Louise Pearce",
+        "born": 1885,
+        "died": 1959,
+        "birthplace": {
+          "place": "Winchester, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.45,
+          "lng": -71.14
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Louise Pearce"
+  },
+  {
+    "id": "scarlet-fever-antitoxin-dick",
+    "title": "Scarlet fever antitoxin and vaccine",
+    "year": 1924,
+    "yearLabel": "1923–24",
+    "category": "medicine",
+    "summary": "Gladys Dick and her husband George F. Dick showed that a streptococcus causes scarlet fever and developed an antitoxin, a vaccine and the Dick skin test for susceptibility to the disease.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gladys Dick",
+        "wiki": "Gladys Dick",
+        "born": 1881,
+        "died": 1963,
+        "birthplace": {
+          "place": "Pawnee City, Nebraska",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.11,
+          "lng": -96.15
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born Gladys Henry; ancestry not documented, inferred from the paternal surname line (Henry)."
+      }
+    ],
+    "wiki": "Gladys Dick"
+  },
+  {
+    "id": "haemophilus-influenzae-antiserum-alexander",
+    "title": "First effective treatment for Haemophilus influenzae meningitis",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "medicine",
+    "summary": "Hattie Alexander developed the first effective remedies for Haemophilus influenzae infection, a usually fatal cause of childhood meningitis, and was among the first scientists to identify and study antibiotic resistance.",
+    "location": {
+      "place": "Columbia-Presbyterian Medical Center, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.84,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hattie Alexander",
+        "wiki": "Hattie Alexander",
+        "born": 1901,
+        "died": 1968,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.62
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Hattie Alexander"
+  },
+  {
+    "id": "bartonella-bacilliformis-barton",
+    "title": "Bartonella bacilliformis, agent of Carrión's disease",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "medicine",
+    "summary": "Studying fever and severe anaemia among Oroya railway workers in Lima, Alberto Barton found bacilli inside their red blood cells and announced the discovery in 1905; the bacterium was later named Bartonella bacilliformis in his honour.",
+    "location": {
+      "place": "Guadalupe Hospital, Callao",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -12.05,
+      "lng": -77.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alberto Barton",
+        "wiki": "Alberto Barton",
+        "born": 1870,
+        "died": 1950,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Peruvian (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Buenos Aires to a Uruguayan father and Argentine mother, both of English descent; the family moved to Peru in 1874."
+      }
+    ],
+    "wiki": "Bartonella bacilliformis"
+  },
+  {
+    "id": "monkey-brain-machine-interface-nicolelis",
+    "title": "Brain–machine interface controlling a robot arm",
+    "year": 2003,
+    "yearLabel": "2003",
+    "category": "medicine",
+    "summary": "Miguel Nicolelis's team at Duke decoded signals from hundreds of cortical neurons so that a monkey could control a robotic arm's reaching and grasping, eventually by thought alone, without moving a joystick.",
+    "location": {
+      "place": "Duke University, Durham, North Carolina",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36,
+      "lng": -78.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Miguel Nicolelis",
+        "wiki": "Miguel Nicolelis",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.55,
+          "lng": -46.63
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; plotted at his birth country."
+      }
+    ],
+    "wiki": "Brain–computer interface"
+  },
+  {
+    "id": "isotropic-fractionator-herculano-houzel",
+    "title": "Isotropic fractionator for counting brain cells",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "biology",
+    "summary": "Suzana Herculano-Houzel and Roberto Lent dissolved brain tissue into a uniform suspension of cell nuclei that can be counted, giving a simple, rapid way to measure the total numbers of neurons and other cells in brains of humans and other animals.",
+    "location": {
+      "place": "Federal University of Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.86,
+      "lng": -43.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Suzana Herculano-Houzel",
+        "wiki": "Suzana Herculano-Houzel",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Rio de Janeiro",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.91,
+          "lng": -43.21
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; plotted at her birth country."
+      }
+    ],
+    "wiki": "Suzana Herculano-Houzel"
+  },
+  {
+    "id": "cortical-spreading-depression-leao",
+    "title": "Cortical spreading depression",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "biology",
+    "summary": "Aristides Leão discovered a slowly spreading wave that silences the cerebral cortex, now called spreading depression or the 'Leão wave'; it occurs spontaneously in migraine aura and is implicated in stroke and epilepsy.",
+    "location": {
+      "place": "Harvard Medical School, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.34,
+      "lng": -71.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aristides Leão",
+        "wiki": "Aristides Leão",
+        "born": 1914,
+        "died": 1993,
+        "birthplace": {
+          "place": "Rio de Janeiro",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.91,
+          "lng": -43.21
+        },
+        "ethnicity": "Brazilian (Portuguese descent)",
+        "heritage": {
+          "place": "Portugal",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 39.4,
+          "lng": -8.22,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Cortical spreading depression"
+  },
+  {
+    "id": "angiotensin-hypertensin-buenos-aires",
+    "title": "Angiotensin (hypertensin) discovered",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "medicine",
+    "summary": "Studying kidney-caused hypertension, Eduardo Braun-Menéndez's team in Buenos Aires, with Luis Leloir, Juan Fasciolo, Juan Muñoz and Alberto Taquini, identified the blood-pressure-raising substance now called angiotensin.",
+    "location": {
+      "place": "Institute of Physiology, University of Buenos Aires",
+      "country": "Argentina",
+      "iso2": "AR",
+      "lat": -34.6,
+      "lng": -58.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eduardo Braun-Menéndez",
+        "wiki": "Eduardo Braun-Menéndez",
+        "born": 1903,
+        "died": 1959,
+        "birthplace": {
+          "place": "Punta Arenas",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -53.16,
+          "lng": -70.91
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Chile and raised in Buenos Aires; ancestry not documented, inferred from the paternal surname line (Braun)."
+      },
+      {
+        "name": "Luis Federico Leloir",
+        "wiki": "Luis Federico Leloir",
+        "born": 1906,
+        "died": 1987,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Paris to Argentine parents; ancestry not documented, inferred from the (French) paternal surname line."
+      }
+    ],
+    "wiki": "Angiotensin"
+  },
+  {
+    "id": "external-pacemaker-reynolds",
+    "title": "Battery-powered external pacemaker in Colombia",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "Engineer Jorge Reynolds Pombo designed and built an external cardiac pacemaker powered by a 12-volt battery, connected to a patient in Bogotá in December 1958, alongside the first wearable and implanted pacemakers in the US and Sweden.",
+    "location": {
+      "place": "Bogotá",
+      "country": "Colombia",
+      "iso2": "CO",
+      "lat": 4.71,
+      "lng": -74.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jorge Reynolds Pombo",
+        "wiki": "Jorge Reynolds Pombo",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Bogotá",
+          "country": "Colombia",
+          "iso2": "CO",
+          "lat": 4.61,
+          "lng": -74.08
+        },
+        "ethnicity": "Colombian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (Reynolds)."
+      }
+    ],
+    "wiki": "Jorge Reynolds Pombo"
+  }
+]

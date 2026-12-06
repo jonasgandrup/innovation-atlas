@@ -1,0 +1,979 @@
+[
+  {
+    "id": "panama-canal",
+    "title": "Panama Canal",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "transport",
+    "summary": "An 82-km lock canal across the Isthmus of Panama, opened in 1914 after a failed French sea-level attempt. Chief engineer John Stevens chose the lock-and-lake design; George Goethals completed it, cutting the New York–San Francisco sea route by about 13,000 km.",
+    "location": {
+      "place": "Panama Canal",
+      "country": "Panama",
+      "iso2": "PA",
+      "lat": 9.08,
+      "lng": -79.68
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Frank Stevens",
+        "born": 1853,
+        "died": 1943,
+        "birthplace": {
+          "place": "West Gardiner, Maine",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.23,
+          "lng": -69.86
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Frank Stevens"
+      },
+      {
+        "name": "George Washington Goethals",
+        "born": 1858,
+        "died": 1928,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American (Flemish descent)",
+        "heritage": {
+          "place": "Stekene",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.21,
+          "lng": 4.04,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Flemish immigrants from Stekene, Belgium.",
+        "wiki": "George Washington Goethals"
+      }
+    ],
+    "wiki": "Panama Canal"
+  },
+  {
+    "id": "closed-circuit-rebreather",
+    "title": "Closed-circuit oxygen rebreather",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "transport",
+    "summary": "Fleuss's self-contained diving apparatus recycled exhaled breath through a caustic-potash scrubber and topped it up with oxygen from a tank, freeing divers from surface air hoses. Adapted for mine rescue and submarine escape, it was the first practical rebreather.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Fleuss",
+        "born": 1851,
+        "died": 1933,
+        "birthplace": {
+          "place": "Marlborough, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -1.73
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Marlborough, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -1.73,
+          "precision": "city"
+        },
+        "wiki": "Henry Fleuss"
+      }
+    ],
+    "wiki": "Rebreather"
+  },
+  {
+    "id": "nuclear-submarine-nautilus",
+    "title": "Nuclear-powered submarine (USS Nautilus)",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "transport",
+    "summary": "USS Nautilus, launched in 1954 and under way on nuclear power in January 1955, was the first nuclear-powered vessel. Able to stay submerged for weeks, it crossed under the North Pole in 1958. Hyman Rickover led the naval reactor programme that built it.",
+    "location": {
+      "place": "Groton, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.35,
+      "lng": -72.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hyman G. Rickover",
+        "born": 1900,
+        "died": 1986,
+        "birthplace": {
+          "place": "Maków Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.86,
+          "lng": 21.1
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Maków Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.86,
+          "lng": 21.1,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Polish-Jewish family; emigrated to New York with his mother and sister in 1906.",
+        "wiki": "Hyman G. Rickover"
+      }
+    ],
+    "wiki": "USS Nautilus (SSN-571)"
+  },
+  {
+    "id": "bathyscaphe",
+    "title": "Bathyscaphe",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "transport",
+    "summary": "A free-diving deep-sea vessel: a steel crew sphere hung beneath a float filled with petrol, which is lighter than water and barely compressible. Piccard's FNRS-2 was tested in 1948; his Trieste reached the bottom of the Challenger Deep in 1960.",
+    "location": {
+      "place": "Brussels",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.85,
+      "lng": 4.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Auguste Piccard",
+        "born": 1884,
+        "died": 1962,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "wiki": "Auguste Piccard"
+      }
+    ],
+    "wiki": "Bathyscaphe"
+  },
+  {
+    "id": "plimsoll-load-line",
+    "title": "Load line (Plimsoll line)",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "transport",
+    "summary": "A mark on a ship's hull showing the deepest it may legally be loaded. After Samuel Plimsoll's campaign against overloaded 'coffin ships', Britain's Merchant Shipping Act of 1876 made the mark compulsory; it is now required by international convention.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Plimsoll",
+        "born": 1824,
+        "died": 1898,
+        "birthplace": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59,
+          "precision": "city"
+        },
+        "wiki": "Samuel Plimsoll"
+      }
+    ],
+    "wiki": "Load line (watercraft)"
+  },
+  {
+    "id": "de-havilland-comet",
+    "title": "Jet airliner (de Havilland Comet)",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "transport",
+    "summary": "The Comet, designed by a de Havilland team under R. E. Bishop, first flew in 1949 and began the world's first jet airline service in 1952. Fatal metal-fatigue failures grounded it in 1954, and the investigation reshaped how pressurised aircraft are designed.",
+    "location": {
+      "place": "Hatfield, Hertfordshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.76,
+      "lng": -0.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ronald Eric Bishop",
+        "born": 1903,
+        "died": 1989,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Ronald Eric Bishop"
+      }
+    ],
+    "wiki": "De Havilland Comet"
+  },
+  {
+    "id": "gyroscopic-autopilot",
+    "title": "Aircraft autopilot",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "transport",
+    "summary": "Lawrence Sperry's gyroscopic stabiliser linked gyroscopes to an aircraft's control surfaces so that it held level flight by itself. In a 1914 contest in Paris he flew past the judges with his hands off the controls while his mechanic walked on the wing.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lawrence Sperry",
+        "born": 1892,
+        "died": 1923,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Lawrence Sperry"
+      }
+    ],
+    "wiki": "Autopilot"
+  },
+  {
+    "id": "homo-volans-parachute",
+    "title": "Rigid-frame parachute design (Homo Volans)",
+    "year": 1615,
+    "yearLabel": "c. 1615",
+    "category": "transport",
+    "summary": "In his book Machinae Novae, the Dalmatian polymath Faust Vrančić (Fausto Veranzio) illustrated a 'flying man' descending under a square sail on a wooden frame, one of the earliest parachute designs. Whether he ever tested it himself is unproven.",
+    "location": {
+      "place": "Venice",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.44,
+      "lng": 12.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fausto Veranzio",
+        "born": 1551,
+        "died": 1617,
+        "birthplace": {
+          "place": "Šibenik",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.73,
+          "lng": 15.9
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Šibenik",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.73,
+          "lng": 15.9,
+          "precision": "city"
+        },
+        "wiki": "Fausto Veranzio"
+      }
+    ],
+    "wiki": "Fausto Veranzio"
+  },
+  {
+    "id": "martin-baker-ejection-seat",
+    "title": "Ejection seat (Martin-Baker)",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "transport",
+    "summary": "A seat fired out of a stricken aircraft, then lowered by parachute. After Anastase Dragomir's 1929 tests and Heinkel's compressed-air seat, first used in an emergency in 1942, James Martin's cartridge-fired seat made its first live test in 1946 and became the most widely used.",
+    "location": {
+      "place": "Denham, Buckinghamshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.57,
+      "lng": -0.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Martin",
+        "born": 1893,
+        "died": 1981,
+        "birthplace": {
+          "place": "Crossgar, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.4,
+          "lng": -5.75
+        },
+        "ethnicity": "Northern Irish",
+        "heritage": {
+          "place": "Crossgar, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.4,
+          "lng": -5.75,
+          "precision": "city"
+        },
+        "wiki": "James Martin (engineer)"
+      }
+    ],
+    "wiki": "Ejection seat"
+  },
+  {
+    "id": "tupolev-tu-144",
+    "title": "Tupolev Tu-144 supersonic airliner",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "transport",
+    "summary": "Designed by a bureau led by Alexei Tupolev, the Tu-144 made the first flight of a supersonic transport on 31 December 1968, two months before Concorde, and was the first airliner to exceed Mach 2. Its passenger service was brief.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexei Tupolev",
+        "born": 1925,
+        "died": 2001,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Alexei Tupolev"
+      }
+    ],
+    "wiki": "Tupolev Tu-144"
+  },
+  {
+    "id": "swept-wing-busemann",
+    "title": "Swept wing for high-speed flight",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "transport",
+    "summary": "At the 1935 Volta Conference in Rome, Adolf Busemann showed that sweeping a wing back delays the drag rise near the speed of sound. German wartime research and post-war captured data made the swept wing standard on jet aircraft.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolf Busemann",
+        "born": 1901,
+        "died": 1986,
+        "birthplace": {
+          "place": "Lübeck",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.87,
+          "lng": 10.69
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lübeck",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.87,
+          "lng": 10.69,
+          "precision": "city"
+        },
+        "wiki": "Adolf Busemann"
+      }
+    ],
+    "wiki": "Swept wing"
+  },
+  {
+    "id": "area-rule",
+    "title": "Area rule",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "transport",
+    "summary": "Whitcomb found at NACA Langley that transonic drag depends on how an aircraft's total cross-section changes along its length, so fuselages should be 'waisted' where the wings join. Otto Frenzl had reached a similar result in Germany in 1943.",
+    "location": {
+      "place": "Hampton, Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.03,
+      "lng": -76.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard T. Whitcomb",
+        "born": 1921,
+        "died": 2009,
+        "birthplace": {
+          "place": "Evanston, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.05,
+          "lng": -87.69
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Richard T. Whitcomb"
+      }
+    ],
+    "wiki": "Area rule"
+  },
+  {
+    "id": "jendrassik-turboprop",
+    "title": "Turboprop engine (Jendrassik Cs-1)",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "transport",
+    "summary": "Hungarian engineer György Jendrassik built the Cs-1, the world's first working turboprop: a gas turbine driving a propeller through a gearbox. It ran on the test bench in 1940; turboprops later powered many airliners and transports.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "György Jendrassik",
+        "born": 1898,
+        "died": 1954,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "wiki": "György Jendrassik"
+      }
+    ],
+    "wiki": "Jendrassik Cs-1"
+  },
+  {
+    "id": "link-trainer-flight-simulator",
+    "title": "Flight simulator (Link Trainer)",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "transport",
+    "summary": "Ed Link used organ-factory bellows and valves to build a cockpit that pitched and rolled in response to its controls, letting pilots learn instrument flying on the ground. More than 500,000 US pilots trained on Link simulators.",
+    "location": {
+      "place": "Binghamton, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.1,
+      "lng": -75.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Albert Link",
+        "born": 1904,
+        "died": 1981,
+        "birthplace": {
+          "place": "Huntington, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.88,
+          "lng": -85.5
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edwin Albert Link"
+      }
+    ],
+    "wiki": "Link Trainer"
+  },
+  {
+    "id": "giffard-steam-airship",
+    "title": "Powered airship (Giffard dirigible)",
+    "year": 1852,
+    "yearLabel": "1852",
+    "category": "transport",
+    "summary": "On 24 September 1852 Henri Giffard flew 27 km from Paris to Élancourt in a hydrogen airship driven by a 3-horsepower steam engine and steered by a rudder, the first powered and controlled flight of any aircraft.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Giffard",
+        "born": 1825,
+        "died": 1882,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Henri Giffard"
+      }
+    ],
+    "wiki": "Giffard dirigible"
+  },
+  {
+    "id": "wenham-wind-tunnel",
+    "title": "Wind tunnel",
+    "year": 1871,
+    "yearLabel": "1871",
+    "category": "transport",
+    "summary": "For the Aeronautical Society of Great Britain, Wenham and John Browning built a fan-driven enclosed tunnel to measure the lift and drag of model wings, showing that cambered wings of high aspect ratio lift best. Wind tunnels became essential to aircraft design.",
+    "location": {
+      "place": "Greenwich, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.48,
+      "lng": 0.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francis Herbert Wenham",
+        "born": 1824,
+        "died": 1908,
+        "birthplace": {
+          "place": "Kensington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -0.19
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kensington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -0.19,
+          "precision": "city"
+        },
+        "wiki": "Francis Herbert Wenham"
+      }
+    ],
+    "wiki": "Wind tunnel"
+  },
+  {
+    "id": "spanish-aero-car",
+    "title": "Spanish Aero Car aerial cableway",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "transport",
+    "summary": "Torres Quevedo's passenger cable car over the Niagara whirlpool, opened in 1916, used multiple counterweighted track cables so that the failure of one would not drop the car. It built on his Monte Ulía cableway in San Sebastián of 1907 and still operates.",
+    "location": {
+      "place": "Niagara Falls, Ontario",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.12,
+      "lng": -79.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonardo Torres Quevedo",
+        "born": 1852,
+        "died": 1936,
+        "birthplace": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.17,
+          "lng": -4.05
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.17,
+          "lng": -4.05,
+          "precision": "city"
+        },
+        "wiki": "Leonardo Torres Quevedo"
+      }
+    ],
+    "wiki": "Leonardo Torres Quevedo"
+  },
+  {
+    "id": "diving-helmet",
+    "title": "Surface-supplied diving helmet",
+    "year": 1828,
+    "yearLabel": "1828",
+    "category": "transport",
+    "summary": "In 1828 the Deane brothers turned Charles Deane's 1823 'smoke helmet' for firefighters into a copper diving helmet fed with air pumped from the surface. Augustus Siebe, who built their first helmets, later sealed helmet to suit, creating the standard 'hard hat' diving dress.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Anthony Deane",
+        "born": 1796,
+        "died": 1848,
+        "birthplace": {
+          "place": "Deptford, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -0.03
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Deptford, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -0.03,
+          "precision": "city"
+        },
+        "wiki": "Charles Anthony Deane"
+      },
+      {
+        "name": "John Deane",
+        "born": 1800,
+        "died": 1884,
+        "birthplace": {
+          "place": "Deptford, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -0.03
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Deptford, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -0.03,
+          "precision": "city"
+        },
+        "heritageNote": "Brother of Charles Deane; birthplace assumed to be the family home in Deptford.",
+        "wiki": "John Deane (inventor)"
+      },
+      {
+        "name": "Augustus Siebe",
+        "born": 1788,
+        "died": 1872,
+        "birthplace": {
+          "place": "Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.93,
+          "lng": 13.46
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.93,
+          "lng": 13.46,
+          "precision": "region"
+        },
+        "heritageNote": "German-born; settled in London. Exact birthplace in Saxony not documented.",
+        "wiki": "Augustus Siebe"
+      }
+    ],
+    "wiki": "Diving helmet"
+  },
+  {
+    "id": "icebreaker-pilot",
+    "title": "Modern icebreaker (Pilot)",
+    "year": 1864,
+    "yearLabel": "1864",
+    "category": "transport",
+    "summary": "Kronstadt shipowner Mikhail Britnev reshaped the bow of his steam tug Pilot so that it rode up onto the ice and broke it with its weight, extending navigation to Oranienbaum into winter. The design was the model for later icebreakers.",
+    "location": {
+      "place": "Kronstadt",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.99,
+      "lng": 29.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikhail Britnev",
+        "born": 1822,
+        "died": 1889,
+        "birthplace": {
+          "place": "Kronstadt",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.99,
+          "lng": 29.78
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kronstadt",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.99,
+          "lng": 29.78,
+          "precision": "city"
+        },
+        "wiki": "Mikhail Britnev"
+      }
+    ],
+    "wiki": "Pilot (icebreaker)"
+  },
+  {
+    "id": "oil-tanker-zoroaster",
+    "title": "Bulk oil tanker (Zoroaster)",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "transport",
+    "summary": "To move Baku oil across the Caspian Sea without costly barrels, Ludvig Nobel's company commissioned the Zoroaster (1878), an early steam tanker carrying oil in bulk in tanks built into the hull. Nobel's fleet set the pattern for the modern oil tanker.",
+    "location": {
+      "place": "Baku",
+      "country": "Azerbaijan",
+      "iso2": "AZ",
+      "lat": 40.41,
+      "lng": 49.87
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludvig Nobel",
+        "born": 1831,
+        "died": 1888,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        },
+        "wiki": "Ludvig Nobel"
+      }
+    ],
+    "wiki": "Oil tanker"
+  },
+  {
+    "id": "ekranoplan",
+    "title": "Ekranoplan (ground-effect vehicle)",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "transport",
+    "summary": "Soviet hydrofoil designer Rostislav Alexeyev built huge winged craft that fly a few metres above water on the cushion of air trapped beneath their wings. His 1966 KM, the 'Caspian Sea Monster', was for a time the world's largest aircraft.",
+    "location": {
+      "place": "Gorky (now Nizhny Novgorod)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 56.33,
+      "lng": 44.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rostislav Alexeyev",
+        "born": 1916,
+        "died": 1980,
+        "birthplace": {
+          "place": "Novozybkov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.53,
+          "lng": 31.93
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Novozybkov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.53,
+          "lng": 31.93,
+          "precision": "city"
+        },
+        "wiki": "Rostislav Alexeyev"
+      }
+    ],
+    "wiki": "Ground-effect vehicle"
+  },
+  {
+    "id": "blind-flying-doolittle",
+    "title": "Instrument-only (blind) flight",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "transport",
+    "summary": "On 24 September 1929 Jimmy Doolittle took off, flew a course and landed at Mitchel Field in a hooded cockpit, relying only on new instruments: a Sperry artificial horizon and directional gyro, a Kollsman precision altimeter and radio beacons. It made all-weather flying possible.",
+    "location": {
+      "place": "Mitchel Field, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -73.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jimmy Doolittle",
+        "born": 1896,
+        "died": 1993,
+        "birthplace": {
+          "place": "Alameda, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.76,
+          "lng": -122.26
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Jimmy Doolittle"
+      }
+    ],
+    "wiki": "Jimmy Doolittle"
+  }
+]

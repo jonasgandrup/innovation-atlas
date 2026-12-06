@@ -215,5 +215,328 @@
       "died": 2026
     },
     "reason": "Wikipedia: 'John Craig Venter (October 14, 1946 – April 29, 2026)'; J. Craig Venter Institute release (29 Apr 2026) and NPR: died in San Diego, aged 79."
+  },
+  {
+    "id": "smallpox-inoculation-britain",
+    "person": "Lady Mary Wortley Montagu",
+    "set": {
+      "birthplace": {
+        "place": "Holme Pierrepont, Nottinghamshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 52.95,
+        "lng": -1.07
+      },
+      "heritage": {
+        "place": "Holme Pierrepont, Nottinghamshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 52.95,
+        "lng": -1.07,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Lady Mary Pierrepont was born on 15 May 1689 at Holme Pierrepont Hall in Nottinghamshire'; not London.'"
+  },
+  {
+    "id": "adjustable-spanner",
+    "person": "Johan Petter Johansson",
+    "set": {
+      "birthplace": {
+        "place": "Vårgårda, Västra Götaland",
+        "country": "Sweden",
+        "iso2": "SE",
+        "lat": 58.03,
+        "lng": 12.81
+      },
+      "heritage": {
+        "place": "Vårgårda, Västra Götaland",
+        "country": "Sweden",
+        "iso2": "SE",
+        "lat": 58.03,
+        "lng": 12.81,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'He was born in Vårgårda in western Sweden, the oldest of six children in a crofter's family'; not Vårdsberg, Östergötland.'"
+  },
+  {
+    "id": "insulin",
+    "person": "John James Rickard Macleod",
+    "set": {
+      "birthplace": {
+        "place": "Clunie, Perthshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 56.58,
+        "lng": -3.45
+      },
+      "heritage": {
+        "place": "Clunie, Perthshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 56.58,
+        "lng": -3.45,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Macleod was born in Clunie, near Dunkeld in Perthshire'; the family moved to Aberdeen soon after, so not Cluny, Aberdeenshire.'"
+  },
+  {
+    "id": "urea-stibamine",
+    "person": "Upendranath Brahmachari",
+    "set": {
+      "birthplace": {
+        "place": "Sardanga, near Purbasthali, Bardhaman",
+        "country": "India",
+        "iso2": "IN",
+        "lat": 23.45,
+        "lng": 88.43
+      },
+      "heritage": {
+        "place": "Sardanga, near Purbasthali, Bardhaman",
+        "country": "India",
+        "iso2": "IN",
+        "lat": 23.45,
+        "lng": 88.43,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Brahmachari was born on 19 December 1873 in Sardanga village near Purbasthali, District Burdwan, West Bengal'; not Jamalpur, Bihar.'"
+  },
+  {
+    "id": "pertussis-vaccine",
+    "person": "Grace Eldering",
+    "set": {
+      "birthplace": {
+        "place": "Rancher, Montana",
+        "country": "United States",
+        "iso2": "US",
+        "lat": 46.26,
+        "lng": -107.4
+      }
+    },
+    "reason": "Wikipedia: 'Grace Eldering was born in Rancher, Montana, in 1900'; the atlas had only the state.'"
+  },
+  {
+    "id": "rinderpest-vaccine",
+    "person": "Walter Plowright",
+    "set": {
+      "birthplace": {
+        "place": "Holbeach, Lincolnshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 52.8,
+        "lng": 0.02
+      },
+      "heritage": {
+        "place": "Holbeach, Lincolnshire",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 52.8,
+        "lng": 0.02,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Walter Plowright (20 July 1923 in Holbeach, Lincolnshire – 19 February 2010 in London)'; not Holton-le-Moor.'"
+  },
+  {
+    "id": "immunoglobulin-e",
+    "person": "Teruko Ishizaka",
+    "set": {
+      "birthplace": {
+        "place": "Yamagata",
+        "country": "Japan",
+        "iso2": "JP",
+        "lat": 38.26,
+        "lng": 140.34
+      },
+      "heritage": {
+        "place": "Yamagata",
+        "country": "Japan",
+        "iso2": "JP",
+        "lat": 38.26,
+        "lng": 140.34,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Teruko Ishizaka was born into a \"prominent family\" in Yamagata, Japan on September 28, 1926'; not Tokyo.'"
+  },
+  {
+    "id": "concorde",
+    "person": "Pierre Satre",
+    "set": {
+      "birthplace": {
+        "place": "Grenoble",
+        "country": "France",
+        "iso2": "FR",
+        "lat": 45.19,
+        "lng": 5.73
+      },
+      "heritage": {
+        "place": "Grenoble",
+        "country": "France",
+        "iso2": "FR",
+        "lat": 45.19,
+        "lng": 5.73,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'He was born in Grenoble in south-east France'; atlas had only the country. French-born Frenchman, so heritage = birthplace (city).'"
+  },
+  {
+    "id": "ml-programming-language",
+    "person": "Robin Milner",
+    "set": {
+      "birthplace": {
+        "place": "Yealmpton, near Plymouth, Devon",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 50.34,
+        "lng": -4
+      },
+      "heritage": {
+        "place": "Yealmpton, near Plymouth, Devon",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 50.34,
+        "lng": -4,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Milner was born in Yealmpton, near Plymouth, England into a military family'; not Yealand Conyers, Lancashire.'"
+  },
+  {
+    "id": "atra-leukaemia-therapy",
+    "person": "Wang Zhenyi",
+    "set": {
+      "birthplace": {
+        "place": "Xinghua, Jiangsu",
+        "country": "China",
+        "iso2": "CN",
+        "lat": 32.94,
+        "lng": 119.84
+      },
+      "heritage": {
+        "place": "Xinghua, Jiangsu",
+        "country": "China",
+        "iso2": "CN",
+        "lat": 32.94,
+        "lng": 119.84,
+        "precision": "city"
+      },
+      "heritageNote": "Born in Xinghua, Jiangsu; the family's ancestral hometown is Yixing, Jiangsu."
+    },
+    "reason": "Wikipedia: 'Wang was born in November 1924 in Xinghua, Jiangsu, with his ancestral hometown in Yixing, Jiangsu Province'; not Shanghai.'"
+  },
+  {
+    "id": "renderman",
+    "person": "Pat Hanrahan",
+    "set": {
+      "born": 1955,
+      "birthplace": {
+        "place": "Milwaukee, Wisconsin",
+        "country": "United States",
+        "iso2": "US",
+        "lat": 43.05,
+        "lng": -87.95
+      }
+    },
+    "reason": "Wikipedia: 'Patrick M. Hanrahan (born May 8, 1955)', infobox birth_place Milwaukee, Wisconsin; 'Hanrahan grew up in Green Bay, Wisconsin' (atlas had born 1954 in Green Bay).'"
+  },
+  {
+    "id": "hepatitis-c-virus",
+    "person": "Michael Houghton",
+    "set": {
+      "birthplace": {
+        "place": "London",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 51.51,
+        "lng": -0.13
+      },
+      "heritage": {
+        "place": "London",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 51.51,
+        "lng": -0.13,
+        "precision": "city"
+      },
+      "heritageNote": "Born in London to Leonard George and Elsie Cressy Houghton; raised in a working-class family."
+    },
+    "reason": "Wikipedia: 'Born in London in 1949 to Leonard George and Elsie Cressy Houghton'; atlas said town not documented.'"
+  },
+  {
+    "id": "nerica-rice",
+    "person": "Monty Jones",
+    "set": {
+      "birthplace": {
+        "place": "Freetown",
+        "country": "Sierra Leone",
+        "iso2": "SL",
+        "lat": 8.49,
+        "lng": -13.24
+      },
+      "heritage": {
+        "place": "Freetown",
+        "country": "Sierra Leone",
+        "iso2": "SL",
+        "lat": 8.49,
+        "lng": -13.24,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Born Monty Patrick Jones on 5 February 1951, in Freetown, Sierra Leone, Jones was raised in a middle-class Creole Catholic family'; atlas had only the country.'"
+  },
+  {
+    "id": "gpu",
+    "person": "Jensen Huang",
+    "set": {
+      "birthplace": {
+        "place": "Taipei",
+        "country": "Taiwan",
+        "iso2": "TW",
+        "lat": 25.04,
+        "lng": 121.56
+      },
+      "heritage": {
+        "place": "Taipei",
+        "country": "Taiwan",
+        "iso2": "TW",
+        "lat": 25.04,
+        "lng": 121.56,
+        "precision": "city"
+      }
+    },
+    "reason": "Wikipedia: 'Huang was born in Taipei, Taiwan, on February 17, 1963, and moved to the southern city of Tainan as a child'.'"
+  },
+  {
+    "id": "mrna-covid-vaccine",
+    "person": "Özlem Türeci",
+    "set": {
+      "birthplace": {
+        "place": "Siegen, North Rhine-Westphalia",
+        "country": "Germany",
+        "iso2": "DE",
+        "lat": 50.88,
+        "lng": 8.02
+      }
+    },
+    "reason": "Wikipedia: 'Born in Siegen, West Germany in 1967, Türeci is the daughter of Turkish immigrants' (infobox: Siegen); she grew up in Lastrup. Heritage (Turkey) unchanged.'"
+  },
+  {
+    "id": "car-t-cells",
+    "person": "Zelig Eshhar",
+    "set": {
+      "birthplace": {
+        "place": "Petah Tikva",
+        "country": "Israel",
+        "iso2": "IL",
+        "lat": 32.08,
+        "lng": 34.88
+      }
+    },
+    "reason": "Wikipedia: 'Zelig Lipka (later Eshhar) was born in Petah Tikva on February 25, 1941, and grew up in Rehovot'.'"
   }
 ]

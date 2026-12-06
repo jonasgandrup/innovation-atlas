@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "beemster-polder-drainage",
+    "title": "Windmill-drained polder (Beemster)",
+    "year": 1612,
+    "yearLabel": "1612",
+    "category": "engineering",
+    "summary": "The Beemster, a lake north of Amsterdam, was pumped dry by a ring of dozens of windmills under millwright Jan Leeghwater and laid out as a grid of farmland in 1612. Windmill-drained polders reclaimed much of the low Netherlands.",
+    "location": {
+      "place": "Beemster",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.55,
+      "lng": 4.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Leeghwater",
+        "born": 1575,
+        "died": 1650,
+        "birthplace": {
+          "place": "De Rijp",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.56,
+          "lng": 4.85
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "De Rijp",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.56,
+          "lng": 4.85,
+          "precision": "city"
+        },
+        "wiki": "Jan Leeghwater"
+      }
+    ],
+    "wiki": "Beemster"
+  },
+  {
+    "id": "zuiderzee-works-afsluitdijk",
+    "title": "Zuiderzee Works (Afsluitdijk)",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "engineering",
+    "summary": "Engineer Cornelis Lely's plan to dam the Zuiderzee inlet and reclaim polders from it: the 32-km Afsluitdijk closed the sea in 1932, turning it into the freshwater IJsselmeer and protecting the coast from storm floods.",
+    "location": {
+      "place": "Afsluitdijk",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 53.02,
+      "lng": 5.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cornelis Lely",
+        "born": 1854,
+        "died": 1929,
+        "birthplace": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9,
+          "precision": "city"
+        },
+        "wiki": "Cornelis Lely"
+      }
+    ],
+    "wiki": "Zuiderzee Works"
+  },
+  {
+    "id": "delta-works",
+    "title": "Delta Works storm-surge barriers",
+    "year": 1958,
+    "yearLabel": "1958–1997",
+    "category": "engineering",
+    "summary": "After the 1953 North Sea flood, the Netherlands built a system of dams, sluices and storm-surge barriers across the Rhine–Meuse–Scheldt delta, based on plans by engineer Johan van Veen. Its Oosterschelde barrier stays open except in storms.",
+    "location": {
+      "place": "Zeeland",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 51.65,
+      "lng": 3.72
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Johan van Veen",
+        "born": 1893,
+        "died": 1959,
+        "birthplace": {
+          "place": "Uithuizermeeden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.41,
+          "lng": 6.72
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Uithuizermeeden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.41,
+          "lng": 6.72,
+          "precision": "city"
+        },
+        "wiki": "Johan van Veen"
+      }
+    ],
+    "wiki": "Delta Works"
+  },
+  {
+    "id": "crystal-palace-prefabrication",
+    "title": "Crystal Palace (prefabricated iron-and-glass building)",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "engineering",
+    "summary": "Paxton's hall for the Great Exhibition was assembled in months from mass-produced, standardised cast-iron, wrought-iron, timber and glass parts. Covering 7.4 hectares, it showed how prefabrication could speed up construction.",
+    "location": {
+      "place": "Hyde Park, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.5,
+      "lng": -0.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Paxton",
+        "born": 1803,
+        "died": 1865,
+        "birthplace": {
+          "place": "Milton Bryan, Bedfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.96,
+          "lng": -0.58
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Milton Bryan, Bedfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.96,
+          "lng": -0.58,
+          "precision": "city"
+        },
+        "wiki": "Joseph Paxton"
+      }
+    ],
+    "wiki": "The Crystal Palace"
+  },
+  {
+    "id": "corrugated-iron",
+    "title": "Corrugated iron",
+    "year": 1829,
+    "yearLabel": "1829",
+    "category": "engineering",
+    "summary": "Palmer, engineer to the London Dock Company, patented corrugated sheet iron in 1829: ridges make thin sheet stiff and strong. Galvanised against rust from the 1840s, it became a cheap, light roofing used across the world, from colonial towns to informal settlements.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Robinson Palmer",
+        "born": 1795,
+        "died": 1844,
+        "birthplace": {
+          "place": "Hackney, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.55,
+          "lng": -0.06
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hackney, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.55,
+          "lng": -0.06,
+          "precision": "city"
+        },
+        "wiki": "Henry Robinson Palmer"
+      }
+    ],
+    "wiki": "Corrugated galvanised iron"
+  },
+  {
+    "id": "wire-rope-albert",
+    "title": "Wire rope",
+    "year": 1834,
+    "yearLabel": "1834",
+    "category": "engineering",
+    "summary": "Mining official Wilhelm Albert twisted iron wires into rope for hoisting in the Harz silver mines at Clausthal, replacing chains and hemp ropes that broke too often. Wire rope went on to carry suspension bridges, cable cars, cranes and elevators.",
+    "location": {
+      "place": "Clausthal",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.8,
+      "lng": 10.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wilhelm Albert",
+        "born": 1787,
+        "died": 1846,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74,
+          "precision": "city"
+        },
+        "wiki": "Wilhelm Albert (engineer)"
+      }
+    ],
+    "wiki": "Wire rope"
+  },
+  {
+    "id": "britannia-tubular-bridge",
+    "title": "Britannia tubular bridge (box girder)",
+    "year": 1850,
+    "yearLabel": "1850",
+    "category": "engineering",
+    "summary": "To carry trains over the Menai Strait, Stephenson and Fairbairn built spans of rectangular wrought-iron tubes, tested on models, through which the trains ran. Opened in 1850, it pioneered the box-girder principle used in later bridges and cranes.",
+    "location": {
+      "place": "Menai Strait",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.22,
+      "lng": -4.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Stephenson",
+        "born": 1803,
+        "died": 1859,
+        "birthplace": {
+          "place": "Willington Quay, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.99,
+          "lng": -1.5
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Willington Quay, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.99,
+          "lng": -1.5,
+          "precision": "city"
+        },
+        "wiki": "Robert Stephenson"
+      },
+      {
+        "name": "William Fairbairn",
+        "born": 1789,
+        "died": 1874,
+        "birthplace": {
+          "place": "Kelso",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.6,
+          "lng": -2.43
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Kelso",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.6,
+          "lng": -2.43,
+          "precision": "city"
+        },
+        "wiki": "William Fairbairn"
+      }
+    ],
+    "wiki": "Britannia Bridge"
+  },
+  {
+    "id": "truss-analysis-whipple",
+    "title": "Scientific truss analysis",
+    "year": 1847,
+    "yearLabel": "1847",
+    "category": "engineering",
+    "summary": "Whipple's 'A Work on Bridge Building' (1847) gave the first correct method for calculating the forces in each member of a truss, turning bridge design from rule of thumb into engineering calculation. He also patented an iron bowstring truss.",
+    "location": {
+      "place": "Utica, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.1,
+      "lng": -75.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Squire Whipple",
+        "born": 1804,
+        "died": 1888,
+        "birthplace": {
+          "place": "Hardwick, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.35,
+          "lng": -72.2
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Squire Whipple"
+      }
+    ],
+    "wiki": "Squire Whipple"
+  },
+  {
+    "id": "cable-stayed-bridge-stromsund",
+    "title": "Modern cable-stayed bridge",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "engineering",
+    "summary": "The Strömsund Bridge in Sweden, designed with German engineer Franz Dischinger and opened in 1956, was the first modern cable-stayed bridge, its deck hung directly from towers by straight steel cables. The type now dominates medium and long spans.",
+    "location": {
+      "place": "Strömsund",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 63.85,
+      "lng": 15.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Franz Dischinger",
+        "born": 1887,
+        "died": 1953,
+        "birthplace": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.69
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.69,
+          "precision": "city"
+        },
+        "wiki": "Franz Dischinger"
+      }
+    ],
+    "wiki": "Strömsund Bridge"
+  },
+  {
+    "id": "pneumatic-caisson",
+    "title": "Pneumatic caisson",
+    "year": 1841,
+    "yearLabel": "1841",
+    "category": "engineering",
+    "summary": "To sink a mine shaft through waterlogged sand by the Loire, Triger pumped compressed air into a sealed iron tube to keep water out while men dug inside. The pneumatic caisson made deep bridge foundations possible, though it also revealed decompression sickness.",
+    "location": {
+      "place": "Chalonnes-sur-Loire",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.35,
+      "lng": -0.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacques Triger",
+        "born": 1801,
+        "died": 1867,
+        "birthplace": {
+          "place": "Mamers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.35,
+          "lng": 0.37
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Mamers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.35,
+          "lng": 0.37,
+          "precision": "city"
+        },
+        "wiki": "Jacques Triger"
+      }
+    ],
+    "wiki": "Caisson (engineering)"
+  },
+  {
+    "id": "maillart-concrete-arch-bridges",
+    "title": "Deck-stiffened reinforced-concrete arch bridges",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "engineering",
+    "summary": "Maillart designed slender reinforced-concrete bridges in which the arch, deck and walls act together as one structure, as in the Salginatobel Bridge (1930). His work, including flat mushroom-slab floors, showed concrete's efficiency and elegance.",
+    "location": {
+      "place": "Schiers",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.97,
+      "lng": 9.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Maillart",
+        "born": 1872,
+        "died": 1940,
+        "birthplace": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45,
+          "precision": "city"
+        },
+        "wiki": "Robert Maillart"
+      }
+    ],
+    "wiki": "Robert Maillart"
+  },
+  {
+    "id": "precast-concrete-panel-housing",
+    "title": "Precast concrete panel housing",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "engineering",
+    "summary": "Liverpool city engineer John Brodie built flats at Eldon Street from storey-high concrete panels cast off site and craned into place, an early system of large-panel prefabrication later used for mass housing across Europe.",
+    "location": {
+      "place": "Liverpool",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.41,
+      "lng": -2.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Alexander Brodie",
+        "born": 1858,
+        "died": 1934,
+        "birthplace": {
+          "place": "Bridgnorth",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.53,
+          "lng": -2.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bridgnorth",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.53,
+          "lng": -2.42,
+          "precision": "city"
+        },
+        "wiki": "John Alexander Brodie"
+      }
+    ],
+    "wiki": "John Alexander Brodie"
+  },
+  {
+    "id": "portsmouth-block-mills",
+    "title": "Portsmouth Block Mills (machine-tool mass production)",
+    "year": 1803,
+    "yearLabel": "1803",
+    "category": "engineering",
+    "summary": "At Portsmouth dockyard, 45 machines designed by Marc Brunel and built by Henry Maudslay, under Samuel Bentham's direction, made ships' pulley blocks in a sequence of steps; ten unskilled men replaced 110 skilled workers. It was the first mass production with metal machine tools.",
+    "location": {
+      "place": "Portsmouth",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.8,
+      "lng": -1.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marc Isambard Brunel",
+        "born": 1769,
+        "died": 1849,
+        "birthplace": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55,
+          "precision": "city"
+        },
+        "wiki": "Marc Isambard Brunel"
+      },
+      {
+        "name": "Henry Maudslay",
+        "born": 1771,
+        "died": 1831,
+        "birthplace": {
+          "place": "Woolwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": 0.06
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": 0.06,
+          "precision": "city"
+        },
+        "wiki": "Henry Maudslay"
+      },
+      {
+        "name": "Samuel Bentham",
+        "born": 1757,
+        "died": 1831,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Samuel Bentham"
+      }
+    ],
+    "wiki": "Portsmouth Block Mills"
+  },
+  {
+    "id": "wilkinson-cylinder-boring",
+    "title": "Precision cylinder-boring machine",
+    "year": 1774,
+    "yearLabel": "1774",
+    "category": "engineering",
+    "summary": "Ironmaster John Wilkinson patented a machine that bored cannon from solid castings with a rigidly supported cutting bar. Adapted to boring steam-engine cylinders, it gave James Watt the accurate cylinders his engines needed.",
+    "location": {
+      "place": "Bersham, Wrexham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.04,
+      "lng": -3.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Wilkinson",
+        "born": 1728,
+        "died": 1808,
+        "birthplace": {
+          "place": "Clifton, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.63,
+          "lng": -3.48
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Clifton, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.63,
+          "lng": -3.48,
+          "precision": "city"
+        },
+        "wiki": "John Wilkinson (industrialist)"
+      }
+    ],
+    "wiki": "John Wilkinson (industrialist)"
+  },
+  {
+    "id": "steam-shovel",
+    "title": "Steam shovel",
+    "year": 1839,
+    "yearLabel": "1839",
+    "category": "engineering",
+    "summary": "William Otis patented a steam-powered, rail-mounted excavator with a swinging boom and bucket in 1839. Steam shovels dug railway cuttings, mines and much of the Panama Canal, and were the forerunners of modern excavators.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Otis",
+        "born": 1813,
+        "died": 1839,
+        "birthplace": {
+          "place": "Pelham, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.39,
+          "lng": -72.4
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Otis"
+      }
+    ],
+    "wiki": "Steam shovel"
+  },
+  {
+    "id": "hydraulic-crane-armstrong",
+    "title": "Hydraulic crane",
+    "year": 1846,
+    "yearLabel": "1846",
+    "category": "engineering",
+    "summary": "Armstrong's crane on Newcastle's quayside used water pressure from the town mains, acting through a piston and pulley 'jigger', to lift cargo smoothly. With his later hydraulic accumulator, piped high-pressure water came to drive cranes, dock gates and bridges.",
+    "location": {
+      "place": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.97,
+      "lng": -1.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Armstrong",
+        "born": 1810,
+        "died": 1900,
+        "birthplace": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61,
+          "precision": "city"
+        },
+        "wiki": "William Armstrong, 1st Baron Armstrong"
+      }
+    ],
+    "wiki": "Hydraulic jigger"
+  },
+  {
+    "id": "numerical-control-machining",
+    "title": "Numerical control (CNC) machining",
+    "year": 1952,
+    "yearLabel": "1949–1952",
+    "category": "engineering",
+    "summary": "John Parsons proposed driving a milling machine from punched-card coordinates to cut helicopter rotor-blade templates; with the MIT Servomechanisms Laboratory this became the first numerically controlled milling machine, shown in 1952. Computer-controlled machining now shapes most precision parts.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John T. Parsons",
+        "born": 1913,
+        "died": 2007,
+        "birthplace": {
+          "place": "Detroit, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.33,
+          "lng": -83.05
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John T. Parsons"
+      }
+    ],
+    "wiki": "Computer numerical control"
+  },
+  {
+    "id": "unimate-industrial-robot",
+    "title": "Industrial robot (Unimate)",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "engineering",
+    "summary": "Devol patented a programmable 'universal automation' arm in 1954 and with Joseph Engelberger founded Unimation; the first Unimate went to work at a General Motors plant in New Jersey in 1961, lifting hot die-cast parts. Robot arms now build most cars.",
+    "location": {
+      "place": "Ewing Township, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.27,
+      "lng": -74.8
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George Devol",
+        "born": 1912,
+        "died": 2011,
+        "birthplace": {
+          "place": "Louisville, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.25,
+          "lng": -85.76
+        },
+        "ethnicity": "American (French descent)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "George Devol"
+      },
+      {
+        "name": "Joseph Engelberger",
+        "born": 1925,
+        "died": 2015,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Joseph Engelberger"
+      }
+    ],
+    "wiki": "Unimate"
+  },
+  {
+    "id": "griffith-fracture-mechanics",
+    "title": "Fracture mechanics (Griffith criterion)",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "engineering",
+    "summary": "Working at the Royal Aircraft Establishment, A. A. Griffith explained why brittle materials break far below their theoretical strength: tiny cracks grow once the elastic energy released exceeds the energy of new crack surfaces. His theory founded fracture mechanics.",
+    "location": {
+      "place": "Farnborough, Hampshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.29,
+      "lng": -0.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alan Arnold Griffith",
+        "born": 1893,
+        "died": 1963,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Alan Arnold Griffith"
+      }
+    ],
+    "wiki": "Fracture mechanics"
+  },
+  {
+    "id": "brinell-hardness-test",
+    "title": "Brinell hardness test",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "engineering",
+    "summary": "Swedish engineer Johan August Brinell pressed a hardened steel ball into a metal under a set load and measured the dent, giving the first widely used standard test of hardness. Presented at the 1900 Paris Exposition, it became a basic tool of quality control.",
+    "location": {
+      "place": "Fagersta",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 60.0,
+      "lng": 15.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johan August Brinell",
+        "born": 1849,
+        "died": 1925,
+        "birthplace": {
+          "place": "Bringetofta",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.45,
+          "lng": 14.62
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Bringetofta",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.45,
+          "lng": 14.62,
+          "precision": "city"
+        },
+        "wiki": "Johan August Brinell"
+      }
+    ],
+    "wiki": "Brinell hardness test"
+  },
+  {
+    "id": "shewhart-control-chart",
+    "title": "Control chart (statistical process control)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "engineering",
+    "summary": "Bell Telephone Laboratories physicist Walter Shewhart introduced the control chart in a 1924 memo: plotting samples from a production process against statistical limits separates random variation from real faults. It founded statistical quality control.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter A. Shewhart",
+        "born": 1891,
+        "died": 1967,
+        "birthplace": {
+          "place": "New Canton, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.64,
+          "lng": -91.1
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Walter A. Shewhart"
+      }
+    ],
+    "wiki": "Control chart"
+  },
+  {
+    "id": "stari-most-mostar",
+    "title": "Stari Most single-span stone arch",
+    "year": 1566,
+    "yearLabel": "1566",
+    "category": "engineering",
+    "summary": "The Old Bridge at Mostar, commissioned by Suleiman the Magnificent in 1557 and designed by Sinan's pupil Mimar Hayruddin, spans the Neretva in a single slender stone arch of about 29 metres. Destroyed in 1993, it was rebuilt with original techniques in 2004.",
+    "location": {
+      "place": "Mostar",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "lat": 43.34,
+      "lng": 17.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mimar Hayruddin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ottoman",
+        "heritage": {
+          "place": "Istanbul (Ottoman court architects)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "region"
+        },
+        "heritageNote": "Birth, origin and dates not documented; plotted at Istanbul, where he trained under Mimar Sinan.",
+        "wiki": "Mimar Hayruddin"
+      }
+    ],
+    "wiki": "Stari Most"
+  },
+  {
+    "id": "iron-chain-suspension-bridges",
+    "title": "Iron-chain suspension bridges of Thangtong Gyalpo",
+    "year": 1430,
+    "yearLabel": "c. 1430",
+    "category": "engineering",
+    "summary": "The Tibetan yogi, blacksmith and engineer Thangtong Gyalpo is said to have built 58 suspension bridges hung from wrought-iron chains across rivers in Tibet and Bhutan in the 15th century, several still in use, centuries before iron-chain bridges appeared in Europe.",
+    "location": {
+      "place": "Chushul, Tibet",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.37,
+      "lng": 90.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thang Tong Gyalpo",
+        "born": 1385,
+        "died": 1464,
+        "birthplace": null,
+        "ethnicity": "Tibetan",
+        "heritage": {
+          "place": "Tsang, Tibet",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.27,
+          "lng": 88.88,
+          "precision": "region"
+        },
+        "heritageNote": "Dates uncertain (also given as 1361–1485); born in the Tsang region of Tibet.",
+        "wiki": "Thang Tong Gyalpo"
+      }
+    ],
+    "wiki": "Thang Tong Gyalpo"
+  },
+  {
+    "id": "kurit-arch-dam",
+    "title": "Kurit arch-gravity dam",
+    "year": 1350,
+    "yearLabel": "14th century",
+    "category": "engineering",
+    "summary": "Built in the 14th century at the edge of Iran's Dasht-e Kavir desert near Tabas, the stone Kurit Dam stood 64 metres high and remained the tallest dam in the world until the early 20th century.",
+    "location": {
+      "place": "Kurit, near Tabas",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 33.45,
+      "lng": 57.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ilkhanate-era Persian dam builders",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan, Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 33.6,
+          "lng": 56.92,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Kurit Dam"
+  },
+  {
+    "id": "slow-sand-filter-public-supply",
+    "title": "Slow sand filtration of public water",
+    "year": 1829,
+    "yearLabel": "1829",
+    "category": "engineering",
+    "summary": "Engineer James Simpson built sand-filter beds for the Chelsea Waterworks Company in London in 1829, the first treated public water supply. After cholera outbreaks showed its value, filtration of drinking water spread across Britain and the world.",
+    "location": {
+      "place": "Chelsea, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.49,
+      "lng": -0.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Simpson",
+        "born": 1799,
+        "died": 1869,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "James Simpson (engineer)"
+      }
+    ],
+    "wiki": "Slow sand filter"
+  },
+  {
+    "id": "new-austrian-tunnelling-method",
+    "title": "New Austrian tunnelling method",
+    "year": 1962,
+    "yearLabel": "1957–1965",
+    "category": "engineering",
+    "summary": "Developed in Austria by Ladislaus von Rabcewicz, Leopold Müller and Franz Pacher, NATM uses the surrounding rock's own strength: tunnels are excavated in stages and lined with sprayed concrete and rock bolts, adjusted by monitoring deformation. It transformed tunnel building.",
+    "location": {
+      "place": "Salzburg",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.81,
+      "lng": 13.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ladislaus von Rabcewicz",
+        "born": 1893,
+        "died": 1975,
+        "birthplace": {
+          "place": "Kungota pri Ptuju",
+          "country": "Slovenia",
+          "iso2": "SI",
+          "lat": 46.43,
+          "lng": 15.78
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Austria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.52,
+          "lng": 14.55,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Lower Styria (now Slovenia) when it was part of Austria; Austrian engineer.",
+        "wiki": "Ladislaus von Rabcewicz"
+      }
+    ],
+    "wiki": "New Austrian tunneling method"
+  },
+  {
+    "id": "frei-otto-tensile-roofs",
+    "title": "Lightweight cable-net and membrane roofs",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "engineering",
+    "summary": "Frei Otto designed roofs of tensioned cable nets and membranes, form-found with soap-film and hanging models, that span large spaces with very little material. His roof for the 1972 Munich Olympic Stadium made tensile architecture a mainstream technique.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.17,
+      "lng": 11.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frei Otto",
+        "born": 1925,
+        "died": 2015,
+        "birthplace": {
+          "place": "Siegmar, Chemnitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.82,
+          "lng": 12.85
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Siegmar, Chemnitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.82,
+          "lng": 12.85,
+          "precision": "city"
+        },
+        "wiki": "Frei Otto"
+      }
+    ],
+    "wiki": "Frei Otto"
+  },
+  {
+    "id": "fathy-mud-brick-architecture",
+    "title": "Revival of Nubian mud-brick vaulting (New Gourna)",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "engineering",
+    "summary": "Egyptian architect Hassan Fathy revived adobe construction and Nubian vaults and domes built without formwork, first at the village of New Gourna near Luxor from 1946, to give the rural poor cheap, cool homes from local materials. He pioneered appropriate-technology architecture.",
+    "location": {
+      "place": "New Gourna, Luxor",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.72,
+      "lng": 32.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hassan Fathy",
+        "born": 1900,
+        "died": 1989,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Egyptian",
+        "heritage": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92,
+          "precision": "city"
+        },
+        "wiki": "Hassan Fathy"
+      }
+    ],
+    "wiki": "Hassan Fathy"
+  },
+  {
+    "id": "finite-element-method",
+    "title": "Finite element method",
+    "year": 1960,
+    "yearLabel": "1940s–1960s",
+    "category": "engineering",
+    "summary": "Dividing a structure into many small elements turns complex stress problems into solvable equations. Rooted in 1940s work by Hrennikoff and Courant, it was developed for computers by John Argyris in London and Stuttgart and by Ray Clough at Berkeley, who named it in 1960.",
+    "location": {
+      "place": "Berkeley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Argyris",
+        "born": 1913,
+        "died": 2004,
+        "birthplace": {
+          "place": "Volos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.36,
+          "lng": 22.94
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Volos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.36,
+          "lng": 22.94,
+          "precision": "city"
+        },
+        "wiki": "John Argyris"
+      },
+      {
+        "name": "Ray William Clough",
+        "born": 1920,
+        "died": 2016,
+        "birthplace": {
+          "place": "Seattle, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.33
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ray William Clough"
+      }
+    ],
+    "wiki": "Finite element method"
+  },
+  {
+    "id": "bonded-wire-strain-gauge",
+    "title": "Bonded resistance strain gauge",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "engineering",
+    "summary": "A fine wire cemented to a surface changes its electrical resistance as the surface stretches, measuring tiny strains. Edward Simmons at Caltech and Arthur Ruge at MIT invented it independently in 1936–38; it became the standard sensor for testing structures and building load cells.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward E. Simmons",
+        "born": 1911,
+        "died": 2004,
+        "birthplace": null,
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not recorded in sources checked. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward E. Simmons"
+      },
+      {
+        "name": "Arthur Claude Ruge",
+        "born": 1905,
+        "died": 2000,
+        "birthplace": {
+          "place": "Tomah, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.99,
+          "lng": -90.5
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Arthur Claude Ruge"
+      }
+    ],
+    "wiki": "Strain gauge"
+  },
+  {
+    "id": "ishikawa-fishbone-diagram",
+    "title": "Ishikawa (fishbone) cause-and-effect diagram",
+    "year": 1968,
+    "yearLabel": "1960s",
+    "category": "engineering",
+    "summary": "Japanese quality expert Kaoru Ishikawa devised a diagram that maps the possible causes of a defect as bones branching off a spine toward the problem. A core tool of the Japanese quality movement he led, it is used in quality control worldwide.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kaoru Ishikawa",
+        "born": 1915,
+        "died": 1989,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        },
+        "wiki": "Kaoru Ishikawa"
+      }
+    ],
+    "wiki": "Ishikawa diagram"
+  },
+  {
+    "id": "stereolithography-3d-printing",
+    "title": "Stereolithography (3D printing)",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "engineering",
+    "summary": "Building objects layer by layer by curing liquid photopolymer with ultraviolet light. Hideo Kodama in Japan described the layered approach in the early 1980s and a French team filed a patent in 1984, but Chuck Hull's 1984 patent and his company 3D Systems launched commercial 3D printing.",
+    "location": {
+      "place": "Valencia, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.44,
+      "lng": -118.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chuck Hull",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Clifton, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.08,
+          "lng": -108.46
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Chuck Hull"
+      }
+    ],
+    "wiki": "Stereolithography"
+  },
+  {
+    "id": "hot-blast-neilson",
+    "title": "Hot blast for iron smelting",
+    "year": 1828,
+    "yearLabel": "1828",
+    "category": "engineering",
+    "summary": "Neilson patented preheating the air blown into a blast furnace. Hot blast sharply cut the coal needed per ton of iron and let Scottish ironmakers use local blackband ore and raw coal, transforming the iron industry.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Beaumont Neilson",
+        "born": 1792,
+        "died": 1865,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        },
+        "wiki": "James Beaumont Neilson"
+      }
+    ],
+    "wiki": "Hot blast"
+  },
+  {
+    "id": "basic-oxygen-steelmaking",
+    "title": "Basic oxygen steelmaking (LD process)",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "engineering",
+    "summary": "Blowing pure oxygen onto molten pig iron turns it into steel in minutes. Developed from Robert Durrer's experiments in Switzerland, the process went into production at Linz and Donawitz in Austria in 1952 and now makes most of the world's steel.",
+    "location": {
+      "place": "Linz",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.31,
+      "lng": 14.29
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Durrer",
+        "born": 1890,
+        "died": 1978,
+        "birthplace": {
+          "place": "Arbon",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.52,
+          "lng": 9.43
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Arbon",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.52,
+          "lng": 9.43,
+          "precision": "city"
+        },
+        "wiki": "Robert Durrer"
+      }
+    ],
+    "wiki": "Basic oxygen steelmaking"
+  },
+  {
+    "id": "electric-arc-furnace",
+    "title": "Electric arc furnace for steel",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "engineering",
+    "summary": "Héroult built the first commercially successful electric arc furnace for steel at La Praz in the French Alps around 1900, melting metal with arcs struck from carbon electrodes. Arc furnaces now recycle scrap into a large share of the world's steel.",
+    "location": {
+      "place": "La Praz, Savoie",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.23,
+      "lng": 6.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Héroult",
+        "born": 1863,
+        "died": 1914,
+        "birthplace": {
+          "place": "Thury-Harcourt, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.98,
+          "lng": -0.47
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Thury-Harcourt, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.98,
+          "lng": -0.47,
+          "precision": "city"
+        },
+        "wiki": "Paul Héroult"
+      }
+    ],
+    "wiki": "Electric arc furnace"
+  },
+  {
+    "id": "duralumin-age-hardening",
+    "title": "Duralumin (age-hardened aluminium alloy)",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "engineering",
+    "summary": "Alfred Wilm found that an aluminium–copper–magnesium alloy grows much harder in the days after quenching, a process later called precipitation or age hardening. Sold as Duralumin, it made all-metal airships and aircraft possible.",
+    "location": {
+      "place": "Neubabelsberg, Potsdam",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.39,
+      "lng": 13.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Wilm",
+        "born": 1869,
+        "died": 1937,
+        "birthplace": {
+          "place": "Wleń (Lähn), Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.02,
+          "lng": 15.67
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wleń (Lähn), Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.02,
+          "lng": 15.67,
+          "precision": "city"
+        },
+        "wiki": "Alfred Wilm"
+      }
+    ],
+    "wiki": "Duralumin"
+  },
+  {
+    "id": "high-speed-steel",
+    "title": "High-speed tool steel",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "engineering",
+    "summary": "At Bethlehem Steel, Frederick Taylor and metallurgist Maunsel White found that heat-treating tungsten–chromium tool steel near its melting point let it keep cutting while red-hot. Shown at the 1900 Paris Exposition, it multiplied machining speeds several-fold.",
+    "location": {
+      "place": "Bethlehem, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.63,
+      "lng": -75.37
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederick Winslow Taylor",
+        "born": 1856,
+        "died": 1915,
+        "birthplace": {
+          "place": "Germantown, Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.04,
+          "lng": -75.17
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Quaker family of English colonial descent.",
+        "wiki": "Frederick Winslow Taylor"
+      }
+    ],
+    "wiki": "High-speed steel"
+  },
+  {
+    "id": "vedalia-beetle-biological-control",
+    "title": "Classical biological pest control (vedalia beetle)",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "agriculture",
+    "summary": "When cottony cushion scale threatened California's citrus, USDA entomologist Charles Riley sent Albert Koebele to Australia, the pest's home, to collect its natural enemies. The vedalia ladybird, released in 1888–89, controlled the scale within a year.",
+    "location": {
+      "place": "Los Angeles, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Valentine Riley",
+        "born": 1843,
+        "died": 1895,
+        "birthplace": {
+          "place": "Chelsea, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.17
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chelsea, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.17,
+          "precision": "city"
+        },
+        "wiki": "Charles Valentine Riley"
+      },
+      {
+        "name": "Albert Koebele",
+        "born": 1853,
+        "died": 1925,
+        "birthplace": {
+          "place": "Waldkirch",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.09,
+          "lng": 7.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Waldkirch",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.09,
+          "lng": 7.96,
+          "precision": "city"
+        },
+        "wiki": "Albert Koebele"
+      }
+    ],
+    "wiki": "Novius cardinalis"
+  },
+  {
+    "id": "wardian-case",
+    "title": "Wardian case",
+    "year": 1829,
+    "yearLabel": "1829",
+    "category": "agriculture",
+    "summary": "London doctor Nathaniel Ward found that plants survive for years in a sealed glass case. His cases let living plants cross oceans: tea from China to India, and rubber and cinchona to new colonies, reshaping world agriculture.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nathaniel Bagshaw Ward",
+        "born": 1791,
+        "died": 1868,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Nathaniel Bagshaw Ward"
+      }
+    ],
+    "wiki": "Wardian case"
+  }
+]
