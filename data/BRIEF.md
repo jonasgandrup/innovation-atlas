@@ -87,3 +87,13 @@ A record can carry the major awards its work received: `awards: [{ "prize": "nob
 - The record's own `year` stays the year of the discovery or invention, not the award year.
 - To tag a record that already exists, don't copy it: add `{ "id": "<existing id>", "prize": "…", "year": …, "laureates": [ … ] }`
   to a file in `data/awards/`. `npm run check` validates both kinds of file.
+
+## Sources (round 4 onwards)
+Every record and every named person is linked to its English Wikipedia article.
+- `wiki` on a record: the exact title of the English Wikipedia article about that innovation, as Wikipedia spells it, with spaces
+  (e.g. `"Transistor"`, `"Polymerase chain reaction"`). If the innovation has no article of its own, use the article that covers
+  it best (often the inventor's), or leave `wiki` out.
+- `wiki` on a person: the exact title of their article (e.g. `"Katherine Johnson"`, `"John Bardeen"`). Leave it out for culture
+  entries and for people without an article.
+- `sources` on a record (optional, at most 4): extra references `{ "title": "…", "url": "https://…" }`, e.g. a museum page or paper.
+- Titles must be real, non-disambiguation articles: check them with the `wiki.mjs exists` helper. Never guess a title.

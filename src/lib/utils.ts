@@ -54,3 +54,18 @@ export function awardMatches(inv: Innovation, families: readonly string[] | null
   if (!families) return true;
   return (inv.awards ?? []).some((a) => families.includes(PRIZE_BY_ID[a.prize]?.family));
 }
+
+/** Link to an English Wikipedia article by its exact title. */
+export function wikiUrl(title: string) {
+  return `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`;
+}
+
+/** Link to a Wikipedia search, for records without a verified article. */
+export function wikiSearchUrl(q: string) {
+  return `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(q.replace(/\s*\(.*?\)\s*/g, " ").trim())}`;
+}
+
+/** Host name for display ("www.nobelprize.org" → "nobelprize.org"). */
+export function hostOf(url: string) {
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; }
+}

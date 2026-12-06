@@ -21,7 +21,11 @@ export type Person = {
   group: GroupId;
   /** Set when the person is documented as a woman (data/people/women.json). */
   woman?: true;
+  /** Exact title of the person's English Wikipedia article. */
+  wiki?: string;
 };
+
+export type Source = { title: string; url: string };
 
 export type Award = { prize: PrizeId; year: number; laureates?: string[] };
 
@@ -36,6 +40,10 @@ export type Innovation = {
   location: Place;
   people: Person[];
   awards?: Award[];
+  /** Exact title of the English Wikipedia article about the innovation. */
+  wiki?: string;
+  /** Further references (https only). */
+  sources?: Source[];
 };
 
 export type Mode = "heritage" | "birthplace" | "location";

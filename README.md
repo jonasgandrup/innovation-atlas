@@ -20,8 +20,9 @@ Also:
 - **Shareable links**: the URL hash holds the view, filters, time range and open innovation
   (`#v=birthplace&t=1900,1950&f=physics&p=nobel&w=1&i=transistor`); the link button copies it.
 - **Welcome tour** on the first visit (reopen it from About).
-- **Surprise me** opens a random innovation; each person card links to their other work in the atlas, and every
-  innovation links to Wikipedia.
+- **Surprise me** opens a random innovation; each person card links to their other work in the atlas.
+- **Sources**: records and people link to the English Wikipedia articles they were checked against, and people's
+  birth and death years and birthplaces were checked against Wikidata.
 
 Built with Next.js 16 (App Router, static export), React 19, Tailwind CSS 4, shadcn-style components (Radix UI and cmdk),
 Motion and d3-geo / d3-zoom, with the map rendered on a canvas.
@@ -51,7 +52,9 @@ The site is a static export (`output: "export"`), so any static host works.
 
 Research records live in `data/raw/*.json`, one array per file. Prize tags for records that already exist live in
 `data/awards/*.json` (`{ id, prize, year, laureates }`) and are merged in by `npm run data`. `data/people/women.json`
-lists the women among the credited people by exact name; `npm run data` reports any name it can't find. The schema and the heritage rules are documented in
+lists the women among the credited people by exact name; `npm run data` reports any name it can't find.
+`data/sources/records.json` (`{ id: "Wikipedia title" }`) and `data/sources/people.json` (`{ name: "Wikipedia title" }`) link
+records and people to their articles; a record or person can also carry its own `wiki` title and a record its own `sources`. The schema and the heritage rules are documented in
 `data/BRIEF.md`, and `npm run check` validates every record. `npm run data` also re-validates records after applying corrections.
 
 `npm run audit` checks the merged data for what the schema can't see: heritage in a settler country for someone who

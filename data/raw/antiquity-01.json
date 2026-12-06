@@ -1,0 +1,868 @@
+[
+  {
+    "id": "egyptian-mummification-evisceration",
+    "title": "Evisceration and natron embalming (Egyptian mummification)",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "medicine",
+    "summary": "By the 4th dynasty (c. 2600 BCE) Egyptian embalmers achieved 'true mummification' by removing the internal organs; later practice dried the body with natron and wrapped it in resin-treated linen, a method refined over the following two millennia.",
+    "location": {
+      "place": "Memphis (Old Kingdom capital)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.84,
+      "lng": 31.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Mummy"
+  },
+  {
+    "id": "egyptian-writing-ink",
+    "title": "Black and red writing inks",
+    "year": -2600,
+    "yearLabel": "c. 26th century BCE",
+    "category": "communication",
+    "summary": "Egyptian scribes wrote and drew on papyrus with black soot-based ink and red ochre ink from at least the 26th century BCE; lampblack inks arose independently in many cultures, including China.",
+    "location": {
+      "place": "Memphis (Old Kingdom capital)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.84,
+      "lng": 31.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ink"
+  },
+  {
+    "id": "great-pyramid-of-giza",
+    "title": "Great Pyramid of Giza",
+    "year": -2560,
+    "yearLabel": "c. 2560 BCE",
+    "category": "engineering",
+    "summary": "The tomb of the pharaoh Khufu, believed to have been designed by his vizier Hemiunu, built of quarried limestone and granite blocks to a planned slope of 5½ palms per cubit (about 52°); at 146.6 m it was the tallest human-made structure for over 3,700 years.",
+    "location": {
+      "place": "Giza",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.98,
+      "lng": 31.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Great Pyramid of Giza"
+  },
+  {
+    "id": "cooperage-stave-vessels",
+    "title": "Cooperage (stave-and-hoop vessels)",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "everyday",
+    "summary": "A painting in the tomb of Hesy-Ra at Saqqara (c. 2600 BCE) shows a wooden tub of staves bound with wooden hoops, the oldest known coopered vessel; Pliny later credited the Gauls of Alpine villages with the wooden cask for storing drinks.",
+    "location": {
+      "place": "Saqqara",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.87,
+      "lng": 31.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Barrel"
+  },
+  {
+    "id": "turin-papyrus-map",
+    "title": "Turin Papyrus Map (earliest geological map)",
+    "year": -1150,
+    "yearLabel": "c. 1155–1150 BCE",
+    "category": "communication",
+    "summary": "A papyrus map of the Wadi Hammamat in Egypt's Eastern Desert, linked to a quarrying expedition under Ramesses IV and probably drawn by the Deir el-Medina scribe Amennakhte; it is among the earliest geographical maps and the oldest surviving geological map.",
+    "location": {
+      "place": "Deir el-Medina, Thebes",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.73,
+      "lng": 32.6
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Turin Papyrus Map"
+  },
+  {
+    "id": "saqiyah-water-wheel",
+    "title": "Saqiyah (animal-driven water-lifting wheel)",
+    "year": -300,
+    "yearLabel": "3rd century BCE",
+    "category": "agriculture",
+    "summary": "Oxen or donkeys turn a geared wheel that drives a chain of pots, lifting water 3–8 m far faster than the shaduf. It is attested in Meroitic Kush from the 3rd century BCE; Ptolemaic Egypt, Iran and India are also proposed as its origin.",
+    "location": {
+      "place": "Meroë",
+      "country": "Sudan",
+      "iso2": "SD",
+      "lat": 16.94,
+      "lng": 33.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Kushites (Meroitic)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Kushite (Nubian)",
+        "heritage": {
+          "place": "Kush (Middle Nile)",
+          "country": "Sudan",
+          "iso2": "SD",
+          "lat": 16.94,
+          "lng": 33.75,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Saqiyah"
+  },
+  {
+    "id": "canal-of-the-pharaohs",
+    "title": "Canal of the Pharaohs (Nile–Red Sea canal)",
+    "year": -500,
+    "yearLabel": "c. 600–500 BCE",
+    "category": "transport",
+    "summary": "A canal through the Wadi Tumilat linking the Nile to the Red Sea, forerunner of the Suez Canal. Begun under the pharaohs and opened, by his own inscriptions, under the Persian king Darius I; Ptolemaic engineers later added locks.",
+    "location": {
+      "place": "Wadi Tumilat",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.55,
+      "lng": 31.95
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      },
+      {
+        "name": "Achaemenid Persians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Persis (Fars), Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 29.94,
+          "lng": 52.89,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Canal of the Pharaohs"
+  },
+  {
+    "id": "cothon-harbour-carthage",
+    "title": "Cothon harbour with ship sheds (Carthage)",
+    "year": -200,
+    "yearLabel": "c. 200 BCE",
+    "category": "transport",
+    "summary": "Carthage dug an artificial inner basin linked to the sea: a rectangular merchant harbour leading to a circular naval harbour ringed by about 170 ship sheds for hauling out and repairing warships. Smaller Phoenician cothons date from the 7th century BCE.",
+    "location": {
+      "place": "Carthage",
+      "country": "Tunisia",
+      "iso2": "TN",
+      "lat": 36.85,
+      "lng": 10.32
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Carthaginians (Punic)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Punic (Carthaginian)",
+        "heritage": {
+          "place": "Carthage (Punic North Africa)",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 36.85,
+          "lng": 10.32,
+          "precision": "region"
+        },
+        "heritageNote": "Carthage was founded by Phoenician settlers from Tyre; plotted at Carthage, the Punic heartland."
+      }
+    ],
+    "wiki": "Cothon"
+  },
+  {
+    "id": "tyrian-purple-dye",
+    "title": "Tyrian purple dye",
+    "year": -1570,
+    "yearLabel": "c. 1570 BCE",
+    "category": "chemistry",
+    "summary": "A colourfast purple dye (6,6′-dibromoindigo) extracted from tens of thousands of murex sea snails; used by the Phoenicians perhaps from about 1570 BCE and produced at scale from 1200 BCE, it became the colour of royalty around the Mediterranean.",
+    "location": {
+      "place": "Tyre",
+      "country": "Lebanon",
+      "iso2": "LB",
+      "lat": 33.27,
+      "lng": 35.2
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Phoenicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Phoenician",
+        "heritage": {
+          "place": "Phoenicia (Lebanese coast)",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 34.12,
+          "lng": 35.65,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Tyrian purple"
+  },
+  {
+    "id": "venus-tablet-ammisaduqa",
+    "title": "Venus tablet of Ammisaduqa",
+    "year": -1650,
+    "yearLabel": "c. 1650 BCE",
+    "category": "astronomy",
+    "summary": "A record of 21 years of Venus's first and last appearances at dawn and dusk, first compiled under King Ammi-Saduqa of Babylon; one of the oldest surviving records of systematic planetary observation, preserved in later copies.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Venus tablet of Ammisaduqa"
+  },
+  {
+    "id": "mul-apin-star-catalogue",
+    "title": "MUL.APIN star compendium",
+    "year": -1000,
+    "yearLabel": "c. 1000 BCE",
+    "category": "astronomy",
+    "summary": "A Babylonian astronomical compendium listing 66 stars and constellations with their rising, setting and culmination dates, expanding the older 'Three Stars Each' lists into the basic structure of the Babylonian star map.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "MUL.APIN"
+  },
+  {
+    "id": "yakhchal-ice-house",
+    "title": "Yakhchāl (desert ice house)",
+    "year": -400,
+    "yearLabel": "c. 400 BCE",
+    "category": "engineering",
+    "summary": "Persian builders stored ice through the desert summer in yakhchāls: a deep subterranean pit insulated by a thick domed mud-brick structure, with shade walls and pools where ice formed in winter. Records place them as far back as 400 BCE.",
+    "location": {
+      "place": "Yazd region, central Iranian desert",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 31.9,
+      "lng": 54.37
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Iranians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Iranian",
+        "heritage": {
+          "place": "Iranian Plateau",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Yakhchāl"
+  },
+  {
+    "id": "lothal-dockyard",
+    "title": "Lothal dock basin",
+    "year": -2300,
+    "yearLabel": "c. 2300 BCE",
+    "category": "transport",
+    "summary": "At the Harappan port of Lothal a 215 × 35 m brick basin with an inlet channel and a sluice stood beside a 220 m wharf and a raised warehouse; it is usually read as one of the earliest known docks, though some see a water reservoir.",
+    "location": {
+      "place": "Lothal, Gujarat",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.52,
+      "lng": 72.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Lothal"
+  },
+  {
+    "id": "dholavira-stone-reservoirs",
+    "title": "Stone reservoirs and check dams (Dholavira)",
+    "year": -2500,
+    "yearLabel": "c. 3rd millennium BCE",
+    "category": "engineering",
+    "summary": "The Harappan city of Dholavira in arid Kutch dammed seasonal streams and stored rain and runoff in a chain of large stone-cut reservoirs linked by channels, the earliest water-conservation system of its kind built wholly in stone.",
+    "location": {
+      "place": "Dholavira, Kutch",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 23.89,
+      "lng": 70.21
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dholavira"
+  },
+  {
+    "id": "code-of-ur-nammu",
+    "title": "Code of Ur-Nammu, oldest surviving law code",
+    "year": -2100,
+    "yearLabel": "c. 2100 BCE",
+    "category": "everyday",
+    "summary": "The oldest known surviving law code, written in Sumerian in the name of King Ur-Nammu of Ur. Its prologue proclaims equity in the land and protection of widows, orphans and the poor, and records the standardising of the sila measure, the mina and the shekel.",
+    "location": {
+      "place": "Ur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 30.96,
+      "lng": 46.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Code of Ur-Nammu"
+  },
+  {
+    "id": "great-bath-mohenjo-daro",
+    "title": "Great Bath of Mohenjo-daro (waterproofed public tank)",
+    "year": -2500,
+    "yearLabel": "3rd millennium BCE",
+    "category": "engineering",
+    "summary": "Called the earliest public water tank of the ancient world: a 12 × 7 m basin 2.4 m deep, entered by two stairways, sealed with bricks set on edge in gypsum plaster and a thick layer of bitumen, and emptied through a corbel-arched drain.",
+    "location": {
+      "place": "Mohenjo-daro, Sindh",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 27.33,
+      "lng": 68.14
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Great Bath"
+  },
+  {
+    "id": "libyco-berber-alphabet",
+    "title": "Libyco-Berber alphabet",
+    "year": -500,
+    "yearLabel": "1st millennium BCE",
+    "category": "communication",
+    "summary": "Berber peoples of North Africa and the Canary Islands wrote their language in this abjad of geometric signs during the 1st millennium BCE; it died out in the north under Rome and Byzantium but spread into the Sahara, where it evolved into the Tuareg Tifinagh still in use.",
+    "location": {
+      "place": "Thugga (Dougga), Numidia",
+      "country": "Tunisia",
+      "iso2": "TN",
+      "lat": 36.42,
+      "lng": 9.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Berbers (Libyans and Numidians)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Berber (Amazigh)",
+        "heritage": {
+          "place": "Numidia (eastern Maghreb)",
+          "country": "Algeria",
+          "iso2": "DZ",
+          "lat": 36.37,
+          "lng": 6.61,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Libyco-Berber alphabet"
+  },
+  {
+    "id": "ancient-south-arabian-script",
+    "title": "Ancient South Arabian script (musnad)",
+    "year": -1200,
+    "yearLabel": "late 2nd millennium BCE",
+    "category": "communication",
+    "summary": "An abjad that branched from the Proto-Sinaitic script in the late 2nd millennium BCE and was used in southern Arabia until the late 6th century CE, in a monumental form for inscriptions and a minuscule form scratched on wooden sticks; it is the ancestor of the Ge'ez script.",
+    "location": {
+      "place": "Marib (Saba)",
+      "country": "Yemen",
+      "iso2": "YE",
+      "lat": 15.42,
+      "lng": 45.33
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sabaeans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sabaean (South Arabian)",
+        "heritage": {
+          "place": "Saba (Marib oasis)",
+          "country": "Yemen",
+          "iso2": "YE",
+          "lat": 15.4,
+          "lng": 45.27,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ancient South Arabian script"
+  },
+  {
+    "id": "brahmi-numerals",
+    "title": "Brahmi numerals",
+    "year": -250,
+    "yearLabel": "3rd century BCE",
+    "category": "mathematics",
+    "summary": "Numeral signs attested in India from the 3rd century BCE, with symbols for 1–9, for each multiple of ten, and for 100 and 1,000. Non-positional and lacking zero, they are still the direct graphic ancestors of the Hindu–Arabic digits used worldwide.",
+    "location": {
+      "place": "Pataliputra (Patna), Magadha",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.59,
+      "lng": 85.14
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mauryan-era Indians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Magadha (Mauryan heartland)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.59,
+          "lng": 85.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Brahmi numerals"
+  },
+  {
+    "id": "djenne-djeno-urban-centre",
+    "title": "Djenné-Djeno, early West African town",
+    "year": -250,
+    "yearLabel": "c. 250 BCE",
+    "category": "engineering",
+    "summary": "Occupied from about 250 BCE to 1400 CE and covering 33 ha, Djenné-Djeno in Mali's inland Niger Delta is among West Africa's oldest urban centres; its long-distance trade and complex yet seemingly egalitarian society arose before traders came from the north.",
+    "location": {
+      "place": "Djenné-Djeno, inland Niger Delta",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 13.89,
+      "lng": -4.55
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mande ancestors of the Bozo (Djenné-Djeno)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mande (ancestral Bozo)",
+        "heritage": {
+          "place": "Inland Niger Delta",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 13.89,
+          "lng": -4.55,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Djenné-Djenno"
+  },
+  {
+    "id": "babylonian-quadratic-equations",
+    "title": "Quadratic and cubic equations (Babylonian algebra)",
+    "year": -1800,
+    "yearLabel": "c. 1800–1600 BCE",
+    "category": "mathematics",
+    "summary": "Old Babylonian scribes solved quadratic equations of the form x² + bx = c by a procedure equivalent to the quadratic formula, in problems such as finding the dimensions of a rectangle, and used tables of n³ + n² to solve certain cubic equations.",
+    "location": {
+      "place": "Babylonia (central Mesopotamia)",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Old Babylonian scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Babylonian mathematics"
+  },
+  {
+    "id": "khufu-ship",
+    "title": "Khufu ship, oldest intact ship",
+    "year": -2500,
+    "yearLabel": "c. 2500 BCE",
+    "category": "transport",
+    "summary": "A full-size royal barque 43.4 m long, sealed in a pit beside the Great Pyramid around 2500 BCE as a grave good for the pharaoh Khufu; reassembled from its timbers, it is the world's oldest intact ship and has been called 'a masterpiece of woodcraft'.",
+    "location": {
+      "place": "Giza",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.98,
+      "lng": 31.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Khufu ship"
+  },
+  {
+    "id": "nippur-measuring-rod",
+    "title": "Measuring rod of Nippur (oldest preserved standard of length)",
+    "year": -2650,
+    "yearLabel": "c. 2650 BCE",
+    "category": "mathematics",
+    "summary": "A copper-alloy bar from about 2650 BCE, excavated by the Assyriologist Eckhard Unger at the Sumerian city of Nippur, is the oldest preserved measuring rod: a physical standard of length from the age when Mesopotamia's first cities were being built.",
+    "location": {
+      "place": "Nippur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.13,
+      "lng": 45.23
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ruler"
+  },
+  {
+    "id": "indus-graduated-rulers",
+    "title": "Finely graduated rulers (Indus Valley)",
+    "year": -2400,
+    "yearLabel": "c. 2400 BCE",
+    "category": "mathematics",
+    "summary": "Harappan rulers were marked with remarkable precision: an ivory ruler from Lothal (c. 2400 BCE) is graduated in divisions of about 1.6 mm, and one study finds the Mohenjo-daro scale divided decimally to within 0.13 mm, in units that match the region's brick sizes.",
+    "location": {
+      "place": "Lothal, Gujarat",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.52,
+      "lng": 72.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ruler"
+  },
+  {
+    "id": "babylonian-seeder-plough",
+    "title": "Seeder plough (primitive seed drill)",
+    "year": -1400,
+    "yearLabel": "c. 1400 BCE",
+    "category": "agriculture",
+    "summary": "Babylonian farmers used a plough fitted with a seed funnel, a primitive seed drill that dropped seed straight into the furrow, by about 1400 BCE. The device never reached Europe; China developed multi-tube iron seed drills in the 2nd century BCE.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Seed drill"
+  }
+]

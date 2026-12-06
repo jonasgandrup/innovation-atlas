@@ -18,6 +18,14 @@ const checkPlace = (f, id, p, label, needIso) => {
   if (!isNum(p.lat) || p.lat < -90 || p.lat > 90) err(f, id, `${label}.lat invalid`);
   if (!isNum(p.lng) || p.lng < -180 || p.lng > 180) err(f, id, `${label}.lng invalid`);
 };
+const isWikiTitle = (t) => typeof t === "string" && t.trim().length > 0 && !/^https?:/.test(t) && !t.includes("_") && t.length <= 200;
+const checkSources = (f, id, s) => {
+  if (!Array.isArray(s) || s.length > 4) return err(f, id, "sources must be an array of at most 4 { title, url }");
+  for (const x of s) {
+    if (!x || typeof x.title !== "string" || !x.title.trim()) err(f, id, "source.title missing");
+    if (!x || typeof x.url !== "string" || !/^https:\/\/[^\s]+$/.test(x.url)) err(f, id, `source.url must be an https URL (${x?.url})`);
+  }
+};
 const checkAward = (f, id, a) => {
   if (!PRIZES.includes(a?.prize)) err(f, id, `award.prize must be one of ${PRIZES.join(",")}`);
   if (!Number.isInteger(a?.year) || a.year < 1901 || a.year > 2026) err(f, id, "award.year must be an integer 1901..2026");
@@ -46,6 +54,8 @@ for (const f of process.argv.slice(2)) {
     if (r.summary && r.summary.length > 320) err(f, id, `summary too long (${r.summary.length} > 320 chars)`);
     if (!ATTR.includes(r.attribution)) err(f, id, "attribution invalid");
     checkPlace(f, id, r.location, "location", true);
+    if (r.wiki !== undefined && !isWikiTitle(r.wiki)) err(f, id, `wiki must be an English Wikipedia article title with spaces, not a URL (${r.wiki})`);
+    if (r.sources !== undefined) checkSources(f, id, r.sources);
     if (r.awards !== undefined) {
       if (!Array.isArray(r.awards)) err(f, id, "awards must be an array");
       else for (const a of r.awards) checkAward(f, id, a);
@@ -55,6 +65,7 @@ for (const f of process.argv.slice(2)) {
       const pid = `${id}/${p?.name}`;
       if (!p.name) err(f, pid, "person.name missing");
       if (!p.ethnicity) err(f, pid, "person.ethnicity missing");
+      if (p.wiki !== undefined && !isWikiTitle(p.wiki)) err(f, pid, `person.wiki must be a Wikipedia article title (${p.wiki})`);
       if (r.attribution !== "culture") {
         if (p.born != null && !Number.isInteger(p.born)) err(f, pid, "born must be integer or null");
         if (p.died != null && !Number.isInteger(p.died)) err(f, pid, "died must be integer or null");

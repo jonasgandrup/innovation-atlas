@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "wristwatch-breguet",
+    "title": "Wristwatch",
+    "year": 1810,
+    "yearLabel": "1810",
+    "category": "everyday",
+    "summary": "Abraham-Louis Breguet made a watch on a bracelet for Caroline Murat, Queen of Naples, in 1810, often cited as the first true wristwatch. Long worn mainly by women, wristwatches replaced pocket watches for men in the early 20th century.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abraham-Louis Breguet",
+        "born": 1747,
+        "died": 1823,
+        "birthplace": {
+          "place": "Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.99,
+          "lng": 6.93
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.99,
+          "lng": 6.93,
+          "precision": "city"
+        },
+        "wiki": "Abraham-Louis Breguet"
+      }
+    ],
+    "wiki": "Watch"
+  },
+  {
+    "id": "graded-sewing-patterns",
+    "title": "Graded paper sewing patterns",
+    "year": 1863,
+    "yearLabel": "1863",
+    "category": "everyday",
+    "summary": "Tailor Ebenezer Butterick and his wife Ellen Pollard Butterick sold tissue-paper dress patterns in a series of standard sizes, sparing home dressmakers the work of resizing. Their mail-order business made fashionable clothes possible to sew at home.",
+    "location": {
+      "place": "Sterling, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.44,
+      "lng": -71.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ebenezer Butterick",
+        "born": 1826,
+        "died": 1903,
+        "birthplace": {
+          "place": "Sterling, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.44,
+          "lng": -71.76
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ebenezer Butterick"
+      }
+    ],
+    "wiki": "Ebenezer Butterick"
+  },
+  {
+    "id": "wash-and-wear-cotton",
+    "title": "Wash-and-wear (wrinkle-free) cotton",
+    "year": 1955,
+    "yearLabel": "1950s",
+    "category": "everyday",
+    "summary": "At the USDA's New Orleans laboratory, chemist Ruth Benerito developed ways of chemically cross-linking the cellulose chains of cotton so fabric resisted creasing and needed little ironing, helping cotton compete with synthetics.",
+    "location": {
+      "place": "New Orleans, Louisiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.95,
+      "lng": -90.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ruth R. Benerito",
+        "born": 1916,
+        "died": 2013,
+        "birthplace": {
+          "place": "New Orleans, Louisiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.98,
+          "lng": -90.08
+        },
+        "ethnicity": "American (Irish and Spanish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Father John Edward Rogan (Irish surname line); mother of the Elizardi family. Ancestry otherwise not documented.",
+        "wiki": "Ruth R. Benerito"
+      }
+    ],
+    "wiki": "Ruth R. Benerito"
+  },
+  {
+    "id": "scotchgard",
+    "title": "Scotchgard stain repellent",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "everyday",
+    "summary": "After a fluorochemical spilled on a lab assistant's tennis shoe would not wash off, 3M chemists Patsy Sherman and Samuel Smith developed it into a fabric treatment that repels oil, water and stains; sales began in 1956.",
+    "location": {
+      "place": "Saint Paul, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.95,
+      "lng": -93.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Patsy O'Connell Sherman",
+        "born": 1930,
+        "died": 2008,
+        "birthplace": {
+          "place": "Minneapolis, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.98,
+          "lng": -93.27
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from her paternal surname, O'Connell.",
+        "wiki": "Patsy O'Connell Sherman"
+      },
+      {
+        "name": "Samuel Smith",
+        "born": 1927,
+        "died": 2005,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Samuel Smith (chemist)"
+      }
+    ],
+    "wiki": "Scotchgard"
+  },
+  {
+    "id": "chocolate-chip-cookie",
+    "title": "Chocolate chip cookie",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "everyday",
+    "summary": "Ruth Wakefield of the Toll House Inn added chopped semi-sweet chocolate to a butter cookie dough and published the Toll House recipe in 1938; Nestlé printed it on its bars. Similar cookies were already sold in the Midwest.",
+    "location": {
+      "place": "Toll House Inn, Whitman, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.08,
+      "lng": -70.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ruth Graves Wakefield",
+        "born": 1903,
+        "died": 1977,
+        "birthplace": {
+          "place": "East Walpole, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.14,
+          "lng": -71.22
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ruth Graves Wakefield"
+      }
+    ],
+    "wiki": "Chocolate chip cookie"
+  },
+  {
+    "id": "corn-flakes",
+    "title": "Flaked breakfast cereal (corn flakes)",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "everyday",
+    "summary": "At the Battle Creek Sanitarium, John Harvey Kellogg and his brother Will rolled cooked grain dough into thin flakes and toasted them; Will turned flaked corn into a mass-market cold breakfast, founding the Kellogg Company.",
+    "location": {
+      "place": "Battle Creek, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.32,
+      "lng": -85.18
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Harvey Kellogg",
+        "born": 1852,
+        "died": 1943,
+        "birthplace": {
+          "place": "Tyrone Township, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.74,
+          "lng": -83.75
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Kellogg line settled in Hadley, Massachusetts, in colonial times; English origin inferred from the surname line.",
+        "wiki": "John Harvey Kellogg"
+      },
+      {
+        "name": "Will Keith Kellogg",
+        "born": 1860,
+        "died": 1951,
+        "birthplace": {
+          "place": "Battle Creek, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.31,
+          "lng": -85.2
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Kellogg line settled in Hadley, Massachusetts, in colonial times; English origin inferred from the surname line.",
+        "wiki": "Will Keith Kellogg"
+      }
+    ],
+    "wiki": "Corn flakes"
+  },
+  {
+    "id": "coca-cola",
+    "title": "Coca-Cola (cola soft drink)",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "everyday",
+    "summary": "Atlanta pharmacist John Pemberton made a non-alcoholic syrup from coca leaf and kola nut, sold with soda water as a temperance tonic. Under later owners Coca-Cola became the world's best-known soft drink and set the pattern for colas.",
+    "location": {
+      "place": "Atlanta, Georgia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.75,
+      "lng": -84.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Stith Pemberton",
+        "born": 1831,
+        "died": 1888,
+        "birthplace": {
+          "place": "Knoxville, Georgia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.72,
+          "lng": -84.0
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Stith Pemberton"
+      }
+    ],
+    "wiki": "Coca-Cola"
+  },
+  {
+    "id": "infant-formula-liebig",
+    "title": "Commercial infant formula",
+    "year": 1865,
+    "yearLabel": "1865–1867",
+    "category": "everyday",
+    "summary": "Chemist Justus von Liebig developed a manufactured food to replace breast milk and in 1867 sold it as Liebig's Soluble Food for Babies, the first commercial infant formula and the model for later powdered formulas.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Justus von Liebig",
+        "born": 1803,
+        "died": 1873,
+        "birthplace": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65,
+          "precision": "city"
+        },
+        "wiki": "Justus von Liebig"
+      }
+    ],
+    "wiki": "Infant formula"
+  },
+  {
+    "id": "sweetened-condensed-milk",
+    "title": "Sweetened condensed milk",
+    "year": 1856,
+    "yearLabel": "1853–1856",
+    "category": "everyday",
+    "summary": "Inspired by the Shakers' vacuum pans, Gail Borden boiled milk down with sugar under vacuum without scorching it, patenting the process in 1856. Canned condensed milk kept without refrigeration and fed armies and cities.",
+    "location": {
+      "place": "Wolcottville (now Torrington), Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.8,
+      "lng": -73.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gail Borden",
+        "born": 1801,
+        "died": 1874,
+        "birthplace": {
+          "place": "Norwich, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.53,
+          "lng": -75.52
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Gail Borden"
+      }
+    ],
+    "wiki": "Condensed milk"
+  },
+  {
+    "id": "peanut-butter-patent",
+    "title": "Peanut butter",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "everyday",
+    "summary": "Montreal pharmacist Marcellus Gilmore Edson patented milling roasted peanuts between heated surfaces into a paste 'like butter'. Peanut pastes were older in the Americas; John Harvey Kellogg and others then promoted it as a protein food.",
+    "location": {
+      "place": "Montreal, Quebec",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -73.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marcellus Gilmore Edson",
+        "born": 1849,
+        "died": 1940,
+        "birthplace": {
+          "place": "Bedford, Quebec",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.12,
+          "lng": -72.98
+        },
+        "ethnicity": "Canadian (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Marcellus Gilmore Edson"
+      }
+    ],
+    "wiki": "Peanut butter"
+  },
+  {
+    "id": "cocoa-press-dutch-cocoa",
+    "title": "Cocoa powder (cocoa press and Dutch process)",
+    "year": 1828,
+    "yearLabel": "1828",
+    "category": "everyday",
+    "summary": "Amsterdam chocolate maker Casparus van Houten patented a press that squeezed most of the fat from roasted cocoa, leaving cocoa powder; his son Coenraad treated it with alkaline salts so it mixed easily in water. The pressed-out cocoa butter became a key chocolate ingredient.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Casparus van Houten",
+        "born": 1770,
+        "died": 1858,
+        "birthplace": null,
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Amsterdam chocolate maker; birthplace not documented."
+      },
+      {
+        "name": "Coenraad Johannes van Houten",
+        "born": 1801,
+        "died": 1887,
+        "birthplace": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.88
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.88,
+          "precision": "city"
+        },
+        "wiki": "Coenraad Johannes van Houten"
+      }
+    ],
+    "wiki": "Dutch process cocoa"
+  },
+  {
+    "id": "conching-lindt",
+    "title": "Conching",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "everyday",
+    "summary": "Bern chocolatier Rodolphe Lindt built the conche, a machine that kneads warm chocolate for hours, driving off bitter flavours and giving a smooth, glossy chocolate that melts in the mouth. It made fine eating chocolate practical.",
+    "location": {
+      "place": "Bern",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.95,
+      "lng": 7.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rodolphe Lindt",
+        "born": 1855,
+        "died": 1909,
+        "birthplace": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45,
+          "precision": "city"
+        },
+        "wiki": "Rodolphe Lindt"
+      }
+    ],
+    "wiki": "Conching"
+  },
+  {
+    "id": "baking-powder",
+    "title": "Baking powder",
+    "year": 1843,
+    "yearLabel": "1843–1856",
+    "category": "everyday",
+    "summary": "Chemical raising agents freed bakers from yeast. George Borwick sold a baking powder in England in 1842 and pharmacist Alfred Bird made his own in 1843; Eben Horsford's 1856 phosphate powder led to modern double-acting kinds.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.48,
+      "lng": -1.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alfred Bird",
+        "born": 1811,
+        "died": 1878,
+        "birthplace": {
+          "place": "Nympsfield, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.7,
+          "lng": -2.28
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Nympsfield, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.7,
+          "lng": -2.28,
+          "precision": "city"
+        },
+        "wiki": "Alfred Bird"
+      },
+      {
+        "name": "Eben Norton Horsford",
+        "born": 1818,
+        "died": 1893,
+        "birthplace": {
+          "place": "Livingston County, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.73,
+          "lng": -77.77
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Eben Norton Horsford"
+      }
+    ],
+    "wiki": "Baking powder"
+  },
+  {
+    "id": "sugar-cube",
+    "title": "Sugar cube",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "everyday",
+    "summary": "After his wife cut herself breaking up a hard sugar loaf, Swiss-born sugar-factory director Jakob Christof Rad devised a press that formed sugar into uniform cubes, patented in 1843 at his factory in Dačice, Moravia.",
+    "location": {
+      "place": "Dačice, Moravia",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 49.08,
+      "lng": 15.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jakob Christof Rad",
+        "born": 1799,
+        "died": 1871,
+        "birthplace": {
+          "place": "Rheinfelden",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.55,
+          "lng": 7.8
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Rheinfelden",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.55,
+          "lng": 7.8,
+          "precision": "city"
+        },
+        "wiki": "Jakob Christof Rad"
+      }
+    ],
+    "wiki": "Sugar cube"
+  },
+  {
+    "id": "sparkling-wine-secondary-fermentation",
+    "title": "Sparkling wine by added sugar",
+    "year": 1662,
+    "yearLabel": "1662",
+    "category": "everyday",
+    "summary": "Physician Christopher Merret told the Royal Society in 1662 that English winemakers added sugar and molasses to wine to make it brisk and sparkling, the first record of deliberate secondary fermentation, decades before the legend of Dom Pérignon.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christopher Merret",
+        "born": 1614,
+        "died": 1695,
+        "birthplace": {
+          "place": "Winchcombe, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.95,
+          "lng": -1.97
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Winchcombe, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.95,
+          "lng": -1.97,
+          "precision": "city"
+        },
+        "wiki": "Christopher Merret"
+      }
+    ],
+    "wiki": "Traditional method"
+  },
+  {
+    "id": "vanilla-hand-pollination",
+    "title": "Hand-pollination of vanilla",
+    "year": 1841,
+    "yearLabel": "1841",
+    "category": "agriculture",
+    "summary": "Twelve-year-old Edmond Albius, enslaved on a Réunion plantation, found a quick way to pollinate vanilla orchids with a thin stick or blade of grass and a thumb. His method made vanilla farming viable outside Mexico and is still used.",
+    "location": {
+      "place": "Sainte-Suzanne, Réunion",
+      "country": "Réunion (France)",
+      "iso2": "RE",
+      "lat": -20.91,
+      "lng": 55.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edmond Albius",
+        "born": 1829,
+        "died": 1880,
+        "birthplace": {
+          "place": "Sainte-Suzanne, Réunion",
+          "country": "Réunion (France)",
+          "iso2": "RE",
+          "lat": -20.91,
+          "lng": 55.61
+        },
+        "ethnicity": "Réunionese Creole (born enslaved)",
+        "heritage": {
+          "place": "Sainte-Suzanne, Réunion",
+          "country": "Réunion (France)",
+          "iso2": "RE",
+          "lat": -20.91,
+          "lng": 55.61,
+          "precision": "city"
+        },
+        "heritageNote": "Born into slavery on Réunion; his mother's African or Malagasy origin is not documented.",
+        "wiki": "Edmond Albius"
+      }
+    ],
+    "wiki": "Edmond Albius"
+  },
+  {
+    "id": "saccharin",
+    "title": "Saccharin",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "everyday",
+    "summary": "Working on coal-tar compounds in Ira Remsen's laboratory at Johns Hopkins, Constantin Fahlberg noticed a sweet taste on his hand and traced it to benzoic sulfimide. Patented by Fahlberg alone, saccharin became the first artificial sweetener.",
+    "location": {
+      "place": "Johns Hopkins University, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.33,
+      "lng": -76.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Constantin Fahlberg",
+        "born": 1850,
+        "died": 1910,
+        "birthplace": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Tambov; family origin not documented.",
+        "wiki": "Constantin Fahlberg"
+      },
+      {
+        "name": "Ira Remsen",
+        "born": 1846,
+        "died": 1927,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from Dutch settlers of New Netherland on both sides.",
+        "wiki": "Ira Remsen"
+      }
+    ],
+    "wiki": "Saccharin"
+  },
+  {
+    "id": "aspartame",
+    "title": "Aspartame",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "everyday",
+    "summary": "G. D. Searle chemist James Schlatter, making a peptide for an anti-ulcer drug test, licked his finger and found the intermediate intensely sweet. Aspartame, about 200 times sweeter than sugar, became a leading low-calorie sweetener.",
+    "location": {
+      "place": "Skokie, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.03,
+      "lng": -87.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James M. Schlatter",
+        "born": 1930,
+        "died": 2019,
+        "birthplace": {
+          "place": "Brazil, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.52,
+          "lng": -87.13
+        },
+        "ethnicity": "American (Swiss German descent)",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (a Swiss German surname).",
+        "wiki": "James M. Schlatter"
+      }
+    ],
+    "wiki": "Aspartame"
+  },
+  {
+    "id": "hand-cranked-ice-cream-freezer",
+    "title": "Hand-cranked ice cream freezer",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "everyday",
+    "summary": "Philadelphian Nancy Johnson patented an 'artificial freezer' whose hand crank churned the mixture in a container surrounded by ice, replacing long hand stirring. It let households and small shops make ice cream easily.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nancy M. Johnson",
+        "born": 1794,
+        "died": 1890,
+        "birthplace": {
+          "place": "New York (state)",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.0,
+          "lng": -75.0
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born Nancy Maria Donaldson; ancestry not documented, inferred from her paternal surname line.",
+        "wiki": "Nancy M. Johnson"
+      }
+    ],
+    "wiki": "Ice cream maker"
+  },
+  {
+    "id": "bubble-gum",
+    "title": "Bubble gum",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "everyday",
+    "summary": "Walter Diemer, an accountant at the Fleer gum company, experimented with gum bases until he found a stretchy, less sticky recipe that could be blown into bubbles; Frank Fleer's 1906 attempt had failed. It was pink because that was the only colouring at hand.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Diemer",
+        "born": 1905,
+        "died": 1998,
+        "birthplace": {
+          "place": "Philadelphia, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.16
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Walter Diemer"
+      }
+    ],
+    "wiki": "Bubble gum"
+  },
+  {
+    "id": "paper-drinking-straw",
+    "title": "Paper drinking straw",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "everyday",
+    "summary": "Disliking the grassy taste of rye-stalk straws, Marvin Stone wound paper round a pencil and glued it, patenting a paper straw in 1888 and making them in a Washington factory. Sumerians had drunk beer through tubes 5,000 years earlier.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marvin Stone",
+        "born": 1842,
+        "died": 1899,
+        "birthplace": {
+          "place": "Portage County, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.17,
+          "lng": -81.2
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Marvin Stone"
+      }
+    ],
+    "wiki": "Drinking straw"
+  },
+  {
+    "id": "yakult-probiotic-drink",
+    "title": "Probiotic drink (Yakult)",
+    "year": 1935,
+    "yearLabel": "1930–1935",
+    "category": "everyday",
+    "summary": "Kyoto-trained microbiologist Minoru Shirota cultured a hardy strain of Lactobacillus casei that survives the gut and in 1935 launched Yakult, a sweetened fermented milk drink, the first mass-marketed probiotic.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.03,
+      "lng": 135.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Minoru Shirota",
+        "born": 1899,
+        "died": 1982,
+        "birthplace": {
+          "place": "Iida, Nagano",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.52,
+          "lng": 137.82
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Iida, Nagano",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.52,
+          "lng": 137.82,
+          "precision": "city"
+        },
+        "wiki": "Minoru Shirota"
+      }
+    ],
+    "wiki": "Yakult"
+  },
+  {
+    "id": "decaffeinated-coffee",
+    "title": "Decaffeinated coffee",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "everyday",
+    "summary": "Bremen coffee merchant Ludwig Roselius, noticing that sea-soaked beans had lost their caffeine, developed steaming beans and extracting caffeine with a solvent; patented in 1906 and sold as Kaffee HAG, it was the first commercial decaf.",
+    "location": {
+      "place": "Bremen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.08,
+      "lng": 8.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludwig Roselius",
+        "born": 1874,
+        "died": 1943,
+        "birthplace": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.81
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.81,
+          "precision": "city"
+        },
+        "wiki": "Ludwig Roselius"
+      }
+    ],
+    "wiki": "Decaffeination"
+  },
+  {
+    "id": "vacuum-canning-jones",
+    "title": "Vacuum canning (Jones process)",
+    "year": 1872,
+    "yearLabel": "1872",
+    "category": "everyday",
+    "summary": "Amanda Jones devised a way of preserving fruit and vegetables by drawing the air out of jars before sealing, with little cooking. Patented in 1873, it was the basis of her women-run Woman's Canning and Preserving Company of 1890.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Amanda Jones",
+        "born": 1835,
+        "died": 1914,
+        "birthplace": {
+          "place": "East Bloomfield, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.9,
+          "lng": -77.43
+        },
+        "ethnicity": "American (Welsh descent)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Amanda Jones (inventor)"
+      }
+    ],
+    "wiki": "Amanda Jones (inventor)"
+  },
+  {
+    "id": "mason-jar",
+    "title": "Mason jar",
+    "year": 1858,
+    "yearLabel": "1858",
+    "category": "everyday",
+    "summary": "Tinsmith John Landis Mason patented a glass jar with a screw thread moulded round its mouth and a threaded metal cap, giving an airtight, reusable seal. Mason jars made home canning of fruit and vegetables common.",
+    "location": {
+      "place": "Vineland, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.49,
+      "lng": -75.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Landis Mason",
+        "born": 1832,
+        "died": 1902,
+        "birthplace": {
+          "place": "Vineland, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.49,
+          "lng": -75.03
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Landis Mason"
+      }
+    ],
+    "wiki": "Mason jar"
+  },
+  {
+    "id": "cotton-candy-machine",
+    "title": "Cotton candy machine",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "everyday",
+    "summary": "Nashville dentist William Morrison and confectioner John C. Wharton built a machine that melts sugar and spins it out through tiny holes into fine threads. Sold as 'Fairy Floss' at the 1904 World's Fair, it became a fairground staple.",
+    "location": {
+      "place": "Nashville, Tennessee",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36.16,
+      "lng": -86.78
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Morrison",
+        "born": 1860,
+        "died": 1926,
+        "birthplace": null,
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Nashville dentist; birthplace not documented. Ancestry inferred from the paternal surname line.",
+        "wiki": "William Morrison (dentist)"
+      }
+    ],
+    "wiki": "Cotton candy"
+  },
+  {
+    "id": "portable-fire-extinguisher",
+    "title": "Portable pressurised fire extinguisher",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "everyday",
+    "summary": "Captain George William Manby, also known for his shipwreck-rescue mortar, built the 'Extincteur', a copper vessel holding pearl-ash solution under compressed air that could be carried to a fire and sprayed on it.",
+    "location": {
+      "place": "England",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.36,
+      "lng": -1.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George William Manby",
+        "born": 1765,
+        "died": 1854,
+        "birthplace": {
+          "place": "Denver, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.59,
+          "lng": 0.38
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Denver, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.59,
+          "lng": 0.38,
+          "precision": "city"
+        },
+        "wiki": "George William Manby"
+      }
+    ],
+    "wiki": "Fire extinguisher"
+  },
+  {
+    "id": "automatic-gas-water-heater",
+    "title": "Automatic storage water heater",
+    "year": 1889,
+    "yearLabel": "1889",
+    "category": "everyday",
+    "summary": "Norwegian-born engineer Edwin Ruud designed a gas-fired storage-tank water heater with a thermostatic valve that kept water hot automatically, bringing on-demand hot water to homes. He later founded the Ruud Manufacturing Company.",
+    "location": {
+      "place": "Pittsburgh, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -80.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Ruud",
+        "born": 1854,
+        "died": 1932,
+        "birthplace": {
+          "place": "Askim, Østfold",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.58,
+          "lng": 11.16
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Askim, Østfold",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.58,
+          "lng": 11.16,
+          "precision": "city"
+        },
+        "wiki": "Edwin Ruud"
+      }
+    ],
+    "wiki": "Edwin Ruud"
+  },
+  {
+    "id": "heating-radiator-san-galli",
+    "title": "Cast-iron heating radiator",
+    "year": 1855,
+    "yearLabel": "1855–1857",
+    "category": "everyday",
+    "summary": "In St Petersburg, Prussian-born businessman Franz San Galli developed a sectional radiator, the 'hot box', to heat rooms from a central boiler, patenting it in 1857. His priority is disputed: Joseph Nason built radiators in the US in the 1840s.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Franz San Galli",
+        "born": 1824,
+        "died": 1908,
+        "birthplace": {
+          "place": "Stettin (now Szczecin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.43,
+          "lng": 14.55
+        },
+        "ethnicity": "German (Italian descent)",
+        "heritage": {
+          "place": "Stettin (now Szczecin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.43,
+          "lng": 14.55,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Prussian Pomerania (Stettin or Kammin) to a family mostly of Italian and German descent.",
+        "wiki": "Franz San Galli"
+      }
+    ],
+    "wiki": "Radiator (heating)"
+  },
+  {
+    "id": "separable-electric-plug",
+    "title": "Separable electric plug",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "everyday",
+    "summary": "Harvey Hubbell patented a separable two-part plug and receptacle so that electrical appliances could be connected to and disconnected from the mains by hand. A three-bladed version with a ground prong followed in 1916.",
+    "location": {
+      "place": "Bridgeport, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.19,
+      "lng": -73.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harvey Hubbell",
+        "born": 1858,
+        "died": 1927,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harvey Hubbell"
+      }
+    ],
+    "wiki": "AC power plugs and sockets"
+  },
+  {
+    "id": "cyclonic-vacuum-cleaner",
+    "title": "Bagless cyclonic vacuum cleaner",
+    "year": 1983,
+    "yearLabel": "1979–1983",
+    "category": "everyday",
+    "summary": "Inspired by a sawmill's cyclone, James Dyson spent five years and 5,127 prototypes on a vacuum cleaner that spins dust out of the air instead of trapping it in a bag, so it does not lose suction. The G-Force went on sale in Japan in 1983.",
+    "location": {
+      "place": "England",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.36,
+      "lng": -1.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Dyson",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Cromer, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.93,
+          "lng": 1.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cromer, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.93,
+          "lng": 1.3,
+          "precision": "city"
+        },
+        "wiki": "James Dyson"
+      }
+    ],
+    "wiki": "James Dyson"
+  },
+  {
+    "id": "javel-water-bleach",
+    "title": "Chlorine bleach (Javel water)",
+    "year": 1789,
+    "yearLabel": "1789",
+    "category": "everyday",
+    "summary": "Claude Louis Berthollet showed in 1785 that chlorine bleaches cloth, and in 1789 at Javel near Paris made a liquid bleach by passing chlorine through soda solution. Eau de Javel became the household bleach and, later, a disinfectant.",
+    "location": {
+      "place": "Javel, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claude Louis Berthollet",
+        "born": 1748,
+        "died": 1822,
+        "birthplace": {
+          "place": "Talloires, Savoy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.84,
+          "lng": 6.21
+        },
+        "ethnicity": "Savoyard French",
+        "heritage": {
+          "place": "Talloires, Savoy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.84,
+          "lng": 6.21,
+          "precision": "city"
+        },
+        "wiki": "Claude Louis Berthollet"
+      }
+    ],
+    "wiki": "Bleach"
+  },
+  {
+    "id": "linoleum",
+    "title": "Linoleum",
+    "year": 1863,
+    "yearLabel": "1860–1863",
+    "category": "everyday",
+    "summary": "Frederick Walton learned to solidify linseed oil by oxidation and combined it with cork dust and pigment on a canvas backing, patenting linoleum in 1863. The tough, washable floor covering spread to kitchens and halls worldwide.",
+    "location": {
+      "place": "Chiswick, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.49,
+      "lng": -0.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frederick Walton",
+        "born": 1834,
+        "died": 1928,
+        "birthplace": {
+          "place": "Sowerby Bridge, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.7,
+          "lng": -1.91
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sowerby Bridge, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.7,
+          "lng": -1.91,
+          "precision": "city"
+        },
+        "wiki": "Frederick Walton"
+      }
+    ],
+    "wiki": "Linoleum"
+  },
+  {
+    "id": "bentwood-furniture-thonet",
+    "title": "Steam-bent bentwood furniture",
+    "year": 1850,
+    "yearLabel": "1836–1850",
+    "category": "everyday",
+    "summary": "Cabinet maker Michael Thonet first bent glued layers of wood for chairs in Boppard, then learned to bend wood into strong, graceful curves with hot steam. His Vienna firm's chairs, such as the No. 14, were the first to be made industrially.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michael Thonet",
+        "born": 1796,
+        "died": 1871,
+        "birthplace": {
+          "place": "Boppard",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 7.59
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Boppard",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "wiki": "Michael Thonet"
+      }
+    ],
+    "wiki": "Michael Thonet"
+  },
+  {
+    "id": "poro-hair-care-malone",
+    "title": "Poro hair-care products",
+    "year": 1900,
+    "yearLabel": "c. 1900",
+    "category": "everyday",
+    "summary": "Annie Turnbo developed non-damaging hair straighteners, oils and growth products for Black women, replacing goose fat and harsh soaps; her Poro company, whose agents included the future Madam C. J. Walker, and Poro College (1918) gave work to some 75,000 women.",
+    "location": {
+      "place": "Lovejoy (now Brooklyn), Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.65,
+      "lng": -90.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Annie Turnbo Malone",
+        "born": 1869,
+        "died": 1957,
+        "birthplace": {
+          "place": "Metropolis, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.15,
+          "lng": -88.73
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Daughter of parents formerly enslaved in Kentucky; specific African origin not documented.",
+        "wiki": "Annie Turnbo Malone"
+      }
+    ],
+    "wiki": "Annie Turnbo Malone"
+  }
+]

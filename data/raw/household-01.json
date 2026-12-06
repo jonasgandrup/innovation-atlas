@@ -1,0 +1,1624 @@
+[
+  {
+    "id": "bristle-toothbrush-tang",
+    "title": "Bristle toothbrush",
+    "year": 700,
+    "yearLabel": "Tang dynasty (619–907)",
+    "category": "everyday",
+    "summary": "The first toothbrush resembling the modern one was made in Tang China: stiff hog bristles fixed into a handle of bamboo or bone. Earlier peoples cleaned their teeth with frayed chew sticks.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guanzhong (Chang'an region)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Toothbrush"
+  },
+  {
+    "id": "mass-produced-toothbrush-addis",
+    "title": "Mass-produced toothbrush",
+    "year": 1780,
+    "yearLabel": "1780",
+    "category": "everyday",
+    "summary": "London entrepreneur William Addis began making bone-handled toothbrushes with bristles set in drilled holes in quantity around 1780, turning the toothbrush into an everyday item in Britain. His firm survives as Wisdom Toothbrushes.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Addis",
+        "born": 1734,
+        "died": 1808,
+        "birthplace": {
+          "place": "Clerkenwell, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Clerkenwell, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.1,
+          "precision": "city"
+        },
+        "wiki": "William Addis (entrepreneur)"
+      }
+    ],
+    "wiki": "William Addis (entrepreneur)"
+  },
+  {
+    "id": "toothpaste-collapsible-tube",
+    "title": "Toothpaste in a collapsible tube",
+    "year": 1880,
+    "yearLabel": "c. 1880",
+    "category": "everyday",
+    "summary": "Dentist Washington Sheffield made a ready-mixed mint tooth crème for his patients and, with his son Lucius, sold it in collapsible metal tubes from about 1880, replacing jars and tooth powders.",
+    "location": {
+      "place": "New London, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.36,
+      "lng": -72.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Washington Sheffield",
+        "born": 1827,
+        "died": 1897,
+        "birthplace": {
+          "place": "North Stonington, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.44,
+          "lng": -71.88
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Washington Sheffield"
+      }
+    ],
+    "wiki": "Washington Sheffield"
+  },
+  {
+    "id": "soap-mesopotamia",
+    "title": "Soap",
+    "year": -2800,
+    "yearLabel": "c. 2800 BCE",
+    "category": "everyday",
+    "summary": "The earliest records of soap-like cleansers come from ancient Mesopotamia: a Sumerian tablet of about 2500 BCE gives a recipe of oil heated with wood ash, used to wash wool. True foaming soaps came later.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Mesopotamians (Sumerians and Babylonians)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesopotamian",
+        "heritage": {
+          "place": "Lower Mesopotamia",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.5,
+          "lng": 45.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Soap"
+  },
+  {
+    "id": "disposable-blade-safety-razor",
+    "title": "Disposable-blade safety razor",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "everyday",
+    "summary": "King C. Gillette's safety razor took a thin, cheap double-edged blade of stamped steel that was thrown away when dull, ending daily stropping and honing. Razors issued to US troops in the First World War made it the norm.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "King C. Gillette",
+        "born": 1855,
+        "died": 1932,
+        "birthplace": {
+          "place": "Fond du Lac, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.78,
+          "lng": -88.45
+        },
+        "ethnicity": "American (English descent, Huguenot ancestry)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line of French Huguenots who fled to England; ancestor Nathan Gillette sailed from England to Massachusetts in 1630.",
+        "wiki": "King C. Gillette"
+      }
+    ],
+    "wiki": "Safety razor"
+  },
+  {
+    "id": "tampon-with-applicator",
+    "title": "Tampon with applicator",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "everyday",
+    "summary": "Colorado physician Earle Haas designed a compressed cotton tampon inserted with two cardboard tubes, patented in 1933 and sold as Tampax by Gertrude Tendrich's company from 1936.",
+    "location": {
+      "place": "Denver, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.74,
+      "lng": -104.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Earle Haas",
+        "born": 1888,
+        "died": 1981,
+        "birthplace": {
+          "place": "McPherson County, Kansas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.4,
+          "lng": -97.67
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Earle Haas"
+      }
+    ],
+    "wiki": "Tampon"
+  },
+  {
+    "id": "permanent-wave-nessler",
+    "title": "Permanent waving of hair (perm)",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "everyday",
+    "summary": "German hairdresser Karl Nessler wound hair round metal rods, applied an alkaline solution and heated it with electric tongs, giving curls that lasted for months. He first demonstrated the perm in London in 1905.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Nessler",
+        "born": 1872,
+        "died": 1951,
+        "birthplace": {
+          "place": "Todtnau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.83,
+          "lng": 7.94
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Todtnau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.83,
+          "lng": 7.94,
+          "precision": "city"
+        },
+        "wiki": "Karl Nessler"
+      }
+    ],
+    "wiki": "Perm (hairstyle)"
+  },
+  {
+    "id": "synthetic-hair-dye-schueller",
+    "title": "Synthetic hair dye",
+    "year": 1907,
+    "yearLabel": "1907",
+    "category": "everyday",
+    "summary": "Chemist Eugène Schueller developed a safe synthetic hair-colour formula, Oréale, sold to Paris hairdressers; his company for 'inoffensive hair dyes' became L'Oréal and home hair colouring spread worldwide.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugène Schueller",
+        "born": 1881,
+        "died": 1957,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.85,
+          "lng": 2.33
+        },
+        "ethnicity": "French (Alsatian)",
+        "heritage": {
+          "place": "Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.32,
+          "lng": 7.44,
+          "precision": "region"
+        },
+        "heritageNote": "Paris-born to a family of Alsatian origin.",
+        "wiki": "Eugène Schueller"
+      }
+    ],
+    "wiki": "Hair coloring"
+  },
+  {
+    "id": "pop-up-toaster",
+    "title": "Pop-up toaster",
+    "year": 1919,
+    "yearLabel": "1919–1921",
+    "category": "everyday",
+    "summary": "Annoyed by burnt toast in a factory canteen, Charles Strite built a toaster that heated both sides at once and ejected the slice on a timer with a spring. Patented in 1921, it led to the Toastmaster home toaster of 1926.",
+    "location": {
+      "place": "Stillwater, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 45.06,
+      "lng": -92.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Strite",
+        "born": 1878,
+        "died": 1956,
+        "birthplace": {
+          "place": "Linn County, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.08,
+          "lng": -91.6
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Strite"
+      }
+    ],
+    "wiki": "Toaster",
+    "sources": [
+      {
+        "title": "Toastmaster (bread toaster), MNopedia",
+        "url": "https://www.mnopedia.org/thing/toastmaster-bread-toaster"
+      }
+    ]
+  },
+  {
+    "id": "tupperware",
+    "title": "Tupperware",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "everyday",
+    "summary": "Former DuPont chemist Earl Tupper moulded refined polyethylene into light, unbreakable, airtight food containers. Sold through Brownie Wise's home parties, they changed how families stored food.",
+    "location": {
+      "place": "Leominster, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.53,
+      "lng": -71.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Earl Tupper",
+        "born": 1907,
+        "died": 1983,
+        "birthplace": {
+          "place": "Berlin, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.47,
+          "lng": -71.18
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Earl Tupper"
+      }
+    ],
+    "wiki": "Tupperware"
+  },
+  {
+    "id": "slow-cooker",
+    "title": "Slow cooker",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "everyday",
+    "summary": "Irving Naxon, recalling how his grandmother in Lithuania slow-cooked cholent, designed an electric pot that simmered food for hours. Sold as the Naxon Beanery, it was bought by Rival in 1970 and developed into the Crock-Pot.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Irving Naxon",
+        "born": 1902,
+        "died": 1989,
+        "birthplace": {
+          "place": "Jersey City, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.06
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian Jewish)",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Born Israel Nachumsohn; his mother emigrated from a Lithuanian town via London. Town not named.",
+        "wiki": "Irving Naxon"
+      }
+    ],
+    "wiki": "Slow cooker"
+  },
+  {
+    "id": "carpet-sweeper-bissell",
+    "title": "Carpet sweeper",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "everyday",
+    "summary": "Grand Rapids crockery seller Melville Bissell patented an improved push-along carpet sweeper with a central brush and rubber wheels; his company made mechanical sweepers a common household tool long before electric vacuums.",
+    "location": {
+      "place": "Grand Rapids, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.96,
+      "lng": -85.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Melville Reuben Bissell",
+        "born": 1843,
+        "died": 1889,
+        "birthplace": {
+          "place": "Hartwick, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.66,
+          "lng": -75.05
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Melville Reuben Bissell"
+      }
+    ],
+    "wiki": "Carpet sweeper"
+  },
+  {
+    "id": "chopsticks",
+    "title": "Chopsticks",
+    "year": -1200,
+    "yearLabel": "c. 1200 BCE",
+    "category": "everyday",
+    "summary": "The oldest known chopsticks, six bronze sticks from the Shang royal capital at Yinxu near Anyang, date to about 1200 BCE and were probably used for cooking; chopsticks became the main eating utensil across East Asia.",
+    "location": {
+      "place": "Yinxu, Anyang, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 36.13,
+      "lng": 114.32
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shang dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Shang)",
+        "heritage": {
+          "place": "Central Plains (Anyang)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.1,
+          "lng": 114.39,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chopsticks"
+  },
+  {
+    "id": "table-fork-byzantine",
+    "title": "Table fork",
+    "year": 350,
+    "yearLabel": "by the 4th century",
+    "category": "everyday",
+    "summary": "Forks had long been cooking tools, but the personal table fork came into common use in the Byzantine Empire by the 4th century, spread through the Middle East, and reached Italy via Byzantine brides around 1000.",
+    "location": {
+      "place": "Constantinople (now Istanbul)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Byzantines (Eastern Romans)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Constantinople and Anatolia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Fork"
+  },
+  {
+    "id": "tofu",
+    "title": "Tofu",
+    "year": 150,
+    "yearLabel": "Han dynasty (by c. 2nd century)",
+    "category": "everyday",
+    "summary": "Curdling soy milk into bean curd was first recorded in Han dynasty China; an Eastern Han tomb mural may show its making. The story that Prince Liu An invented it is a legend. Tofu spread with Buddhism across East Asia.",
+    "location": {
+      "place": "Henan (Central Plains)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.53,
+      "lng": 113.38
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plains",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.53,
+          "lng": 113.38,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Tofu"
+  },
+  {
+    "id": "soy-paste-and-sauce",
+    "title": "Fermented soy paste and soy sauce",
+    "year": -168,
+    "yearLabel": "Western Han (2nd century BCE)",
+    "category": "everyday",
+    "summary": "Fermented soybean paste (jiang) is listed on bamboo slips in the Mawangdui tombs of about 168 BCE; its liquid by-product, recorded as qingjiang by the 1st century CE, became soy sauce, a staple seasoning of East Asia.",
+    "location": {
+      "place": "Mawangdui, Changsha, Hunan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 28.21,
+      "lng": 113.02
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Western Han Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Hunan (Changsha)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 28.21,
+          "lng": 113.02,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Soy sauce"
+  },
+  {
+    "id": "lajia-noodles",
+    "title": "Noodles",
+    "year": -2000,
+    "yearLabel": "c. 2000 BCE",
+    "category": "everyday",
+    "summary": "An earthenware bowl at Lajia held thin noodles about 4,000 years old, the oldest found; they were reported as millet, though that identification is debated. Wheat noodles were a staple by the Han dynasty.",
+    "location": {
+      "place": "Lajia, Qinghai",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.85,
+      "lng": 102.83
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Qijia culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Qijia culture people",
+        "heritage": {
+          "place": "Upper Yellow River (Qinghai)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.85,
+          "lng": 102.83,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Noodle"
+  },
+  {
+    "id": "dried-pasta-sicily",
+    "title": "Industrial dried pasta",
+    "year": 1154,
+    "yearLabel": "1154",
+    "category": "everyday",
+    "summary": "Al-Idrisi's geography of 1154 describes mills at Trabia in Norman Sicily making vast quantities of itriyya, dried string pasta exported by the shipload. Dried pasta, which kept for months, later spread across Italy and the world.",
+    "location": {
+      "place": "Trabia, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.99,
+      "lng": 13.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Arab-Norman Sicilian pasta makers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sicilian (Arab-Norman)",
+        "heritage": {
+          "place": "Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.6,
+          "lng": 14.02,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Pasta"
+  },
+  {
+    "id": "barley-beer-godin-tepe",
+    "title": "Barley beer",
+    "year": -3400,
+    "yearLabel": "c. 3500–3100 BCE",
+    "category": "everyday",
+    "summary": "Chemical residues in jars at Godin Tepe are the earliest clear evidence of beer brewed from barley. Older Natufian residues are debated. Sumerian texts later record many beers and a brewing hymn to Ninkasi.",
+    "location": {
+      "place": "Godin Tepe, Zagros Mountains",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 34.51,
+      "lng": 48.07
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Late Chalcolithic people of Godin Tepe",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Iranian (Zagros)",
+        "heritage": {
+          "place": "Central Zagros",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.51,
+          "lng": 48.07,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Beer"
+  },
+  {
+    "id": "tea-drinking-han",
+    "title": "Tea as a drink",
+    "year": -141,
+    "yearLabel": "2nd century BCE",
+    "category": "everyday",
+    "summary": "Tea leaves in the tomb complex of Emperor Jing of Han (d. 141 BCE) are the oldest physical evidence of tea drinking; Wang Bao's contract of 59 BCE first mentions boiling and buying tea. The habit probably began in Sichuan.",
+    "location": {
+      "place": "Han Yangling Mausoleum, Xi'an",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.44,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Sichuan Basin (Ba–Shu)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.66,
+          "lng": 104.07,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Tea"
+  },
+  {
+    "id": "chuno-freeze-dried-potato",
+    "title": "Chuño (freeze-dried potato)",
+    "year": 600,
+    "yearLabel": "Tiwanaku period (by c. 500–1000)",
+    "category": "agriculture",
+    "summary": "Andean farmers freeze bitter potatoes in the night frost of the Altiplano and dry them in the strong daytime sun, making chuño that keeps for years. Remains at Tiwanaku show the technique predates the Inca.",
+    "location": {
+      "place": "Tiwanaku",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "lat": -16.55,
+      "lng": -68.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tiwanaku people (ancestral Aymara)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Andean (Tiwanaku)",
+        "heritage": {
+          "place": "Lake Titicaca Altiplano",
+          "country": "Bolivia",
+          "iso2": "BO",
+          "lat": -16.55,
+          "lng": -68.67,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chuño"
+  },
+  {
+    "id": "popcorn-peru",
+    "title": "Popcorn",
+    "year": -4700,
+    "yearLabel": "c. 4700 BCE",
+    "category": "everyday",
+    "summary": "Ancient corn cobs from Paredones and Huaca Prieta on Peru's north coast show that people were popping maize about 6,700 years ago, among the earliest known ways of eating corn.",
+    "location": {
+      "place": "Paredones and Huaca Prieta",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -7.92,
+      "lng": -79.31
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Preceramic people of Peru's north coast",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Andean (Preceramic)",
+        "heritage": {
+          "place": "Chicama Valley coast",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -7.92,
+          "lng": -79.31,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Popcorn"
+  },
+  {
+    "id": "silvered-glass-mirror",
+    "title": "Silvered-glass mirror",
+    "year": 1835,
+    "yearLabel": "1835",
+    "category": "everyday",
+    "summary": "Justus von Liebig deposited a thin layer of metallic silver on glass by chemically reducing silver nitrate. Improved in 1856, his wet process became the basis of modern mirror-making.",
+    "location": {
+      "place": "Giessen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.58,
+      "lng": 8.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Justus von Liebig",
+        "born": 1803,
+        "died": 1873,
+        "birthplace": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65,
+          "precision": "city"
+        },
+        "wiki": "Justus von Liebig"
+      }
+    ],
+    "wiki": "Silvering"
+  },
+  {
+    "id": "electric-oven-ahearn",
+    "title": "Electric oven",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "everyday",
+    "summary": "Ottawa electricity entrepreneur Thomas Ahearn patented an electric oven in 1892 and probably used it to cook a meal for an Ottawa hotel that year, an early demonstration of electric cooking that led to the household electric range.",
+    "location": {
+      "place": "Ottawa, Ontario",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.42,
+      "lng": -75.7
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Ahearn",
+        "born": 1855,
+        "died": 1938,
+        "birthplace": {
+          "place": "LeBreton Flats, Ottawa",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.42,
+          "lng": -75.71
+        },
+        "ethnicity": "Irish Canadian",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Irish Catholic immigrants; father a blacksmith on the Rideau Canal.",
+        "wiki": "Thomas Ahearn"
+      }
+    ],
+    "wiki": "Electric stove"
+  },
+  {
+    "id": "electric-fan-wheeler",
+    "title": "Electric fan",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "everyday",
+    "summary": "Electrical engineer Schuyler Wheeler fitted a two-bladed propeller to the shaft of an electric motor, making the first electric desk fan, the 'buzz fan'. Electric fans became the first widespread cooling appliance for homes.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Schuyler Wheeler",
+        "born": 1860,
+        "died": 1923,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Schuyler Wheeler"
+      }
+    ],
+    "wiki": "Fan (machine)"
+  },
+  {
+    "id": "corkscrew-patent-henshall",
+    "title": "Patented corkscrew (Henshall button)",
+    "year": 1795,
+    "yearLabel": "1795",
+    "category": "everyday",
+    "summary": "Clergyman Samuel Henshall took out the first corkscrew patent, adding a disc, the 'Henshall button', between the worm and the shank. The corkscrew itself probably derived from the gun worm used to clear musket barrels.",
+    "location": {
+      "place": "England",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.36,
+      "lng": -1.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Henshall",
+        "born": 1765,
+        "died": 1807,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sandbach, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.14,
+          "lng": -2.36,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Sandbach grocer; exact birthplace not documented.",
+        "wiki": "Samuel Henshall"
+      }
+    ],
+    "wiki": "Corkscrew"
+  },
+  {
+    "id": "rotary-can-opener",
+    "title": "Rotating-wheel can opener",
+    "year": 1870,
+    "yearLabel": "1870",
+    "category": "everyday",
+    "summary": "William Lyman patented the first can opener with a cutting wheel that rolls round the rim of the can; tins had previously been opened with chisels or lever blades. A second gripping wheel, added in 1925, gave the modern design.",
+    "location": {
+      "place": "Meriden, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.54,
+      "lng": -72.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Lyman",
+        "born": 1821,
+        "died": 1891,
+        "birthplace": {
+          "place": "Middlefield, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.52,
+          "lng": -72.71
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Lyman (inventor)"
+      }
+    ],
+    "wiki": "Can opener"
+  },
+  {
+    "id": "disposable-nappy-paddi",
+    "title": "Disposable nappy (Paddi)",
+    "year": 1948,
+    "yearLabel": "1947–1949",
+    "category": "everyday",
+    "summary": "Mother of three Valerie Hunter Gordon devised the Paddi: a throwaway pad of cellulose wadding inside a reusable waterproof pant with press-studs, first sewn from old parachutes. Made by Robinsons and sold by Boots from 1950.",
+    "location": {
+      "place": "Chesterfield, Derbyshire (Robinsons, manufacturer)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.24,
+      "lng": -1.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Valerie Hunter Gordon",
+        "born": 1921,
+        "died": 2016,
+        "birthplace": {
+          "place": "Baslow, Derbyshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.25,
+          "lng": -1.62
+        },
+        "ethnicity": "English (Italian paternal ancestry)",
+        "heritage": {
+          "place": "Baslow, Derbyshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.25,
+          "lng": -1.62,
+          "precision": "city"
+        },
+        "heritageNote": "Born Valerie Ziani de Ferranti in England; great-great-granddaughter of an Italian musician whose son settled in Britain.",
+        "wiki": "Valerie Hunter Gordon"
+      }
+    ],
+    "wiki": "Valerie Hunter Gordon"
+  },
+  {
+    "id": "scotch-transparent-tape",
+    "title": "Transparent adhesive tape (Scotch tape)",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "everyday",
+    "summary": "3M engineer Richard Drew, who had made the first masking tape in 1925, coated cellophane with a pressure-sensitive adhesive. Scotch cellulose tape became a household staple for wrapping, mending and sealing.",
+    "location": {
+      "place": "Saint Paul, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.95,
+      "lng": -93.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Gurley Drew",
+        "born": 1899,
+        "died": 1980,
+        "birthplace": {
+          "place": "Saint Paul, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.94,
+          "lng": -93.09
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Richard Gurley Drew"
+      }
+    ],
+    "wiki": "Scotch tape"
+  },
+  {
+    "id": "moka-pot",
+    "title": "Moka pot",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "everyday",
+    "summary": "Alfonso Bialetti's aluminium Moka Express forces water boiling in the lower chamber up through ground coffee into the top, making strong coffee on any stove. It brought espresso-style coffee into ordinary Italian homes.",
+    "location": {
+      "place": "Crusinallo, Omegna, Piedmont",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.88,
+      "lng": 8.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfonso Bialetti",
+        "born": 1888,
+        "died": 1970,
+        "birthplace": {
+          "place": "Montebuglio, Piedmont",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.9,
+          "lng": 8.4
+        },
+        "ethnicity": "Italian (Piedmontese)",
+        "heritage": {
+          "place": "Montebuglio, Piedmont",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.9,
+          "lng": 8.4,
+          "precision": "city"
+        },
+        "wiki": "Alfonso Bialetti"
+      }
+    ],
+    "wiki": "Moka pot"
+  },
+  {
+    "id": "quick-break-light-switch",
+    "title": "Quick-break light switch",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "everyday",
+    "summary": "Newcastle engineer John Henry Holmes designed a switch whose contacts snap apart or together quickly however the user moves it, preventing the arcing that burned out earlier switches. It is the basis of the modern wall switch.",
+    "location": {
+      "place": "Shieldfield, Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.98,
+      "lng": -1.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Henry Holmes",
+        "born": 1857,
+        "died": 1935,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born into a Newcastle upon Tyne Quaker family; exact birthplace not recorded.",
+        "wiki": "John Henry Holmes"
+      }
+    ],
+    "wiki": "Light switch"
+  },
+  {
+    "id": "pin-tumbler-cylinder-lock",
+    "title": "Pin tumbler cylinder lock (Yale lock)",
+    "year": 1848,
+    "yearLabel": "1848–1865",
+    "category": "everyday",
+    "summary": "Linus Yale Sr. made a pin tumbler lock in 1848, reviving a principle known from ancient Egyptian wooden locks; his son Linus Yale Jr. refined it into the compact cylinder lock with a small flat key (1861–65), still used on most doors.",
+    "location": {
+      "place": "Newport, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.18,
+      "lng": -75.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Linus Yale Sr.",
+        "born": 1797,
+        "died": 1858,
+        "birthplace": {
+          "place": "Middletown, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.56,
+          "lng": -72.65
+        },
+        "ethnicity": "American (Welsh descent)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Linus Yale Sr."
+      },
+      {
+        "name": "Linus Yale Jr.",
+        "born": 1821,
+        "died": 1868,
+        "birthplace": {
+          "place": "Salisbury, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.15,
+          "lng": -74.78
+        },
+        "ethnicity": "American (Welsh descent)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Linus Yale Jr."
+      }
+    ],
+    "wiki": "Pin tumbler lock"
+  },
+  {
+    "id": "sulfur-matches-china",
+    "title": "Sulfur matches",
+    "year": 950,
+    "yearLabel": "c. 950",
+    "category": "everyday",
+    "summary": "Tao Gu's Records of the Unworldly and the Strange (c. 950) describes pinewood sticks tipped with sulfur and kept ready to catch a flame, sold as 'fire inch-sticks'; a later source dates them to 577. They were not self-igniting.",
+    "location": {
+      "place": "Kaifeng",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.8,
+      "lng": 114.31
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Five Dynasties Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plains",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.8,
+          "lng": 114.31,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Match"
+  },
+  {
+    "id": "collapsible-umbrella-china",
+    "title": "Collapsible umbrella",
+    "year": 21,
+    "yearLabel": "21 CE",
+    "category": "everyday",
+    "summary": "The Book of Han records a collapsible umbrella with bendable joints on Wang Mang's carriage in 21 CE, and one of the 1st century was found in a Han tomb at Lelang. Shades had been used much earlier in Egypt and Assyria.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Xin–Han dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guanzhong (Chang'an region)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Umbrella"
+  },
+  {
+    "id": "backless-brassiere",
+    "title": "Modern brassiere",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "everyday",
+    "summary": "Mary Phelps Jacob (later Caresse Crosby) sewed two handkerchiefs and ribbon into a soft, backless bra to wear under an evening gown, and in 1914 received the first US patent for a brassiere, which she sold to Warner Brothers Corset Company.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Caresse Crosby",
+        "born": 1892,
+        "died": 1970,
+        "birthplace": {
+          "place": "New Rochelle, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.91,
+          "lng": -73.78
+        },
+        "ethnicity": "American (Dutch and English colonial descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Father descended from the Dutch Van Rensselaers, mother from the English Phelps family of colonial New England.",
+        "wiki": "Caresse Crosby"
+      }
+    ],
+    "wiki": "Brassiere"
+  },
+  {
+    "id": "buttonhole",
+    "title": "Buttonhole",
+    "year": 1250,
+    "yearLabel": "13th century",
+    "category": "everyday",
+    "summary": "Buttons had long been ornaments, but in 13th-century Germany buttonholes began to be used so that buttons could fasten overlapping cloth; button-making guilds were founded in the same century.",
+    "location": {
+      "place": "Germany",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.17,
+      "lng": 10.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Medieval German tailors",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Button"
+  },
+  {
+    "id": "spandex-lycra",
+    "title": "Spandex (Lycra)",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "everyday",
+    "summary": "DuPont chemist Joseph Shivers modified a polyester into a polyurethane fibre that stretches to five times its length and springs back. Sold as Lycra from 1962, it transformed underwear, hosiery, swimwear and sportswear.",
+    "location": {
+      "place": "Buffalo, New York (DuPont)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.89,
+      "lng": -78.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Shivers",
+        "born": 1920,
+        "died": 2014,
+        "birthplace": {
+          "place": "Marlton, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.9,
+          "lng": -74.93
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Joseph Shivers"
+      }
+    ],
+    "wiki": "Spandex",
+    "sources": [
+      {
+        "title": "Former chemistry instructor inducted into National Inventors Hall of Fame (Canisius University)",
+        "url": "https://www.canisius.edu/node/1565"
+      }
+    ]
+  },
+  {
+    "id": "viscose-rayon",
+    "title": "Viscose (rayon)",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "everyday",
+    "summary": "Chemists Charles Cross, Edward Bevan and Clayton Beadle dissolved cellulose from wood pulp into a viscous solution that could be spun into fibre or cast into film. Viscose rayon became the first mass-market artificial silk and gave rise to cellophane.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Frederick Cross",
+        "born": 1855,
+        "died": 1935,
+        "birthplace": {
+          "place": "Brentford, Middlesex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.31
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Brentford, Middlesex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.31,
+          "precision": "city"
+        },
+        "wiki": "Charles Frederick Cross"
+      },
+      {
+        "name": "Edward John Bevan",
+        "born": 1856,
+        "died": 1921,
+        "birthplace": {
+          "place": "Birkenhead",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -3.02
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birkenhead",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -3.02,
+          "precision": "city"
+        },
+        "wiki": "Edward John Bevan"
+      }
+    ],
+    "wiki": "Rayon"
+  },
+  {
+    "id": "gore-tex",
+    "title": "Gore-Tex breathable fabric",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "everyday",
+    "summary": "Bob Gore found that rapidly stretching heated PTFE rods produced expanded PTFE, a microporous membrane that blocks liquid water but lets vapour through. Laminated to fabric as Gore-Tex, it made waterproof clothing that breathes.",
+    "location": {
+      "place": "Newark, Delaware",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.68,
+      "lng": -75.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert W. Gore",
+        "born": 1937,
+        "died": 2020,
+        "birthplace": {
+          "place": "Salt Lake City, Utah",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.75,
+          "lng": -111.88
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Robert W. Gore"
+      },
+      {
+        "name": "Bill Gore",
+        "born": 1912,
+        "died": 1986,
+        "birthplace": {
+          "place": "Meridian, Idaho",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.61,
+          "lng": -116.4
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Bill Gore"
+      }
+    ],
+    "wiki": "Gore-Tex"
+  },
+  {
+    "id": "bikini",
+    "title": "Bikini",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "everyday",
+    "summary": "French engineer Louis Réard, who ran his mother's lingerie business, unveiled a two-piece swimsuit smaller than any before in Paris on 5 July 1946, naming it after Bikini Atoll, scene of a nuclear test four days earlier. It became a global fashion.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Réard",
+        "born": 1896,
+        "died": 1984,
+        "birthplace": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06,
+          "precision": "city"
+        },
+        "wiki": "Louis Réard"
+      }
+    ],
+    "wiki": "Bikini"
+  }
+]

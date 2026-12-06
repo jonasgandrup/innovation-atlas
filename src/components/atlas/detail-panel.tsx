@@ -1,11 +1,11 @@
 "use client";
 import { useMemo } from "react";
 import { motion } from "motion/react";
-import { ArrowUpRight, Award as AwardIcon, ChevronLeft, ChevronRight, List, MapPin, Sprout, Baby, X, Hammer } from "lucide-react";
+import { ArrowUpRight, Award as AwardIcon, BookOpen, ChevronLeft, ChevronRight, List, MapPin, Sprout, Baby, X, Hammer } from "lucide-react";
 import type { AtlasData } from "@/lib/data";
 import type { Innovation, Person } from "@/lib/types";
 import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt, fmtYear, fmtYearShort, haversineKm, personAwards } from "@/lib/utils";
+import { cn, fmtInt, fmtYear, fmtYearShort, haversineKm, hostOf, personAwards, wikiSearchUrl, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 
@@ -61,7 +61,22 @@ function PersonCard({ person, inv, data, onSelect }: { person: Person; inv: Inno
     <article className="rounded-2xl bg-[var(--fill)] p-4">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <h3 className="text-[16px] leading-snug font-semibold">{person.name}</h3>
+          <h3 className="text-[16px] leading-snug font-semibold">
+            {person.wiki ? (
+              <a
+                href={wikiUrl(person.wiki)}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`${person.wiki} on Wikipedia`}
+                className="group/name inline-flex items-baseline gap-0.5 rounded-sm hover:underline hover:decoration-[var(--hairline)] hover:underline-offset-4 focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none"
+              >
+                {person.name}
+                <ArrowUpRight className="size-3.5 self-center text-muted-foreground opacity-60 group-hover/name:opacity-100" aria-label="(Wikipedia)" />
+              </a>
+            ) : (
+              person.name
+            )}
+          </h3>
           {life && <p className="text-[13px] text-muted-foreground tabular">{life}</p>}
         </div>
       </div>
@@ -103,6 +118,41 @@ function PersonCard({ person, inv, data, onSelect }: { person: Person; inv: Inno
         </div>
       )}
     </article>
+  );
+}
+
+function Sources({ inv }: { inv: Innovation }) {
+  const people = inv.attribution === "culture" ? [] : inv.people.filter((p) => p.wiki);
+  const items = [
+    ...(inv.wiki ? [{ title: inv.wiki, url: wikiUrl(inv.wiki), host: "Wikipedia" }] : []),
+    ...people.map((p) => ({ title: p.wiki!, url: wikiUrl(p.wiki!), host: "Wikipedia" })),
+    ...(inv.sources ?? []).filter((s) => /^https:\/\//.test(s.url)).map((s) => ({ title: s.title, url: s.url, host: hostOf(s.url) })),
+  ];
+  const seen = new Set<string>();
+  const list = items.filter((x) => !seen.has(x.url) && seen.add(x.url));
+  if (!list.length) return null;
+  return (
+    <section className="mt-7 border-t border-[var(--hairline)] pt-4" aria-labelledby="sources-h">
+      <h3 id="sources-h" className="mb-1.5 flex items-center gap-1.5 text-[13px] font-semibold">
+        <BookOpen className="size-3.5 text-muted-foreground" aria-hidden /> Sources
+      </h3>
+      <ul className="-mx-2">
+        {list.map((x) => (
+          <li key={x.url}>
+            <a
+              href={x.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-baseline gap-2 rounded-lg px-2 py-1 text-[13px] hover:bg-[var(--fill)]"
+            >
+              <span className="min-w-0 flex-1 truncate">{x.title}</span>
+              <span className="shrink-0 text-[12px] text-muted-foreground">{x.host}</span>
+              <ArrowUpRight className="size-3 shrink-0 self-center text-muted-foreground" aria-hidden />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -210,12 +260,13 @@ export function DetailPanel({
             <span>{placeLine(inv.location)}</span>
           </span>
           <a
-            href={`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(inv.title.replace(/\s*\(.*?\)\s*/g, " ").trim())}`}
+            href={inv.wiki ? wikiUrl(inv.wiki) : wikiSearchUrl(inv.title)}
             target="_blank"
             rel="noopener noreferrer"
+            title={inv.wiki ? `Wikipedia: ${inv.wiki}` : "Search Wikipedia"}
             className="ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[13px] font-medium text-[var(--accent)] hover:bg-[var(--fill)]"
           >
-            Read more on Wikipedia <ArrowUpRight className="size-3.5" />
+            {inv.wiki ? "Read on Wikipedia" : "Search Wikipedia"} <ArrowUpRight className="size-3.5" />
           </a>
         </div>
 
@@ -248,6 +299,8 @@ export function DetailPanel({
             </ul>
           </>
         )}
+
+        <Sources inv={inv} />
       </div>
     </motion.aside>
   );

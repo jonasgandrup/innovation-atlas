@@ -74,8 +74,9 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
               Ethnicity and ancestry are simplifications. Many people had mixed or contested identities, and borders have moved.
               The map shows who was <em>documented and credited</em>. That record leans towards Europe, towards men and towards named individuals over the many
               technicians, collaborators and anonymous makers behind every breakthrough. Counts measure documentation, not ability.
-              The dataset was compiled with AI-assisted research, mostly from encyclopedic knowledge with only spot checks against the web,
-              and then fact-checked in a second pass. It surely still has mistakes and gaps. Where a family&rsquo;s origin isn&rsquo;t documented,
+              The dataset was compiled with AI-assisted research and fact-checked in later passes. People&rsquo;s birth and death years and
+              birthplaces were checked against Wikidata, and records and people link to the Wikipedia articles they were checked against
+              (listed under Sources on each card). It surely still has mistakes and gaps. Where a family&rsquo;s origin isn&rsquo;t documented,
               heritage is inferred from the paternal surname line, and the card says so.
             </p>
           </section>

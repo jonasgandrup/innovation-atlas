@@ -24,6 +24,10 @@ const REVIEWED = new Set([
   "vitamin-a-structure|vitamin-b12-structure", "vitamin-c-structure-synthesis|vitamin-b12-structure", "tobacco-mosaic-virus-crystallisation|tobacco-mosaic-virus-structure",
   "molecular-orbital-theory|frontier-orbital-theory", "protein-3d-structure|protein-nmr-structure", "hepatitis-b-virus|hepatitis-c-virus", "palm-microscopy|storm-microscopy",
   "four-stroke-engine|two-stroke-engine", "superfluidity|superfluid-helium-3", "neutrino-detection-cowan-reines|solar-neutrinos-homestake",
+  "rabies-vaccine|semple-rabies-vaccine",
+  "abo-blood-groups|blood-group-inheritance",
+  "autojektor-brukhonenko|heart-lung-machine",
+  "ibm-system-360|famicom",
 ]);
 const dupes = [];
 for (let i = 0; i < data.length; i++) {

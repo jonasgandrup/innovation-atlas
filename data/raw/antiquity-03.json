@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "linear-a-script",
+    "title": "Linear A script",
+    "year": -1800,
+    "yearLabel": "c. 1800 BCE",
+    "category": "communication",
+    "summary": "The Minoans of Crete wrote palace and religious records in Linear A, a script of simple incised line signs used from about 1800 to 1450 BCE. It is still undeciphered, but its signs were adapted into the Mycenaean Linear B.",
+    "location": {
+      "place": "Knossos, Crete",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 35.3,
+      "lng": 25.16
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Minoans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Minoan",
+        "heritage": {
+          "place": "Crete (Minoan civilisation)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 35.3,
+          "lng": 25.16,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Linear A"
+  },
+  {
+    "id": "linear-b-script",
+    "title": "Linear B, the first written Greek",
+    "year": -1450,
+    "yearLabel": "c. 1450 BCE",
+    "category": "communication",
+    "summary": "Mycenaean scribes adapted Minoan Linear A into a syllabic script for their own language, keeping palace records from about 1450 BCE that are the earliest written Greek; it vanished with the Bronze Age collapse and was deciphered in 1952.",
+    "location": {
+      "place": "Knossos, Crete",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 35.3,
+      "lng": 25.16
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mycenaean Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mycenaean Greek",
+        "heritage": {
+          "place": "Mycenaean Greece (Argolid)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.73,
+          "lng": 22.76,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Linear B"
+  },
+  {
+    "id": "arkadiko-corbel-arch-bridge",
+    "title": "Corbel-arch road bridge (Arkadiko)",
+    "year": -1300,
+    "yearLabel": "c. 1300–1190 BCE",
+    "category": "engineering",
+    "summary": "A Mycenaean bridge of Cyclopean masonry whose corbel arch spans a culvert on a chariot road between Tiryns and Epidaurus; built about 1300–1190 BCE, it is the oldest preserved bridge in Europe and is still in local use.",
+    "location": {
+      "place": "Arkadiko, Argolis",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.59,
+      "lng": 22.93
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mycenaean Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mycenaean Greek",
+        "heritage": {
+          "place": "Mycenaean Greece (Argolid)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.73,
+          "lng": 22.76,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Arkadiko Bridge"
+  },
+  {
+    "id": "greek-construction-crane",
+    "title": "Construction crane",
+    "year": -600,
+    "yearLabel": "c. 600 BCE",
+    "category": "engineering",
+    "summary": "Greek builders began lifting stone blocks with cranes, worked by men or animals through ropes and pulleys, around 600 BCE; the Romans later added the treadwheel and compound pulleys to lift far heavier loads.",
+    "location": {
+      "place": "Archaic Greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 39.07,
+      "lng": 21.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Crane (machine)"
+  },
+  {
+    "id": "thales-theorem",
+    "title": "Thales's theorem",
+    "year": -600,
+    "yearLabel": "c. 600 BCE",
+    "category": "mathematics",
+    "summary": "The theorem that an angle inscribed in a semicircle is a right angle, later proved in Euclid's Elements, is generally attributed to Thales of Miletus, often called the first Greek to apply deductive reasoning to mathematics; some sources credit Pythagoras.",
+    "location": {
+      "place": "Miletus",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.53,
+      "lng": 27.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thales of Miletus",
+        "born": -624,
+        "died": -546,
+        "birthplace": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28
+        },
+        "ethnicity": "Greek (Ionian)",
+        "heritage": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Miletus in Ionia, western Anatolia.",
+        "wiki": "Thales of Miletus"
+      }
+    ],
+    "wiki": "Thales's theorem"
+  },
+  {
+    "id": "hippodamian-grid-plan",
+    "title": "Hippodamian grid plan",
+    "year": -450,
+    "yearLabel": "5th century BCE",
+    "category": "engineering",
+    "summary": "Hippodamus of Miletus, 'the father of European urban planning', laid out cities on orderly grids of straight streets and was seen as the first to make a town plan express a rational social order; orthogonal plans themselves are older.",
+    "location": {
+      "place": "Miletus",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.53,
+      "lng": 27.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hippodamus of Miletus",
+        "born": -480,
+        "died": -408,
+        "birthplace": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28
+        },
+        "ethnicity": "Greek (Ionian)",
+        "heritage": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Miletus in Ionia, western Anatolia.",
+        "wiki": "Hippodamus of Miletus"
+      }
+    ],
+    "wiki": "Hippodamus of Miletus"
+  },
+  {
+    "id": "catapult-syracuse",
+    "title": "Mechanical catapult",
+    "year": -399,
+    "yearLabel": "399 BCE",
+    "category": "engineering",
+    "summary": "According to Diodorus, Greek engineers assembled by Dionysius I of Syracuse built a mechanical arrow-shooting catapult in 399 BCE, developed from the hand-drawn 'belly-bow' (gastraphetes); it was used against Carthaginian Motya in 397 BCE.",
+    "location": {
+      "place": "Syracuse, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.08,
+      "lng": 15.29
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Greek engineers of Syracuse",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "region"
+        },
+        "heritageNote": "Greek city in Sicily; the engineers worked for the tyrant Dionysius I."
+      }
+    ],
+    "wiki": "Catapult"
+  },
+  {
+    "id": "theaetetus-regular-polyhedra-irrationals",
+    "title": "Five regular polyhedra and classification of irrationals",
+    "year": -380,
+    "yearLabel": "c. 380 BCE",
+    "category": "mathematics",
+    "summary": "Theaetetus of Athens proved that there are exactly five regular convex polyhedra and classified irrational lengths by how they are expressed as square roots; both results were taken into Euclid's Elements (Books X and XIII).",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Theaetetus",
+        "born": -417,
+        "died": -369,
+        "birthplace": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73
+        },
+        "ethnicity": "Greek (Athenian)",
+        "heritage": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73,
+          "precision": "city"
+        },
+        "wiki": "Theaetetus (mathematician)"
+      }
+    ],
+    "wiki": "Theaetetus (mathematician)"
+  },
+  {
+    "id": "eudoxus-concentric-spheres",
+    "title": "Concentric-sphere model of planetary motion",
+    "year": -370,
+    "yearLabel": "c. 370 BCE",
+    "category": "astronomy",
+    "summary": "Eudoxus of Knidos modelled the motions of the Sun, Moon and planets with nested spheres all centred on the Earth, each turning uniformly on its own axis, so that their combinations reproduced the planets' wandering paths; Callippus and Aristotle extended the scheme.",
+    "location": {
+      "place": "Knidos",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 36.69,
+      "lng": 27.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eudoxus of Knidos",
+        "born": -408,
+        "died": -355,
+        "birthplace": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Knidos in south-western Anatolia.",
+        "wiki": "Eudoxus of Cnidus"
+      }
+    ],
+    "wiki": "Concentric spheres"
+  },
+  {
+    "id": "hydraulic-telegraph-aeneas",
+    "title": "Hydraulic telegraph",
+    "year": -350,
+    "yearLabel": "4th century BCE",
+    "category": "communication",
+    "summary": "Paired signal stations held identical water vessels fitted with marked rods; torch signals started and stopped the draining of both, so the water level picked out one of a set of agreed messages. Polybius credits the design to the Greek writer Aeneas Tacticus.",
+    "location": {
+      "place": "Greece (signal stations)",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Hydraulic telegraph"
+  },
+  {
+    "id": "pinakes-library-catalogue",
+    "title": "Pinakes, the first library catalogue",
+    "year": -250,
+    "yearLabel": "3rd century BCE",
+    "category": "communication",
+    "summary": "At the Library of Alexandria, Callimachus compiled the Pinakes ('tables'), a comprehensive catalogue of Greek literature based on the library's holdings, popularly considered the first library catalogue in the West; the work itself is lost.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Callimachus",
+        "born": -310,
+        "died": -240,
+        "birthplace": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86
+        },
+        "ethnicity": "Greek (Cyrenaean)",
+        "heritage": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Cyrene, a Greek city in Cyrenaica founded c. 631 BCE.",
+        "wiki": "Callimachus"
+      }
+    ],
+    "wiki": "Pinakes"
+  },
+  {
+    "id": "stoic-propositional-logic",
+    "title": "Propositional logic (Stoic)",
+    "year": -230,
+    "yearLabel": "c. 230 BCE",
+    "category": "mathematics",
+    "summary": "Chrysippus, third head of the Stoic school, built a system of logic based on whole propositions and the connectives joining them rather than on terms; with Aristotle's syllogistic it was one of the two great logical systems of antiquity.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chrysippus",
+        "born": -279,
+        "died": -206,
+        "birthplace": {
+          "place": "Soli, Cilicia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.74,
+          "lng": 34.54
+        },
+        "ethnicity": "Greek (Cilician)",
+        "heritage": {
+          "place": "Soli, Cilicia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.74,
+          "lng": 34.54,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Soli in Cilicia, southern Anatolia; taught in Athens.",
+        "wiki": "Chrysippus"
+      }
+    ],
+    "wiki": "Chrysippus"
+  },
+  {
+    "id": "deferent-and-epicycle",
+    "title": "Epicycle-and-deferent planetary model",
+    "year": -200,
+    "yearLabel": "c. 200 BCE",
+    "category": "astronomy",
+    "summary": "A planet moving on a small circle (epicycle) whose centre travels around a larger one (deferent) explained retrograde motion and changing distance; developed by Apollonius of Perga and Hipparchus, it was formalised in Ptolemy's Almagest and used until Copernicus.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Apollonius of Perga",
+        "born": -240,
+        "died": -190,
+        "birthplace": {
+          "place": "Perga (near Antalya)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.96,
+          "lng": 30.85
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Perga (near Antalya)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.96,
+          "lng": 30.85,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Perga in Pamphylia, southern Anatolia.",
+        "wiki": "Apollonius of Perga"
+      },
+      {
+        "name": "Hipparchus",
+        "born": -190,
+        "died": -120,
+        "birthplace": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Nicaea in Bithynia, north-western Anatolia.",
+        "wiki": "Hipparchus"
+      }
+    ],
+    "wiki": "Deferent and epicycle"
+  },
+  {
+    "id": "greek-accents-and-punctuation",
+    "title": "Greek accent marks and punctuation",
+    "year": -200,
+    "yearLabel": "c. 200 BCE",
+    "category": "communication",
+    "summary": "Aristophanes of Byzantium, head librarian at Alexandria, fixed a system of accent marks to guide the pronunciation of older Greek texts and introduced dots marking pauses in reading, the origin of the comma and its name.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aristophanes of Byzantium",
+        "born": -257,
+        "died": -180,
+        "birthplace": {
+          "place": "Byzantium (now Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Byzantium (now Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Byzantium (now Istanbul).",
+        "wiki": "Aristophanes of Byzantium"
+      }
+    ],
+    "wiki": "Aristophanes of Byzantium"
+  },
+  {
+    "id": "polybius-square",
+    "title": "Polybius square (alphabet signalling code)",
+    "year": -150,
+    "yearLabel": "2nd century BCE",
+    "category": "communication",
+    "summary": "A grid giving each letter two coordinates, so that any message could be spelled out with torches instead of choosing from a fixed list of signals; devised by Cleoxenus and Democleitus and made famous by Polybius, it later served in cryptography.",
+    "location": {
+      "place": "Greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 39.07,
+      "lng": 21.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Polybius square"
+  },
+  {
+    "id": "plane-astrolabe",
+    "title": "Plane astrolabe",
+    "year": -150,
+    "yearLabel": "c. 2nd century BCE (debated)",
+    "category": "astronomy",
+    "summary": "A flat projection of the sky on a disc that measures star altitudes and works out time and latitude. Often attributed to Hipparchus or Apollonius; Theon of Alexandria wrote a treatise on it in the 4th century CE, and Philoponus's (c. 550) is the oldest surviving.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hellenistic Greek astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Hellenistic)",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Astrolabe"
+  },
+  {
+    "id": "tower-of-the-winds",
+    "title": "Tower of the Winds (clock tower)",
+    "year": -50,
+    "yearLabel": "by c. 50 BCE",
+    "category": "engineering",
+    "summary": "Andronicus of Cyrrhus designed this octagonal marble tower in Athens, topped by a wind vane, with sundials on its faces and a large water clock inside: the only surviving horologium or clock tower from classical antiquity.",
+    "location": {
+      "place": "Roman Agora, Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.97,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andronicus of Cyrrhus",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Cyrrhus, Macedonia",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.83,
+          "lng": 22.3
+        },
+        "ethnicity": "Greek (Macedonian)",
+        "heritage": {
+          "place": "Cyrrhus, Macedonia",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.83,
+          "lng": 22.3,
+          "precision": "city"
+        },
+        "heritageNote": "Macedonian Greek astronomer (fl. c. 100 BCE); dates uncertain.",
+        "wiki": "Andronicus of Cyrrhus"
+      }
+    ],
+    "wiki": "Tower of the Winds"
+  },
+  {
+    "id": "latin-alphabet",
+    "title": "Latin alphabet",
+    "year": -650,
+    "yearLabel": "7th century BCE",
+    "category": "communication",
+    "summary": "Early Romans adapted the Etruscan form of the Greek alphabet to write Latin in the 7th century BCE; carried across Europe by Rome and the Church, the Latin script is now the world's most widely used writing system, for over 3,000 languages.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Latin alphabet"
+  },
+  {
+    "id": "acta-diurna",
+    "title": "Acta Diurna (daily public gazette)",
+    "year": -59,
+    "yearLabel": "59 BCE",
+    "category": "communication",
+    "summary": "From 59 BCE public scribes drafted daily official notices of Roman public affairs and posted them on whitened boards in the Forum; the Acta Diurna worked like an early newspaper and ran until 222 CE.",
+    "location": {
+      "place": "Forum of Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.89,
+      "lng": 12.49
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Acta Diurna"
+  },
+  {
+    "id": "tironian-shorthand",
+    "title": "Tironian shorthand",
+    "year": -60,
+    "yearLabel": "1st century BCE",
+    "category": "communication",
+    "summary": "A shorthand of about 4,000 signs, traditionally credited to Tiro, Cicero's secretary, for taking down speech at speed; expanded to some 13,000 signs, it was taught in medieval monasteries and used into the 17th century.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marcus Tullius Tiro",
+        "born": -103,
+        "died": null,
+        "birthplace": {
+          "place": "Arpinum (now Arpino)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.65,
+          "lng": 13.61
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Arpinum (now Arpino)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.65,
+          "lng": 13.61,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Arpinum, Cicero's home town; enslaved, later freed by Cicero.",
+        "wiki": "Marcus Tullius Tiro"
+      }
+    ],
+    "wiki": "Tironian notes"
+  },
+  {
+    "id": "caesar-cipher",
+    "title": "Caesar cipher",
+    "year": -50,
+    "yearLabel": "1st century BCE",
+    "category": "communication",
+    "summary": "A substitution cipher that replaces each letter with the one a fixed number of places along the alphabet, named after Julius Caesar, who used it in his private correspondence; it survives inside later ciphers such as Vigenère and in ROT13.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Julius Caesar",
+        "born": -100,
+        "died": -44,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        },
+        "wiki": "Julius Caesar"
+      }
+    ],
+    "wiki": "Caesar cipher"
+  },
+  {
+    "id": "hypocaust-heating",
+    "title": "Hypocaust underfloor heating",
+    "year": -80,
+    "yearLabel": "c. 80 BCE",
+    "category": "engineering",
+    "summary": "Hot air from a furnace circulated under raised floors and through flues in the walls to heat Roman baths and houses, a forerunner of central heating. Vitruvius credits Sergius Orata about 80 BCE, but the Temple of Ephesus may have been heated this way by 350 BCE.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Hypocaust"
+  },
+  {
+    "id": "de-architectura-vitruvius",
+    "title": "De architectura (Vitruvius)",
+    "year": -20,
+    "yearLabel": "c. 30–15 BCE",
+    "category": "engineering",
+    "summary": "Vitruvius's ten books on architecture, dedicated to Augustus, are the only architectural treatise surviving from antiquity: they cover materials, city and temple design, aqueducts, machines and instruments, and ask that buildings have strength, utility and beauty.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "De architectura"
+  },
+  {
+    "id": "roman-odometer",
+    "title": "Odometer",
+    "year": -20,
+    "yearLabel": "1st century BCE",
+    "category": "engineering",
+    "summary": "A cart whose wheel turned a geared counter that dropped a pebble into a box at every Roman mile; Vitruvius gave the first description in the 1st century BCE. The accurate route lengths of Alexander's surveyors hint at an earlier device.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Odometer"
+  },
+  {
+    "id": "roman-screw-press",
+    "title": "Screw press",
+    "year": 50,
+    "yearLabel": "1st century CE",
+    "category": "engineering",
+    "summary": "A press whose ram is driven down by turning a coarse screw, multiplying force; the Romans developed it in the 1st century CE for pressing grapes and olives, and it was later adapted for Gutenberg's printing press.",
+    "location": {
+      "place": "Roman Italy",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.87,
+      "lng": 12.57
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Screw press"
+  },
+  {
+    "id": "fucine-lake-drainage-tunnel",
+    "title": "Drainage tunnel of the Fucine Lake",
+    "year": 52,
+    "yearLabel": "52 CE",
+    "category": "engineering",
+    "summary": "Emperor Claudius had tunnels and shafts driven through the surrounding mountains to partly drain the Fucine Lake in central Italy in 52 CE; 19th-century engineers enlarged the Roman works to drain the lake completely.",
+    "location": {
+      "place": "Fucine basin, Abruzzo",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 42.0,
+      "lng": 13.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claudius",
+        "born": -10,
+        "died": 54,
+        "birthplace": {
+          "place": "Lugdunum (now Lyon)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.82
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Lugdunum, Gaul, where his father Drusus was stationed; of the Roman Claudian family.",
+        "wiki": "Claudius"
+      }
+    ],
+    "wiki": "Fucine Lake"
+  },
+  {
+    "id": "pliny-natural-history",
+    "title": "Natural History, model for encyclopedias",
+    "year": 77,
+    "yearLabel": "77 CE",
+    "category": "communication",
+    "summary": "Pliny the Elder's 37-book Natural History, whose first books appeared in 77 CE, compiled knowledge on astronomy, geography, zoology, botany, medicine, mining and art from earlier authors, with source lists and an index; it became a model for later encyclopedias.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pliny the Elder",
+        "born": 23,
+        "died": 79,
+        "birthplace": {
+          "place": "Novum Comum (now Como)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.81,
+          "lng": 9.09
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Novum Comum (now Como)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.81,
+          "lng": 9.09,
+          "precision": "city"
+        },
+        "wiki": "Pliny the Elder"
+      }
+    ],
+    "wiki": "Natural History (Pliny)"
+  },
+  {
+    "id": "roman-glass-windows",
+    "title": "Glass windows",
+    "year": 100,
+    "yearLabel": "c. 100 CE",
+    "category": "engineering",
+    "summary": "The Romans were the first known to glaze windows, using a technology probably developed in Alexandria in Roman Egypt around 100 CE; earlier windows were open, shuttered or covered with hide, cloth or thin stone.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Glassmakers of Roman Alexandria",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greco-Roman Egyptian (Alexandrian)",
+        "heritage": {
+          "place": "Alexandria, Roman Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Window"
+  },
+  {
+    "id": "herons-formula",
+    "title": "Heron's formula for the area of a triangle",
+    "year": 60,
+    "yearLabel": "c. 60 CE",
+    "category": "mathematics",
+    "summary": "Hero of Alexandria proved in his Metrica that a triangle's area follows from its three sides alone, as √(s(s−a)(s−b)(s−c)) with s the semi-perimeter; the result was probably known centuries before him.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hero of Alexandria",
+        "born": 10,
+        "died": 70,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek of Roman-era Alexandria; plotted at the Greek homeland as his family's origin is unknown.",
+        "wiki": "Hero of Alexandria"
+      }
+    ],
+    "wiki": "Heron's formula"
+  },
+  {
+    "id": "menelaus-spherics",
+    "title": "Spherical triangles and geodesics (Menelaus's Spherics)",
+    "year": 100,
+    "yearLabel": "c. 100 CE",
+    "category": "mathematics",
+    "summary": "Menelaus of Alexandria's Spherics developed the geometry of triangles on a sphere, the basis of spherical trigonometry for astronomy, and he was the first to treat great-circle arcs (geodesics) as the natural analogues of straight lines.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Menelaus of Alexandria",
+        "born": 70,
+        "died": 140,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "wiki": "Menelaus of Alexandria",
+        "heritageNote": "Ethnic Greek of Roman-era Alexandria; plotted at the Greek homeland as his family's origin is unknown."
+      }
+    ],
+    "wiki": "Menelaus of Alexandria"
+  },
+  {
+    "id": "ptolemy-optics",
+    "title": "Ptolemy's Optics (table of refraction)",
+    "year": 165,
+    "yearLabel": "c. 160s CE",
+    "category": "physics",
+    "summary": "Ptolemy's Optics treated vision, reflection, refraction, colour and optical illusions, and contains the earliest surviving table of refraction of light from air into water; historians still debate how far its values were measured or smoothed by arithmetic progression.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claudius Ptolemy",
+        "born": 100,
+        "died": 170,
+        "birthplace": null,
+        "ethnicity": "Greco-Egyptian (Roman Egypt)",
+        "heritage": {
+          "place": "Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.82,
+          "lng": 30.8,
+          "precision": "country"
+        },
+        "heritageNote": "Lived in Roman Egypt; birthplace and ancestry (Greek or Hellenised Egyptian) are uncertain.",
+        "wiki": "Ptolemy"
+      }
+    ],
+    "wiki": "Optics (Ptolemy)"
+  },
+  {
+    "id": "zosimos-alchemy",
+    "title": "Earliest alchemical treatises (Zosimos)",
+    "year": 300,
+    "yearLabel": "c. 300 CE",
+    "category": "chemistry",
+    "summary": "Zosimos of Panopolis wrote the oldest known books on alchemy, the Cheirokmeta ('things made by hand'), describing apparatus and processes and quoting earlier adepts such as Maria the Jewess; they survive in Greek and in Syriac and Arabic translations.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zosimos of Panopolis",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Panopolis (now Akhmim)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.56,
+          "lng": 31.75
+        },
+        "ethnicity": "Greco-Egyptian (Roman Egypt)",
+        "heritage": {
+          "place": "Panopolis (now Akhmim)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.56,
+          "lng": 31.75,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Panopolis in Upper Egypt (fl. c. 300 CE); dates uncertain.",
+        "wiki": "Zosimos of Panopolis"
+      }
+    ],
+    "wiki": "Zosimos of Panopolis"
+  },
+  {
+    "id": "chain-mail-armour",
+    "title": "Mail armour (chain mail)",
+    "year": -300,
+    "yearLabel": "3rd century BCE",
+    "category": "engineering",
+    "summary": "Armour of small interlinked iron rings; the oldest surviving mail comes from 3rd-century BCE Celtic burials at Horný Jatov (Slovakia) and Ciumești (Romania). Its invention is usually credited to the Celts, though Etruscan mail may be older.",
+    "location": {
+      "place": "Horný Jatov, Slovakia",
+      "country": "Slovakia",
+      "iso2": "SK",
+      "lat": 48.14,
+      "lng": 17.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Celts (La Tène culture)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Celtic (La Tène)",
+        "heritage": {
+          "place": "Carpathian Basin (eastern Celtic lands)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.15,
+          "lng": 17.9,
+          "precision": "region"
+        },
+        "heritageNote": "Celtic La Tène culture; plotted at the Carpathian Basin, where the oldest mail was found."
+      }
+    ],
+    "wiki": "Chain mail"
+  },
+  {
+    "id": "gothic-alphabet",
+    "title": "Gothic alphabet",
+    "year": 350,
+    "yearLabel": "4th century CE",
+    "category": "communication",
+    "summary": "Ulfilas, bishop and missionary to the Goths, devised an alphabet for the Gothic language, based largely on Greek letters with Latin and runic additions, so that the Bible could be translated into Gothic.",
+    "location": {
+      "place": "Nicopolis ad Istrum (Moesia)",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "lat": 43.21,
+      "lng": 25.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ulfilas",
+        "born": 311,
+        "died": 383,
+        "birthplace": {
+          "place": "Gothic lands north of the Danube (now Romania)",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 45.7,
+          "lng": 26.5
+        },
+        "ethnicity": "Gothic (Cappadocian Greek descent)",
+        "heritage": {
+          "place": "Cappadocia (ancestral)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.66,
+          "lng": 34.85,
+          "precision": "region"
+        },
+        "heritageNote": "Born among the Goths; descended from Christians captured at Sadagolthina in Cappadocia in a Gothic raid.",
+        "wiki": "Ulfilas"
+      }
+    ],
+    "wiki": "Gothic alphabet"
+  },
+  {
+    "id": "ogham-alphabet",
+    "title": "Ogham alphabet",
+    "year": 350,
+    "yearLabel": "4th century CE",
+    "category": "communication",
+    "summary": "An alphabet of strokes cut across or beside a stem line, devised to write Primitive Irish; about 400 inscriptions on standing stones from the 4th–6th centuries CE survive in Ireland and western Britain, most in southern Munster.",
+    "location": {
+      "place": "Munster (Cork and Kerry)",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 51.95,
+      "lng": -9.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Irish (Primitive Irish speakers)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Irish (Gaelic)",
+        "heritage": {
+          "place": "Munster, southern Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.0,
+          "lng": -9.2,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ogham"
+  },
+  {
+    "id": "euclid-optics",
+    "title": "Geometrical optics (Euclid's Optics)",
+    "year": -300,
+    "yearLabel": "c. 300 BCE",
+    "category": "physics",
+    "summary": "Euclid's Optics treated sight as straight rays issuing from the eye and derived geometrically how apparent sizes and shapes change with distance; no earlier Western work had given vision such mathematical attention, and it is credited with founding classical optics.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Euclid",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek; birthplace and dates unknown; worked in Ptolemaic Alexandria.",
+        "wiki": "Euclid"
+      }
+    ],
+    "wiki": "Euclid's Optics"
+  },
+  {
+    "id": "sand-reckoner-large-numbers",
+    "title": "Naming very large numbers (The Sand Reckoner)",
+    "year": -250,
+    "yearLabel": "3rd century BCE",
+    "category": "mathematics",
+    "summary": "To find an upper bound for the number of grains of sand that would fill the universe, Archimedes estimated the size of the cosmos and invented a scheme for expressing extremely large numbers, far beyond the Greek myriad (10,000); he addressed the work to King Gelo II of Syracuse.",
+    "location": {
+      "place": "Syracuse, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.08,
+      "lng": 15.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archimedes",
+        "born": -287,
+        "died": -212,
+        "birthplace": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29
+        },
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Syracuse, a Greek city in Sicily since 734 BCE.",
+        "wiki": "Archimedes"
+      }
+    ],
+    "wiki": "The Sand Reckoner"
+  },
+  {
+    "id": "dioptra-surveying-instrument",
+    "title": "Dioptra (sighting and surveying instrument)",
+    "year": -250,
+    "yearLabel": "3rd century BCE",
+    "category": "engineering",
+    "summary": "A sighting tube, or a rod with sights at both ends, mounted on a stand and, when fitted with protractors, able to measure angles; used from the 3rd century BCE by Greek astronomers and land surveyors, and described in detail by Hero of Alexandria.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hellenistic Greek engineers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Hellenistic)",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dioptra"
+  },
+  {
+    "id": "roman-hand-abacus",
+    "title": "Roman hand abacus",
+    "year": 80,
+    "yearLabel": "by the late 1st century CE",
+    "category": "computing",
+    "summary": "One of the earliest known portable calculating devices: beads sliding in slots, arranged in decimal place-value columns with extra positions for fractions such as the uncia (one-twelfth). Few survive; one from a cremation grave at Aosta dates to the late 1st century CE.",
+    "location": {
+      "place": "Augusta Praetoria (Aosta)",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.74,
+      "lng": 7.32
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Roman abacus"
+  },
+  {
+    "id": "lycurgus-cup-dichroic-glass",
+    "title": "Dichroic glass (Lycurgus Cup)",
+    "year": 350,
+    "yearLabel": "4th century CE",
+    "category": "chemistry",
+    "summary": "A Roman cage cup of dichroic glass that looks green in reflected light and red when lit from behind, because the glass holds about 330 ppm silver and 40 ppm gold precipitated as alloy particles some 70 nm across: an early, empirical use of metal nanoparticles.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Lycurgus Cup"
+  }
+]

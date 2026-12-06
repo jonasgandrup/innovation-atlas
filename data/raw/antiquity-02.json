@@ -1,0 +1,595 @@
+[
+  {
+    "id": "piece-mould-bronze-casting",
+    "title": "Piece-mould bronze casting",
+    "year": -1650,
+    "yearLabel": "c. 1650 BCE",
+    "category": "engineering",
+    "summary": "Chinese founders built fired clay mould sections around a clay core and poured bronze into the gap, casting elaborately decorated ritual vessels from about 1650 BCE; piece-moulding stayed China's main casting method until the Han dynasty.",
+    "location": {
+      "place": "Erlitou, Yanshi (Henan)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.7,
+      "lng": 112.69
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Erlitou and Shang bronze casters",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Erlitou–Shang)",
+        "heritage": {
+          "place": "Central Plain (Yi–Luo basin)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.7,
+          "lng": 112.69,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chinese ritual bronzes"
+  },
+  {
+    "id": "crossbow-bronze-trigger",
+    "title": "Crossbow with bronze trigger lock",
+    "year": -650,
+    "yearLabel": "c. 650 BCE",
+    "category": "engineering",
+    "summary": "A bow mounted crosswise on a stock and held drawn by a cast-bronze trigger lock, so it could be aimed and loosed at will. Bronze crossbow locks from China date to about 650 BCE; crossbowmen decided the Battle of Maling in 342 BCE.",
+    "location": {
+      "place": "Qufu (capital of Lu), Shandong",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.6,
+      "lng": 116.99
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Crossbow"
+  },
+  {
+    "id": "double-acting-piston-bellows",
+    "title": "Double-acting piston bellows",
+    "year": -450,
+    "yearLabel": "5th century BCE",
+    "category": "engineering",
+    "summary": "A box bellows whose piston, sealed with feathers or fur, blows air on both the push and the pull stroke, giving smiths and smelters a steadier, stronger blast; used in China since at least the 5th century BCE, it reached Europe only by the 16th century.",
+    "location": {
+      "place": "Central Plain (Zhou China)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Bellows"
+  },
+  {
+    "id": "iron-ploughshare-china",
+    "title": "Iron ploughshare",
+    "year": -500,
+    "yearLabel": "c. 500 BCE",
+    "category": "agriculture",
+    "summary": "A replaceable iron cutting edge fitted to the tip of the plough, spreading the cut below the surface so more soil is turned; detachable shares appeared in the Near East about 1000 BCE, and the earliest iron ploughshares come from China about 500 BCE.",
+    "location": {
+      "place": "Central Plain (Zhou China)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Plough"
+  },
+  {
+    "id": "water-powered-trip-hammer",
+    "title": "Water-powered trip hammer",
+    "year": 20,
+    "yearLabel": "c. 20 CE",
+    "category": "engineering",
+    "summary": "Cams on a water-wheel shaft lifted heavy hammers and let them fall to hull grain and crush ore. Evolved from the foot-operated tilt hammer, it was in wide use in Han China by the time Huan Tan described it in his Xin Lun about 20 CE.",
+    "location": {
+      "place": "Chang'an (Xi'an), Han China",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese millwrights",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Trip hammer"
+  },
+  {
+    "id": "great-wall-of-china",
+    "title": "Great Wall of China",
+    "year": -221,
+    "yearLabel": "7th century BCE; linked 221–206 BCE",
+    "category": "engineering",
+    "summary": "Rammed-earth and stone walls with watchtowers and smoke or fire signals, built along the northern borders of Chinese states from the 7th century BCE and joined into one system under the Qin; later dynasties, above all the Ming, extended it.",
+    "location": {
+      "place": "Qin wall remains, Guyang County (Inner Mongolia)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 41.03,
+      "lng": 110.05
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Warring States and Qin Chinese builders",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou–Qin period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Great Wall of China"
+  },
+  {
+    "id": "chinese-counting-rods",
+    "title": "Counting rods and rod numerals",
+    "year": -475,
+    "yearLabel": "c. 475 BCE",
+    "category": "mathematics",
+    "summary": "Small rods laid out horizontally or vertically to stand for the digits 1–9, with a blank for zero, formed a true decimal place-value system; Chinese mathematicians calculated with them from the Warring States period to the 16th century.",
+    "location": {
+      "place": "Luoyang (Zhou royal domain)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Counting rods"
+  },
+  {
+    "id": "tsinghua-decimal-multiplication-table",
+    "title": "Decimal multiplication table (Tsinghua bamboo slips)",
+    "year": -300,
+    "yearLabel": "Warring States period (c. 300 BCE)",
+    "category": "mathematics",
+    "summary": "Twenty-one Warring States bamboo strips, acquired by Tsinghua University in 2008, form a decimal multiplication grid that can multiply any whole or half number up to 99.5: the oldest known decimal multiplication table.",
+    "location": {
+      "place": "State of Chu (Hubei–Hunan)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.35,
+      "lng": 112.19
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Warring States scribes of Chu",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Chu, Warring States)",
+        "heritage": {
+          "place": "Middle Yangtze (state of Chu)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.35,
+          "lng": 112.19,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Tsinghua Bamboo Slips"
+  },
+  {
+    "id": "drawloom-chu",
+    "title": "Drawloom (figured-silk loom)",
+    "year": -400,
+    "yearLabel": "c. 400 BCE",
+    "category": "engineering",
+    "summary": "A loom with a figure harness that controls warp threads individually, worked by the weaver and a 'drawboy', so complex patterns repeat across the cloth. The earliest confirmed drawloom fabrics are silks from the state of Chu, about 400 BCE.",
+    "location": {
+      "place": "Jiangling (Jingzhou), Hubei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.35,
+      "lng": 112.19
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Weavers of the state of Chu",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Chu, Warring States)",
+        "heritage": {
+          "place": "Middle Yangtze (state of Chu)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.35,
+          "lng": 112.19,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Loom"
+  },
+  {
+    "id": "gan-de-shi-shen-star-catalogue",
+    "title": "Star catalogues of Gan De and Shi Shen",
+    "year": -350,
+    "yearLabel": "4th century BCE",
+    "category": "astronomy",
+    "summary": "Gan De of Qi and Shi Shen of Wei are the first astronomers known by name to have compiled star catalogues, and they tracked the planets, above all Jupiter; their works survive only as titles and fragments quoted in later texts.",
+    "location": {
+      "place": "Linzi (capital of Qi), Shandong",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 36.87,
+      "lng": 118.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gan De",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "State of Qi (capital Linzi, Shandong)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.87,
+          "lng": 118.34
+        },
+        "ethnicity": "Chinese (Warring States, Qi)",
+        "heritage": {
+          "place": "State of Qi (Linzi, Shandong)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.87,
+          "lng": 118.34,
+          "precision": "region"
+        },
+        "heritageNote": "Born in the State of Qi; exact birthplace and dates unknown (fl. 4th century BCE).",
+        "wiki": "Gan De"
+      },
+      {
+        "name": "Shi Shen",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "State of Wei (capital Daliang, now Kaifeng)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.8,
+          "lng": 114.31
+        },
+        "ethnicity": "Chinese (Warring States, Wei)",
+        "heritage": {
+          "place": "State of Wei (Daliang, now Kaifeng)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.8,
+          "lng": 114.31,
+          "precision": "region"
+        },
+        "heritageNote": "Born in the State of Wei; exact birthplace and dates unknown (fl. 4th century BCE).",
+        "wiki": "Shi Shen"
+      }
+    ],
+    "wiki": "Gan De"
+  },
+  {
+    "id": "qin-script-standardisation",
+    "title": "Standard script, weights and measures of Qin",
+    "year": -221,
+    "yearLabel": "221 BCE",
+    "category": "communication",
+    "summary": "After the Qin unification, chancellor Li Si helped impose the Qin small seal script across China in place of the other states' scripts, along with unified laws, weights and measures and cart axles, giving the empire one written standard.",
+    "location": {
+      "place": "Xianyang (Qin capital), Shaanxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.33,
+      "lng": 108.71
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Si",
+        "born": -280,
+        "died": -208,
+        "birthplace": {
+          "place": "Shangcai, Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.27,
+          "lng": 114.26
+        },
+        "ethnicity": "Chinese (Chu-born, Qin official)",
+        "heritage": {
+          "place": "Shangcai, Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.27,
+          "lng": 114.26,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Shangcai in the state of Chu; served Qin as chancellor.",
+        "wiki": "Li Si"
+      }
+    ],
+    "wiki": "Small seal script"
+  },
+  {
+    "id": "shuowen-jiezi-dictionary",
+    "title": "Shuowen Jiezi, dictionary ordered by radicals",
+    "year": 100,
+    "yearLabel": "100 CE",
+    "category": "communication",
+    "summary": "Xu Shen's Shuowen Jiezi, drafted by 100 CE, was the first comprehensive dictionary of Chinese characters: it explained how each character is built and was the first to group entries under shared components, the radicals.",
+    "location": {
+      "place": "Luoyang (Eastern Han capital)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Xu Shen",
+        "born": 58,
+        "died": 148,
+        "birthplace": {
+          "place": "Shaoling, Runan (now Luohe, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.57,
+          "lng": 114.05
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shaoling, Runan (now Luohe, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.57,
+          "lng": 114.05,
+          "precision": "city"
+        },
+        "wiki": "Xu Shen"
+      }
+    ],
+    "wiki": "Shuowen Jiezi"
+  },
+  {
+    "id": "haidao-suanjing-surveying",
+    "title": "Sea Island Mathematical Manual (surveying by similar triangles)",
+    "year": 263,
+    "yearLabel": "c. 263 CE",
+    "category": "mathematics",
+    "summary": "Liu Hui's appendix to the Nine Chapters, later issued as the Haidao Suanjing, shows how to find the height and distance of an unreachable object, such as a sea island, from sightings along two poles using similar triangles.",
+    "location": {
+      "place": "Luoyang region (state of Cao Wei)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Liu Hui",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Zichuan, Zibo, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.64,
+          "lng": 117.97,
+          "precision": "region"
+        },
+        "heritageNote": "Birthplace undocumented; his family is linked to the Marquisate of Zi (Zichuan, Shandong).",
+        "wiki": "Liu Hui"
+      }
+    ],
+    "wiki": "Haidao Suanjing"
+  },
+  {
+    "id": "han-purple-han-blue",
+    "title": "Han purple and Han blue pigments",
+    "year": -800,
+    "yearLabel": "Western Zhou period (1045–771 BCE)",
+    "category": "chemistry",
+    "summary": "Synthetic barium copper silicate pigments developed in China and used from the Western Zhou period (1045–771 BCE) until the end of the Han dynasty (c. 220 CE); they are the barium counterparts of the calcium-based Egyptian blue.",
+    "location": {
+      "place": "Central Plain (Zhou China)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Zhou period)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Han purple and Han blue"
+  },
+  {
+    "id": "citrus-ant-biological-pest-control",
+    "title": "Biological pest control with citrus ants",
+    "year": 304,
+    "yearLabel": "c. 304 CE",
+    "category": "agriculture",
+    "summary": "Ji Han's Nanfang Caomu Zhuang (c. 304 CE), the oldest extant work on subtropical botany, records growers in southern China using 'citrus ants' to protect orange trees from insect pests: the earliest known account of biological pest control.",
+    "location": {
+      "place": "Lingnan (Guangzhou region)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 23.13,
+      "lng": 113.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Citrus growers of Lingnan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Jin dynasty, Lingnan)",
+        "heritage": {
+          "place": "Lingnan (Pearl River delta)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.13,
+          "lng": 113.26,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Biological pest control"
+  },
+  {
+    "id": "zhengguo-canal",
+    "title": "Zhengguo Canal",
+    "year": -246,
+    "yearLabel": "246 BCE",
+    "category": "agriculture",
+    "summary": "Proposed by Zheng Guo, a water engineer sent from the rival state of Han supposedly to exhaust Qin, this canal of over 300 li linked the Jing and Luo rivers and irrigated the salty Guanzhong plain, making Qin rich enough to unify China; it was recut repeatedly as it silted.",
+    "location": {
+      "place": "Jingyang, Shaanxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.53,
+      "lng": 108.84
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Qin engineers (led by Zheng Guo)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Qin)",
+        "heritage": {
+          "place": "Guanzhong (Qin heartland)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        },
+        "heritageNote": "Zheng Guo was a hydraulic engineer sent to Qin from the state of Han; his birthplace and dates are unknown."
+      }
+    ],
+    "wiki": "Zhengguo Canal"
+  }
+]

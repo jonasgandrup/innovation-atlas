@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "gnu-gpl-copyleft",
+    "title": "GNU General Public License (copyleft)",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "computing",
+    "summary": "The first copyleft licence for general use: anyone may run, study, share and modify the software, but modified versions must be passed on under the same terms. It became the legal backbone of free and open-source software, including Linux.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Stallman",
+        "wiki": "Richard Stallman",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Manhattan, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.73,
+          "lng": -73.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born in New York to a family of Jewish heritage; specific family origin not documented."
+      }
+    ],
+    "wiki": "GNU General Public License"
+  },
+  {
+    "id": "archie-search-engine",
+    "title": "Archie, the first Internet search engine",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "computing",
+    "summary": "A program that automatically indexed the files held on public FTP servers so users could search them by name; written by a McGill graduate student, it is widely considered the first Internet search engine.",
+    "location": {
+      "place": "Montreal",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -73.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alan Emtage",
+        "wiki": "Alan Emtage",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Barbados",
+          "country": "Barbados",
+          "iso2": "BB",
+          "lat": 13.17,
+          "lng": -59.55
+        },
+        "ethnicity": "Barbadian",
+        "heritage": {
+          "place": "Barbados",
+          "country": "Barbados",
+          "iso2": "BB",
+          "lat": 13.17,
+          "lng": -59.55,
+          "precision": "country"
+        }
+      }
+    ],
+    "wiki": "Archie (search engine)"
+  },
+  {
+    "id": "php-scripting-language",
+    "title": "PHP web scripting language",
+    "year": 1995,
+    "yearLabel": "1994–95",
+    "category": "computing",
+    "summary": "A server-side scripting language that grew out of the CGI tools a Toronto consultant wrote for his personal home page; embedded in HTML, it became one of the most widely used ways to build dynamic websites.",
+    "location": {
+      "place": "Toronto",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rasmus Lerdorf",
+        "wiki": "Rasmus Lerdorf",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Qeqertarsuaq",
+          "country": "Greenland",
+          "iso2": "GL",
+          "lat": 69.25,
+          "lng": -53.53
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Greenland to a Danish family that returned to Denmark and moved to Canada in 1980."
+      }
+    ],
+    "wiki": "PHP",
+    "sources": [
+      {
+        "title": "History of PHP (php.net)",
+        "url": "https://www.php.net/manual/en/history.php.php"
+      }
+    ]
+  },
+  {
+    "id": "java-programming-language",
+    "title": "Java programming language",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "An object-oriented language compiled to bytecode for a virtual machine, so the same program could 'write once, run anywhere'; begun at Sun Microsystems in 1991, it became a mainstay of enterprise software and Android apps.",
+    "location": {
+      "place": "Menlo Park, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.45,
+      "lng": -122.18
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Gosling",
+        "wiki": "James Gosling",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Calgary",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 51.05,
+          "lng": -114.06
+        },
+        "ethnicity": "Canadian (English, Welsh, Scottish and Icelandic descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Of English, Welsh, Scottish and Icelandic descent; English paternal surname line."
+      }
+    ],
+    "wiki": "Java (programming language)"
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "A scripting language created at Netscape in 1995 to make web pages interactive in the browser; standardised as ECMAScript, it became the programming language of the Web.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brendan Eich",
+        "wiki": "Brendan Eich",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "Pittsburgh, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -80
+        },
+        "ethnicity": "American (Irish and German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Of Irish-German ancestry; heritage follows the German paternal surname line."
+      }
+    ],
+    "wiki": "JavaScript"
+  },
+  {
+    "id": "ruby-programming-language",
+    "title": "Ruby programming language",
+    "year": 1995,
+    "yearLabel": "1993–95",
+    "category": "computing",
+    "summary": "A dynamic, fully object-oriented scripting language designed for programmer happiness, conceived in 1993 and released in December 1995; it spread worldwide, above all through the Ruby on Rails web framework.",
+    "location": {
+      "place": "Japan",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 36.2,
+      "lng": 138.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yukihiro Matsumoto",
+        "wiki": "Yukihiro Matsumoto",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Osaka Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.52
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.52,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Ruby (programming language)"
+  },
+  {
+    "id": "wikiwikiweb-first-wiki",
+    "title": "WikiWikiWeb, the first wiki",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "The first wiki: a website whose pages any reader could edit and link through a browser, launched to share software design patterns. The idea of quick, open, collaborative editing later made Wikipedia possible.",
+    "location": {
+      "place": "Portland, Oregon",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 45.52,
+      "lng": -122.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ward Cunningham",
+        "wiki": "Ward Cunningham",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Michigan City, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.71,
+          "lng": -86.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "WikiWikiWeb"
+  },
+  {
+    "id": "ssl-secure-sockets-layer",
+    "title": "Secure Sockets Layer (SSL)",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "A protocol from Netscape that encrypts and authenticates connections between browsers and web servers, making online payments and logins safe; it evolved into TLS, the 'S' in HTTPS. Its chief scientist was dubbed the 'father of SSL'.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Taher Elgamal",
+        "wiki": "Taher Elgamal",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Cairo",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.04,
+          "lng": 31.24
+        },
+        "ethnicity": "Egyptian",
+        "heritage": {
+          "place": "Cairo",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.04,
+          "lng": 31.24,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Transport Layer Security"
+  },
+  {
+    "id": "rankdex-link-analysis",
+    "title": "RankDex link-analysis search ranking",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "computing",
+    "summary": "A site-scoring algorithm that ranked search results by the links pointing to each page, two years before Google's PageRank patent, which cites it; its creator later used the technology to build the Baidu search engine.",
+    "location": {
+      "place": "New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.06,
+      "lng": -74.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robin Li",
+        "wiki": "Robin Li",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Yangquan, Shanxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.86,
+          "lng": 113.58
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Yangquan, Shanxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.86,
+          "lng": 113.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Robin Li"
+  },
+  {
+    "id": "mysql-database",
+    "title": "MySQL open-source database",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "A fast, free relational database server first released in 1995 by a small Swedish–Finnish team; as the 'M' in the LAMP stack it powered a large share of early dynamic websites.",
+    "location": {
+      "place": "Helsinki",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 60.17,
+      "lng": 24.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael Widenius",
+        "wiki": "Michael Widenius",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94
+        },
+        "ethnicity": "Finnish",
+        "heritage": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "David Axmark",
+        "wiki": "David Axmark",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        }
+      }
+    ],
+    "wiki": "MySQL"
+  },
+  {
+    "id": "r-programming-language",
+    "title": "R statistical programming language",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "computing",
+    "summary": "A free language for statistics and data graphics, started at the University of Auckland to teach introductory statistics; it became a standard tool of data analysis, bioinformatics and scientific research worldwide.",
+    "location": {
+      "place": "Auckland",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "lat": -36.85,
+      "lng": 174.76
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ross Ihaka",
+        "wiki": "Ross Ihaka",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Waiuku",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -37.25,
+          "lng": 174.73
+        },
+        "ethnicity": "Māori (Ngāti Kahungunu, Rangitāne) and Pākehā",
+        "heritage": {
+          "place": "Waiuku",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -37.25,
+          "lng": 174.73,
+          "precision": "city"
+        },
+        "heritageNote": "Of Ngāti Kahungunu, Rangitāne and Pākehā (New Zealand European) descent."
+      },
+      {
+        "name": "Robert Gentleman",
+        "wiki": "Robert Gentleman (statistician)",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "Canada",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 56.13,
+          "lng": -106.35
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "R (programming language)"
+  },
+  {
+    "id": "lua-programming-language",
+    "title": "Lua programming language",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "computing",
+    "summary": "A small, fast scripting language created at PUC-Rio, Brazil, with Luiz Henrique de Figueiredo and Waldemar Celes, to be embedded inside other software; it became a standard scripting language for video games.",
+    "location": {
+      "place": "Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.91,
+      "lng": -43.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Roberto Ierusalimschy",
+        "wiki": "Roberto Ierusalimschy",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Rio de Janeiro",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.91,
+          "lng": -43.21
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Family origin not documented; heritage shown at his birth country."
+      }
+    ],
+    "wiki": "Lua"
+  },
+  {
+    "id": "utf-8-encoding",
+    "title": "UTF-8 text encoding",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "computing",
+    "summary": "A variable-width way to encode every Unicode character in bytes while staying compatible with ASCII, sketched on a placemat in a New Jersey diner; it now carries almost all text on the Web.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ken Thompson",
+        "wiki": "Ken Thompson",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "New Orleans",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.95,
+          "lng": -90.07
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Rob Pike",
+        "wiki": "Rob Pike",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Canada",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 56.13,
+          "lng": -106.35
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "UTF-8"
+  },
+  {
+    "id": "wikipedia",
+    "title": "Wikipedia",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "communication",
+    "summary": "A free online encyclopedia that anyone can edit, built on wiki software and volunteer collaboration; it grew into the largest reference work in history, in more than 300 languages.",
+    "location": {
+      "place": "San Diego, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.72,
+      "lng": -117.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jimmy Wales",
+        "wiki": "Jimmy Wales",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Huntsville, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.71,
+          "lng": -86.59
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Larry Sanger",
+        "wiki": "Larry Sanger",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Bellevue, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.19
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Wikipedia"
+  },
+  {
+    "id": "git-version-control",
+    "title": "Git distributed version control",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "computing",
+    "summary": "A fast distributed version-control system written in weeks to manage Linux kernel development after a proprietary tool was withdrawn; every copy holds the full history, and it became the standard way software is developed.",
+    "location": {
+      "place": "Portland, Oregon",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 45.52,
+      "lng": -122.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Linus Torvalds",
+        "wiki": "Linus Torvalds",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94
+        },
+        "ethnicity": "Finland-Swedish",
+        "heritage": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Git"
+  },
+  {
+    "id": "ruby-on-rails",
+    "title": "Ruby on Rails web framework",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "computing",
+    "summary": "A web application framework extracted from the Basecamp project management tool, built around 'convention over configuration'; its scaffolding and database migrations shaped how web apps were built in the 2000s.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Heinemeier Hansson",
+        "wiki": "David Heinemeier Hansson",
+        "born": 1979,
+        "died": null,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Ruby on Rails"
+  },
+  {
+    "id": "mapreduce",
+    "title": "MapReduce",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "computing",
+    "summary": "A programming model for processing huge data sets on clusters of thousands of cheap machines, splitting work into 'map' and 'reduce' steps and handling failures automatically; via Hadoop it launched the big-data era.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jeff Dean",
+        "wiki": "Jeff Dean",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Hawaii",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 21.5,
+          "lng": -158
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Sanjay Ghemawat",
+        "wiki": "Sanjay Ghemawat",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "West Lafayette, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.43,
+          "lng": -86.91
+        },
+        "ethnicity": "Indian American",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Indiana to an Indian family while his father studied at Purdue; grew up partly in India."
+      }
+    ],
+    "wiki": "MapReduce"
+  },
+  {
+    "id": "aes-rijndael",
+    "title": "Rijndael cipher (AES)",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "computing",
+    "summary": "A block cipher designed by two Belgian cryptographers and chosen by the US standards body NIST in 2001 as the Advanced Encryption Standard; it now protects most encrypted data, from Wi-Fi to banking.",
+    "location": {
+      "place": "Leuven",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.88,
+      "lng": 4.7
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joan Daemen",
+        "wiki": "Joan Daemen",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Hamont-Achel",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.25,
+          "lng": 5.53
+        },
+        "ethnicity": "Flemish (Belgian)",
+        "heritage": {
+          "place": "Hamont-Achel",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.25,
+          "lng": 5.53,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Vincent Rijmen",
+        "wiki": "Vincent Rijmen",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Leuven",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.88,
+          "lng": 4.7
+        },
+        "ethnicity": "Flemish (Belgian)",
+        "heritage": {
+          "place": "Leuven",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.88,
+          "lng": 4.7,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Advanced Encryption Standard"
+  },
+  {
+    "id": "shors-algorithm",
+    "title": "Shor's quantum factoring algorithm",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "computing",
+    "summary": "A quantum algorithm that factors large numbers exponentially faster than any known classical method, showing that a large quantum computer could break RSA encryption; it turned quantum computing into a major field.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Shor",
+        "wiki": "Peter Shor",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Shor's algorithm"
+  },
+  {
+    "id": "fully-homomorphic-encryption",
+    "title": "Fully homomorphic encryption",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "computing",
+    "summary": "The first scheme allowing arbitrary computations on encrypted data without decrypting it, a goal open since the 1970s; it opened the way to private computing on untrusted cloud servers.",
+    "location": {
+      "place": "Stanford, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Craig Gentry",
+        "wiki": "Craig Gentry (computer scientist)",
+        "born": 1973,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Homomorphic encryption"
+  },
+  {
+    "id": "differential-privacy",
+    "title": "Differential privacy",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "computing",
+    "summary": "A mathematical definition of privacy for statistics: calibrated noise guarantees that results barely depend on any one person's data. Introduced with Frank McSherry and Adam Smith, it was used for the 2020 US census.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Cynthia Dwork",
+        "wiki": "Cynthia Dwork",
+        "born": 1958,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American (Ashkenazi Jewish descent)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (Jewish)."
+      },
+      {
+        "name": "Kobbi Nissim",
+        "wiki": "Kobbi Nissim",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85
+        },
+        "ethnicity": "Israeli",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Family homeland before Israel not documented."
+      }
+    ],
+    "wiki": "Differential privacy"
+  },
+  {
+    "id": "google-maps",
+    "title": "Google Maps",
+    "year": 2005,
+    "yearLabel": "2004–05",
+    "category": "communication",
+    "summary": "A web map that could be dragged and zoomed smoothly in the browser, begun as a desktop program by two Danish brothers at a Sydney start-up; it made online maps and directions an everyday tool for over a billion people.",
+    "location": {
+      "place": "Sydney",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -33.87,
+      "lng": 151.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lars Rasmussen",
+        "wiki": "Lars Rasmussen (software developer)",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        }
+      },
+      {
+        "name": "Jens Eilstrup Rasmussen",
+        "wiki": "Jens Eilstrup Rasmussen",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        }
+      }
+    ],
+    "wiki": "Google Maps"
+  },
+  {
+    "id": "skype",
+    "title": "Skype internet calling",
+    "year": 2003,
+    "yearLabel": "2003",
+    "category": "communication",
+    "summary": "Free voice and later video calls over the Internet using a peer-to-peer network; founded by a Swede and a Dane and built by Estonian programmers including Priit Kasesalu and Toivo Annus, it made international calling nearly free.",
+    "location": {
+      "place": "Tallinn",
+      "country": "Estonia",
+      "iso2": "EE",
+      "lat": 59.44,
+      "lng": 24.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Niklas Zennström",
+        "wiki": "Niklas Zennström",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Järfälla",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.43,
+          "lng": 17.83
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Järfälla",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.43,
+          "lng": 17.83,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Janus Friis",
+        "wiki": "Janus Friis",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ahti Heinla",
+        "wiki": "Ahti Heinla",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Estonia",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59,
+          "lng": 26
+        },
+        "ethnicity": "Estonian",
+        "heritage": {
+          "place": "Estonia",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59,
+          "lng": 26,
+          "precision": "country"
+        }
+      },
+      {
+        "name": "Jaan Tallinn",
+        "wiki": "Jaan Tallinn",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Tallinn",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.44,
+          "lng": 24.75
+        },
+        "ethnicity": "Estonian",
+        "heritage": {
+          "place": "Tallinn",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.44,
+          "lng": 24.75,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Skype"
+  },
+  {
+    "id": "youtube",
+    "title": "YouTube video sharing",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "communication",
+    "summary": "A website where anyone could upload a video and embed it in other pages, started by three former PayPal employees; it made online video mainstream and became the second-most-visited website in the world.",
+    "location": {
+      "place": "San Mateo, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.56,
+      "lng": -122.32
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chad Hurley",
+        "wiki": "Chad Hurley",
+        "born": 1977,
+        "died": null,
+        "birthplace": {
+          "place": "Reading, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.34,
+          "lng": -75.93
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Steve Chen",
+        "wiki": "Steve Chen",
+        "born": 1978,
+        "died": null,
+        "birthplace": {
+          "place": "Taipei",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 25.04,
+          "lng": 121.56
+        },
+        "ethnicity": "Taiwanese",
+        "heritage": {
+          "place": "Taipei",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 25.04,
+          "lng": 121.56,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jawed Karim",
+        "wiki": "Jawed Karim",
+        "born": 1979,
+        "died": null,
+        "birthplace": {
+          "place": "Merseburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.35,
+          "lng": 11.99
+        },
+        "ethnicity": "German-Bangladeshi",
+        "heritage": {
+          "place": "Bangladesh",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 23.68,
+          "lng": 90.36,
+          "precision": "country"
+        },
+        "heritageNote": "Bangladeshi father and German mother; heritage follows the paternal line."
+      }
+    ],
+    "wiki": "YouTube"
+  },
+  {
+    "id": "whatsapp",
+    "title": "WhatsApp mobile messaging",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "communication",
+    "summary": "A smartphone messenger that sent texts, photos and later calls over the Internet using a phone number as identity, replacing costly SMS; it became the world's most popular messaging app, with about 3 billion users.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jan Koum",
+        "wiki": "Jan Koum",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "Kyiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52
+        },
+        "ethnicity": "Ukrainian Jewish",
+        "heritage": {
+          "place": "Kyiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Kyiv to a Jewish family; emigrated to California at 16."
+      },
+      {
+        "name": "Brian Acton",
+        "wiki": "Brian Acton",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.34,
+          "lng": -85.58
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "WhatsApp"
+  },
+  {
+    "id": "spotify",
+    "title": "Spotify music streaming",
+    "year": 2008,
+    "yearLabel": "2006–08",
+    "category": "communication",
+    "summary": "A music streaming service with a free, ad-supported tier and paid subscriptions, offering instant access to a huge licensed catalogue; it helped turn the recording industry from downloads and piracy to streaming.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daniel Ek",
+        "wiki": "Daniel Ek",
+        "born": 1983,
+        "died": null,
+        "birthplace": {
+          "place": "Stockholm (Vantör)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.26,
+          "lng": 18.04
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm (Vantör)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.26,
+          "lng": 18.04,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Martin Lorentzon",
+        "wiki": "Martin Lorentzon",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Åsenhöga, Gnosjö",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.41,
+          "lng": 13.8
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Åsenhöga, Gnosjö",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.41,
+          "lng": 13.8,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Spotify"
+  }
+]

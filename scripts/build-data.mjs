@@ -114,6 +114,12 @@ const WOMEN_FILE = path.resolve(RAW, "../people/women.json");
 const women = new Set(fs.existsSync(WOMEN_FILE) ? JSON.parse(fs.readFileSync(WOMEN_FILE, "utf8")).map((w) => w.name) : []);
 const womenSeen = new Set();
 
+// verified Wikipedia article titles kept outside the research files: data/sources/records.json { id: title },
+// data/sources/people.json { name: title }. A title set on a record or person itself wins.
+const readMap = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {});
+const wikiRecords = readMap(path.resolve(RAW, "../sources/records.json"));
+const wikiPeople = readMap(path.resolve(RAW, "../sources/people.json"));
+
 const AWARDS_DIR = path.resolve(RAW, "../awards");
 const awardTags = fs.existsSync(AWARDS_DIR)
   ? fs.readdirSync(AWARDS_DIR).filter((f) => f.endsWith(".json")).sort().flatMap((f) => JSON.parse(fs.readFileSync(path.join(AWARDS_DIR, f), "utf8")))
@@ -150,6 +156,8 @@ for (const f of files) {
     const rec = {
       id: r.id, title: r.title, year: r.year, yearLabel: r.yearLabel, category: r.category,
       summary: r.summary, attribution: r.attribution, location: cleanPlace(r.location),
+      ...((r.wiki || wikiRecords[r.id]) ? { wiki: r.wiki || wikiRecords[r.id] } : {}),
+      ...(r.sources?.length ? { sources: r.sources } : {}),
       ...((r.awards?.length || tagsById.has(r.id)) ? { awards: mergeAwards(r.awards, tagsById.get(r.id)) } : {}),
       people: r.people.map((p) => {
         const { group, how } = groupFor(p);
@@ -163,6 +171,7 @@ for (const f of files) {
           ethnicity: p.ethnicity, heritage: cleanPlace(p.heritage), group,
           ...(p.heritageNote ? { heritageNote: p.heritageNote } : {}),
           ...(woman ? { woman: true } : {}),
+          ...((p.wiki || (r.attribution !== "culture" && wikiPeople[p.name])) ? { wiki: p.wiki || wikiPeople[p.name] } : {}),
         };
       }),
     };

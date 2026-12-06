@@ -1,0 +1,1647 @@
+[
+  {
+    "id": "corneal-transplant-zirm",
+    "title": "First successful corneal transplant",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "medicine",
+    "summary": "Eduard Zirm performed the first successful corneal transplant at the eye clinic in Olomouc, now in the Czech Republic. It was one of the first kinds of transplant surgery to succeed in humans, half a century before the first successful kidney transplant.",
+    "location": {
+      "place": "Olomouc",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 49.59,
+      "lng": 17.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eduard Zirm",
+        "born": 1863,
+        "died": 1944,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "wiki": "Eduard Zirm"
+      }
+    ],
+    "wiki": "Corneal transplantation"
+  },
+  {
+    "id": "surgical-stapler-hultl",
+    "title": "Surgical stapler",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "medicine",
+    "summary": "Hümér Hültl, called the father of surgical stapling, built the first surgical stapler with Victor Fischer in Budapest. Their 1908 prototype weighed 3.6 kg and took two hours to assemble and load, but it began a technique now used on the bowel, stomach and lungs.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hümér Hültl",
+        "born": 1868,
+        "died": 1940,
+        "birthplace": {
+          "place": "Felsőbánya (now Baia Sprie)",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.66,
+          "lng": 23.69
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Felsőbánya (now Baia Sprie)",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.66,
+          "lng": 23.69,
+          "precision": "city"
+        },
+        "wiki": "Hümér Hültl"
+      }
+    ],
+    "wiki": "Surgical staple"
+  },
+  {
+    "id": "blood-group-inheritance",
+    "title": "Inheritance of the ABO blood groups",
+    "year": 1910,
+    "yearLabel": "c. 1910",
+    "category": "biology",
+    "summary": "At Heidelberg, Emil von Dungern and his assistant Ludwik Hirszfeld typed 348 people from 72 families and showed that groups A and B never appear in a child unless a parent carries them: ABO blood groups follow Mendel's laws of inheritance.",
+    "location": {
+      "place": "Heidelberg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.4,
+      "lng": 8.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Emil von Dungern",
+        "born": 1867,
+        "died": 1961,
+        "birthplace": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.93,
+          "precision": "city"
+        },
+        "wiki": "Emil von Dungern"
+      },
+      {
+        "name": "Ludwik Hirszfeld",
+        "born": 1884,
+        "died": 1954,
+        "birthplace": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46
+        },
+        "ethnicity": "Polish Jewish",
+        "heritage": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46,
+          "precision": "city"
+        },
+        "wiki": "Ludwik Hirszfeld"
+      }
+    ],
+    "wiki": "Ludwik Hirszfeld"
+  },
+  {
+    "id": "semple-rabies-vaccine",
+    "title": "Semple rabies vaccine",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "medicine",
+    "summary": "David Semple, founder of the Pasteur Institute at Kasauli in India, made a rabies vaccine from the brains of sheep that had been infected and then killed. The Semple vaccine was simple to produce, though its crude nerve tissue could cause side effects such as paralysis.",
+    "location": {
+      "place": "Kasauli, Himachal Pradesh",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 30.9,
+      "lng": 76.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Semple",
+        "born": 1856,
+        "died": 1937,
+        "birthplace": {
+          "place": "Derry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.99,
+          "lng": -7.34
+        },
+        "ethnicity": "Irish (Ulster)",
+        "heritage": {
+          "place": "Derry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.99,
+          "lng": -7.34,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Derry, son of William Semple of Castlederg, County Tyrone.",
+        "wiki": "David Semple"
+      }
+    ],
+    "wiki": "David Semple"
+  },
+  {
+    "id": "pellagra-diet-goldberger",
+    "title": "Pellagra traced to poor diet",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "medicine",
+    "summary": "Sent by the US Surgeon General in 1914 to investigate pellagra, then endemic in the American South, Joseph Goldberger showed through studies in Mississippi orphanages, an asylum and a prison farm that it came from poor diet, not infection, linking the disease to poverty.",
+    "location": {
+      "place": "Mississippi",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.74,
+      "lng": -89.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Goldberger",
+        "born": 1874,
+        "died": 1929,
+        "birthplace": {
+          "place": "Girált (now Giraltovce)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 49.11,
+          "lng": 21.52
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Girált (now Giraltovce)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 49.11,
+          "lng": 21.52,
+          "precision": "city"
+        },
+        "heritageNote": "Born into a Jewish family in Girált, Kingdom of Hungary; emigrated to New York as a child.",
+        "wiki": "Joseph Goldberger"
+      }
+    ],
+    "wiki": "Joseph Goldberger"
+  },
+  {
+    "id": "phage-discovery",
+    "title": "Discovery of bacteriophages",
+    "year": 1915,
+    "yearLabel": "1915–1917",
+    "category": "biology",
+    "summary": "Frederick Twort in London (1915) and Félix d'Hérelle in Paris (1917) independently found an invisible agent that passes through filters and destroys bacteria: viruses now called bacteriophages. D'Hérelle saw them appear in dysentery patients shortly before they recovered.",
+    "location": {
+      "place": "Brown Institution, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.48,
+      "lng": -0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederick Twort",
+        "born": 1877,
+        "died": 1950,
+        "birthplace": {
+          "place": "Camberley, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.34,
+          "lng": -0.74
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Camberley, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.34,
+          "lng": -0.74,
+          "precision": "city"
+        },
+        "wiki": "Frederick Twort"
+      },
+      {
+        "name": "Félix d'Hérelle",
+        "born": 1873,
+        "died": 1949,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French (French-Canadian)",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Félix d'Hérelle"
+      }
+    ],
+    "wiki": "Bacteriophage"
+  },
+  {
+    "id": "heparin",
+    "title": "Heparin anticoagulant",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "medicine",
+    "summary": "Johns Hopkins medical student Jay McLean, working under physiologist William Henry Howell, isolated an anticoagulant from dog liver. Howell named it heparin in 1918; once purified, it entered clinical trials in 1935 and is still used to stop clotting in surgery and dialysis.",
+    "location": {
+      "place": "Johns Hopkins University, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jay McLean",
+        "born": 1890,
+        "died": 1957,
+        "birthplace": {
+          "place": "San Francisco, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.78,
+          "lng": -122.42
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Son of physician John T. McLean. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Jay McLean"
+      },
+      {
+        "name": "William Henry Howell",
+        "born": 1860,
+        "died": 1945,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.62
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Henry Howell"
+      }
+    ],
+    "wiki": "Heparin"
+  },
+  {
+    "id": "blood-groups-populations-hirszfeld",
+    "title": "Blood group differences between populations",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "biology",
+    "summary": "Working as doctors on the Salonika front in the First World War, Ludwik Hirszfeld and his wife Hanna typed the blood of people of many nationalities. Their 1919 Lancet report was the first to show that blood group frequencies differ between populations.",
+    "location": {
+      "place": "Salonika (now Thessaloniki)",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 40.64,
+      "lng": 22.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludwik Hirszfeld",
+        "born": 1884,
+        "died": 1954,
+        "birthplace": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46
+        },
+        "ethnicity": "Polish Jewish",
+        "heritage": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46,
+          "precision": "city"
+        },
+        "wiki": "Ludwik Hirszfeld"
+      }
+    ],
+    "wiki": "Ludwik Hirszfeld"
+  },
+  {
+    "id": "eliava-phage-therapy-institute",
+    "title": "Eliava Institute for phage therapy",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "medicine",
+    "summary": "After working with Félix d'Hérelle at the Pasteur Institute, George Eliava founded the Institute of Bacteriology in Tbilisi, devoted to treating infections with bacteriophages. Now the Eliava Institute, it kept phage therapy going after antibiotics displaced it elsewhere.",
+    "location": {
+      "place": "Tbilisi",
+      "country": "Georgia",
+      "iso2": "GE",
+      "lat": 41.72,
+      "lng": 44.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Eliava",
+        "born": 1892,
+        "died": 1937,
+        "birthplace": {
+          "place": "Sachkhere",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 42.34,
+          "lng": 43.41
+        },
+        "ethnicity": "Georgian",
+        "heritage": {
+          "place": "Sachkhere",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 42.34,
+          "lng": 43.41,
+          "precision": "city"
+        },
+        "wiki": "George Eliava"
+      }
+    ],
+    "wiki": "Phage therapy"
+  },
+  {
+    "id": "diphtheria-tetanus-toxoid",
+    "title": "Diphtheria and tetanus toxoids",
+    "year": 1923,
+    "yearLabel": "1920s",
+    "category": "medicine",
+    "summary": "Gaston Ramon of the Pasteur Institute found that formaldehyde turns diphtheria and tetanus toxins into harmless toxoids that still train the immune system. His inactivation method, developed with P. Descombey for tetanus, is in its essentials still used to make these vaccines.",
+    "location": {
+      "place": "Pasteur Institute, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gaston Ramon",
+        "born": 1886,
+        "died": 1963,
+        "birthplace": {
+          "place": "Bellechaume, Yonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.04,
+          "lng": 3.61
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bellechaume, Yonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.04,
+          "lng": 3.61,
+          "precision": "city"
+        },
+        "wiki": "Gaston Ramon"
+      }
+    ],
+    "wiki": "Gaston Ramon"
+  },
+  {
+    "id": "autojektor-brukhonenko",
+    "title": "Autojektor heart–lung machine",
+    "year": 1926,
+    "yearLabel": "1920s",
+    "category": "medicine",
+    "summary": "Sergei Brukhonenko built the autojektor, one of the first heart–lung machines, and tested it on dogs in Moscow from the 1920s with mixed results. His research was vital to the later development of open-heart surgery in the Soviet Union.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sergei Brukhonenko",
+        "born": 1890,
+        "died": 1960,
+        "birthplace": {
+          "place": "Kozlov (now Michurinsk)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.89,
+          "lng": 40.49
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kozlov (now Michurinsk)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.89,
+          "lng": 40.49,
+          "precision": "city"
+        },
+        "wiki": "Sergei Brukhonenko"
+      }
+    ],
+    "wiki": "Sergei Brukhonenko"
+  },
+  {
+    "id": "cerebral-angiography",
+    "title": "Cerebral angiography",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "medicine",
+    "summary": "At the University of Lisbon, Egas Moniz injected a contrast agent into the carotid artery so that X-rays showed the blood vessels of the brain, and helped develop Thorotrast for the purpose. The method reveals aneurysms and malformations of the brain's arteries.",
+    "location": {
+      "place": "University of Lisbon, Lisbon",
+      "country": "Portugal",
+      "iso2": "PT",
+      "lat": 38.75,
+      "lng": -9.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "António Egas Moniz",
+        "born": 1874,
+        "died": 1955,
+        "birthplace": {
+          "place": "Avanca",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.8,
+          "lng": -8.57
+        },
+        "ethnicity": "Portuguese",
+        "heritage": {
+          "place": "Avanca",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.8,
+          "lng": -8.57,
+          "precision": "city"
+        },
+        "wiki": "António Egas Moniz"
+      }
+    ],
+    "wiki": "Cerebral angiography"
+  },
+  {
+    "id": "iron-lung",
+    "title": "Iron lung (Drinker respirator)",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "medicine",
+    "summary": "Philip Drinker and Louis Agassiz Shaw of the Harvard School of Public Health built the first widely used iron lung, a sealed chamber whose changing air pressure makes the patient breathe. First used at Boston Children's Hospital on 12 October 1928, it kept paralysed polio patients alive.",
+    "location": {
+      "place": "Harvard School of Public Health, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.34,
+      "lng": -71.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Philip Drinker",
+        "born": 1894,
+        "died": 1972,
+        "birthplace": {
+          "place": "Haverford, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.01,
+          "lng": -75.29
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Philip Drinker"
+      },
+      {
+        "name": "Louis Agassiz Shaw Jr.",
+        "born": 1886,
+        "died": 1940,
+        "birthplace": {
+          "place": "Chestnut Hill, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.33,
+          "lng": -71.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Great-grandson of the Swiss naturalist Louis Agassiz. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Louis Agassiz Shaw Jr."
+      }
+    ],
+    "wiki": "Iron lung"
+  },
+  {
+    "id": "aschheim-zondek-pregnancy-test",
+    "title": "Aschheim–Zondek pregnancy test",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "medicine",
+    "summary": "Selmar Aschheim and Bernhard Zondek at the Berlin Charité found the hormone hCG in the urine of pregnant women and built the first reliable pregnancy test on it: urine from a pregnant woman made the ovaries of immature female mice mature.",
+    "location": {
+      "place": "Charité, Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.53,
+      "lng": 13.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Selmar Aschheim",
+        "born": 1878,
+        "died": 1965,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38
+        },
+        "ethnicity": "German Jewish",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38,
+          "precision": "city"
+        },
+        "wiki": "Selmar Aschheim"
+      },
+      {
+        "name": "Bernhard Zondek",
+        "born": 1891,
+        "died": 1966,
+        "birthplace": {
+          "place": "Wronke, Posen (now Wronki)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.71,
+          "lng": 16.38
+        },
+        "ethnicity": "German Jewish",
+        "heritage": {
+          "place": "Wronke, Posen (now Wronki)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.71,
+          "lng": 16.38,
+          "precision": "city"
+        },
+        "wiki": "Bernhard Zondek"
+      }
+    ],
+    "wiki": "Rabbit test"
+  },
+  {
+    "id": "blood-bank-yudin",
+    "title": "First blood bank",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "medicine",
+    "summary": "Sergei Yudin performed the first transfusion of blood from a recently deceased donor on 23 March 1930, and that year set up the world's first blood bank at Moscow's Sklifosovsky Institute, a model for blood banks across the Soviet Union and abroad.",
+    "location": {
+      "place": "Sklifosovsky Institute, Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.78,
+      "lng": 37.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sergei Yudin",
+        "born": 1891,
+        "died": 1954,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Sergei Yudin (surgeon)"
+      }
+    ],
+    "wiki": "Blood bank"
+  },
+  {
+    "id": "typhus-vaccine-weigl",
+    "title": "Typhus vaccine from lice",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "medicine",
+    "summary": "Rudolf Weigl in Lwów devised the first effective vaccine against epidemic typhus, grown in lice. Under Nazi occupation his institute was ordered to mass-produce it, and by hiring people at risk to feed his lice he sheltered many; he was named Righteous Among the Nations.",
+    "location": {
+      "place": "Lwów (now Lviv)",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.84,
+      "lng": 24.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf Weigl",
+        "born": 1883,
+        "died": 1957,
+        "birthplace": {
+          "place": "Prerau (now Přerov), Moravia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.46,
+          "lng": 17.45
+        },
+        "ethnicity": "Austrian (Moravian German); Polish by adoption",
+        "heritage": {
+          "place": "Prerau (now Přerov), Moravia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.46,
+          "lng": 17.45,
+          "precision": "city"
+        },
+        "heritageNote": "Born to Austrian parents of Austro-Moravian descent; raised in Poland and adopted Polish language and culture.",
+        "wiki": "Rudolf Weigl"
+      }
+    ],
+    "wiki": "Rudolf Weigl"
+  },
+  {
+    "id": "cadaver-cornea-filatov",
+    "title": "Corneal grafts from deceased donors",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "medicine",
+    "summary": "On 6 May 1931, after attempts going back to 1912, Vladimir Filatov successfully grafted a patient's eye with corneal tissue from a deceased donor. Using cadaver corneas made the operation far more widely available.",
+    "location": {
+      "place": "Odessa",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 46.48,
+      "lng": 30.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Filatov",
+        "born": 1875,
+        "died": 1956,
+        "birthplace": {
+          "place": "Mikhaylovka, Penza Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.29,
+          "lng": 45.49
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Mikhaylovka, Penza Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.29,
+          "lng": 45.49,
+          "precision": "city"
+        },
+        "wiki": "Vladimir Filatov"
+      }
+    ],
+    "wiki": "Corneal transplantation"
+  },
+  {
+    "id": "kwashiorkor",
+    "title": "Kwashiorkor described as protein deficiency",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "medicine",
+    "summary": "Treating children on the Gold Coast (now Ghana), Jamaican doctor Cicely Williams gave the first formal description of kwashiorkor and linked it to lack of protein after weaning. She took its name from the Ga language: the disease of the deposed child.",
+    "location": {
+      "place": "Gold Coast (now Ghana)",
+      "country": "Ghana",
+      "iso2": "GH",
+      "lat": 5.6,
+      "lng": -0.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cicely Williams",
+        "born": 1893,
+        "died": 1992,
+        "birthplace": {
+          "place": "Kew Park, Darliston, Westmoreland",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.27,
+          "lng": -78.03
+        },
+        "ethnicity": "Jamaican (white Jamaican)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Family had lived in Jamaica for generations. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Cicely Williams"
+      }
+    ],
+    "wiki": "Kwashiorkor"
+  },
+  {
+    "id": "chloroquine",
+    "title": "Chloroquine antimalarial",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "medicine",
+    "summary": "Hans Andersag and colleagues at Bayer's laboratories in Elberfeld synthesised resochin, later known as chloroquine. Introduced into clinical practice in 1947 to prevent malaria, it became one of the most important drugs against the disease.",
+    "location": {
+      "place": "Bayer laboratories, Elberfeld (Wuppertal)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.26,
+      "lng": 7.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Andersag",
+        "born": 1902,
+        "died": 1955,
+        "birthplace": {
+          "place": "Lana, South Tyrol",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.62,
+          "lng": 11.15
+        },
+        "ethnicity": "German (South Tyrolean)",
+        "heritage": {
+          "place": "Lana, South Tyrol",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.62,
+          "lng": 11.15,
+          "precision": "city"
+        },
+        "wiki": "Hans Andersag"
+      }
+    ],
+    "wiki": "Chloroquine"
+  },
+  {
+    "id": "barcelona-transfusion-service",
+    "title": "Barcelona blood transfusion service",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "medicine",
+    "summary": "At the start of the Spanish Civil War, Frederic Duran i Jordà set up a transfusion service in Barcelona that collected and stored donated blood for the wounded. In 30 months it registered almost 30,000 donors and processed 9,000 litres of blood.",
+    "location": {
+      "place": "Barcelona",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 41.39,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frederic Durán-Jordà",
+        "born": 1905,
+        "died": 1957,
+        "birthplace": {
+          "place": "Barcelona",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.38,
+          "lng": 2.18
+        },
+        "ethnicity": "Catalan",
+        "heritage": {
+          "place": "Barcelona",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.38,
+          "lng": 2.18,
+          "precision": "city"
+        },
+        "wiki": "Frederic Durán-Jordà"
+      }
+    ],
+    "wiki": "Frederic Durán-Jordà"
+  },
+  {
+    "id": "capacitor-defibrillation-gurvich",
+    "title": "Capacitor-discharge defibrillation",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "medicine",
+    "summary": "Naum Gurvich and G. Yunyev showed in animals that a single discharge from a capacitor could stop ventricular fibrillation. Gurvich's pulse defibrillator went into serial production in the Soviet Union in 1952, and the capacitor discharge became the basis of later defibrillators.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Naum Gurvich",
+        "born": 1905,
+        "died": 1981,
+        "birthplace": {
+          "place": "Timkovichi, near Minsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.07,
+          "lng": 26.99
+        },
+        "ethnicity": "Belarusian Jewish",
+        "heritage": {
+          "place": "Timkovichi, near Minsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.07,
+          "lng": 26.99,
+          "precision": "city"
+        },
+        "wiki": "Naum Gurvich"
+      }
+    ],
+    "wiki": "Naum Gurvich"
+  },
+  {
+    "id": "radioiodine-therapy",
+    "title": "Radioactive iodine therapy",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "medicine",
+    "summary": "In early 1941 at Massachusetts General Hospital, Saul Hertz gave the first therapeutic dose of radioactive iodine to a patient with Graves' disease, exploiting the thyroid's uptake of iodine. It became a standard treatment and the first targeted radionuclide therapy.",
+    "location": {
+      "place": "Massachusetts General Hospital, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Saul Hertz",
+        "born": 1905,
+        "died": 1950,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Golub-Dobrzyń",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.11,
+          "lng": 19.05,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Jewish immigrants from Golub-Dobrzyń, Poland.",
+        "wiki": "Saul Hertz"
+      }
+    ],
+    "wiki": "Saul Hertz"
+  },
+  {
+    "id": "curare-anaesthesia",
+    "title": "Muscle relaxants in anaesthesia (curare)",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "medicine",
+    "summary": "On 23 January 1942 at the Montreal Homeopathic Hospital, Harold Griffith and resident Enid Johnson gave curare during an operation to relax the patient's muscles. It was the first use of a muscle relaxant in anaesthesia, now a routine part of surgery.",
+    "location": {
+      "place": "Montreal Homeopathic Hospital, Montreal",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -73.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harold Griffith",
+        "born": 1894,
+        "died": 1985,
+        "birthplace": {
+          "place": "Montreal, Quebec",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.57
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Montreal physician Alexander Randall Griffith. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harold Griffith"
+      }
+    ],
+    "wiki": "Harold Griffith"
+  },
+  {
+    "id": "lidocaine",
+    "title": "Lidocaine local anaesthetic",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "medicine",
+    "summary": "Chemist Nils Löfgren at Stockholm University synthesised lidocaine (Xylocaine), the first amino-amide local anaesthetic, and his co-worker Bengt Lundqvist tested it on himself. Astra began selling it in 1948.",
+    "location": {
+      "place": "Stockholm University, Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.36,
+      "lng": 18.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nils Löfgren",
+        "born": 1913,
+        "died": 1967,
+        "birthplace": {
+          "place": "Åtvidaberg",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.2,
+          "lng": 16.0
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Åtvidaberg",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.2,
+          "lng": 16.0,
+          "precision": "city"
+        },
+        "wiki": "Nils Löfgren"
+      }
+    ],
+    "wiki": "Lidocaine"
+  },
+  {
+    "id": "pas-tuberculosis",
+    "title": "PAS (para-aminosalicylic acid) for tuberculosis",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "medicine",
+    "summary": "Knowing that the tuberculosis bacterium avidly consumes salicylic acid, Jörgen Lehmann in Gothenburg reasoned that a close analogue would block it, and late in 1944 tried para-aminosalicylic acid as an oral treatment. With streptomycin it was the first effective TB therapy.",
+    "location": {
+      "place": "Sahlgrenska Hospital, Gothenburg",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 57.68,
+      "lng": 11.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jörgen Lehmann",
+        "born": 1898,
+        "died": 1989,
+        "birthplace": null,
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not documented. Danish; professor in Aarhus, then in Gothenburg, Sweden, from 1938.",
+        "wiki": "Jörgen Lehmann"
+      }
+    ],
+    "wiki": "4-Aminosalicylic acid"
+  },
+  {
+    "id": "cephalosporins",
+    "title": "Cephalosporin antibiotics",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "medicine",
+    "summary": "In July 1945 Giuseppe Brotzu found a mould in the sea near a sewage outlet at Cagliari, Sardinia, whose secretions killed bacteria. Edward Abraham and Guy Newton in Oxford later isolated cephalosporin C, the parent of a large family of antibiotics.",
+    "location": {
+      "place": "Cagliari, Sardinia",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 39.22,
+      "lng": 9.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giuseppe Brotzu",
+        "born": 1895,
+        "died": 1976,
+        "birthplace": {
+          "place": "Cagliari, Sardinia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 39.22,
+          "lng": 9.12
+        },
+        "ethnicity": "Italian (Sardinian)",
+        "heritage": {
+          "place": "Cagliari, Sardinia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 39.22,
+          "lng": 9.12,
+          "precision": "city"
+        },
+        "wiki": "Giuseppe Brotzu"
+      }
+    ],
+    "wiki": "Cephalosporin"
+  },
+  {
+    "id": "water-fluoridation",
+    "title": "Community water fluoridation",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "medicine",
+    "summary": "After showing that children in towns with natural fluoride in their water had far fewer cavities, H. Trendley Dean of the US National Institute of Health led the first controlled trial of adding fluoride to a public supply, in Grand Rapids, Michigan, from 25 January 1945.",
+    "location": {
+      "place": "Grand Rapids, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.96,
+      "lng": -85.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "H. Trendley Dean",
+        "born": 1893,
+        "died": 1962,
+        "birthplace": {
+          "place": "Winstanley Park (now East St. Louis), Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.63,
+          "lng": -90.16
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "H. Trendley Dean"
+      }
+    ],
+    "wiki": "Water fluoridation"
+  },
+  {
+    "id": "chlortetracycline",
+    "title": "Chlortetracycline, the first tetracycline",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "medicine",
+    "summary": "At Lederle Laboratories, Benjamin Duggar found that an actinomycete from the soil of the University of Missouri's Sanborn Field made a golden antibiotic, Aureomycin. Discovered under Duggar and Yellapragada Subbarow, it was the first of the tetracyclines.",
+    "location": {
+      "place": "Lederle Laboratories, Pearl River, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.06,
+      "lng": -74.02
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Benjamin Minge Duggar",
+        "born": 1872,
+        "died": 1956,
+        "birthplace": {
+          "place": "Gallion, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.5,
+          "lng": -87.72
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Benjamin Minge Duggar"
+      },
+      {
+        "name": "Yellapragada Subbarow",
+        "born": 1895,
+        "died": 1948,
+        "birthplace": {
+          "place": "Bhimavaram, Andhra Pradesh",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.54,
+          "lng": 81.52
+        },
+        "ethnicity": "Telugu",
+        "heritage": {
+          "place": "Bhimavaram, Andhra Pradesh",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.54,
+          "lng": 81.52,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated from India to the US in 1923.",
+        "wiki": "Yellapragada Subbarow"
+      }
+    ],
+    "wiki": "Chlortetracycline"
+  },
+  {
+    "id": "coombs-test",
+    "title": "Coombs (antiglobulin) test",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "medicine",
+    "summary": "Robin Coombs, Arthur Mourant and Robert Race described the antiglobulin test, which detects antibodies stuck to red blood cells or circulating in the blood. It is used to diagnose Rh disease of newborns and autoimmune anaemia, and to match blood for transfusion.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robin Coombs",
+        "born": 1921,
+        "died": 2006,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Robin Coombs"
+      },
+      {
+        "name": "Arthur Mourant",
+        "born": 1904,
+        "died": 1994,
+        "birthplace": {
+          "place": "La Hougue Bie, Jersey",
+          "country": "Jersey",
+          "iso2": "JE",
+          "lat": 49.2,
+          "lng": -2.06
+        },
+        "ethnicity": "Jersey (Channel Islander)",
+        "heritage": {
+          "place": "La Hougue Bie, Jersey",
+          "country": "Jersey",
+          "iso2": "JE",
+          "lat": 49.2,
+          "lng": -2.06,
+          "precision": "city"
+        },
+        "wiki": "Arthur Mourant"
+      },
+      {
+        "name": "Robert Russell Race",
+        "born": 1907,
+        "died": 1984,
+        "birthplace": {
+          "place": "Kingston upon Hull",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -0.33
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kingston upon Hull",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -0.33,
+          "precision": "city"
+        },
+        "wiki": "Robert Russell Race"
+      }
+    ],
+    "wiki": "Coombs test"
+  },
+  {
+    "id": "first-human-defibrillation",
+    "title": "First defibrillation of a human heart",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "medicine",
+    "summary": "When a 14-year-old boy's heart went into fibrillation at the end of an operation in Cleveland, surgeon Claude Beck shocked it with internal paddles from a defibrillator he had designed, restoring its rhythm. It was the first successful defibrillation of a human.",
+    "location": {
+      "place": "Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claude Beck",
+        "born": 1894,
+        "died": 1971,
+        "birthplace": {
+          "place": "Shamokin, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.79,
+          "lng": -76.56
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Claude Beck"
+      }
+    ],
+    "wiki": "Defibrillation"
+  },
+  {
+    "id": "randomised-controlled-trial",
+    "title": "Randomised controlled trial",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "medicine",
+    "summary": "The Medical Research Council's trial of streptomycin for pulmonary tuberculosis, published in 1948 with Austin Bradford Hill as statistician, assigned patients to treatment by chance. It is generally accepted as the first modern randomised controlled trial in medicine.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Austin Bradford Hill",
+        "born": 1897,
+        "died": 1991,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Austin Bradford Hill"
+      }
+    ],
+    "wiki": "Randomized controlled trial"
+  },
+  {
+    "id": "lithium-mania",
+    "title": "Lithium treatment for mania",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "medicine",
+    "summary": "At Bundoora Repatriation Mental Hospital in Melbourne, John Cade found that lithium salts calmed mania and published in 1949. At a time when mania was treated with electroconvulsive therapy and lobotomy, it was the first effective medicine for a mental illness.",
+    "location": {
+      "place": "Bundoora, Melbourne",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -37.7,
+      "lng": 145.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Cade",
+        "born": 1912,
+        "died": 1980,
+        "birthplace": {
+          "place": "Murtoa, Victoria",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -36.6,
+          "lng": 142.48
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Murtoa's GP David Cade. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Cade"
+      }
+    ],
+    "wiki": "Lithium (medication)"
+  },
+  {
+    "id": "warfarin",
+    "title": "Warfarin anticoagulant",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "medicine",
+    "summary": "Tracing a bleeding disease of cattle to spoiled sweet clover, Karl Paul Link's laboratory in Madison identified the anticoagulant dicoumarol in 1940 and then developed the stronger warfarin, sold as a rat poison from 1948 and approved for human use in 1954.",
+    "location": {
+      "place": "University of Wisconsin, Madison",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.08,
+      "lng": -89.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Paul Link",
+        "born": 1901,
+        "died": 1978,
+        "birthplace": {
+          "place": "La Porte, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.61,
+          "lng": -86.72
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a Lutheran minister of German descent.",
+        "wiki": "Karl Paul Link"
+      }
+    ],
+    "wiki": "Warfarin"
+  },
+  {
+    "id": "rauwolfia-hypertension",
+    "title": "Rauwolfia (reserpine) for high blood pressure",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "medicine",
+    "summary": "Bombay cardiologist Rustom Jal Vakil pioneered treating high blood pressure with Indian snakeroot, Rauvolfia serpentina, long used in India for insanity. Its alkaloid reserpine, isolated in 1952, became a widely used antihypertensive and won Vakil a Lasker Award.",
+    "location": {
+      "place": "Bombay (now Mumbai)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 18.94,
+      "lng": 72.83
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rustom Jal Vakil",
+        "born": 1911,
+        "died": 1974,
+        "birthplace": {
+          "place": "Bombay (now Mumbai)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 19.08,
+          "lng": 72.88
+        },
+        "ethnicity": "Parsi",
+        "heritage": {
+          "place": "Bombay (now Mumbai)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 19.08,
+          "lng": 72.88,
+          "precision": "city"
+        },
+        "heritageNote": "Parsis descend from Zoroastrian Persians who migrated to India.",
+        "wiki": "Rustom Jal Vakil"
+      }
+    ],
+    "wiki": "Rustom Jal Vakil"
+  },
+  {
+    "id": "smoking-lung-cancer",
+    "title": "Smoking shown to cause lung cancer",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "medicine",
+    "summary": "Richard Doll and Austin Bradford Hill's 1950 case-control study, comparing lung cancer patients with matched controls, linked cigarette smoking to the disease. Their British Doctors Study of 40,701 physicians, begun in 1951, gave convincing proof by 1956.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Richard Doll",
+        "born": 1912,
+        "died": 2005,
+        "birthplace": {
+          "place": "Hampton, Middlesex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.37
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hampton, Middlesex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.37,
+          "precision": "city"
+        },
+        "wiki": "Richard Doll"
+      },
+      {
+        "name": "Austin Bradford Hill",
+        "born": 1897,
+        "died": 1991,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Austin Bradford Hill"
+      }
+    ],
+    "wiki": "British Doctors Study"
+  }
+]

@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "gedser-wind-turbine",
+    "title": "Gedser wind turbine (Danish concept)",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "energy",
+    "summary": "Johannes Juul's 200 kW grid-connected turbine had three stall-regulated blades, an asynchronous generator and his own emergency tip brakes; it ran for a decade and set the pattern of modern wind turbines.",
+    "location": {
+      "place": "Gedser, Falster",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 54.57,
+      "lng": 11.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Juul",
+        "born": 1887,
+        "died": 1969,
+        "birthplace": {
+          "place": "Ormslev",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.12,
+          "lng": 10.06
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Ormslev",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.12,
+          "lng": 10.06,
+          "precision": "city"
+        },
+        "wiki": "Johannes Juul"
+      }
+    ],
+    "wiki": "Gedser wind turbine"
+  },
+  {
+    "id": "smith-putnam-wind-turbine",
+    "title": "Smith–Putnam wind turbine",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "energy",
+    "summary": "The first megawatt-size wind turbine: a 1.25 MW machine designed by Palmer Putnam that fed a Vermont utility grid from Grandpa's Knob in 1941 and ran about 1,100 hours before a blade failed.",
+    "location": {
+      "place": "Grandpa's Knob, Castleton, Vermont",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.63,
+      "lng": -73.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Palmer Cosslett Putnam",
+        "born": 1900,
+        "died": 1984,
+        "birthplace": null,
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Of the Putnam publishing family, descended from 17th-century English settlers of Massachusetts; birthplace not documented.",
+        "wiki": "Palmer Cosslett Putnam"
+      }
+    ],
+    "wiki": "Smith–Putnam wind turbine"
+  },
+  {
+    "id": "savonius-wind-turbine",
+    "title": "Savonius wind turbine",
+    "year": 1922,
+    "yearLabel": "1922–24",
+    "category": "energy",
+    "summary": "A simple vertical-axis rotor of curved scoops that turns in wind from any direction, invented by the Finnish engineer Sigurd Savonius (sources give 1922 or 1924; patented 1926) and still used for small turbines and meters.",
+    "location": {
+      "place": "Finland",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 61.92,
+      "lng": 25.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sigurd Johannes Savonius",
+        "born": 1884,
+        "died": 1931,
+        "birthplace": {
+          "place": "Hämeenlinna",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.99,
+          "lng": 24.47
+        },
+        "ethnicity": "Finnish",
+        "heritage": {
+          "place": "Hämeenlinna",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.99,
+          "lng": 24.47,
+          "precision": "city"
+        },
+        "wiki": "Sigurd Johannes Savonius"
+      }
+    ],
+    "wiki": "Savonius wind turbine"
+  },
+  {
+    "id": "halladay-self-regulating-windpump",
+    "title": "Self-regulating farm windpump",
+    "year": 1854,
+    "yearLabel": "1854",
+    "category": "energy",
+    "summary": "Daniel Halladay's windmill turned its sails out of strong winds by itself, so it could pump water unattended; versions of it watered railways, farms and ranches across the Great Plains and beyond.",
+    "location": {
+      "place": "Ellington, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.92,
+      "lng": -72.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Halladay",
+        "born": 1826,
+        "died": 1916,
+        "birthplace": {
+          "place": "Marlboro, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.88,
+          "lng": -72.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Daniel Halladay"
+      }
+    ],
+    "wiki": "Windpump"
+  },
+  {
+    "id": "shuman-solar-thermal-power-station",
+    "title": "Parabolic-trough solar power station",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "energy",
+    "summary": "Frank Shuman's plant at Maadi, near Cairo, used long parabolic troughs to raise steam for a pump engine that lifted Nile water for cotton fields: the world's first solar thermal power station.",
+    "location": {
+      "place": "Maadi, Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.97,
+      "lng": 31.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Shuman",
+        "born": 1862,
+        "died": 1918,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Family of German origin; an uncle kept the original spelling Schumann.",
+        "wiki": "Frank Shuman"
+      }
+    ],
+    "wiki": "Frank Shuman"
+  },
+  {
+    "id": "fritts-selenium-solar-cell",
+    "title": "Selenium solar cell",
+    "year": 1883,
+    "yearLabel": "1883",
+    "category": "energy",
+    "summary": "Charles Fritts coated selenium with a thin layer of gold to make the first working selenium solar cell, about 1% efficient; an early rooftop array of his cells was reported in New York City in 1884.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Fritts",
+        "born": 1850,
+        "died": 1903,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line. Birthplace not documented.",
+        "wiki": "Charles Fritts"
+      }
+    ],
+    "wiki": "Charles Fritts"
+  },
+  {
+    "id": "saussure-solar-hot-box",
+    "title": "Solar hot box (solar cooker)",
+    "year": 1767,
+    "yearLabel": "1767",
+    "category": "energy",
+    "summary": "Horace-Bénédict de Saussure nested glass-topped boxes that trapped sunlight and reached cooking temperatures, giving the first scientific description of the principle of the solar oven.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Horace Bénédict de Saussure",
+        "born": 1740,
+        "died": 1799,
+        "birthplace": {
+          "place": "Conches, Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.18,
+          "lng": 6.17
+        },
+        "ethnicity": "Genevan (Swiss)",
+        "heritage": {
+          "place": "Conches, Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.18,
+          "lng": 6.17,
+          "precision": "city"
+        },
+        "wiki": "Horace Bénédict de Saussure"
+      }
+    ],
+    "wiki": "Solar cooker"
+  },
+  {
+    "id": "seebeck-thermoelectric-effect",
+    "title": "Thermoelectric (Seebeck) effect",
+    "year": 1821,
+    "yearLabel": "1821",
+    "category": "physics",
+    "summary": "Thomas Seebeck found that a loop of two different metals deflects a compass needle when its junctions are at different temperatures; the effect underlies thermocouples and thermoelectric generators.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Johann Seebeck",
+        "born": 1770,
+        "died": 1831,
+        "birthplace": {
+          "place": "Reval (now Tallinn)",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.44,
+          "lng": 24.75
+        },
+        "ethnicity": "Baltic German",
+        "heritage": {
+          "place": "Reval (now Tallinn)",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 59.44,
+          "lng": 24.75,
+          "precision": "city"
+        },
+        "heritageNote": "Baltic German family of Reval, then in the Russian Empire.",
+        "wiki": "Thomas Johann Seebeck"
+      }
+    ],
+    "wiki": "Thermoelectric effect"
+  },
+  {
+    "id": "shippingport-pressurized-water-reactor",
+    "title": "Pressurized water reactor power plant",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "energy",
+    "summary": "Developed for US naval propulsion under Hyman Rickover, with early design work at Oak Ridge under Alvin Weinberg, the pressurized water reactor went into civilian service at Shippingport in 1957, a full-scale plant built purely for peaceful power; it is now the most common power reactor.",
+    "location": {
+      "place": "Shippingport, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.62,
+      "lng": -80.42
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hyman G. Rickover",
+        "born": 1900,
+        "died": 1986,
+        "birthplace": {
+          "place": "Maków Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.87,
+          "lng": 21.1
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Maków Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.87,
+          "lng": 21.1,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Polish-Jewish family that emigrated to the United States when he was a child.",
+        "wiki": "Hyman G. Rickover"
+      },
+      {
+        "name": "Alvin M. Weinberg",
+        "born": 1915,
+        "died": 2006,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.0,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Russian Jewish emigrants; the family's home town is not documented.",
+        "wiki": "Alvin M. Weinberg"
+      }
+    ],
+    "wiki": "Pressurized water reactor"
+  },
+  {
+    "id": "ebr-1-breeder-reactor",
+    "title": "Experimental Breeder Reactor I",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "energy",
+    "summary": "Built by a team led by Walter Zinn in the Idaho desert, EBR-I was the first breeder reactor and on 20 December 1951 lit four light bulbs, one of the first times a nuclear reactor generated electricity.",
+    "location": {
+      "place": "near Arco, Idaho",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.51,
+      "lng": -112.84
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Walter Zinn",
+        "born": 1906,
+        "died": 2000,
+        "birthplace": {
+          "place": "Berlin (now Kitchener), Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 43.45,
+          "lng": -80.48
+        },
+        "ethnicity": "Canadian (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born in the German-Canadian town of Berlin, Ontario; ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Walter Zinn"
+      }
+    ],
+    "wiki": "Experimental Breeder Reactor I"
+  },
+  {
+    "id": "oklo-natural-nuclear-reactor",
+    "title": "Natural nuclear fission reactor (Oklo)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "physics",
+    "summary": "Paul Kuroda predicted in 1956 that uranium ore moderated by groundwater could sustain a chain reaction; in 1972 French scientists traced uranium-235 missing from Gabonese ore to such natural reactors that ran in the geological past at Oklo.",
+    "location": {
+      "place": "Oklo, Haut-Ogooué",
+      "country": "Gabon",
+      "iso2": "GA",
+      "lat": -1.39,
+      "lng": 13.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Kuroda",
+        "born": 1917,
+        "died": 2001,
+        "birthplace": {
+          "place": "Fukuoka Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.61,
+          "lng": 130.42
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Fukuoka Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.61,
+          "lng": 130.42,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Fukuoka Prefecture; emigrated to the United States after the Second World War.",
+        "wiki": "Paul Kuroda"
+      }
+    ],
+    "wiki": "Natural nuclear fission reactor"
+  },
+  {
+    "id": "zippe-gas-centrifuge",
+    "title": "Gas centrifuge for uranium enrichment (Zippe type)",
+    "year": 1950,
+    "yearLabel": "c. 1950",
+    "category": "energy",
+    "summary": "German and Austrian scientists held in the Soviet Union, with Max Steenbeck developing the theory and Gernot Zippe leading the experiments, built an efficient spinning-rotor centrifuge, now the standard way to enrich uranium.",
+    "location": {
+      "place": "Sinop, Sukhumi",
+      "country": "Georgia",
+      "iso2": "GE",
+      "lat": 43.0,
+      "lng": 41.02
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Max Steenbeck",
+        "born": 1904,
+        "died": 1981,
+        "birthplace": {
+          "place": "Kiel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.32,
+          "lng": 10.14
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Kiel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.32,
+          "lng": 10.14,
+          "precision": "city"
+        },
+        "wiki": "Max Steenbeck"
+      },
+      {
+        "name": "Gernot Zippe",
+        "born": 1917,
+        "died": 2008,
+        "birthplace": {
+          "place": "Varnsdorf, Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.91,
+          "lng": 14.62
+        },
+        "ethnicity": "Sudeten German (Austrian)",
+        "heritage": {
+          "place": "Varnsdorf, Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.91,
+          "lng": 14.62,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking family of northern Bohemia, then Austria-Hungary.",
+        "wiki": "Gernot Zippe"
+      }
+    ],
+    "wiki": "Zippe-type centrifuge"
+  },
+  {
+    "id": "tokamak",
+    "title": "Tokamak",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "energy",
+    "summary": "A doughnut-shaped magnetic bottle for hot plasma, conceived by Igor Tamm and Andrei Sakharov in Moscow; after the Soviet T-3 results of 1968 it became the leading design for fusion power, including ITER.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Igor Tamm",
+        "born": 1895,
+        "died": 1971,
+        "birthplace": {
+          "place": "Vladivostok",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 43.12,
+          "lng": 131.88
+        },
+        "ethnicity": "Russian (German descent)",
+        "heritage": {
+          "place": "Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.9,
+          "lng": 11.03,
+          "precision": "region"
+        },
+        "heritageNote": "Grandson of Theodor Tamm, who emigrated from Thuringia to Russia; some sources suggest other ancestry.",
+        "wiki": "Igor Tamm"
+      },
+      {
+        "name": "Andrei Sakharov",
+        "born": 1921,
+        "died": 1989,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Andrei Sakharov"
+      }
+    ],
+    "wiki": "Tokamak"
+  },
+  {
+    "id": "stellarator",
+    "title": "Stellarator",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "energy",
+    "summary": "Lyman Spitzer's fusion device confines plasma in a twisted magnetic loop made entirely by external coils; it was one of the first fusion concepts and, in modern optimised forms, a main rival to the tokamak.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lyman Spitzer",
+        "born": 1914,
+        "died": 1997,
+        "birthplace": {
+          "place": "Toledo, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.65,
+          "lng": -83.54
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Lyman Spitzer"
+      }
+    ],
+    "wiki": "Stellarator"
+  },
+  {
+    "id": "lawson-criterion",
+    "title": "Lawson criterion for fusion power",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "physics",
+    "summary": "John Lawson worked out how dense, hot and well-confined a plasma must be for fusion to yield net energy; his condition, first set out in a classified 1955 paper, is the benchmark for every fusion experiment.",
+    "location": {
+      "place": "Harwell, Oxfordshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.6,
+      "lng": -1.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John D. Lawson",
+        "born": 1923,
+        "died": 2008,
+        "birthplace": {
+          "place": "Coventry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.42,
+          "lng": -1.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Coventry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.42,
+          "lng": -1.52,
+          "precision": "city"
+        },
+        "wiki": "John D. Lawson (scientist)"
+      }
+    ],
+    "wiki": "Lawson criterion"
+  },
+  {
+    "id": "inertial-confinement-fusion",
+    "title": "Laser-driven inertial confinement fusion",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "energy",
+    "summary": "John Nuckolls led Livermore work, published in Nature in 1972, on imploding a tiny fuel capsule with laser pulses to reach fusion conditions; the approach produced more fusion energy than the laser delivered at the National Ignition Facility in 2022.",
+    "location": {
+      "place": "Livermore, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.69,
+      "lng": -121.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Nuckolls",
+        "born": 1930,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Nuckolls"
+      }
+    ],
+    "wiki": "Inertial confinement fusion"
+  },
+  {
+    "id": "ocean-thermal-energy-conversion",
+    "title": "Ocean thermal energy conversion",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "energy",
+    "summary": "Generating power from the temperature difference between warm surface water and cold deep water: proposed by Jacques-Arsène d'Arsonval in 1881 and first built by his student Georges Claude, a 22 kW plant in Cuba.",
+    "location": {
+      "place": "Matanzas",
+      "country": "Cuba",
+      "iso2": "CU",
+      "lat": 23.05,
+      "lng": -81.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacques-Arsène d'Arsonval",
+        "born": 1851,
+        "died": 1940,
+        "birthplace": {
+          "place": "La Porcherie, Haute-Vienne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.58,
+          "lng": 1.54
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "La Porcherie, Haute-Vienne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.58,
+          "lng": 1.54,
+          "precision": "city"
+        },
+        "wiki": "Jacques-Arsène d'Arsonval"
+      },
+      {
+        "name": "Georges Claude",
+        "born": 1870,
+        "died": 1960,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Georges Claude"
+      }
+    ],
+    "wiki": "Ocean thermal energy conversion"
+  },
+  {
+    "id": "hydraulic-ram-pump",
+    "title": "Hydraulic ram pump",
+    "year": 1796,
+    "yearLabel": "1796",
+    "category": "energy",
+    "summary": "A pump with no motor that uses the water-hammer surge of a falling stream to lift part of the water far higher; Joseph-Michel Montgolfier made the first self-acting ram for his paper mill, after John Whitehurst's manual version of 1772.",
+    "location": {
+      "place": "Voiron",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.36,
+      "lng": 5.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joseph-Michel Montgolfier",
+        "born": 1740,
+        "died": 1810,
+        "birthplace": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67,
+          "precision": "city"
+        },
+        "wiki": "Montgolfier brothers"
+      },
+      {
+        "name": "John Whitehurst",
+        "born": 1713,
+        "died": 1788,
+        "birthplace": {
+          "place": "Congleton, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.16,
+          "lng": -2.22
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Congleton, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.16,
+          "lng": -2.22,
+          "precision": "city"
+        },
+        "wiki": "John Whitehurst"
+      }
+    ],
+    "wiki": "Hydraulic ram"
+  },
+  {
+    "id": "district-heating-lockport",
+    "title": "Commercial district heating",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "energy",
+    "summary": "Birdsill Holly piped steam from a central boiler plant to heat buildings across Lockport, New York, the first commercially successful district heating system and a model for city steam networks.",
+    "location": {
+      "place": "Lockport, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.17,
+      "lng": -78.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Birdsill Holly",
+        "born": 1820,
+        "died": 1894,
+        "birthplace": {
+          "place": "Auburn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.93,
+          "lng": -76.56
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Birdsill Holly"
+      }
+    ],
+    "wiki": "District heating"
+  },
+  {
+    "id": "heat-pump-rittinger",
+    "title": "Heat pump",
+    "year": 1856,
+    "yearLabel": "1855–57",
+    "category": "energy",
+    "summary": "Peter von Rittinger built the first heat pump, recompressing steam to reuse its heat for evaporating brine at the Ebensee salt works, after Lord Kelvin had described the theory of such a machine in 1852.",
+    "location": {
+      "place": "Ebensee",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.81,
+      "lng": 13.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter von Rittinger",
+        "born": 1811,
+        "died": 1872,
+        "birthplace": {
+          "place": "Neutitschein (now Nový Jičín), Moravia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.59,
+          "lng": 18.01
+        },
+        "ethnicity": "Austrian (Moravian German)",
+        "heritage": {
+          "place": "Neutitschein (now Nový Jičín), Moravia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.59,
+          "lng": 18.01,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking Moravian family, then in the Austrian Empire.",
+        "wiki": "Peter von Rittinger"
+      },
+      {
+        "name": "William Thomson, Lord Kelvin",
+        "born": 1824,
+        "died": 1907,
+        "birthplace": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93
+        },
+        "ethnicity": "Ulster Scots",
+        "heritage": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Belfast to an Ulster-Scots family; raised in Glasgow from 1832.",
+        "wiki": "Lord Kelvin"
+      }
+    ],
+    "wiki": "Heat pump"
+  },
+  {
+    "id": "hvdc-transmission-gotland",
+    "title": "High-voltage direct-current transmission",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "energy",
+    "summary": "Uno Lamm's high-voltage mercury-arc valves at ASEA made the first commercial HVDC link possible: a 98 km undersea cable to Gotland in 1954. HVDC now carries power across long distances and between grids.",
+    "location": {
+      "place": "Visby, Gotland",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 57.63,
+      "lng": 18.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Uno Lamm",
+        "born": 1904,
+        "died": 1989,
+        "birthplace": {
+          "place": "Gothenburg",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.71,
+          "lng": 11.97
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Gothenburg",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.71,
+          "lng": 11.97,
+          "precision": "city"
+        },
+        "wiki": "Uno Lamm"
+      }
+    ],
+    "wiki": "High-voltage direct current"
+  },
+  {
+    "id": "pearl-street-central-power-station",
+    "title": "Central power station (Pearl Street)",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "energy",
+    "summary": "Thomas Edison's Pearl Street Station in Manhattan, built under Francis Upton's direction, sold electricity from central dynamos to paying customers over underground mains, the model for the electric utility.",
+    "location": {
+      "place": "Pearl Street, Manhattan, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s.",
+        "wiki": "Thomas Edison"
+      },
+      {
+        "name": "Francis Robbins Upton",
+        "born": 1852,
+        "died": 1921,
+        "birthplace": {
+          "place": "Peabody, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.53,
+          "lng": -70.93
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Francis Robbins Upton"
+      }
+    ],
+    "wiki": "Pearl Street Station"
+  },
+  {
+    "id": "yablochkov-candle",
+    "title": "Yablochkov candle (arc street lighting)",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "energy",
+    "summary": "Pavel Yablochkov's arc lamp set two parallel carbon rods in an insulating spacer so they burned down evenly without a regulator; it was soon used for street and shop lighting in Paris and other cities.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pavel Yablochkov",
+        "born": 1847,
+        "died": 1894,
+        "birthplace": {
+          "place": "Serdobsk district, Saratov Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.47,
+          "lng": 44.22
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Serdobsk district, Saratov Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.47,
+          "lng": 44.22,
+          "precision": "city"
+        },
+        "wiki": "Pavel Yablochkov"
+      }
+    ],
+    "wiki": "Yablochkov candle"
+  },
+  {
+    "id": "electric-arc-petrov",
+    "title": "Electric arc",
+    "year": 1802,
+    "yearLabel": "1802",
+    "category": "physics",
+    "summary": "Vasily Petrov in St Petersburg first described a sustained electric arc between carbon electrodes, powered by a giant battery; Humphry Davy independently demonstrated it in London, leading to arc lamps and arc welding.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.95,
+      "lng": 30.32
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vasily Vladimirovich Petrov",
+        "born": 1761,
+        "died": 1834,
+        "birthplace": {
+          "place": "Oboyan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.21,
+          "lng": 36.26
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Oboyan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.21,
+          "lng": 36.26,
+          "precision": "city"
+        },
+        "wiki": "Vasily Vladimirovich Petrov"
+      },
+      {
+        "name": "Humphry Davy",
+        "born": 1778,
+        "died": 1829,
+        "birthplace": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54,
+          "precision": "city"
+        },
+        "wiki": "Humphry Davy"
+      }
+    ],
+    "wiki": "Electric arc"
+  },
+  {
+    "id": "mercury-vapor-lamp",
+    "title": "Mercury-vapour lamp",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "energy",
+    "summary": "Peter Cooper Hewitt passed a current through mercury vapour to make the first mercury-vapour lamp, an efficient gas-discharge light that found wide industrial use and was the forerunner of mercury street lamps and fluorescent tubes.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Cooper Hewitt",
+        "born": 1861,
+        "died": 1921,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "Staffordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.88,
+          "lng": -2.05,
+          "precision": "region"
+        },
+        "heritageNote": "Paternal grandfather John Hewitt emigrated from Staffordshire, England, in 1796.",
+        "wiki": "Peter Cooper Hewitt"
+      }
+    ],
+    "wiki": "Mercury-vapor lamp"
+  },
+  {
+    "id": "compact-fluorescent-lamp",
+    "title": "Compact fluorescent lamp",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "energy",
+    "summary": "Edward Hammer at General Electric bent a fluorescent tube into a spiral to fit an ordinary light socket; GE did not make it, but other firms took up the design, and CFLs gave the light of incandescent bulbs for a fraction of the power.",
+    "location": {
+      "place": "Nela Park, East Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.54,
+      "lng": -81.56
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward E. Hammer",
+        "born": 1931,
+        "died": 2012,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward E. Hammer"
+      }
+    ],
+    "wiki": "Compact fluorescent lamp"
+  },
+  {
+    "id": "stanley-ac-distribution",
+    "title": "Alternating-current power distribution system",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "energy",
+    "summary": "On 20 March 1886 William Stanley Jr. lit shops in Great Barrington, Massachusetts, with a complete AC system of generator, transformers and high-voltage lines, the basis of Westinghouse's AC power networks.",
+    "location": {
+      "place": "Great Barrington, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.2,
+      "lng": -73.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Stanley Jr.",
+        "born": 1858,
+        "died": 1916,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Stanley Jr."
+      }
+    ],
+    "wiki": "William Stanley Jr."
+  }
+]

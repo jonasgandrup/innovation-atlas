@@ -1,0 +1,496 @@
+[
+  {
+    "id": "tzolkin-260-day-calendar",
+    "title": "260-day ritual calendar (tzolkʼin)",
+    "year": -600,
+    "yearLabel": "c. 800–500 BCE",
+    "category": "astronomy",
+    "summary": "A cycle of 260 days formed by 20 named days and the numbers 1–13, the oldest Mesoamerican calendar. A possible day sign at Oxtotitlán dates to 800–500 BCE, Zapotec inscriptions at Monte Albán to the mid-1st millennium BCE; some Maya communities still keep it.",
+    "location": {
+      "place": "Monte Albán, Valley of Oaxaca",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 17.04,
+      "lng": -96.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zapotec and earlier Mesoamerican calendar keepers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican (Olmec and Zapotec)",
+        "heritage": {
+          "place": "Valley of Oaxaca",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 17.06,
+          "lng": -96.72,
+          "precision": "region"
+        },
+        "heritageNote": "Earliest firm evidence is Zapotec (Oaxaca); a possible earlier day sign comes from Olmec-style Oxtotitlán in Guerrero."
+      }
+    ],
+    "wiki": "Tzolkʼin"
+  },
+  {
+    "id": "waru-waru-raised-fields",
+    "title": "Waru Waru raised-field farming",
+    "year": -1000,
+    "yearLabel": "c. 1000 BCE",
+    "category": "agriculture",
+    "summary": "Planting beds about 1 m high alternating with water-filled canals on the Titicaca floodplains: the canals irrigated the crops, their mud fertilised the beds, and the stored heat of the water protected crops from night frost. Associated sites date from 1000 BCE to 400 CE.",
+    "location": {
+      "place": "Lake Titicaca basin, near Puno",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -15.84,
+      "lng": -70.02
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Raised-field farmers of the Lake Titicaca basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Andean",
+        "heritage": {
+          "place": "Lake Titicaca basin, southern Andes",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -15.84,
+          "lng": -70.02,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Waru Waru"
+  },
+  {
+    "id": "quinoa-domestication",
+    "title": "Domestication of quinoa",
+    "year": -2000,
+    "yearLabel": "c. 2000–1000 BCE",
+    "category": "agriculture",
+    "summary": "Quinoa, a protein-rich pseudocereal of the Andes, was first used as livestock feed 5,200–7,000 years ago and became a human food 3,000–4,000 years ago in the Lake Titicaca basin of Bolivia and Peru; it is now grown in more than 70 countries.",
+    "location": {
+      "place": "Lake Titicaca basin",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -15.84,
+      "lng": -70.02
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Andean highland peoples",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Andean",
+        "heritage": {
+          "place": "Lake Titicaca basin, southern Andes",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -15.84,
+          "lng": -70.02,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Quinoa"
+  },
+  {
+    "id": "nazca-puquios",
+    "title": "Puquios (Nazca underground aqueducts)",
+    "year": 500,
+    "yearLabel": "c. 500 CE (disputed)",
+    "category": "engineering",
+    "summary": "Subterranean aqueducts, similar in principle to the qanats of Iran, that carry water across the desert of southern Peru with little loss to evaporation; their dating is disputed, but some archaeologists place their start around 500 CE in the Nazca culture. Forty-three are still in use.",
+    "location": {
+      "place": "Nazca, Ica region",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -14.83,
+      "lng": -74.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Nazca culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Nazca (ancient Andean)",
+        "heritage": {
+          "place": "Nazca region, southern coast of Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -14.83,
+          "lng": -74.94,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Puquios"
+  },
+  {
+    "id": "turkey-domestication",
+    "title": "Domestication of the turkey",
+    "year": -100,
+    "yearLabel": "at least 2,000 years ago",
+    "category": "agriculture",
+    "summary": "Wild turkeys were domesticated in central Mesoamerica at least 2,000 years ago, with a possible second domestication in the American Southwest between 200 BCE and 500 CE; all main domestic varieties descend from the Mexican birds taken to Europe by the Spanish.",
+    "location": {
+      "place": "Central Mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.0,
+      "lng": -98.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Peoples of central Mesoamerica",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican",
+        "heritage": {
+          "place": "Central Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.0,
+          "lng": -98.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Domestic turkey"
+  },
+  {
+    "id": "persian-paradise-garden",
+    "title": "Persian garden (paradise garden)",
+    "year": -550,
+    "yearLabel": "c. 6th century BCE",
+    "category": "agriculture",
+    "summary": "Achaemenid Persians laid out formal gardens on a cross plan, seen on their decorated pottery, from about the 6th century BCE; the outline of the garden at Pasargadae (c. 500 BCE) survives, and the Old Persian word for such a park gave the Greek 'paradise'.",
+    "location": {
+      "place": "Pasargadae, Fars",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 30.2,
+      "lng": 53.18
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Achaemenid Persians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Persis (Fars), Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 29.94,
+          "lng": 52.89,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Persian gardens"
+  },
+  {
+    "id": "mesoamerican-ballgame",
+    "title": "Mesoamerican ballgame and ballcourt",
+    "year": -1650,
+    "yearLabel": "by c. 1650 BCE",
+    "category": "everyday",
+    "summary": "A ritual team sport in which players kept a solid rubber ball in play, most often striking it with their hips; it was played from at least 1650 BCE. The oldest known ballcourt, at Paso de la Amada in Chiapas, dates to about 1400 BCE, and a descendant, ulama, is still played.",
+    "location": {
+      "place": "Paso de la Amada, Chiapas",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 14.86,
+      "lng": -92.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Formative peoples of the Soconusco coast",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican",
+        "heritage": {
+          "place": "Soconusco, Pacific coast of Chiapas",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 14.86,
+          "lng": -92.42,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Mesoamerican ballgame"
+  },
+  {
+    "id": "crab-claw-sail",
+    "title": "Crab claw sail (Austronesian fore-and-aft rig)",
+    "year": -2000,
+    "yearLabel": "by c. 2000 BCE",
+    "category": "transport",
+    "summary": "A triangular fore-and-aft sail spread between two light spars that can be tilted and rotated to the wind, invented by Austronesians in Island Southeast Asia by at least 2000 BCE; it spread with them to Micronesia, Melanesia, Polynesia and Madagascar.",
+    "location": {
+      "place": "Island Southeast Asia",
+      "country": "Philippines",
+      "iso2": "PH",
+      "lat": 12.88,
+      "lng": 121.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Austronesian seafarers of Island Southeast Asia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Austronesian",
+        "heritage": {
+          "place": "Island Southeast Asia",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 12.88,
+          "lng": 121.77,
+          "precision": "region"
+        },
+        "heritageNote": "The rig arose somewhere in Island Southeast Asia; plotted in the Philippines, an early stage of the Austronesian expansion."
+      }
+    ],
+    "wiki": "Austronesian sail types"
+  },
+  {
+    "id": "teotihuacan-city",
+    "title": "Teotihuacan, metropolis of residential compounds",
+    "year": 200,
+    "yearLabel": "c. 1–500 CE",
+    "category": "engineering",
+    "summary": "At its height in the first half of the 1st millennium CE, Teotihuacan covered 21 km² and housed perhaps 100,000 people, many in multi-family residential compounds, making it the largest city in the Americas of its time and possibly among the largest in the world.",
+    "location": {
+      "place": "Teotihuacan, Valley of Mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.69,
+      "lng": -98.84
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Teotihuacanos",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican (Teotihuacan)",
+        "heritage": {
+          "place": "Valley of Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.69,
+          "lng": -98.84,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Teotihuacan"
+  },
+  {
+    "id": "nalanda-mahavihara",
+    "title": "Nalanda, residential centre of learning",
+    "year": 427,
+    "yearLabel": "c. 427 CE",
+    "category": "communication",
+    "summary": "A Buddhist great monastery in Magadha founded about 427 CE under the Gupta emperor Kumaragupta I, where students lived and studied for almost a thousand years; often called the world's first residential university, though historians caution against the modern term.",
+    "location": {
+      "place": "Nalanda, near Rajgir, Bihar",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.14,
+      "lng": 85.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gupta-era Indians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Magadha (Gupta heartland)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.59,
+          "lng": 85.14,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Nalanda mahavihara"
+  },
+  {
+    "id": "heraclides-earth-rotation",
+    "title": "Earth's daily rotation on its axis (Heraclides)",
+    "year": -350,
+    "yearLabel": "4th century BCE",
+    "category": "astronomy",
+    "summary": "Heraclides Ponticus, who studied in Athens, proposed that the Earth turns on its axis from west to east once every 24 hours, explaining the daily motion of the heavens; he is also sometimes hailed as an originator of heliocentrism, though that is disputed.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heraclides Ponticus",
+        "born": -390,
+        "died": -310,
+        "birthplace": {
+          "place": "Heraclea Pontica (now Karadeniz Ereğli)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.28,
+          "lng": 31.42
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Heraclea Pontica (now Karadeniz Ereğli)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.28,
+          "lng": 31.42,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Heraclea Pontica on the Black Sea coast of Anatolia; worked in Athens.",
+        "wiki": "Heraclides Ponticus"
+      }
+    ],
+    "wiki": "Heraclides Ponticus"
+  },
+  {
+    "id": "anaximander-world-map",
+    "title": "Anaximander's map of the world",
+    "year": -550,
+    "yearLabel": "c. 550 BCE",
+    "category": "communication",
+    "summary": "Anaximander of Miletus, Thales's successor, drew a map of the known world that greatly advanced geography; ancient geographers credited him as the first Greek to publish such a map. He is also said to have introduced the gnomon to Greece.",
+    "location": {
+      "place": "Miletus",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.53,
+      "lng": 27.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anaximander",
+        "born": -610,
+        "died": -546,
+        "birthplace": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28
+        },
+        "ethnicity": "Greek (Ionian)",
+        "heritage": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Miletus in Ionia, western Anatolia.",
+        "wiki": "Anaximander"
+      }
+    ],
+    "wiki": "Anaximander"
+  },
+  {
+    "id": "han-iron-mouldboard-plough",
+    "title": "Heavy iron mouldboard plough",
+    "year": 100,
+    "yearLabel": "1st–2nd century (Han dynasty)",
+    "category": "agriculture",
+    "summary": "Han Chinese ploughs with curved iron mouldboards turned the soil efficiently enough to be drawn by teams of only two animals, against the four to eight common in Europe; the design spread much later to the Netherlands and helped drive Europe's Agricultural Revolution.",
+    "location": {
+      "place": "Central Plain (Han China)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Plough"
+  },
+  {
+    "id": "coligny-gaulish-calendar",
+    "title": "Gaulish lunisolar calendar (Coligny calendar)",
+    "year": 150,
+    "yearLabel": "2nd century CE",
+    "category": "astronomy",
+    "summary": "A bronze plaque made in Roman Gaul in the 2nd century CE sets out a five-year lunisolar cycle of 12 lunar months a year, with an intercalary month inserted every two and a half years; it is the key evidence for reconstructing the ancient Celtic calendar.",
+    "location": {
+      "place": "Coligny, Ain",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 46.38,
+      "lng": 5.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gauls",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Gaulish (Celtic)",
+        "heritage": {
+          "place": "Eastern Gaul",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.38,
+          "lng": 5.35,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Coligny calendar"
+  }
+]

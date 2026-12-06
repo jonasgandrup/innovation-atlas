@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "kahun-gynaecological-papyrus",
+    "title": "Kahun Gynaecological Papyrus",
+    "year": -1825,
+    "yearLabel": "c. 1825 BCE",
+    "category": "medicine",
+    "summary": "The oldest known Egyptian medical text, from the Twelfth Dynasty town of Lahun, sets out diagnoses and treatments for gynaecological complaints, fertility and pregnancy.",
+    "location": {
+      "place": "El Lahun (Kahun), Faiyum",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.23,
+      "lng": 30.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Faiyum, Middle Kingdom Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.23,
+          "lng": 30.97,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Kahun Gynaecological Papyrus"
+  },
+  {
+    "id": "huangdi-neijing",
+    "title": "Huangdi Neijing (Inner Canon of the Yellow Emperor)",
+    "year": -100,
+    "yearLabel": "c. 1st century BCE",
+    "category": "medicine",
+    "summary": "An anonymous Han-dynasty compilation, in two parts (Suwen and Lingshu), that set out the yin–yang, five-phase and qi theory of the body and the doctrine of acupuncture underpinning Chinese medicine for two thousand years.",
+    "location": {
+      "place": "Chang'an (now Xi'an), Han dynasty China",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese physicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Han dynasty heartland (Guanzhong)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Huangdi Neijing"
+  },
+  {
+    "id": "bimaristan-hospitals",
+    "title": "Bimaristan public hospitals",
+    "year": 800,
+    "yearLabel": "c. 800",
+    "category": "medicine",
+    "summary": "State-funded hospitals of the Abbasid world, the first probably founded in Baghdad under Harun al-Rashid, with wards for different illnesses, written patient records and bedside teaching; the model spread to Damascus and Cairo.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Abbasid physicians of Baghdad",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Abbasid-era (Arab, Persian and Syriac)",
+        "heritage": {
+          "place": "Baghdad, Abbasid Iraq",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.36,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Bimaristan"
+  },
+  {
+    "id": "plague-contagion-ibn-al-khatib",
+    "title": "Contagion theory of plague",
+    "year": 1362,
+    "yearLabel": "c. 1362",
+    "category": "medicine",
+    "summary": "In his treatise on the Black Death, the Granadan vizier and physician Ibn al-Khatib argued from experience that plague passes by contagion through clothes, vessels and travellers, citing the immunity of isolated people.",
+    "location": {
+      "place": "Granada",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 37.18,
+      "lng": -3.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Khatib",
+        "born": 1313,
+        "died": 1374,
+        "birthplace": {
+          "place": "Loja, Granada",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.17,
+          "lng": -4.15
+        },
+        "ethnicity": "Andalusi Arab",
+        "heritage": {
+          "place": "Loja, Granada",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.17,
+          "lng": -4.15,
+          "precision": "city"
+        },
+        "wiki": "Ibn al-Khatib"
+      }
+    ],
+    "wiki": "Ibn al-Khatib"
+  },
+  {
+    "id": "quantitative-physiology-santorio",
+    "title": "Quantitative physiology (De Statica Medicina)",
+    "year": 1614,
+    "yearLabel": "1614",
+    "category": "medicine",
+    "summary": "Santorio weighed himself, his food and his excreta for years on a weighing chair to measure 'insensible perspiration', and built a pulse-timer (pulsilogium) and clinical thermoscope, bringing measurement into medicine.",
+    "location": {
+      "place": "Padua",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.41,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Santorio Santorio",
+        "born": 1561,
+        "died": 1636,
+        "birthplace": {
+          "place": "Capodistria (now Koper)",
+          "country": "Slovenia",
+          "iso2": "SI",
+          "lat": 45.55,
+          "lng": 13.73
+        },
+        "ethnicity": "Italian (Venetian Istria)",
+        "heritage": {
+          "place": "Capodistria (now Koper)",
+          "country": "Slovenia",
+          "iso2": "SI",
+          "lat": 45.55,
+          "lng": 13.73,
+          "precision": "city"
+        },
+        "wiki": "Santorio Santorio"
+      }
+    ],
+    "wiki": "Santorio Santorio"
+  },
+  {
+    "id": "occupational-medicine-ramazzini",
+    "title": "Occupational medicine (De Morbis Artificum)",
+    "year": 1700,
+    "yearLabel": "1700",
+    "category": "medicine",
+    "summary": "Ramazzini's 'Diseases of Workers' systematically described the illnesses caused by the hazards of many trades and crafts, founding occupational medicine as a field.",
+    "location": {
+      "place": "Modena",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.65,
+      "lng": 10.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernardino Ramazzini",
+        "born": 1633,
+        "died": 1714,
+        "birthplace": {
+          "place": "Carpi",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.78,
+          "lng": 10.89
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Carpi",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.78,
+          "lng": 10.89,
+          "precision": "city"
+        },
+        "wiki": "Bernardino Ramazzini"
+      }
+    ],
+    "wiki": "Bernardino Ramazzini"
+  },
+  {
+    "id": "percussion-auenbrugger",
+    "title": "Percussion of the chest",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "medicine",
+    "summary": "In 'Inventum Novum' Auenbrugger showed that tapping the chest and listening to the sound reveals fluid and disease in the lungs and heart, an idea from sounding wine casks; it became a staple of physical examination.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leopold Auenbrugger",
+        "born": 1722,
+        "died": 1809,
+        "birthplace": {
+          "place": "Graz",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.07,
+          "lng": 15.44
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Graz",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.07,
+          "lng": 15.44,
+          "precision": "city"
+        },
+        "wiki": "Leopold Auenbrugger"
+      }
+    ],
+    "wiki": "Leopold Auenbrugger"
+  },
+  {
+    "id": "chimney-sweeps-cancer-pott",
+    "title": "First environmental cause of cancer",
+    "year": 1775,
+    "yearLabel": "1775",
+    "category": "medicine",
+    "summary": "Surgeon Percivall Pott linked scrotal cancer in London chimney sweeps to their exposure to soot, the first demonstration that a cancer can be caused by an environmental carcinogen and the first occupational cancer.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Percivall Pott",
+        "born": 1714,
+        "died": 1788,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Percivall Pott"
+      }
+    ],
+    "wiki": "Percivall Pott"
+  },
+  {
+    "id": "balmis-expedition",
+    "title": "Balmis vaccination expedition",
+    "year": 1803,
+    "yearLabel": "1803–1806",
+    "category": "medicine",
+    "summary": "A Spanish royal expedition carried live cowpox vaccine across the Atlantic and Pacific by arm-to-arm vaccination of orphan boys in relay, vaccinating hundreds of thousands in Spanish America, the Philippines and China.",
+    "location": {
+      "place": "A Coruña",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 43.36,
+      "lng": -8.41
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Francisco Javier de Balmis",
+        "born": 1753,
+        "died": 1819,
+        "birthplace": {
+          "place": "Alicante",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 38.35,
+          "lng": -0.48
+        },
+        "ethnicity": "Spanish (Valencian)",
+        "heritage": {
+          "place": "Alicante",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 38.35,
+          "lng": -0.48,
+          "precision": "city"
+        },
+        "wiki": "Francisco Javier de Balmis"
+      },
+      {
+        "name": "Isabel Zendal",
+        "born": 1773,
+        "died": null,
+        "birthplace": {
+          "place": "Ordes, Galicia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.08,
+          "lng": -8.41
+        },
+        "ethnicity": "Galician (Spanish)",
+        "heritage": {
+          "place": "Ordes, Galicia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.08,
+          "lng": -8.41,
+          "precision": "city"
+        },
+        "wiki": "Isabel Zendal"
+      }
+    ],
+    "wiki": "Balmis Expedition"
+  },
+  {
+    "id": "numerical-method-louis",
+    "title": "Numerical method in clinical medicine",
+    "year": 1828,
+    "yearLabel": "1828",
+    "category": "medicine",
+    "summary": "Pierre Louis compared outcomes of similar pneumonia patients bled early or late and showed with simple counts that bloodletting did not help, founding the 'numerical method', a forerunner of clinical trials and epidemiology.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre Charles Alexandre Louis",
+        "born": 1787,
+        "died": 1872,
+        "birthplace": {
+          "place": "Aÿ, Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.06,
+          "lng": 4.0
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Aÿ, Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.06,
+          "lng": 4.0,
+          "precision": "city"
+        },
+        "wiki": "Pierre Charles Alexandre Louis"
+      }
+    ],
+    "wiki": "Pierre Charles Alexandre Louis"
+  },
+  {
+    "id": "intravenous-saline-latta",
+    "title": "Intravenous saline infusion",
+    "year": 1832,
+    "yearLabel": "1832",
+    "category": "medicine",
+    "summary": "During the 1832 cholera epidemic Thomas Latta of Leith injected salt solution directly into the veins of dying patients to replace lost fluid, reviving some of them: the first intravenous fluid therapy.",
+    "location": {
+      "place": "Leith, Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.98,
+      "lng": -3.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Latta",
+        "born": 1796,
+        "died": 1833,
+        "birthplace": {
+          "place": "Jessfield, Newhaven, Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.98,
+          "lng": -3.2
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Jessfield, Newhaven, Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.98,
+          "lng": -3.2,
+          "precision": "city"
+        },
+        "wiki": "Thomas Latta"
+      }
+    ],
+    "wiki": "Thomas Latta"
+  },
+  {
+    "id": "hookworm-dubini",
+    "title": "Hookworm",
+    "year": 1838,
+    "yearLabel": "1838",
+    "category": "biology",
+    "summary": "During an autopsy in Milan, Angelo Dubini found the intestinal hookworm Ancylostoma duodenale (published 1843); in Egypt in 1896 Arthur Looss, accidentally infecting himself, found that its larvae enter the body through the skin.",
+    "location": {
+      "place": "Milan",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.46,
+      "lng": 9.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Angelo Dubini",
+        "born": 1813,
+        "died": 1902,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.47,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.47,
+          "lng": 9.19,
+          "precision": "city"
+        },
+        "wiki": "Angelo Dubini"
+      },
+      {
+        "name": "Arthur Looss",
+        "born": 1861,
+        "died": 1923,
+        "birthplace": {
+          "place": "Chemnitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.83,
+          "lng": 12.92
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Chemnitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.83,
+          "lng": 12.92,
+          "precision": "city"
+        },
+        "wiki": "Arthur Looss"
+      }
+    ],
+    "wiki": "Angelo Dubini"
+  },
+  {
+    "id": "nitrous-oxide-anaesthesia-wells",
+    "title": "Nitrous oxide anaesthesia",
+    "year": 1844,
+    "yearLabel": "1844",
+    "category": "medicine",
+    "summary": "Hartford dentist Horace Wells, after trying it on himself in December 1844, used nitrous oxide ('laughing gas') for painless tooth extraction; a failed public demonstration in Boston in 1845 dimmed his claim.",
+    "location": {
+      "place": "Hartford, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.76,
+      "lng": -72.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Horace Wells",
+        "born": 1815,
+        "died": 1848,
+        "birthplace": {
+          "place": "Hartford, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.66,
+          "lng": -72.34
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Horace Wells"
+      }
+    ],
+    "wiki": "Horace Wells"
+  },
+  {
+    "id": "kymograph-ludwig",
+    "title": "Kymograph",
+    "year": 1847,
+    "yearLabel": "1847",
+    "category": "biology",
+    "summary": "Carl Ludwig's kymograph drew a continuous trace of arterial blood pressure on a rotating drum, letting physiologists record changes in the body over time instead of taking single readings.",
+    "location": {
+      "place": "Marburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.81,
+      "lng": 8.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Ludwig",
+        "born": 1816,
+        "died": 1895,
+        "birthplace": {
+          "place": "Witzenhausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 9.86
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Witzenhausen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 9.86,
+          "precision": "city"
+        },
+        "wiki": "Carl Ludwig"
+      }
+    ],
+    "wiki": "Kymograph"
+  },
+  {
+    "id": "schistosoma-bilharz",
+    "title": "Schistosoma blood fluke (bilharzia)",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "biology",
+    "summary": "At the Qasr El Eyni Hospital in Cairo, Theodor Bilharz found the blood fluke Schistosoma haematobium behind the bloody urine long known in Egypt, and saw that its eggs cause the disease, now called schistosomiasis or bilharzia.",
+    "location": {
+      "place": "Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Theodor Bilharz",
+        "born": 1825,
+        "died": 1862,
+        "birthplace": {
+          "place": "Sigmaringen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.09,
+          "lng": 9.22
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Sigmaringen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.09,
+          "lng": 9.22,
+          "precision": "city"
+        },
+        "wiki": "Theodor Bilharz"
+      }
+    ],
+    "wiki": "Theodor Bilharz"
+  },
+  {
+    "id": "cholera-bacterium-pacini",
+    "title": "Cholera bacterium (Vibrio cholerae)",
+    "year": 1854,
+    "yearLabel": "1854",
+    "category": "biology",
+    "summary": "During Florence's 1854 epidemic Filippo Pacini saw comma-shaped bacteria in victims' intestines and named them the cause; his report was ignored until Robert Koch independently identified the bacterium in 1884.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Filippo Pacini",
+        "born": 1812,
+        "died": 1883,
+        "birthplace": {
+          "place": "Pistoia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.93,
+          "lng": 10.92
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pistoia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.93,
+          "lng": 10.92,
+          "precision": "city"
+        },
+        "wiki": "Filippo Pacini"
+      },
+      {
+        "name": "Robert Koch",
+        "born": 1843,
+        "died": 1910,
+        "birthplace": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34,
+          "precision": "city"
+        },
+        "wiki": "Robert Koch"
+      }
+    ],
+    "wiki": "Vibrio cholerae"
+  },
+  {
+    "id": "london-main-drainage",
+    "title": "London's main drainage sewer system",
+    "year": 1859,
+    "yearLabel": "1859–1875",
+    "category": "engineering",
+    "summary": "After the 'Great Stink' of 1858, Joseph Bazalgette built intercepting sewers that carried London's sewage away from the Thames to outfalls downstream, ending the city's cholera epidemics; it is still the basis of its sewers.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Bazalgette",
+        "born": 1819,
+        "died": 1891,
+        "birthplace": {
+          "place": "Enfield, Middlesex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.66,
+          "lng": -0.08
+        },
+        "ethnicity": "English (French paternal descent)",
+        "heritage": {
+          "place": "Ispagnac, Lozère",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.37,
+          "lng": 3.53,
+          "precision": "city"
+        },
+        "heritageNote": "Grandson of Louis Bazalgette, a tailor who emigrated to London from Ispagnac in Lozère, France; his mother was English.",
+        "wiki": "Joseph Bazalgette"
+      }
+    ],
+    "wiki": "London sewer system"
+  },
+  {
+    "id": "snellen-chart",
+    "title": "Snellen eye chart",
+    "year": 1862,
+    "yearLabel": "1862",
+    "category": "medicine",
+    "summary": "Herman Snellen's chart of letters in rows of shrinking size, built on his teacher Donders's acuity formula, gave a standard measure of eyesight, expressed as fractions such as 20/20 (6/6), still used worldwide.",
+    "location": {
+      "place": "Utrecht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.09,
+      "lng": 5.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Herman Snellen",
+        "born": 1834,
+        "died": 1908,
+        "birthplace": {
+          "place": "Zeist",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.23
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Zeist",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.23,
+          "precision": "city"
+        },
+        "wiki": "Herman Snellen"
+      }
+    ],
+    "wiki": "Snellen chart"
+  },
+  {
+    "id": "paracetamol",
+    "title": "Paracetamol (acetaminophen)",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "medicine",
+    "summary": "Harmon Northrop Morse first made paracetamol at Johns Hopkins and Joseph von Mering tried it on patients in 1887, but it was ignored until Bernard Brodie and Julius Axelrod showed in 1948 that it is the active metabolite of older painkillers.",
+    "location": {
+      "place": "Baltimore, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harmon Northrop Morse",
+        "born": 1848,
+        "died": 1920,
+        "birthplace": {
+          "place": "Cambridge, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.63,
+          "lng": -72.82
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from John Morse, who emigrated from England to New Haven in 1639.",
+        "wiki": "Harmon Northrop Morse"
+      },
+      {
+        "name": "Joseph von Mering",
+        "born": 1849,
+        "died": 1908,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        },
+        "wiki": "Joseph von Mering"
+      },
+      {
+        "name": "Bernard Beryl Brodie",
+        "born": 1907,
+        "died": 1989,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.99
+        },
+        "ethnicity": "British Jewish",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.99,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Liverpool to a Jewish family that emigrated to Ottawa in 1911; earlier origin not documented.",
+        "wiki": "Bernard Beryl Brodie"
+      },
+      {
+        "name": "Julius Axelrod",
+        "born": 1912,
+        "died": 2004,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from Poland.",
+        "wiki": "Julius Axelrod"
+      }
+    ],
+    "wiki": "Paracetamol"
+  },
+  {
+    "id": "cystoscope-nitze",
+    "title": "Electrically lit cystoscope",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "medicine",
+    "summary": "Urologist Maximilian Nitze and Viennese instrument maker Josef Leiter built a cystoscope with telescopic lenses and an electric light at its tip, letting doctors see inside the bladder; it was the model for modern endoscopes.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maximilian Nitze",
+        "born": 1848,
+        "died": 1906,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38,
+          "precision": "city"
+        },
+        "wiki": "Maximilian Nitze"
+      }
+    ],
+    "wiki": "Maximilian Nitze"
+  },
+  {
+    "id": "gonococcus-neisser",
+    "title": "Gonorrhoea bacterium (gonococcus)",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "biology",
+    "summary": "Albert Neisser identified the diplococcus Neisseria gonorrhoeae in pus from patients with gonorrhoea, proving the cause of one of the most common sexually transmitted infections.",
+    "location": {
+      "place": "Breslau (now Wrocław)",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 51.11,
+      "lng": 17.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Neisser",
+        "born": 1855,
+        "died": 1916,
+        "birthplace": {
+          "place": "Schweidnitz (now Świdnica)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.84,
+          "lng": 16.49
+        },
+        "ethnicity": "German Jewish",
+        "heritage": {
+          "place": "Schweidnitz (now Świdnica)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.84,
+          "lng": 16.49,
+          "precision": "city"
+        },
+        "heritageNote": "Son of the Jewish physician Moritz Neisser of Schweidnitz, Silesia.",
+        "wiki": "Albert Neisser"
+      }
+    ],
+    "wiki": "Neisseria gonorrhoeae"
+  },
+  {
+    "id": "typhoid-bacillus-eberth",
+    "title": "Typhoid bacillus",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "biology",
+    "summary": "Pathologist Karl Joseph Eberth described the rod-shaped bacillus he suspected caused typhoid fever, now named Salmonella enterica serovar Typhi, giving the disease a bacterial culprit.",
+    "location": {
+      "place": "Zürich",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.54
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Joseph Eberth",
+        "born": 1835,
+        "died": 1926,
+        "birthplace": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.93,
+          "precision": "city"
+        },
+        "wiki": "Karl Joseph Eberth"
+      }
+    ],
+    "wiki": "Karl Joseph Eberth"
+  },
+  {
+    "id": "staphylococcus-ogston",
+    "title": "Staphylococcus in wound infection",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "biology",
+    "summary": "Aberdeen surgeon Alexander Ogston noticed clusters of bacteria in pus from a surgical abscess and showed that these staphylococci cause wound infections; Friedrich Rosenbach named Staphylococcus aureus in 1884.",
+    "location": {
+      "place": "Aberdeen",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 57.15,
+      "lng": -2.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Ogston",
+        "born": 1844,
+        "died": 1929,
+        "birthplace": {
+          "place": "Aberdeen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.15,
+          "lng": -2.1
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Aberdeen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.15,
+          "lng": -2.1,
+          "precision": "city"
+        },
+        "wiki": "Alexander Ogston"
+      }
+    ],
+    "wiki": "Alexander Ogston"
+  },
+  {
+    "id": "gastrectomy-billroth-rydygier",
+    "title": "Gastric resection (gastrectomy)",
+    "year": 1881,
+    "yearLabel": "1880–1881",
+    "category": "medicine",
+    "summary": "Ludwik Rydygier removed a cancerous pylorus in 1880 and first resected a peptic ulcer in 1881; Theodor Billroth performed the first successful gastrectomy for stomach cancer on 29 January 1881, founding abdominal surgery.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Theodor Billroth",
+        "born": 1829,
+        "died": 1894,
+        "birthplace": {
+          "place": "Bergen auf Rügen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.42,
+          "lng": 13.43
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bergen auf Rügen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.42,
+          "lng": 13.43,
+          "precision": "city"
+        },
+        "wiki": "Theodor Billroth"
+      },
+      {
+        "name": "Ludwik Rydygier",
+        "born": 1850,
+        "died": 1920,
+        "birthplace": {
+          "place": "Dusocin, near Grudziądz",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.58,
+          "lng": 18.87
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Dusocin, near Grudziądz",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.58,
+          "lng": 18.87,
+          "precision": "city"
+        },
+        "wiki": "Ludwik Rydygier"
+      }
+    ],
+    "wiki": "Billroth I"
+  },
+  {
+    "id": "ringer-solution",
+    "title": "Ringer's solution",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "biology",
+    "summary": "Sydney Ringer found that isolated frog hearts kept beating only in a saline with the right balance of sodium, potassium and calcium salts; his solution became the basis of physiological and intravenous fluids.",
+    "location": {
+      "place": "University College London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sydney Ringer",
+        "born": 1835,
+        "died": 1910,
+        "birthplace": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.29
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.29,
+          "precision": "city"
+        },
+        "wiki": "Sydney Ringer"
+      }
+    ],
+    "wiki": "Ringer's solution"
+  },
+  {
+    "id": "diphtheria-bacillus",
+    "title": "Diphtheria bacillus",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "biology",
+    "summary": "Edwin Klebs and Friedrich Loeffler identified Corynebacterium diphtheriae, the Klebs–Löffler bacillus, as the cause of diphtheria, opening the way to its toxin, antitoxin and vaccine.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Edwin Klebs",
+        "born": 1834,
+        "died": 1913,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "wiki": "Edwin Klebs"
+      },
+      {
+        "name": "Friedrich Loeffler",
+        "born": 1852,
+        "died": 1915,
+        "birthplace": {
+          "place": "Frankfurt (Oder)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.34,
+          "lng": 14.55
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt (Oder)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.34,
+          "lng": 14.55,
+          "precision": "city"
+        },
+        "wiki": "Friedrich Loeffler"
+      }
+    ],
+    "wiki": "Corynebacterium diphtheriae"
+  },
+  {
+    "id": "meningococcus-weichselbaum",
+    "title": "Meningococcus",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "biology",
+    "summary": "Anton Weichselbaum isolated Neisseria meningitidis from the cerebrospinal fluid of patients with bacterial meningitis, identifying the cause of epidemic meningitis.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anton Weichselbaum",
+        "born": 1845,
+        "died": 1920,
+        "birthplace": {
+          "place": "Schiltern, Langenlois",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.47,
+          "lng": 15.68
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Schiltern, Langenlois",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.47,
+          "lng": 15.68,
+          "precision": "city"
+        },
+        "wiki": "Anton Weichselbaum"
+      }
+    ],
+    "wiki": "Neisseria meningitidis"
+  },
+  {
+    "id": "surgical-rubber-gloves",
+    "title": "Rubber surgical gloves",
+    "year": 1890,
+    "yearLabel": "1889–1890",
+    "category": "medicine",
+    "summary": "When operating-room nurse Caroline Hampton developed dermatitis from antiseptics at Johns Hopkins, surgeon William Halsted had Goodyear make thin rubber gloves for her; by 1894 sterilised gloves were standard in his operating room.",
+    "location": {
+      "place": "Baltimore, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Caroline Hampton",
+        "born": 1861,
+        "died": 1922,
+        "birthplace": null,
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "South Carolina Hampton family; ancestry not documented, inferred from the paternal surname line. Birthplace not recorded.",
+        "wiki": "Caroline Hampton"
+      },
+      {
+        "name": "William Stewart Halsted",
+        "born": 1852,
+        "died": 1922,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Stewart Halsted"
+      }
+    ],
+    "wiki": "Medical glove"
+  },
+  {
+    "id": "lumbar-puncture-quincke",
+    "title": "Lumbar puncture",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "medicine",
+    "summary": "Heinrich Quincke introduced the needle lumbar puncture to draw cerebrospinal fluid for diagnosis and to relieve pressure, crediting Walter Essex Wynter with an earlier technique; it remains key to diagnosing meningitis.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heinrich Quincke",
+        "born": 1842,
+        "died": 1922,
+        "birthplace": {
+          "place": "Frankfurt (Oder)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.34,
+          "lng": 14.55
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt (Oder)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.34,
+          "lng": 14.55,
+          "precision": "city"
+        },
+        "wiki": "Heinrich Quincke"
+      }
+    ],
+    "wiki": "Lumbar puncture"
+  },
+  {
+    "id": "trypanosome-nagana-bruce",
+    "title": "Trypanosomes and the tsetse fly",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "biology",
+    "summary": "Investigating the cattle disease nagana in Zululand, David Bruce found the protozoan parasite Trypanosoma brucei; his Royal Society commission in Uganda later showed that tsetse flies spread it and human sleeping sickness.",
+    "location": {
+      "place": "Zululand, Natal",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -27.8,
+      "lng": 31.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Bruce",
+        "born": 1855,
+        "died": 1931,
+        "birthplace": {
+          "place": "Melbourne",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -37.81,
+          "lng": 144.96
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Airth, Stirlingshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.07,
+          "lng": -3.77,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Melbourne to Scottish parents from Airth and Stirling; the family returned to Stirling when he was five.",
+        "wiki": "David Bruce (microbiologist)"
+      }
+    ],
+    "wiki": "Trypanosoma brucei"
+  },
+  {
+    "id": "typhoid-vaccine",
+    "title": "Typhoid vaccine",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "medicine",
+    "summary": "Almroth Wright at the Army Medical School in Netley, and Richard Pfeiffer and Wilhelm Kolle in Berlin, independently developed the first typhoid vaccines, made from killed bacteria.",
+    "location": {
+      "place": "Netley, Hampshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.87,
+      "lng": -1.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Almroth Wright",
+        "born": 1861,
+        "died": 1947,
+        "birthplace": {
+          "place": "Middleton Tyas, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.45,
+          "lng": -1.65
+        },
+        "ethnicity": "Anglo-Irish (Swedish mother)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Yorkshire to an Anglo-Irish clergyman father and a Swedish mother; regarded himself as Irish.",
+        "wiki": "Almroth Wright"
+      },
+      {
+        "name": "Richard Friedrich Johannes Pfeiffer",
+        "born": 1858,
+        "died": 1945,
+        "birthplace": {
+          "place": "Zduny",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.63,
+          "lng": 17.37
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Zduny",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.63,
+          "lng": 17.37,
+          "precision": "city"
+        },
+        "wiki": "Richard Friedrich Johannes Pfeiffer"
+      },
+      {
+        "name": "Wilhelm Kolle",
+        "born": 1868,
+        "died": 1935,
+        "birthplace": {
+          "place": "Lerbach, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.76,
+          "lng": 10.31
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lerbach, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.76,
+          "lng": 10.31,
+          "precision": "city"
+        },
+        "wiki": "Wilhelm Kolle"
+      }
+    ],
+    "wiki": "Typhoid vaccine"
+  },
+  {
+    "id": "widal-test",
+    "title": "Widal test for typhoid",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "medicine",
+    "summary": "Fernand Widal showed that serum from typhoid patients makes typhoid bacteria clump together, giving the first blood test for typhoid fever; this agglutination test is still widely used where the disease is common.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georges-Fernand Widal",
+        "born": 1862,
+        "died": 1929,
+        "birthplace": {
+          "place": "Dellys",
+          "country": "Algeria",
+          "iso2": "DZ",
+          "lat": 36.92,
+          "lng": 3.88
+        },
+        "ethnicity": "French (Jewish)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Born in French Algeria, son of a French colonial army physician; family of Jewish origin, ancestral town not documented.",
+        "wiki": "Georges-Fernand Widal"
+      }
+    ],
+    "wiki": "Widal test"
+  },
+  {
+    "id": "spinal-anaesthesia-bier",
+    "title": "Spinal anaesthesia",
+    "year": 1898,
+    "yearLabel": "1898",
+    "category": "medicine",
+    "summary": "On 16 August 1898 in Kiel, August Bier injected cocaine into a labourer's spinal fluid for leg surgery, the first planned spinal anaesthetic; it numbs the lower body while the patient stays awake.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "August Bier",
+        "born": 1861,
+        "died": 1949,
+        "birthplace": {
+          "place": "Helsen, Waldeck",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.39,
+          "lng": 9.01
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Helsen, Waldeck",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.39,
+          "lng": 9.01,
+          "precision": "city"
+        },
+        "wiki": "August Bier"
+      }
+    ],
+    "wiki": "Spinal anaesthesia"
+  },
+  {
+    "id": "yellow-fever-control-havana",
+    "title": "Mosquito-control campaign against yellow fever",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "medicine",
+    "summary": "Applying the mosquito theory of Carlos Finlay and Walter Reed, Army doctor William Gorgas cut yellow fever in Havana to zero within a year by draining breeding sites and screening patients; his methods later made the Panama Canal possible.",
+    "location": {
+      "place": "Havana",
+      "country": "Cuba",
+      "iso2": "CU",
+      "lat": 23.11,
+      "lng": -82.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William C. Gorgas",
+        "born": 1854,
+        "died": 1920,
+        "birthplace": {
+          "place": "Toulminville, Mobile, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 30.73,
+          "lng": -88.05
+        },
+        "ethnicity": "American (Pennsylvania German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Father Josiah Gorgas came from Lancaster County, Pennsylvania; ancestry not documented, inferred from the paternal surname line.",
+        "wiki": "William C. Gorgas"
+      }
+    ],
+    "wiki": "William C. Gorgas"
+  },
+  {
+    "id": "leishmania-leishman-donovan",
+    "title": "Leishmania, the kala-azar parasite",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "biology",
+    "summary": "William Leishman at Netley and Charles Donovan in Madras independently described the tiny parasites in the spleens of kala-azar patients (published 1903); the genus was named Leishmania and the disease leishmaniasis.",
+    "location": {
+      "place": "Netley, Hampshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.87,
+      "lng": -1.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Boog Leishman",
+        "born": 1865,
+        "died": 1926,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        },
+        "wiki": "William Boog Leishman"
+      },
+      {
+        "name": "Charles Donovan",
+        "born": 1863,
+        "died": 1951,
+        "birthplace": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.37
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "County Cork",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 51.97,
+          "lng": -8.74,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Calcutta to Irish parents originally from County Cork; schooled and trained in Cork.",
+        "wiki": "Charles Donovan"
+      }
+    ],
+    "wiki": "William Boog Leishman"
+  },
+  {
+    "id": "treponema-pallidum",
+    "title": "Syphilis bacterium (Treponema pallidum)",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "biology",
+    "summary": "Zoologist Fritz Schaudinn and dermatologist Erich Hoffmann found the faint corkscrew-shaped spirochaete in syphilitic sores at the Charité in Berlin, identifying the cause of syphilis.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Fritz Schaudinn",
+        "born": 1871,
+        "died": 1906,
+        "birthplace": {
+          "place": "Röseningken, East Prussia (now Reznikovo)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.38,
+          "lng": 22.08
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Röseningken, East Prussia (now Reznikovo)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.38,
+          "lng": 22.08,
+          "precision": "city"
+        },
+        "wiki": "Fritz Schaudinn"
+      },
+      {
+        "name": "Erich Hoffmann",
+        "born": 1868,
+        "died": 1959,
+        "birthplace": {
+          "place": "Witzmitz, Pomerania (now Wicimice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.88,
+          "lng": 15.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Witzmitz, Pomerania (now Wicimice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.88,
+          "lng": 15.4,
+          "precision": "city"
+        },
+        "wiki": "Erich Hoffmann"
+      }
+    ],
+    "wiki": "Treponema pallidum"
+  },
+  {
+    "id": "toxoplasma-gondii",
+    "title": "Toxoplasma gondii",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "biology",
+    "summary": "At the Pasteur Institute in Tunis, Charles Nicolle and Louis Manceaux found a new protozoan in a gundi rodent; Alfonso Splendore found it in a rabbit in Brazil the same year. It is one of the commonest parasites of humans.",
+    "location": {
+      "place": "Tunis",
+      "country": "Tunisia",
+      "iso2": "TN",
+      "lat": 36.81,
+      "lng": 10.18
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Nicolle",
+        "born": 1866,
+        "died": 1936,
+        "birthplace": {
+          "place": "Rouen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.44,
+          "lng": 1.1
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Rouen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.44,
+          "lng": 1.1,
+          "precision": "city"
+        },
+        "wiki": "Charles Nicolle"
+      }
+    ],
+    "wiki": "Toxoplasma gondii"
+  }
+]

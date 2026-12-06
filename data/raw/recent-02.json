@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "raspberry-pi",
+    "title": "Raspberry Pi single-board computer",
+    "year": 2012,
+    "yearLabel": "2012",
+    "category": "computing",
+    "summary": "A credit-card-sized computer sold for about $35, created by a Cambridge charity to rekindle children's interest in programming; it became one of the best-selling computers ever, used in schools, hobby projects and industry.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eben Upton",
+        "wiki": "Eben Upton",
+        "born": 1978,
+        "died": null,
+        "birthplace": {
+          "place": "Griffithstown, Pontypool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.69,
+          "lng": -3.03
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Griffithstown, Pontypool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.69,
+          "lng": -3.03,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Raspberry Pi"
+  },
+  {
+    "id": "arduino",
+    "title": "Arduino open-source microcontroller board",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "computing",
+    "summary": "A cheap, open-source microcontroller board and simple programming environment made at the Interaction Design Institute Ivrea for art and design students; forked from Hernando Barragán's Wiring, it fuelled the maker movement.",
+    "location": {
+      "place": "Ivrea",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.47,
+      "lng": 7.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Massimo Banzi",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Monza",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.58,
+          "lng": 9.27
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Monza",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.58,
+          "lng": 9.27,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Arduino",
+    "sources": [
+      {
+        "title": "Massimo Banzi (Computer History Museum)",
+        "url": "https://computerhistory.org/profile/massimo-banzi/"
+      }
+    ]
+  },
+  {
+    "id": "wi-fi-802-11",
+    "title": "Wi-Fi wireless networking (IEEE 802.11)",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "communication",
+    "summary": "Wireless local networking standardised as IEEE 802.11 in 1997, building on NCR's WaveLAN from Nieuwegein and a CSIRO radio-astronomy team's multipath technique patented in Australia; the Netherlands, Australia and the US all claim a share of its invention.",
+    "location": {
+      "place": "Nieuwegein",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.03,
+      "lng": 5.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vic Hayes",
+        "wiki": "Vic Hayes",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Surabaya",
+          "country": "Indonesia",
+          "iso2": "ID",
+          "lat": -7.25,
+          "lng": 112.75
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Surabaya in the Dutch East Indies; Dutch."
+      },
+      {
+        "name": "John O'Sullivan",
+        "wiki": "John O'Sullivan (engineer)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Wi-Fi"
+  },
+  {
+    "id": "dji-phantom-consumer-drone",
+    "title": "DJI Phantom consumer drone",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "transport",
+    "summary": "A ready-to-fly quadcopter with GPS stabilisation and a camera mount, sold for a few hundred dollars by a Shenzhen start-up begun in a Hong Kong student dormitory; it created the mass market for consumer aerial photography.",
+    "location": {
+      "place": "Shenzhen",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 22.54,
+      "lng": 114.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Wang",
+        "wiki": "Frank Wang",
+        "born": 1980,
+        "died": null,
+        "birthplace": {
+          "place": "Hangzhou, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Hangzhou, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "DJI"
+  },
+  {
+    "id": "sony-playstation",
+    "title": "Sony PlayStation",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "everyday",
+    "summary": "A CD-ROM-based home video game console with dedicated 3D graphics hardware, pushed through inside Sony by an engineer who had designed the Super Nintendo's sound chip; it became the most popular console of its generation.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ken Kutaragi",
+        "wiki": "Ken Kutaragi",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Kōtō, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.67,
+          "lng": 139.82
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kōtō, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.67,
+          "lng": 139.82,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "PlayStation (console)"
+  },
+  {
+    "id": "wii-motion-controller",
+    "title": "Wii and the Wii Remote motion controller",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "everyday",
+    "summary": "A games console built around a wireless, motion-sensing remote that players swing and point, chosen over raw graphics power to draw in non-gamers; it brought motion control to the mass market.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Genyo Takeda",
+        "wiki": "Genyo Takeda",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Shigeru Miyamoto",
+        "wiki": "Shigeru Miyamoto",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Sonobe, Kyoto Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.1,
+          "lng": 135.47
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sonobe, Kyoto Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.1,
+          "lng": 135.47,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Wii"
+  },
+  {
+    "id": "cmos-active-pixel-sensor",
+    "title": "CMOS active-pixel image sensor",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "engineering",
+    "summary": "An image sensor made with ordinary CMOS chip processes, with amplifiers and charge transfer inside each pixel, developed at NASA's Jet Propulsion Laboratory (Mitsubishi Electric built a similar sensor in 1992); it now sits in almost every phone camera.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eric Fossum",
+        "wiki": "Eric Fossum",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Simsbury, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -72.8
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Active-pixel sensor"
+  },
+  {
+    "id": "ethereum",
+    "title": "Ethereum smart-contract blockchain",
+    "year": 2015,
+    "yearLabel": "2013–15",
+    "category": "computing",
+    "summary": "A public blockchain with a built-in programming language, so that 'smart contracts' and decentralised applications run on a shared network; proposed by a 19-year-old programmer in 2013, it went live in 2015.",
+    "location": {
+      "place": "Zug",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.17,
+      "lng": 8.52
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vitalik Buterin",
+        "wiki": "Vitalik Buterin",
+        "born": 1994,
+        "died": null,
+        "birthplace": {
+          "place": "Kolomna",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.08,
+          "lng": 38.78
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kolomna",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.08,
+          "lng": 38.78,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Kolomna to a Russian family that emigrated to Canada when he was six."
+      },
+      {
+        "name": "Gavin Wood",
+        "wiki": "Gavin Wood",
+        "born": 1980,
+        "died": null,
+        "birthplace": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Ethereum"
+  },
+  {
+    "id": "zoom-video-conferencing",
+    "title": "Zoom video conferencing",
+    "year": 2013,
+    "yearLabel": "2011–13",
+    "category": "communication",
+    "summary": "Cloud video-meeting software that anyone could join from a link, started by a former WebEx engineer from Shandong; during the COVID-19 pandemic it became the default way to hold classes, offices and family gatherings online.",
+    "location": {
+      "place": "San Jose, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.34,
+      "lng": -121.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eric Yuan",
+        "wiki": "Eric Yuan",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Tai'an, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.2,
+          "lng": 117.09
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Tai'an, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.2,
+          "lng": 117.09,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Zoom Communications"
+  },
+  {
+    "id": "bluetooth",
+    "title": "Bluetooth short-range wireless",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "communication",
+    "summary": "A low-power radio standard for linking phones, headsets, computers and other devices over a few metres, designed from 1994 at Ericsson in Lund with Sven Mattisson; it is now built into billions of devices.",
+    "location": {
+      "place": "Lund",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 55.7,
+      "lng": 13.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jaap Haartsen",
+        "wiki": "Jaap Haartsen",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Bluetooth"
+  },
+  {
+    "id": "facebook-social-network",
+    "title": "Facebook social network",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "communication",
+    "summary": "A social networking website started in a Harvard dormitory with Eduardo Saverin, Andrew McCollum, Dustin Moskovitz and Chris Hughes; with its news feed and real-name profiles it grew to about three billion users.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mark Zuckerberg",
+        "wiki": "Mark Zuckerberg",
+        "born": 1984,
+        "died": null,
+        "birthplace": {
+          "place": "White Plains, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.03,
+          "lng": -73.76
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Jewish family; great-grandparents emigrated from Austria, Germany and Poland. Heritage shown at Poland (approximate)."
+      }
+    ],
+    "wiki": "Facebook"
+  },
+  {
+    "id": "twitter-microblogging",
+    "title": "Twitter microblogging",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "communication",
+    "summary": "A service for broadcasting short public status messages, limited at first to 140 characters, conceived by a dispatch-software programmer and built at Odeo with Noah Glass, Biz Stone and Evan Williams; it became a real-time news channel.",
+    "location": {
+      "place": "San Francisco",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jack Dorsey",
+        "wiki": "Jack Dorsey",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "St. Louis, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.63,
+          "lng": -90.2
+        },
+        "ethnicity": "American (partly Italian descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Partly Italian on his mother's side; heritage inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "X (social network)"
+  },
+  {
+    "id": "douyin-tiktok",
+    "title": "Douyin and TikTok short-video feed",
+    "year": 2016,
+    "yearLabel": "2016–17",
+    "category": "communication",
+    "summary": "A short-video app whose endless feed is chosen by recommendation algorithms rather than by the people a user follows; launched in China as Douyin and abroad as TikTok, it reshaped social media worldwide.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhang Yiming",
+        "wiki": "Zhang Yiming",
+        "born": 1983,
+        "died": null,
+        "birthplace": {
+          "place": "Longyan, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.08,
+          "lng": 117.02
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Longyan, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.08,
+          "lng": 117.02,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "TikTok"
+  },
+  {
+    "id": "wechat-super-app",
+    "title": "WeChat messaging 'super-app'",
+    "year": 2011,
+    "yearLabel": "2011",
+    "category": "communication",
+    "summary": "A messaging app from Tencent's Guangzhou centre, popular first for walkie-talkie voice messages, that grew into a 'super-app' combining chat, payments, mini-programs and public services for over a billion users.",
+    "location": {
+      "place": "Guangzhou",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 23.13,
+      "lng": 113.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Allen Zhang",
+        "wiki": "Allen Zhang",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Shaoyang, Hunan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.24,
+          "lng": 111.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shaoyang, Hunan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.24,
+          "lng": 111.47,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "WeChat"
+  },
+  {
+    "id": "aadhaar-biometric-id",
+    "title": "Aadhaar biometric digital identity",
+    "year": 2010,
+    "yearLabel": "2009–10",
+    "category": "computing",
+    "summary": "A 12-digit identity number linked to fingerprints and iris scans, issued to more than 99.9% of Indian adults; the world's largest biometric ID system, it underpins India's digital payments and welfare services.",
+    "location": {
+      "place": "New Delhi",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 28.61,
+      "lng": 77.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nandan Nilekani",
+        "wiki": "Nandan Nilekani",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Bangalore (Bengaluru)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 12.97,
+          "lng": 77.59
+        },
+        "ethnicity": "Konkani (Indian)",
+        "heritage": {
+          "place": "Sirsi, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 14.62,
+          "lng": 74.84,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Bangalore to Konkani-speaking parents originally from Sirsi."
+      }
+    ],
+    "wiki": "Aadhaar"
+  },
+  {
+    "id": "amazon-ec2-cloud-computing",
+    "title": "Amazon EC2 cloud computing",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "computing",
+    "summary": "Rentable virtual servers, started and stopped by software and paid for by the hour, that launched the public cloud-computing industry; Amazon's EC2 was built mostly by a team in Cape Town led by Chris Pinkham with Willem van Biljon.",
+    "location": {
+      "place": "Cape Town",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -33.92,
+      "lng": 18.42
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chris Pinkham",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Singapore",
+          "country": "Singapore",
+          "iso2": "SG",
+          "lat": 1.35,
+          "lng": 103.82
+        },
+        "ethnicity": "South African",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "South African, born in Singapore; ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Amazon Elastic Compute Cloud",
+    "sources": [
+      {
+        "title": "The South African origins of Amazon Web Services (Quartz)",
+        "url": "https://qz.com/africa/1969651/the-south-african-origins-of-andy-jassys-amazon-web-services"
+      }
+    ]
+  },
+  {
+    "id": "mobileye-camera-driver-assistance",
+    "title": "Mobileye camera-based driver assistance",
+    "year": 2008,
+    "yearLabel": "1999–2008",
+    "category": "transport",
+    "summary": "Driver-assistance chips that use a single cheap camera and vision software to detect vehicles and pedestrians and trigger automatic emergency braking, developed from research at the Hebrew University of Jerusalem.",
+    "location": {
+      "place": "Jerusalem",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.77,
+      "lng": 35.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Amnon Shashua",
+        "wiki": "Amnon Shashua",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Ramat Gan",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.07,
+          "lng": 34.82
+        },
+        "ethnicity": "Mizrahi Jewish (Iraqi Jewish)",
+        "heritage": {
+          "place": "Iraq",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.22,
+          "lng": 43.68,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Ramat Gan to parents of Iraqi origin."
+      }
+    ],
+    "wiki": "Mobileye"
+  },
+  {
+    "id": "usb-flash-drive",
+    "title": "USB flash drive",
+    "year": 2000,
+    "yearLabel": "1999–2000",
+    "category": "computing",
+    "summary": "Pocket flash memory with a USB plug that replaced floppy disks; M-Systems engineers Amir Ban, Dov Moran and Oron Ogdan filed the key patent in 1999, though IBM, China's Netac and Singapore's Trek 2000 also claim the invention.",
+    "location": {
+      "place": "Kfar Saba",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.18,
+      "lng": 34.91
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dov Moran",
+        "wiki": "Dov Moran",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Ramat Gan",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.07,
+          "lng": 34.82
+        },
+        "ethnicity": "Ashkenazi Jewish (Israeli)",
+        "heritage": {
+          "place": "Krosno",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 49.69,
+          "lng": 21.77,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Israel to Holocaust survivors from Poland; his father's family came from Krosno."
+      }
+    ],
+    "wiki": "USB flash drive"
+  },
+  {
+    "id": "akamai-content-delivery-network",
+    "title": "Akamai content delivery network",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "computing",
+    "summary": "A network of servers spread around the world that serves web content from near each user, based on consistent hashing research at MIT; it kept websites up under heavy traffic and became core Internet infrastructure.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daniel Lewin",
+        "wiki": "Daniel Lewin",
+        "born": 1970,
+        "died": 2001,
+        "birthplace": {
+          "place": "Denver, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.74,
+          "lng": -104.99
+        },
+        "ethnicity": "Jewish (American-Israeli)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Denver to a Jewish family that moved to Israel when he was 14; earlier family origin not documented."
+      },
+      {
+        "name": "Tom Leighton",
+        "wiki": "F. Thomson Leighton",
+        "born": 1956,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Akamai Technologies"
+  },
+  {
+    "id": "grameenphone-rural-mobile",
+    "title": "Grameenphone mobile telephony for rural Bangladesh",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "communication",
+    "summary": "A Bangladeshi mobile network, initiated by a Bangladeshi-born investment banker, that spread telephone access beyond the cities into rural areas; it became an early model of the mobile phone as a tool for development.",
+    "location": {
+      "place": "Dhaka",
+      "country": "Bangladesh",
+      "iso2": "BD",
+      "lat": 23.81,
+      "lng": 90.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Iqbal Quadir",
+        "wiki": "Iqbal Quadir",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "Jessore (Jashore)",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 23.17,
+          "lng": 89.21
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Jessore (Jashore)",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 23.17,
+          "lng": 89.21,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Grameenphone"
+  },
+  {
+    "id": "i-mode-mobile-internet",
+    "title": "i-mode mobile internet service",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "communication",
+    "summary": "NTT Docomo's service that put e-mail, simplified web pages and paid content on ordinary mobile phones years before smartphones; its content and service design was led by Mari Matsunaga, with Takeshi Natsuno on business development.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mari Matsunaga",
+        "wiki": "Mari Matsunaga",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Sasebo, Nagasaki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.18,
+          "lng": 129.72
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sasebo, Nagasaki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.18,
+          "lng": 129.72,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "I-mode"
+  },
+  {
+    "id": "hashtag",
+    "title": "Social-media hashtag",
+    "year": 2007,
+    "yearLabel": "2007",
+    "category": "communication",
+    "summary": "The # sign used to tag and group posts by topic, proposed in a 2007 tweet borrowing from IRC channel names; never patented, it spread from Twitter to every major social network.",
+    "location": {
+      "place": "San Francisco",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chris Messina",
+        "wiki": "Chris Messina (inventor)",
+        "born": 1981,
+        "died": null,
+        "birthplace": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Hashtag"
+  },
+  {
+    "id": "sms-text-messaging",
+    "title": "SMS text messaging",
+    "year": 1992,
+    "yearLabel": "1984–92",
+    "category": "communication",
+    "summary": "Short text messages of up to 160 characters carried in spare signalling capacity of the GSM mobile network, conceived in a Franco-German cooperation with Bernard Ghillebaert; the first SMS, 'Merry Christmas', was sent in 1992.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.74,
+      "lng": 7.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Friedhelm Hillebrand",
+        "wiki": "Friedhelm Hillebrand",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Warstein",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.44,
+          "lng": 8.35
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Warstein",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.44,
+          "lng": 8.35,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "SMS"
+  },
+  {
+    "id": "reprap-self-replicating-3d-printer",
+    "title": "RepRap open-source 3D printer",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "engineering",
+    "summary": "An open-source project to build a cheap 3D printer that can print most of its own parts, begun at the University of Bath; its free designs launched the wave of low-cost desktop 3D printers.",
+    "location": {
+      "place": "Bath",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.38,
+      "lng": -2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adrian Bowyer",
+        "wiki": "Adrian Bowyer",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "RepRap"
+  }
+]

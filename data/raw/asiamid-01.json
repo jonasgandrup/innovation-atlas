@@ -1,0 +1,797 @@
+[
+  {
+    "id": "burning-instruments-ibn-sahl",
+    "title": "Treatise on burning mirrors and lenses",
+    "year": 984,
+    "yearLabel": "c. 984",
+    "category": "physics",
+    "summary": "Ibn Sahl's treatise On Burning Instruments, written at the Buyid court of Baghdad, stated the law of refraction six centuries before Snell and used it to design lenses that focus light without aberration.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn Sahl",
+        "born": 940,
+        "died": 1000,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "country"
+        },
+        "heritageNote": "Described as Persian; his birthplace is not recorded.",
+        "wiki": "Ibn Sahl (mathematician)"
+      }
+    ],
+    "wiki": "Ibn Sahl (mathematician)"
+  },
+  {
+    "id": "decimal-fractions-al-uqlidisi",
+    "title": "Book of Chapters on Hindu Arithmetic",
+    "year": 952,
+    "yearLabel": "952",
+    "category": "mathematics",
+    "summary": "Al-Uqlidisi's arithmetic, written in Damascus in 952, is the earliest surviving book to use decimal fractions with Hindu–Arabic numerals, centuries before Simon Stevin popularised them in Europe.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu'l-Hasan al-Uqlidisi",
+        "born": 920,
+        "died": 980,
+        "birthplace": {
+          "place": "Damascus (probably)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Damascus (probably)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        },
+        "heritageNote": "Known only from his book, written in Damascus; his origin is otherwise unrecorded.",
+        "wiki": "Abu'l-Hasan al-Uqlidisi"
+      }
+    ],
+    "wiki": "Abu'l-Hasan al-Uqlidisi"
+  },
+  {
+    "id": "balance-of-wisdom-al-khazini",
+    "title": "Book of the Balance of Wisdom",
+    "year": 1121,
+    "yearLabel": "1121",
+    "category": "physics",
+    "summary": "Al-Khazini's encyclopedia of scales, written in Merv, described his 'comprehensive balance' for weighing, measuring specific gravity and assaying alloys; reconstructions confirm an accuracy of about 1 part in 60,000.",
+    "location": {
+      "place": "Merv",
+      "country": "Turkmenistan",
+      "iso2": "TM",
+      "lat": 37.66,
+      "lng": 62.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Al-Khazini",
+        "born": 1077,
+        "died": 1155,
+        "birthplace": null,
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "A freed Byzantine Greek slave who worked in Seljuk Merv; his birthplace within the Byzantine world is unrecorded.",
+        "wiki": "Al-Khazini"
+      }
+    ],
+    "wiki": "Al-Khazini"
+  },
+  {
+    "id": "urdi-lemma",
+    "title": "Urdi lemma",
+    "year": 1250,
+    "yearLabel": "c. 1250",
+    "category": "astronomy",
+    "summary": "Mu'ayyad al-Din al-Urdi's geometric lemma let astronomers replace Ptolemy's equant with combinations of uniform circular motions; it was used by the Maragheh school and Ibn al-Shatir and reappears in Copernicus.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mu'ayyad al-Din al-Urdi",
+        "born": 1200,
+        "died": 1266,
+        "birthplace": {
+          "place": "ʿUrḍ, Syrian desert (presumed)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 35.22,
+          "lng": 38.58
+        },
+        "ethnicity": "Syrian Arab",
+        "heritage": {
+          "place": "ʿUrḍ, Syrian desert (presumed)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 35.22,
+          "lng": 38.58,
+          "precision": "region"
+        },
+        "heritageNote": "Birthplace inferred from his nisba, the village of ʿUrḍ between Palmyra and Resafa.",
+        "wiki": "Mu'ayyad al-Din al-Urdi"
+      }
+    ],
+    "wiki": "Mu'ayyad al-Din al-Urdi"
+  },
+  {
+    "id": "fritware-stonepaste",
+    "title": "Fritware (stonepaste)",
+    "year": 1100,
+    "yearLabel": "c. 11th century",
+    "category": "engineering",
+    "summary": "Potters in Fatimid Egypt perfected a ceramic body of ground quartz, glass frit and a little clay that fired hard and white, letting Islamic workshops imitate Chinese porcelain; Kashan and later Iznik built on it.",
+    "location": {
+      "place": "Fustat (Old Cairo)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.01,
+      "lng": 31.23
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Fatimid potters of Egypt",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Egyptian (Fatimid era)",
+        "heritage": {
+          "place": "Fustat (Old Cairo)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.01,
+          "lng": 31.23,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Fritware"
+  },
+  {
+    "id": "house-of-wisdom-baghdad",
+    "title": "House of Wisdom (Bayt al-Hikma)",
+    "year": 830,
+    "yearLabel": "c. 830",
+    "category": "communication",
+    "summary": "Under Caliph al-Ma'mun the Abbasid library in Baghdad became a centre where Greek, Persian and Indian works were translated into Arabic; historians now debate whether it was ever a formal academy.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Al-Ma'mun",
+        "born": 786,
+        "died": 833,
+        "birthplace": {
+          "place": "Baghdad",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.37
+        },
+        "ethnicity": "Arab (Abbasid)",
+        "heritage": {
+          "place": "Baghdad",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.37,
+          "precision": "city"
+        },
+        "heritageNote": "Abbasid caliph born in Baghdad to an Arab father and a Persian mother.",
+        "wiki": "Al-Ma'mun"
+      }
+    ],
+    "wiki": "House of Wisdom"
+  },
+  {
+    "id": "al-qarawiyyin",
+    "title": "Al-Qarawiyyin mosque-school",
+    "year": 859,
+    "yearLabel": "857–859",
+    "category": "communication",
+    "summary": "Founded as a mosque in Fez in 857–859, al-Qarawiyyin became a leading centre of learning and is often cited as the oldest continuously operating institution of higher education; it joined Morocco's state university system in 1963.",
+    "location": {
+      "place": "Fez",
+      "country": "Morocco",
+      "iso2": "MA",
+      "lat": 34.06,
+      "lng": -4.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fatima al-Fihriya",
+        "born": 800,
+        "died": 880,
+        "birthplace": {
+          "place": "Kairouan",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 35.68,
+          "lng": 10.1
+        },
+        "ethnicity": "Arab (Qurayshi)",
+        "heritage": {
+          "place": "Kairouan",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 35.68,
+          "lng": 10.1,
+          "precision": "city"
+        },
+        "heritageNote": "Of a Qurayshi family that moved from Kairouan to Fez; known only from a 14th-century account, and some historians doubt her existence.",
+        "wiki": "Fatima al-Fihriya"
+      }
+    ],
+    "wiki": "University of al-Qarawiyyin"
+  },
+  {
+    "id": "shamir-secret-sharing",
+    "title": "Shamir's secret sharing",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "computing",
+    "summary": "Adi Shamir showed how to split a secret into shares, using polynomial interpolation, so that any chosen number of shares reconstructs it while fewer reveal nothing; it is used to guard master keys.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adi Shamir",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.09,
+          "lng": 34.78
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used.",
+        "wiki": "Adi Shamir"
+      }
+    ],
+    "wiki": "Shamir's secret sharing"
+  },
+  {
+    "id": "differential-cryptanalysis",
+    "title": "Differential cryptanalysis",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "computing",
+    "summary": "Eli Biham and Adi Shamir published a general attack on block ciphers that traces how input differences propagate to output differences; IBM later revealed it had known the idea in 1974 while designing DES.",
+    "location": {
+      "place": "Rehovot",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.89,
+      "lng": 34.81
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eli Biham",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used.",
+        "wiki": "Eli Biham"
+      },
+      {
+        "name": "Adi Shamir",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.09,
+          "lng": 34.78
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used.",
+        "wiki": "Adi Shamir"
+      }
+    ],
+    "wiki": "Differential cryptanalysis"
+  },
+  {
+    "id": "sine-quadrant",
+    "title": "Sine quadrant",
+    "year": 830,
+    "yearLabel": "9th century",
+    "category": "astronomy",
+    "summary": "A quarter-circle instrument ruled with a sine grid, first described by al-Khwarizmi in Baghdad, that let users measure altitudes, tell time, find the qibla and solve trigonometric problems without tables.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad ibn Musa al-Khwarizmi",
+        "born": 780,
+        "died": 850,
+        "birthplace": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36
+        },
+        "ethnicity": "Persian (Khwarazmian)",
+        "heritage": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36,
+          "precision": "region"
+        },
+        "heritageNote": "His nisba points to Khwarazm; the exact birthplace is not documented.",
+        "wiki": "Muhammad ibn Musa al-Khwarizmi"
+      }
+    ],
+    "wiki": "Sine quadrant"
+  },
+  {
+    "id": "universal-tables-al-khalili",
+    "title": "Universal astronomical and qibla tables",
+    "year": 1365,
+    "yearLabel": "14th century",
+    "category": "astronomy",
+    "summary": "Al-Khalili, timekeeper at the Umayyad Mosque of Damascus, computed some 30,000 table entries, including universal auxiliary tables for any latitude and a qibla table giving the direction of Mecca for the whole Muslim world.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shams al-Din al-Khalili",
+        "born": 1320,
+        "died": 1380,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Syrian Arab",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        },
+        "wiki": "Shams al-Din Abu Abd Allah al-Khalili"
+      }
+    ],
+    "wiki": "Shams al-Din Abu Abd Allah al-Khalili"
+  },
+  {
+    "id": "polar-axis-sundial-ibn-al-shatir",
+    "title": "Polar-axis sundial",
+    "year": 1371,
+    "yearLabel": "1371",
+    "category": "astronomy",
+    "summary": "For the Umayyad Mosque in Damascus, Ibn al-Shatir built a sundial whose gnomon is parallel to Earth's axis, so its hour lines mark equal hours all year; it is the oldest surviving polar-axis sundial.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Shatir",
+        "born": 1304,
+        "died": 1375,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        },
+        "wiki": "Ibn al-Shatir"
+      }
+    ],
+    "wiki": "Ibn al-Shatir"
+  },
+  {
+    "id": "abbas-ibn-firnas-glide",
+    "title": "Winged flight attempt of Abbas ibn Firnas",
+    "year": 875,
+    "yearLabel": "9th century (reported)",
+    "category": "transport",
+    "summary": "A Córdoban court chronicle reports that Abbas ibn Firnas rose into the air on feathered silk wings, travelled some distance and hurt his back landing; historians debate whether it was a brief glide or a controlled fall.",
+    "location": {
+      "place": "Córdoba",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 37.88,
+      "lng": -4.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abbas ibn Firnas",
+        "born": 810,
+        "died": 887,
+        "birthplace": {
+          "place": "Ronda, al-Andalus",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 36.74,
+          "lng": -5.17
+        },
+        "ethnicity": "Andalusi Berber",
+        "heritage": {
+          "place": "Ronda, al-Andalus",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 36.74,
+          "lng": -5.17,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ronda to a family of Berber descent, clients (mawali) of the Umayyads of Córdoba.",
+        "wiki": "Abbas ibn Firnas"
+      }
+    ],
+    "wiki": "Abbas ibn Firnas"
+  },
+  {
+    "id": "muqaddimah-ibn-khaldun",
+    "title": "Muqaddimah (science of human society)",
+    "year": 1377,
+    "yearLabel": "1377",
+    "category": "communication",
+    "summary": "Ibn Khaldun's introduction to his universal history analysed how social cohesion (asabiyya), economics and environment drive the rise and fall of states, and is often called a founding work of sociology and economic history.",
+    "location": {
+      "place": "Qal'at Ibn Salama, near Frenda",
+      "country": "Algeria",
+      "iso2": "DZ",
+      "lat": 35.07,
+      "lng": 1.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn Khaldun",
+        "born": 1332,
+        "died": 1406,
+        "birthplace": {
+          "place": "Tunis",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 36.8,
+          "lng": 10.18
+        },
+        "ethnicity": "Andalusi Arab",
+        "heritage": {
+          "place": "Seville",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.39,
+          "lng": -5.98,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Tunis to an Andalusi family that left Seville in the 13th century and traced its descent to Hadramawt, Yemen.",
+        "wiki": "Ibn Khaldun"
+      }
+    ],
+    "wiki": "Muqaddimah"
+  },
+  {
+    "id": "iron-dome",
+    "title": "Iron Dome rocket interceptor",
+    "year": 2011,
+    "yearLabel": "2011",
+    "category": "engineering",
+    "summary": "A mobile air-defence system developed by Rafael and Israel Aerospace Industries that computes which incoming short-range rockets will hit populated areas and intercepts only those; it first downed a rocket in April 2011.",
+    "location": {
+      "place": "Haifa",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.79,
+      "lng": 34.99
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daniel Gold",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.08,
+          "lng": 34.78
+        },
+        "ethnicity": "Ashkenazi Jewish (Hungarian)",
+        "heritage": {
+          "place": "Hungary",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.16,
+          "lng": 19.5,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Holocaust survivors who emigrated from Hungary to Israel.",
+        "wiki": "Daniel Gold"
+      }
+    ],
+    "wiki": "Iron Dome"
+  },
+  {
+    "id": "waze-crowdsourced-navigation",
+    "title": "Waze crowd-sourced navigation",
+    "year": 2008,
+    "yearLabel": "2008",
+    "category": "transport",
+    "summary": "Grown out of the volunteer FreeMap Israel project, Waze combined smartphone GPS traces and driver reports into live maps and traffic-aware routing; Google bought it in 2013.",
+    "location": {
+      "place": "Ra'anana",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.18,
+      "lng": 34.87
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ehud Shabtai",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Israeli",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli programmer who started FreeMap Israel; family origin not documented."
+      },
+      {
+        "name": "Uri Levine",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.08,
+          "lng": 34.78
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used.",
+        "wiki": "Uri Levine"
+      }
+    ],
+    "wiki": "Waze"
+  },
+  {
+    "id": "prospect-theory",
+    "title": "Prospect theory",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "mathematics",
+    "summary": "Daniel Kahneman and Amos Tversky's model of decision under risk showed that people weigh losses more than equal gains and judge outcomes from a reference point, founding behavioural economics.",
+    "location": {
+      "place": "Jerusalem",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.77,
+      "lng": 35.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daniel Kahneman",
+        "born": 1934,
+        "died": 2024,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.08,
+          "lng": 34.78
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Tel Aviv to Lithuanian Jewish parents who had settled in Paris, where he grew up.",
+        "wiki": "Daniel Kahneman"
+      },
+      {
+        "name": "Amos Tversky",
+        "born": 1937,
+        "died": 1996,
+        "birthplace": {
+          "place": "Haifa",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.82,
+          "lng": 35
+        },
+        "ethnicity": "Ashkenazi Jewish (Polish)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a Polish-born father and a Lithuanian Jewish mother.",
+        "wiki": "Amos Tversky"
+      }
+    ],
+    "wiki": "Prospect theory"
+  },
+  {
+    "id": "superadobe",
+    "title": "Superadobe earthbag building",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "engineering",
+    "summary": "Nader Khalili's technique of stacking long fabric tubes filled with moist earth into corbelled domes and vaults, first proposed for lunar bases, gives cheap, sturdy shelters and was used for refugee housing.",
+    "location": {
+      "place": "Hesperia, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.41,
+      "lng": -117.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nader Khalili",
+        "born": 1936,
+        "died": 2008,
+        "birthplace": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39,
+          "precision": "city"
+        },
+        "wiki": "Nader Khalili"
+      }
+    ],
+    "wiki": "Superadobe"
+  }
+]
