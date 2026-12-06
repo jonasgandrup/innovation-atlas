@@ -1,0 +1,1848 @@
+[
+  {
+    "id": "aminopterin-chemotherapy",
+    "title": "First chemotherapy remissions in leukaemia",
+    "year": 1948,
+    "yearLabel": "1947–48",
+    "category": "medicine",
+    "summary": "Farber treated children with acute leukaemia using aminopterin, a folic-acid antagonist made at Lederle under Subbarow, achieving the first remissions and launching modern cancer chemotherapy.",
+    "location": {
+      "place": "Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sidney Farber",
+        "born": 1903,
+        "died": 1973,
+        "birthplace": {
+          "place": "Buffalo, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.89,
+          "lng": -78.88
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Polish-Jewish immigrants."
+      },
+      {
+        "name": "Yellapragada Subbarow",
+        "born": 1895,
+        "died": 1948,
+        "birthplace": {
+          "place": "Bhimavaram, Andhra Pradesh",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.54,
+          "lng": 81.52
+        },
+        "ethnicity": "Telugu",
+        "heritage": {
+          "place": "Bhimavaram, Andhra Pradesh",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 16.54,
+          "lng": 81.52,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated from India to the US in 1923."
+      }
+    ]
+  },
+  {
+    "id": "mercaptopurine",
+    "title": "6-Mercaptopurine and rational drug design",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "medicine",
+    "summary": "Elion and Hitchings used rational drug design to create 6-mercaptopurine, an early effective leukaemia drug; their approach later yielded azathioprine, allopurinol and acyclovir.",
+    "location": {
+      "place": "Tuckahoe, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.95,
+      "lng": -73.83
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gertrude B. Elion",
+        "born": 1918,
+        "died": 1999,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Father emigrated from Lithuania; mother from Russian-ruled Poland."
+      },
+      {
+        "name": "George H. Hitchings",
+        "born": 1905,
+        "died": 1998,
+        "birthplace": {
+          "place": "Hoquiam, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 46.98,
+          "lng": -123.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "mobile-x-ray-units",
+    "title": "Mobile X-ray units ('petites Curies')",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "medicine",
+    "summary": "In World War I, Marie Curie fitted vehicles with X-ray equipment and trained women operators, bringing radiography to front-line hospitals for over a million examinations of wounded soldiers.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marie Skłodowska-Curie",
+        "born": 1867,
+        "died": 1934,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-born; moved to Paris in 1891."
+      }
+    ]
+  },
+  {
+    "id": "radium-metal",
+    "title": "Isolation of metallic radium",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "chemistry",
+    "summary": "Marie Curie and André-Louis Debierne isolated radium as a pure metal by electrolysis, confirming it as an element; Curie also prepared the first international radium standard and won a second Nobel Prize in 1911.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marie Skłodowska-Curie",
+        "born": 1867,
+        "died": 1934,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-born; moved to Paris in 1891."
+      },
+      {
+        "name": "André-Louis Debierne",
+        "born": 1874,
+        "died": 1949,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plague-mask",
+    "title": "Gauze face mask and plague control",
+    "year": 1910,
+    "yearLabel": "1910–11",
+    "category": "medicine",
+    "summary": "Leading the response to the Manchurian pneumonic plague, Wu Lien-teh showed it spread through the air and promoted gauze-and-cotton masks, quarantine and cremation, halting an epidemic that killed some 60,000.",
+    "location": {
+      "place": "Harbin",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 45.8,
+      "lng": 126.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wu Lien-teh",
+        "born": 1879,
+        "died": 1960,
+        "birthplace": {
+          "place": "George Town, Penang",
+          "country": "Malaysia",
+          "iso2": "MY",
+          "lat": 5.41,
+          "lng": 100.33
+        },
+        "ethnicity": "Malayan Chinese (Cantonese)",
+        "heritage": {
+          "place": "Taishan, Guangdong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 22.25,
+          "lng": 112.79,
+          "precision": "city"
+        },
+        "heritageNote": "Born in British Malaya; his father had emigrated from Taishan, Guangdong."
+      }
+    ]
+  },
+  {
+    "id": "chlamydia-trachomatis-isolation",
+    "title": "Isolation of the trachoma agent",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "medicine",
+    "summary": "Tang Feifan's team isolated Chlamydia trachomatis, the cause of trachoma, by culturing it in chicken-egg yolk sacs; Tang inoculated his own eye to prove it causes this leading infectious cause of blindness.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Tang Feifan",
+        "born": 1897,
+        "died": 1958,
+        "birthplace": {
+          "place": "Liling, Hunan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.65,
+          "lng": 113.5
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Liling, Hunan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.65,
+          "lng": 113.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "behcets-disease",
+    "title": "Behçet's disease",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "medicine",
+    "summary": "Istanbul dermatologist Hulusi Behçet described the syndrome of recurrent mouth and genital ulcers with eye inflammation now named Behçet's disease, an inflammatory disorder of blood vessels.",
+    "location": {
+      "place": "Istanbul",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hulusi Behçet",
+        "born": 1889,
+        "died": 1948,
+        "birthplace": {
+          "place": "Istanbul",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Istanbul",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pituitary-sugar-metabolism",
+    "title": "Pituitary role in sugar metabolism",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "medicine",
+    "summary": "Houssay showed that removing the pituitary makes diabetic animals far more sensitive to insulin, revealing the gland's role in sugar metabolism; he became Latin America's first Nobel laureate in science (1947).",
+    "location": {
+      "place": "Buenos Aires",
+      "country": "Argentina",
+      "iso2": "AR",
+      "lat": -34.6,
+      "lng": -58.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernardo Houssay",
+        "born": 1887,
+        "died": 1971,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Argentine (French parents)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Son of French immigrants to Argentina."
+      }
+    ]
+  },
+  {
+    "id": "sugar-nucleotides",
+    "title": "Sugar nucleotides (UDP-glucose)",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "biology",
+    "summary": "Leloir's team in Buenos Aires discovered sugar nucleotides such as UDP-glucose, the activated sugars cells use to build carbohydrates like glycogen, revealing how sugars are made and stored.",
+    "location": {
+      "place": "Buenos Aires",
+      "country": "Argentina",
+      "iso2": "AR",
+      "lat": -34.6,
+      "lng": -58.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Luis Federico Leloir",
+        "born": 1906,
+        "died": 1987,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Paris to Argentine parents; ancestry not documented, inferred from the (French) paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "transistor",
+    "title": "Transistor",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "computing",
+    "summary": "The point-contact transistor, a solid-state device that amplifies and switches electrical signals; it replaced vacuum tubes and became the building block of all modern electronics.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Bardeen",
+        "born": 1908,
+        "died": 1991,
+        "birthplace": {
+          "place": "Madison, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.07,
+          "lng": -89.4
+        },
+        "ethnicity": "American (English & Dutch descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Family of mainly English colonial descent."
+      },
+      {
+        "name": "Walter Brattain",
+        "born": 1902,
+        "died": 1987,
+        "birthplace": {
+          "place": "Xiamen",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 24.48,
+          "lng": 118.09
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in China to American parents; paternal line of Scottish origin."
+      },
+      {
+        "name": "William Shockley",
+        "born": 1910,
+        "died": 1989,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in London to American parents of English colonial ancestry."
+      }
+    ]
+  },
+  {
+    "id": "turing-machine",
+    "title": "Turing machine and computability",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "computing",
+    "summary": "In 'On Computable Numbers', Turing defined an abstract machine that manipulates symbols on a tape, giving a precise definition of computation, proving some problems undecidable and describing a universal computer.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alan Turing",
+        "born": 1912,
+        "died": 1954,
+        "birthplace": {
+          "place": "Maida Vale, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.19
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Maida Vale, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "z3-computer",
+    "title": "Zuse Z3",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "computing",
+    "summary": "Zuse's Z3 was the first working programmable, fully automatic digital computer, using about 2,600 telephone relays and binary floating-point arithmetic, with programs read from punched film.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Konrad Zuse",
+        "born": 1910,
+        "died": 1995,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "atanasoff-berry-computer",
+    "title": "Atanasoff–Berry Computer",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "computing",
+    "summary": "Atanasoff and Berry built the first electronic digital computing device, using vacuum tubes, binary arithmetic and capacitor drum memory to solve systems of linear equations; it was not programmable.",
+    "location": {
+      "place": "Ames, Iowa",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.03,
+      "lng": -93.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Vincent Atanasoff",
+        "born": 1903,
+        "died": 1995,
+        "birthplace": {
+          "place": "Hamilton, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.83,
+          "lng": -75.54
+        },
+        "ethnicity": "Bulgarian-American",
+        "heritage": {
+          "place": "Boyadzhik, Yambol Province",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 42.48,
+          "lng": 26.38,
+          "precision": "city"
+        },
+        "heritageNote": "Father Ivan Atanasov emigrated to the US from Boyadzhik, Bulgaria."
+      },
+      {
+        "name": "Clifford Berry",
+        "born": 1918,
+        "died": 1963,
+        "birthplace": {
+          "place": "Gladbrook, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.19,
+          "lng": -92.71
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "colossus-computer",
+    "title": "Colossus",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "computing",
+    "summary": "Post Office engineer Tommy Flowers built Colossus, the first programmable electronic digital computer, with about 1,600 vacuum tubes in its first version, to help break German Lorenz-encrypted messages.",
+    "location": {
+      "place": "Bletchley Park, Buckinghamshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.0,
+      "lng": -0.74
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Tommy Flowers",
+        "born": 1905,
+        "died": 1998,
+        "birthplace": {
+          "place": "Poplar, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.02
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Poplar, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.02,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eniac",
+    "title": "ENIAC",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "computing",
+    "summary": "ENIAC, built by Mauchly and Eckert at the University of Pennsylvania, was the first general-purpose electronic digital computer, with about 18,000 vacuum tubes; six women were its first programmers.",
+    "location": {
+      "place": "Moore School, University of Pennsylvania, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Mauchly",
+        "born": 1907,
+        "died": 1980,
+        "birthplace": {
+          "place": "Cincinnati, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -84.51
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "J. Presper Eckert",
+        "born": 1919,
+        "died": 1995,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "stored-program-architecture",
+    "title": "Stored-program (von Neumann) architecture",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "computing",
+    "summary": "Von Neumann's 'First Draft of a Report on the EDVAC', drawing on discussions with the ENIAC team, described a computer that keeps its program in the same memory as its data, the design of nearly all later computers.",
+    "location": {
+      "place": "Moore School, University of Pennsylvania, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John von Neumann",
+        "born": 1903,
+        "died": 1957,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest; emigrated to the US in 1930."
+      }
+    ]
+  },
+  {
+    "id": "manchester-baby",
+    "title": "Manchester Baby",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "computing",
+    "summary": "Built by Williams, Kilburn and Tootill, the Manchester Baby ran the first program stored in electronic memory on 21 June 1948, using a cathode-ray Williams tube as its memory.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederic Calland Williams",
+        "born": 1911,
+        "died": 1977,
+        "birthplace": {
+          "place": "Romiley, Stockport",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.09
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Romiley, Stockport",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.09,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Tom Kilburn",
+        "born": 1921,
+        "died": 2001,
+        "birthplace": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Geoff Tootill",
+        "born": 1922,
+        "died": 2017,
+        "birthplace": {
+          "place": "Chadderton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.55,
+          "lng": -2.14
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chadderton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.55,
+          "lng": -2.14,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "edsac",
+    "title": "EDSAC",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "computing",
+    "summary": "Wilkes's EDSAC at Cambridge was the first practical stored-program computer to provide a regular computing service to scientists, and it pioneered libraries of reusable subroutines.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Maurice Wilkes",
+        "born": 1913,
+        "died": 2010,
+        "birthplace": {
+          "place": "Dudley",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.51,
+          "lng": -2.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dudley",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.51,
+          "lng": -2.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "a0-compiler",
+    "title": "A-0, an early compiler",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "computing",
+    "summary": "Hopper's A-0 system for the UNIVAC translated symbolic mathematical code into machine code, one of the first compilers; her later FLOW-MATIC language led to COBOL (1959).",
+    "location": {
+      "place": "Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Grace Hopper",
+        "born": 1906,
+        "died": 1992,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (Scottish & Dutch descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Murray line of Scottish descent; mother's Van Horne line Dutch."
+      }
+    ]
+  },
+  {
+    "id": "fortran",
+    "title": "FORTRAN",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "computing",
+    "summary": "Backus led the IBM team that created FORTRAN, the first widely used high-level programming language, whose optimizing compiler produced code nearly as fast as hand-written machine code.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Backus",
+        "born": 1924,
+        "died": 2007,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "lisp",
+    "title": "LISP programming language",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "computing",
+    "summary": "McCarthy designed LISP at MIT, a language built on lists and recursive functions; it introduced automatic garbage collection and became the main language of artificial-intelligence research.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John McCarthy",
+        "born": 1927,
+        "died": 2011,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "Irish-American (Irish father, Lithuanian-Jewish mother)",
+        "heritage": {
+          "place": "County Kerry",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.15,
+          "lng": -9.57,
+          "precision": "region"
+        },
+        "heritageNote": "Father was an Irish immigrant from County Kerry; mother a Lithuanian-Jewish immigrant."
+      }
+    ]
+  },
+  {
+    "id": "magnetic-core-memory",
+    "title": "Magnetic-core memory",
+    "year": 1949,
+    "yearLabel": "1949–51",
+    "category": "computing",
+    "summary": "An Wang at Harvard devised magnetic-core storage with non-destructive control of reading and writing (1949), and Forrester at MIT built coincident-current core arrays (1951); core memory dominated computers into the 1970s.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "An Wang",
+        "born": 1920,
+        "died": 1990,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated from China to the US in 1945."
+      },
+      {
+        "name": "Jay Forrester",
+        "born": 1918,
+        "died": 2016,
+        "birthplace": {
+          "place": "Anselmo, Nebraska",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.62,
+          "lng": -99.86
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "integrated-circuit",
+    "title": "Integrated circuit",
+    "year": 1958,
+    "yearLabel": "1958–59",
+    "category": "computing",
+    "summary": "Kilby at Texas Instruments built the first integrated circuit on a germanium chip in 1958, and Noyce at Fairchild devised the planar silicon version in 1959; the microchip underlies all modern electronics.",
+    "location": {
+      "place": "Dallas, Texas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.78,
+      "lng": -96.8
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jack Kilby",
+        "born": 1923,
+        "died": 2005,
+        "birthplace": {
+          "place": "Jefferson City, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.58,
+          "lng": -92.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Robert Noyce",
+        "born": 1927,
+        "died": 1990,
+        "birthplace": {
+          "place": "Burlington, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.81,
+          "lng": -91.11
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "hilbert-problems",
+    "title": "Hilbert's 23 problems",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "mathematics",
+    "summary": "At the International Congress of Mathematicians in Paris, Hilbert presented a list of 23 unsolved problems that shaped much of 20th-century mathematical research.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Hilbert",
+        "born": 1862,
+        "died": 1943,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "Prussian family of Königsberg, then Germany (now Kaliningrad, Russia)."
+      }
+    ]
+  },
+  {
+    "id": "chi-squared-test",
+    "title": "Chi-squared test",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "mathematics",
+    "summary": "Pearson introduced the chi-squared test of how well observed data fit a theoretical distribution, one of the first tools of modern statistical inference.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Pearson",
+        "born": 1857,
+        "died": 1936,
+        "birthplace": {
+          "place": "Islington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Islington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "markov-chains",
+    "title": "Markov chains",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "mathematics",
+    "summary": "Markov extended the law of large numbers to sequences of dependent events in which each step depends only on the previous one; Markov chains are now used everywhere from physics to search engines.",
+    "location": {
+      "place": "St Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrey Markov",
+        "born": 1856,
+        "died": 1922,
+        "birthplace": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "students-t-test",
+    "title": "Student's t-test",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "mathematics",
+    "summary": "Working on small samples at the Guinness brewery in Dublin, Gosset derived the t-distribution, published under the pen name 'Student'; the t-test is among the most used statistical methods.",
+    "location": {
+      "place": "Dublin",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 53.35,
+      "lng": -6.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Sealy Gosset",
+        "born": 1876,
+        "died": 1937,
+        "birthplace": {
+          "place": "Canterbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.28,
+          "lng": 1.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Canterbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.28,
+          "lng": 1.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "principia-mathematica",
+    "title": "Principia Mathematica",
+    "year": 1910,
+    "yearLabel": "1910–13",
+    "category": "mathematics",
+    "summary": "Whitehead and Russell's three-volume work attempted to derive mathematics from logic, using a theory of types to avoid paradoxes; it shaped modern logic and the foundations of computer science.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alfred North Whitehead",
+        "born": 1861,
+        "died": 1947,
+        "birthplace": {
+          "place": "Ramsgate",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.34,
+          "lng": 1.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Ramsgate",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.34,
+          "lng": 1.42,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Bertrand Russell",
+        "born": 1872,
+        "died": 1970,
+        "birthplace": {
+          "place": "Trellech, Monmouthshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.74,
+          "lng": -2.73
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Wales into an English aristocratic family."
+      }
+    ]
+  },
+  {
+    "id": "noethers-theorem",
+    "title": "Noether's theorem",
+    "year": 1918,
+    "yearLabel": "1918",
+    "category": "mathematics",
+    "summary": "Noether proved that every continuous symmetry of a physical system corresponds to a conserved quantity (time symmetry to energy, spatial symmetry to momentum), a cornerstone of modern physics.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emmy Noether",
+        "born": 1882,
+        "died": 1935,
+        "birthplace": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11.0
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11.0,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Erlangen; dismissed in 1933 and emigrated to the US."
+      }
+    ]
+  },
+  {
+    "id": "hardy-ramanujan-partition-formula",
+    "title": "Hardy–Ramanujan partition formula",
+    "year": 1918,
+    "yearLabel": "1918",
+    "category": "mathematics",
+    "summary": "The largely self-taught Indian mathematician Ramanujan and Hardy derived a strikingly accurate formula for the number of ways to partition an integer, founding the circle method of analytic number theory.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Srinivasa Ramanujan",
+        "born": 1887,
+        "died": 1920,
+        "birthplace": {
+          "place": "Erode, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.34,
+          "lng": 77.72
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Erode, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.34,
+          "lng": 77.72,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "G. H. Hardy",
+        "born": 1877,
+        "died": 1947,
+        "birthplace": {
+          "place": "Cranleigh, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.14,
+          "lng": -0.49
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cranleigh, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.14,
+          "lng": -0.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "class-field-theory",
+    "title": "Class field theory",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "mathematics",
+    "summary": "Takagi proved the main theorems of class field theory, describing all abelian extensions of a number field, a landmark of algebraic number theory and the first major modern Japanese contribution to mathematics.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Teiji Takagi",
+        "born": 1875,
+        "died": 1960,
+        "birthplace": {
+          "place": "Kazuya, Motosu District, Gifu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.48,
+          "lng": 136.68
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kazuya, Motosu District, Gifu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.48,
+          "lng": 136.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "banach-spaces",
+    "title": "Banach spaces and functional analysis",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "mathematics",
+    "summary": "Banach's doctoral thesis axiomatized complete normed vector spaces, now called Banach spaces, helping found functional analysis; his Lwów school became a leading centre of 20th-century mathematics.",
+    "location": {
+      "place": "Lwów (now Lviv)",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.84,
+      "lng": 24.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stefan Banach",
+        "born": 1892,
+        "died": 1945,
+        "birthplace": {
+          "place": "Kraków",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.06,
+          "lng": 19.94
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Kraków",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.06,
+          "lng": 19.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "analysis-of-variance",
+    "title": "Analysis of variance and experimental design",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "mathematics",
+    "summary": "At the Rothamsted agricultural station, Fisher developed analysis of variance, randomized experiments and maximum likelihood, set out in 'Statistical Methods for Research Workers', the basis of modern statistics.",
+    "location": {
+      "place": "Rothamsted, Harpenden",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.81,
+      "lng": -0.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ronald A. Fisher",
+        "born": 1890,
+        "died": 1962,
+        "birthplace": {
+          "place": "East Finchley, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.59,
+          "lng": -0.17
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "East Finchley, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.59,
+          "lng": -0.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "game-theory",
+    "title": "Game theory",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "mathematics",
+    "summary": "Building on von Neumann's 1928 minimax theorem, his book with Morgenstern, 'Theory of Games and Economic Behavior', founded game theory, the mathematics of strategic decision-making.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John von Neumann",
+        "born": 1903,
+        "died": 1957,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest; emigrated to the US in 1930."
+      },
+      {
+        "name": "Oskar Morgenstern",
+        "born": 1902,
+        "died": 1977,
+        "birthplace": {
+          "place": "Görlitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.15,
+          "lng": 14.99
+        },
+        "ethnicity": "German-Austrian",
+        "heritage": {
+          "place": "Görlitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.15,
+          "lng": 14.99,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Germany, raised in Vienna; emigrated to the US in 1938."
+      }
+    ]
+  },
+  {
+    "id": "godel-incompleteness",
+    "title": "Gödel's incompleteness theorems",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "mathematics",
+    "summary": "Gödel proved that any consistent formal system rich enough for arithmetic contains true statements it cannot prove, and cannot prove its own consistency, ending hopes of a complete axiomatization of mathematics.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kurt Gödel",
+        "born": 1906,
+        "died": 1978,
+        "birthplace": {
+          "place": "Brünn (now Brno)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.2,
+          "lng": 16.61
+        },
+        "ethnicity": "Austrian (Moravian German)",
+        "heritage": {
+          "place": "Brünn (now Brno)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.2,
+          "lng": 16.61,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking family of Brünn, Moravia (now Brno, Czech Republic); emigrated to the US in 1940."
+      }
+    ]
+  },
+  {
+    "id": "kolmogorov-probability-axioms",
+    "title": "Axioms of probability theory",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "mathematics",
+    "summary": "In 'Foundations of the Theory of Probability', Kolmogorov placed probability on rigorous axioms using measure theory, the framework still used throughout probability and statistics.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrey Kolmogorov",
+        "born": 1903,
+        "died": 1987,
+        "birthplace": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mahalanobis-distance",
+    "title": "Mahalanobis distance",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "mathematics",
+    "summary": "Mahalanobis defined a statistical distance that accounts for correlations between variables, widely used in classification and outlier detection; he also founded the Indian Statistical Institute in 1931.",
+    "location": {
+      "place": "Calcutta (Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Prasanta Chandra Mahalanobis",
+        "born": 1893,
+        "died": 1972,
+        "birthplace": {
+          "place": "Calcutta (Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Calcutta (Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "linear-programming",
+    "title": "Linear programming",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "mathematics",
+    "summary": "Kantorovich formulated linear programming to optimize production in a plywood trust; George Dantzig independently devised the simplex method in 1947, and the technique became central to operations research.",
+    "location": {
+      "place": "Leningrad (St Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonid Kantorovich",
+        "born": 1912,
+        "died": 1986,
+        "birthplace": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        },
+        "heritageNote": "Russian-Jewish family of St Petersburg."
+      }
+    ]
+  },
+  {
+    "id": "ito-calculus",
+    "title": "Itô stochastic calculus",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "mathematics",
+    "summary": "Itô developed stochastic integration and Itô's lemma, a calculus for randomly fluctuating quantities that is now fundamental to physics, biology and financial mathematics.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kiyosi Itô",
+        "born": 1915,
+        "died": 2008,
+        "birthplace": {
+          "place": "Hokusei, Mie Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.13,
+          "lng": 136.53
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Hokusei, Mie Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.13,
+          "lng": 136.53,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

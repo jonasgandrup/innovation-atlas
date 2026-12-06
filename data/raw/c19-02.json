@@ -1,0 +1,1847 @@
+[
+  {
+    "id": "vai-script",
+    "title": "Vai syllabary",
+    "year": 1833,
+    "yearLabel": "c. 1833",
+    "category": "communication",
+    "summary": "Momolu Duwalu Bukele and associates created a syllabic script for the Vai language in what is now Liberia. It is one of the few indigenous West African writing systems and is still in use.",
+    "location": {
+      "place": "Jondu area, Grand Cape Mount County",
+      "country": "Liberia",
+      "iso2": "LR",
+      "lat": 7.05,
+      "lng": -11.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Momolu Duwalu Bukele",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Vai",
+        "heritage": {
+          "place": "Vai country, Grand Cape Mount",
+          "country": "Liberia",
+          "iso2": "LR",
+          "lat": 7.05,
+          "lng": -11.07,
+          "precision": "region"
+        },
+        "heritageNote": "Birth and death dates are not documented; he lived at Jondu in Vai country."
+      }
+    ]
+  },
+  {
+    "id": "screw-propeller",
+    "title": "Screw propeller",
+    "year": 1836,
+    "yearLabel": "1827–1839",
+    "category": "transport",
+    "summary": "Josef Ressel patented a ship's screw propeller in Austria in 1827; Francis Pettit Smith and John Ericsson patented practical designs in England in 1836. Screws soon replaced paddle wheels on steamships.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Josef Ressel",
+        "born": 1793,
+        "died": 1857,
+        "birthplace": {
+          "place": "Chrudim, Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.95,
+          "lng": 15.79
+        },
+        "ethnicity": "Bohemian (German-Czech)",
+        "heritage": {
+          "place": "Chrudim, Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.95,
+          "lng": 15.79,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Bohemia to a German-speaking father and a Czech mother."
+      },
+      {
+        "name": "Francis Pettit Smith",
+        "born": 1808,
+        "died": 1874,
+        "birthplace": {
+          "place": "Hythe, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.07,
+          "lng": 1.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hythe, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.07,
+          "lng": 1.08,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John Ericsson",
+        "born": 1803,
+        "died": 1889,
+        "birthplace": {
+          "place": "Långbanshyttan, Värmland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 14.25
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Långbanshyttan, Värmland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 14.25,
+          "precision": "city"
+        },
+        "heritageNote": "Swedish-born; worked in Britain from 1826 and in the United States from 1839."
+      }
+    ]
+  },
+  {
+    "id": "steel-plow",
+    "title": "Self-scouring steel plough",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "agriculture",
+    "summary": "Blacksmith John Deere made a plough from a polished steel saw blade whose smooth surface shed the sticky prairie soil of Illinois, making it practical to farm the American Midwest.",
+    "location": {
+      "place": "Grand Detour, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.89,
+      "lng": -89.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Deere",
+        "born": 1804,
+        "died": 1886,
+        "birthplace": {
+          "place": "Rutland, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.61,
+          "lng": -72.97
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a tailor who emigrated from England (some sources say Wales)."
+      }
+    ]
+  },
+  {
+    "id": "cooke-wheatstone-telegraph",
+    "title": "Electric telegraph (Cooke and Wheatstone)",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "communication",
+    "summary": "William Cooke and Charles Wheatstone patented a needle telegraph in 1837 and installed it along the Great Western Railway, the first commercial electric telegraph.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Fothergill Cooke",
+        "born": 1806,
+        "died": 1879,
+        "birthplace": {
+          "place": "Ealing, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Ealing, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.3,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Charles Wheatstone",
+        "born": 1802,
+        "died": 1875,
+        "birthplace": {
+          "place": "Barnwood, Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.2
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Barnwood, Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "analytical-engine",
+    "title": "Analytical Engine",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "computing",
+    "summary": "Charles Babbage designed a general-purpose mechanical computer with a store (memory), a mill (processor) and punched-card input. Never completed, it anticipated the architecture of modern computers.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Babbage",
+        "born": 1791,
+        "died": 1871,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stellar-parallax",
+    "title": "Stellar parallax",
+    "year": 1838,
+    "yearLabel": "1838",
+    "category": "astronomy",
+    "summary": "Friedrich Bessel measured the parallax of the star 61 Cygni, the first reliable distance to a star other than the Sun, showing that stars are vastly farther away than the planets.",
+    "location": {
+      "place": "Königsberg (now Kaliningrad)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.71,
+      "lng": 20.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Bessel",
+        "born": 1784,
+        "died": 1846,
+        "birthplace": {
+          "place": "Minden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.29,
+          "lng": 8.92
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Minden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.29,
+          "lng": 8.92,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cell-theory",
+    "title": "Cell theory",
+    "year": 1839,
+    "yearLabel": "1838–1839",
+    "category": "biology",
+    "summary": "Matthias Schleiden (for plants) and Theodor Schwann (for animals) proposed that all living things are made of cells, establishing the cell as the basic unit of life.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Matthias Schleiden",
+        "born": 1804,
+        "died": 1881,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Theodor Schwann",
+        "born": 1810,
+        "died": 1882,
+        "birthplace": {
+          "place": "Neuss",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.2,
+          "lng": 6.69
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Neuss",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.2,
+          "lng": 6.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "daguerreotype",
+    "title": "Daguerreotype",
+    "year": 1839,
+    "yearLabel": "1839",
+    "category": "communication",
+    "summary": "Louis Daguerre's process produced detailed one-off images on silvered copper plates with exposures of minutes. Announced in Paris in 1839, it was the first commercially practical form of photography.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Daguerre",
+        "born": 1787,
+        "died": 1851,
+        "birthplace": {
+          "place": "Cormeilles-en-Parisis",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.97,
+          "lng": 2.2
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Cormeilles-en-Parisis",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.97,
+          "lng": 2.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "photovoltaic-effect",
+    "title": "Photovoltaic effect",
+    "year": 1839,
+    "yearLabel": "1839",
+    "category": "energy",
+    "summary": "Nineteen-year-old Edmond Becquerel found that light shining on electrodes in a conducting solution produced an electric current, the effect on which solar cells are based.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edmond Becquerel",
+        "born": 1820,
+        "died": 1891,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vulcanized-rubber",
+    "title": "Vulcanised rubber",
+    "year": 1839,
+    "yearLabel": "1839 (patent 1844)",
+    "category": "engineering",
+    "summary": "Charles Goodyear found that heating rubber with sulfur made it stable, elastic and resistant to heat and cold. Vulcanised rubber made tyres, hoses, seals and many other products possible.",
+    "location": {
+      "place": "Woburn, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.48,
+      "lng": -71.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Goodyear",
+        "born": 1800,
+        "died": 1860,
+        "birthplace": {
+          "place": "New Haven, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.31,
+          "lng": -72.92
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from Stephen Goodyear, an English founder of the New Haven Colony."
+      }
+    ]
+  },
+  {
+    "id": "liebig-mineral-nutrition",
+    "title": "Mineral theory of plant nutrition",
+    "year": 1840,
+    "yearLabel": "1840",
+    "category": "agriculture",
+    "summary": "Justus von Liebig argued that plants take nitrogen, phosphorus, potassium and other minerals from the soil, laying the scientific basis for chemical fertilisers and agricultural chemistry.",
+    "location": {
+      "place": "Giessen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.58,
+      "lng": 8.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Justus von Liebig",
+        "born": 1803,
+        "died": 1873,
+        "birthplace": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "penny-black-postage",
+    "title": "Prepaid postage stamp",
+    "year": 1840,
+    "yearLabel": "1840",
+    "category": "communication",
+    "summary": "Rowland Hill's postal reform introduced uniform penny postage paid in advance with adhesive stamps. The Penny Black of 1840 was the first, and the system was copied around the world.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rowland Hill",
+        "born": 1795,
+        "died": 1879,
+        "birthplace": {
+          "place": "Kidderminster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.39,
+          "lng": -2.25
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kidderminster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.39,
+          "lng": -2.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "calotype",
+    "title": "Calotype (negative–positive photography)",
+    "year": 1841,
+    "yearLabel": "1841",
+    "category": "communication",
+    "summary": "William Henry Fox Talbot patented the calotype, which made a paper negative from which many positive prints could be made. The negative–positive principle dominated photography until digital cameras.",
+    "location": {
+      "place": "Lacock Abbey, Wiltshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.41,
+      "lng": -2.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Henry Fox Talbot",
+        "born": 1800,
+        "died": 1877,
+        "birthplace": {
+          "place": "Melbury House, Dorset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.85,
+          "lng": -2.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Melbury House, Dorset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.85,
+          "lng": -2.61,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fuel-cell",
+    "title": "Fuel cell",
+    "year": 1842,
+    "yearLabel": "1839–1842",
+    "category": "energy",
+    "summary": "William Grove built a 'gas voltaic battery' that produced electricity by combining hydrogen and oxygen, the first fuel cell.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Robert Grove",
+        "born": 1811,
+        "died": 1896,
+        "birthplace": {
+          "place": "Swansea",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -3.94
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Swansea",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -3.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "doppler-effect",
+    "title": "Doppler effect",
+    "year": 1842,
+    "yearLabel": "1842",
+    "category": "physics",
+    "summary": "Christian Doppler proposed that the observed frequency of a wave changes when its source and observer move relative to each other. The effect is used in radar, medical ultrasound and measuring the motion of stars.",
+    "location": {
+      "place": "Prague",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 50.08,
+      "lng": 14.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christian Doppler",
+        "born": 1803,
+        "died": 1853,
+        "birthplace": {
+          "place": "Salzburg",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.81,
+          "lng": 13.04
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Salzburg",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.81,
+          "lng": 13.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-computer-program",
+    "title": "First published computer program",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "computing",
+    "summary": "In notes on Babbage's Analytical Engine, Ada Lovelace set out an algorithm to compute Bernoulli numbers and suggested that such machines could manipulate symbols, not just numbers.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ada Lovelace",
+        "born": 1815,
+        "died": 1852,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quaternions",
+    "title": "Quaternions",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "mathematics",
+    "summary": "William Rowan Hamilton devised quaternions, a four-dimensional number system, and carved their rules into Broom Bridge in Dublin. They are now used for 3D rotations in graphics and spacecraft control.",
+    "location": {
+      "place": "Dublin",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 53.35,
+      "lng": -6.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Rowan Hamilton",
+        "born": 1805,
+        "died": 1865,
+        "birthplace": {
+          "place": "Dublin",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.35,
+          "lng": -6.26
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Dublin",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.35,
+          "lng": -6.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "multiple-effect-evaporator",
+    "title": "Multiple-effect evaporator",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "engineering",
+    "summary": "Norbert Rillieux patented a sugar-refining evaporator that reused the steam from one vacuum pan to heat the next, sharply cutting fuel use. The principle is still used in sugar, chemical and desalination plants.",
+    "location": {
+      "place": "New Orleans, Louisiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.95,
+      "lng": -90.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Norbert Rillieux",
+        "born": 1806,
+        "died": 1894,
+        "birthplace": {
+          "place": "New Orleans, Louisiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.95,
+          "lng": -90.07
+        },
+        "ethnicity": "Louisiana Creole of colour (French & African descent)",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Son of a white French Creole planter and Constance Vivant, a free woman of colour."
+      }
+    ]
+  },
+  {
+    "id": "ss-great-britain",
+    "title": "SS Great Britain",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "transport",
+    "summary": "Isambard Kingdom Brunel's SS Great Britain, launched in Bristol in 1843, was the first ocean-going ship with an iron hull and a screw propeller, setting the pattern for modern ships.",
+    "location": {
+      "place": "Bristol",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.45,
+      "lng": -2.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Isambard Kingdom Brunel",
+        "born": 1806,
+        "died": 1859,
+        "birthplace": {
+          "place": "Portsea, Portsmouth",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.8,
+          "lng": -1.09
+        },
+        "ethnicity": "English-French",
+        "heritage": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55,
+          "precision": "city"
+        },
+        "heritageNote": "Son of French-born engineer Marc Brunel, from Hacqueville, Normandy, and English mother Sophia Kingdom."
+      }
+    ]
+  },
+  {
+    "id": "cyanotype-photobook",
+    "title": "First photographically illustrated book",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "communication",
+    "summary": "Anna Atkins used John Herschel's cyanotype process to print images of algae for Photographs of British Algae, begun in 1843, the first book illustrated with photographs.",
+    "location": {
+      "place": "Halstead Place, Kent",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.33,
+      "lng": 0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anna Atkins",
+        "born": 1799,
+        "died": 1871,
+        "birthplace": {
+          "place": "Tonbridge, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": 0.27
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Tonbridge, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": 0.27,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John Herschel",
+        "born": 1792,
+        "died": 1871,
+        "birthplace": {
+          "place": "Slough",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.59
+        },
+        "ethnicity": "English (German father)",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Hanover-born astronomer William Herschel and an English mother."
+      }
+    ]
+  },
+  {
+    "id": "morse-telegraph",
+    "title": "Morse telegraph and code",
+    "year": 1844,
+    "yearLabel": "1837–1844",
+    "category": "communication",
+    "summary": "Samuel Morse's single-wire telegraph and dot-dash code went into service between Washington and Baltimore in 1844 with the message 'What hath God wrought'. Morse code became the standard for telegraphy.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Morse",
+        "born": 1791,
+        "died": 1872,
+        "birthplace": {
+          "place": "Charlestown, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.38,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Old New England family of English colonial origin."
+      }
+    ]
+  },
+  {
+    "id": "spiral-galaxy-structure",
+    "title": "Spiral structure of galaxies",
+    "year": 1845,
+    "yearLabel": "1845",
+    "category": "astronomy",
+    "summary": "Using his 72-inch Leviathan telescope at Birr Castle, the 3rd Earl of Rosse saw the spiral structure of the nebula M51, the first observation of a spiral galaxy.",
+    "location": {
+      "place": "Birr, County Offaly",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 53.1,
+      "lng": -7.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Parsons, 3rd Earl of Rosse",
+        "born": 1800,
+        "died": 1867,
+        "birthplace": {
+          "place": "York",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.96,
+          "lng": -1.08
+        },
+        "ethnicity": "Anglo-Irish",
+        "heritage": {
+          "place": "Birr, County Offaly",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.1,
+          "lng": -7.91,
+          "precision": "city"
+        },
+        "heritageNote": "Born in York to the Anglo-Irish Parsons family, seated at Birr Castle since the 17th century."
+      }
+    ]
+  },
+  {
+    "id": "ether-anaesthesia",
+    "title": "Ether anaesthesia",
+    "year": 1846,
+    "yearLabel": "1842–1846",
+    "category": "medicine",
+    "summary": "Dentist William Morton publicly demonstrated ether anaesthesia during surgery at Massachusetts General Hospital in 1846. Crawford Long had used ether in Georgia in 1842 but did not publish until 1849.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William T. G. Morton",
+        "born": 1819,
+        "died": 1868,
+        "birthplace": {
+          "place": "Charlton, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.14,
+          "lng": -71.97
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "His father's family claimed Scottish ancestry."
+      },
+      {
+        "name": "Crawford Long",
+        "born": 1815,
+        "died": 1878,
+        "birthplace": {
+          "place": "Danielsville, Georgia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.12,
+          "lng": -83.22
+        },
+        "ethnicity": "American (Ulster Irish descent)",
+        "heritage": {
+          "place": "County Donegal, Ulster",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 54.92,
+          "lng": -8.0,
+          "precision": "region"
+        },
+        "heritageNote": "Grandfather Samuel Long was born in County Donegal and emigrated to America in 1762."
+      }
+    ]
+  },
+  {
+    "id": "neptune-discovery",
+    "title": "Discovery of Neptune",
+    "year": 1846,
+    "yearLabel": "1846",
+    "category": "astronomy",
+    "summary": "Urbain Le Verrier and John Couch Adams independently predicted an unseen planet from irregularities in Uranus's orbit. Johann Galle found Neptune at Berlin Observatory the night he received Le Verrier's prediction.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Urbain Le Verrier",
+        "born": 1811,
+        "died": 1877,
+        "birthplace": {
+          "place": "Saint-Lô",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.12,
+          "lng": -1.09
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Lô",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.12,
+          "lng": -1.09,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Johann Gottfried Galle",
+        "born": 1812,
+        "died": 1910,
+        "birthplace": {
+          "place": "Pabsthaus, near Radis, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.75,
+          "lng": 12.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Pabsthaus, near Radis, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.75,
+          "lng": 12.52,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John Couch Adams",
+        "born": 1819,
+        "died": 1892,
+        "birthplace": {
+          "place": "Laneast, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.62,
+          "lng": -4.47
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Laneast, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.62,
+          "lng": -4.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "saxophone",
+    "title": "Saxophone",
+    "year": 1846,
+    "yearLabel": "1846",
+    "category": "everyday",
+    "summary": "Belgian instrument maker Adolphe Sax patented the saxophone in Paris in 1846, a metal instrument played with a single-reed mouthpiece. It became central to military bands and later to jazz.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolphe Sax",
+        "born": 1814,
+        "died": 1894,
+        "birthplace": {
+          "place": "Dinant",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.26,
+          "lng": 4.91
+        },
+        "ethnicity": "Belgian (Walloon)",
+        "heritage": {
+          "place": "Dinant",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.26,
+          "lng": 4.91,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sewing-machine",
+    "title": "Sewing machine",
+    "year": 1846,
+    "yearLabel": "1830–1851",
+    "category": "everyday",
+    "summary": "Barthélemy Thimonnier built a working chain-stitch sewing machine in 1830; Elias Howe patented a lockstitch machine in 1846; Isaac Singer's improved 1851 design made sewing machines widespread in homes and factories.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Elias Howe",
+        "born": 1819,
+        "died": 1867,
+        "birthplace": {
+          "place": "Spencer, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.24,
+          "lng": -71.99
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from John Howe, who emigrated from Warwickshire to Massachusetts around 1630."
+      },
+      {
+        "name": "Barthélemy Thimonnier",
+        "born": 1793,
+        "died": 1857,
+        "birthplace": {
+          "place": "L'Arbresle, near Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.84,
+          "lng": 4.62
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "L'Arbresle, near Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.84,
+          "lng": 4.62,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Isaac Singer",
+        "born": 1811,
+        "died": 1875,
+        "birthplace": {
+          "place": "Pittstown, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.86,
+          "lng": -73.51
+        },
+        "ethnicity": "American (German father)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Son of German immigrant Adam Singer (born Reisinger)."
+      }
+    ]
+  },
+  {
+    "id": "conservation-of-energy",
+    "title": "Conservation of energy",
+    "year": 1847,
+    "yearLabel": "1842–1847",
+    "category": "physics",
+    "summary": "Julius Robert von Mayer, James Joule and Hermann von Helmholtz showed that heat and work are interchangeable and energy is conserved. Joule measured the mechanical equivalent of heat; Helmholtz stated the law generally in 1847.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Julius Robert von Mayer",
+        "born": 1814,
+        "died": 1878,
+        "birthplace": {
+          "place": "Heilbronn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.14,
+          "lng": 9.22
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heilbronn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.14,
+          "lng": 9.22,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "James Prescott Joule",
+        "born": 1818,
+        "died": 1889,
+        "birthplace": {
+          "place": "Salford, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.49,
+          "lng": -2.29
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Salford, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.49,
+          "lng": -2.29,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hermann von Helmholtz",
+        "born": 1821,
+        "died": 1894,
+        "birthplace": {
+          "place": "Potsdam",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.39,
+          "lng": 13.07
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Potsdam",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.39,
+          "lng": 13.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hand-hygiene-semmelweis",
+    "title": "Hand disinfection",
+    "year": 1847,
+    "yearLabel": "1847",
+    "category": "medicine",
+    "summary": "At the Vienna General Hospital, Ignaz Semmelweis cut deaths from childbed fever by requiring doctors to wash their hands in chlorinated lime solution. His findings were widely rejected in his lifetime.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ignaz Semmelweis",
+        "born": 1818,
+        "died": 1865,
+        "birthplace": {
+          "place": "Tabán, Buda (now Budapest)",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.49,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian (German-speaking family)",
+        "heritage": {
+          "place": "Tabán, Buda (now Budapest)",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.49,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mitchells-comet",
+    "title": "Miss Mitchell's Comet",
+    "year": 1847,
+    "yearLabel": "1847",
+    "category": "astronomy",
+    "summary": "Maria Mitchell discovered a telescopic comet from Nantucket in 1847, winning a gold medal from the King of Denmark. She became the first professional woman astronomer in the United States.",
+    "location": {
+      "place": "Nantucket, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.28,
+      "lng": -70.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Mitchell",
+        "born": 1818,
+        "died": 1889,
+        "birthplace": {
+          "place": "Nantucket, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.28,
+          "lng": -70.1
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Quaker family long settled on Nantucket, of English colonial origin."
+      }
+    ]
+  },
+  {
+    "id": "absolute-temperature-scale",
+    "title": "Absolute temperature scale",
+    "year": 1848,
+    "yearLabel": "1848",
+    "category": "physics",
+    "summary": "William Thomson (later Lord Kelvin) proposed a temperature scale based on thermodynamics and independent of any substance, with its zero at absolute zero. The kelvin is now the SI unit of temperature.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Thomson, Lord Kelvin",
+        "born": 1824,
+        "died": 1907,
+        "birthplace": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93
+        },
+        "ethnicity": "Ulster Scots",
+        "heritage": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Belfast to an Ulster-Scots family; raised in Glasgow from 1832."
+      }
+    ]
+  },
+  {
+    "id": "toggle-harpoon",
+    "title": "Toggle harpoon",
+    "year": 1848,
+    "yearLabel": "1848",
+    "category": "engineering",
+    "summary": "New Bedford blacksmith Lewis Temple designed a harpoon with a pivoting head that locked inside a whale rather than pulling out. It became the standard harpoon of the 19th-century whaling industry.",
+    "location": {
+      "place": "New Bedford, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.64,
+      "lng": -70.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lewis Temple",
+        "born": 1800,
+        "died": 1854,
+        "birthplace": {
+          "place": "Richmond, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.54,
+          "lng": -77.44
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Richmond, Virginia, possibly enslaved; worked as a blacksmith in New Bedford."
+      }
+    ]
+  },
+  {
+    "id": "myriad-year-clock",
+    "title": "Myriad year clock",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "engineering",
+    "summary": "Tanaka Hisashige built the Mannen Jimeishō, a spring-driven clock whose six faces showed Western time, Japanese variable hours, weekdays, lunar phases and more. He later founded the firm that became Toshiba.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tanaka Hisashige",
+        "born": 1799,
+        "died": 1881,
+        "birthplace": {
+          "place": "Kurume, Chikugo Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.32,
+          "lng": 130.51
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kurume, Chikugo Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.32,
+          "lng": 130.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "everest-height-calculation",
+    "title": "Height of Mount Everest",
+    "year": 1852,
+    "yearLabel": "1852",
+    "category": "mathematics",
+    "summary": "Working for the Great Trigonometrical Survey, Radhanath Sikdar calculated from survey data that Peak XV was the highest mountain on Earth. The result, announced in 1856, was later named Everest.",
+    "location": {
+      "place": "Calcutta (now Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Radhanath Sikdar",
+        "born": 1813,
+        "died": 1870,
+        "birthplace": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Calcutta (now Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "safety-elevator",
+    "title": "Safety elevator",
+    "year": 1852,
+    "yearLabel": "1852–1854",
+    "category": "engineering",
+    "summary": "Elisha Otis devised a brake that stopped a lift platform from falling if its rope broke, and demonstrated it by having the rope cut at the 1854 New York exhibition. Safe passenger lifts made tall buildings practical.",
+    "location": {
+      "place": "Yonkers, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.93,
+      "lng": -73.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Elisha Otis",
+        "born": 1811,
+        "died": 1861,
+        "birthplace": {
+          "place": "Halifax, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.78,
+          "lng": -72.74
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Old New England family of English colonial origin."
+      }
+    ]
+  },
+  {
+    "id": "kerosene-lamp",
+    "title": "Kerosene lamp",
+    "year": 1853,
+    "yearLabel": "1853",
+    "category": "energy",
+    "summary": "Pharmacist Ignacy Łukasiewicz distilled kerosene from crude oil and designed a lamp to burn it; in 1853 it lit an operation in a Lviv hospital. He went on to open one of the world's first oil wells and refineries.",
+    "location": {
+      "place": "Lemberg (now Lviv)",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.84,
+      "lng": 24.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ignacy Łukasiewicz",
+        "born": 1822,
+        "died": 1882,
+        "birthplace": {
+          "place": "Zaduszniki, near Mielec",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.35,
+          "lng": 21.5
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Zaduszniki, near Mielec",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.35,
+          "lng": 21.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hypodermic-syringe",
+    "title": "Hypodermic syringe",
+    "year": 1853,
+    "yearLabel": "1853",
+    "category": "medicine",
+    "summary": "Alexander Wood in Edinburgh and Charles Pravaz in France independently developed syringes with hollow needles fine enough to pierce the skin, allowing drugs to be injected directly beneath it.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexander Wood",
+        "born": 1817,
+        "died": 1884,
+        "birthplace": {
+          "place": "Cupar, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.32,
+          "lng": -3.01
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Cupar, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.32,
+          "lng": -3.01,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Charles Pravaz",
+        "born": 1791,
+        "died": 1853,
+        "birthplace": {
+          "place": "Pont-de-Beauvoisin, Isère",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.54,
+          "lng": 5.67
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Pont-de-Beauvoisin, Isère",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.54,
+          "lng": 5.67,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cayley-manned-glider",
+    "title": "Manned glider",
+    "year": 1853,
+    "yearLabel": "1853",
+    "category": "transport",
+    "summary": "George Cayley, who had defined the forces of lift, drag and thrust in 1799, built a glider that carried his coachman across Brompton Dale in 1853, one of the first manned heavier-than-air flights.",
+    "location": {
+      "place": "Brompton Dale, near Scarborough, Yorkshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.22,
+      "lng": -0.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Cayley",
+        "born": 1773,
+        "died": 1857,
+        "birthplace": {
+          "place": "Scarborough, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.28,
+          "lng": -0.4
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Scarborough, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.28,
+          "lng": -0.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "boolean-algebra",
+    "title": "Boolean algebra",
+    "year": 1854,
+    "yearLabel": "1847–1854",
+    "category": "mathematics",
+    "summary": "In The Laws of Thought, George Boole treated logic as algebra with variables taking the values 1 and 0. Boolean algebra later became the mathematical basis of digital circuits and computing.",
+    "location": {
+      "place": "Cork",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 51.9,
+      "lng": -8.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Boole",
+        "born": 1815,
+        "died": 1864,
+        "birthplace": {
+          "place": "Lincoln",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.23,
+          "lng": -0.54
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lincoln",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.23,
+          "lng": -0.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cholera-water-epidemiology",
+    "title": "Waterborne transmission of cholera",
+    "year": 1854,
+    "yearLabel": "1854",
+    "category": "medicine",
+    "summary": "John Snow mapped cholera deaths in Soho and traced the outbreak to the Broad Street water pump. His work showed that cholera spreads through contaminated water and helped found modern epidemiology.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Snow",
+        "born": 1813,
+        "died": 1858,
+        "birthplace": {
+          "place": "York",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.96,
+          "lng": -1.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "York",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.96,
+          "lng": -1.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "riemannian-geometry",
+    "title": "Riemannian geometry",
+    "year": 1854,
+    "yearLabel": "1854",
+    "category": "mathematics",
+    "summary": "In his 1854 habilitation lecture, Bernhard Riemann generalised geometry to curved spaces of any dimension. Riemannian geometry later provided the mathematics of Einstein's general relativity.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernhard Riemann",
+        "born": 1826,
+        "died": 1866,
+        "birthplace": {
+          "place": "Breselenz, Kingdom of Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 11.06
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Breselenz, Kingdom of Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 11.06,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

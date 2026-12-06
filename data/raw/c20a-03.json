@@ -1,0 +1,2127 @@
+[
+  {
+    "id": "chemical-neurotransmission",
+    "title": "Chemical neurotransmission",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "biology",
+    "summary": "In a two-frog-heart experiment, Loewi showed that stimulating the vagus nerve releases a chemical ('Vagusstoff', later identified as acetylcholine) that slows the heart, proving nerves signal chemically.",
+    "location": {
+      "place": "Graz",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.07,
+      "lng": 15.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Loewi",
+        "born": 1873,
+        "died": 1961,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Frankfurt; expelled from Austria in 1938, later settled in the US."
+      }
+    ]
+  },
+  {
+    "id": "krebs-cycle",
+    "title": "Citric acid (Krebs) cycle",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "biology",
+    "summary": "Krebs worked out the citric acid cycle, the circular series of reactions by which cells oxidize fuel molecules to carbon dioxide while capturing energy, central to the metabolism of all aerobic life.",
+    "location": {
+      "place": "Sheffield",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.38,
+      "lng": -1.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Krebs",
+        "born": 1900,
+        "died": 1981,
+        "birthplace": {
+          "place": "Hildesheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.15,
+          "lng": 9.95
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hildesheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.15,
+          "lng": 9.95,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family; emigrated to Britain in 1933."
+      }
+    ]
+  },
+  {
+    "id": "cori-cycle",
+    "title": "Cori cycle",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "biology",
+    "summary": "Carl and Gerty Cori showed how lactate made by working muscles is carried to the liver and rebuilt into glucose, and later how glycogen is broken down, founding modern carbohydrate metabolism.",
+    "location": {
+      "place": "Buffalo, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.89,
+      "lng": -78.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carl Ferdinand Cori",
+        "born": 1896,
+        "died": 1984,
+        "birthplace": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44
+        },
+        "ethnicity": "Austrian (German-Bohemian)",
+        "heritage": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking Prague family; emigrated to the US in 1922."
+      },
+      {
+        "name": "Gerty Cori",
+        "born": 1896,
+        "died": 1957,
+        "birthplace": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44,
+          "precision": "city"
+        },
+        "heritageNote": "From a Prague Jewish family; emigrated to the US in 1922."
+      }
+    ]
+  },
+  {
+    "id": "vitamins",
+    "title": "Vitamins",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "biology",
+    "summary": "Funk coined 'vitamine' for trace dietary factors whose absence causes diseases such as beriberi, and Hopkins showed animals need such 'accessory food factors'; in Tokyo, Umetaro Suzuki had isolated an anti-beriberi extract in 1910.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Casimir Funk",
+        "born": 1884,
+        "died": 1967,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-Jewish biochemist who worked in Germany, Britain and the US."
+      },
+      {
+        "name": "Frederick Gowland Hopkins",
+        "born": 1861,
+        "died": 1947,
+        "birthplace": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dna-transforming-principle",
+    "title": "DNA identified as genetic material",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "biology",
+    "summary": "Avery, MacLeod and McCarty showed that the substance that turns harmless pneumococci into virulent ones is DNA, the first strong evidence that genes are made of DNA rather than protein.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Oswald Avery",
+        "born": 1877,
+        "died": 1955,
+        "birthplace": {
+          "place": "Halifax, Nova Scotia",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.65,
+          "lng": -63.58
+        },
+        "ethnicity": "Canadian-American (English parents)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Father was an English-born Baptist minister who emigrated to Nova Scotia."
+      },
+      {
+        "name": "Colin MacLeod",
+        "born": 1909,
+        "died": 1972,
+        "birthplace": {
+          "place": "Port Hastings, Nova Scotia",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.65,
+          "lng": -61.4
+        },
+        "ethnicity": "Canadian (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "From a Cape Breton family of Scottish Highland descent."
+      },
+      {
+        "name": "Maclyn McCarty",
+        "born": 1911,
+        "died": 2005,
+        "birthplace": {
+          "place": "South Bend, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.68,
+          "lng": -86.25
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "dna-double-helix",
+    "title": "DNA double helix",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "biology",
+    "summary": "Watson and Crick built the double-helix model of DNA, two complementary strands with paired bases, using X-ray data from Franklin and Wilkins at King's College London; it showed how genetic information is copied.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James D. Watson",
+        "born": 1928,
+        "died": 2025,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American (English, Scottish & Irish descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line of English descent; mother's family Scottish and Irish."
+      },
+      {
+        "name": "Francis Crick",
+        "born": 1916,
+        "died": 2004,
+        "birthplace": {
+          "place": "Northampton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.24,
+          "lng": -0.9
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Northampton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.24,
+          "lng": -0.9,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Rosalind Franklin",
+        "born": 1920,
+        "died": 1958,
+        "birthplace": {
+          "place": "Notting Hill, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.2
+        },
+        "ethnicity": "Ashkenazi Jewish (Anglo-Jewish)",
+        "heritage": {
+          "place": "Notting Hill, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.2,
+          "precision": "city"
+        },
+        "heritageNote": "From a long-established Anglo-Jewish family in London."
+      },
+      {
+        "name": "Maurice Wilkins",
+        "born": 1916,
+        "died": 2004,
+        "birthplace": {
+          "place": "Pongaroa",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -40.55,
+          "lng": 176.19
+        },
+        "ethnicity": "British (Irish parents)",
+        "heritage": {
+          "place": "Dublin",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.35,
+          "lng": -6.26,
+          "precision": "city"
+        },
+        "heritageNote": "Born in New Zealand to parents from Dublin, Ireland; moved to England as a child."
+      }
+    ]
+  },
+  {
+    "id": "transposons",
+    "title": "Transposable elements ('jumping genes')",
+    "year": 1948,
+    "yearLabel": "1948–50",
+    "category": "biology",
+    "summary": "Studying colour patterns in maize, McClintock discovered genetic elements that move within chromosomes and switch genes on and off; 'jumping genes' were widely accepted only decades later.",
+    "location": {
+      "place": "Cold Spring Harbor, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.87,
+      "lng": -73.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Barbara McClintock",
+        "born": 1902,
+        "died": 1992,
+        "birthplace": {
+          "place": "Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.69
+        },
+        "ethnicity": "American (British descent)",
+        "heritage": {
+          "place": "Great Britain",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.0,
+          "lng": -2.0,
+          "precision": "country"
+        },
+        "heritageNote": "Her father was the son of British immigrants."
+      }
+    ]
+  },
+  {
+    "id": "nerve-growth-factor",
+    "title": "Nerve growth factor",
+    "year": 1952,
+    "yearLabel": "1952–56",
+    "category": "biology",
+    "summary": "Levi-Montalcini discovered a substance that makes nerve fibres sprout, and with biochemist Stanley Cohen isolated nerve growth factor, the first known growth factor, transforming cell biology.",
+    "location": {
+      "place": "St. Louis, Missouri",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.63,
+      "lng": -90.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Rita Levi-Montalcini",
+        "born": 1909,
+        "died": 2012,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian Jewish",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        },
+        "heritageNote": "Turin Jewish family; survived the war in hiding and worked in the US from 1947."
+      },
+      {
+        "name": "Stanley Cohen",
+        "born": 1922,
+        "died": 2020,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Russia",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.0,
+          "lng": 38.0,
+          "precision": "country"
+        },
+        "heritageNote": "Parents were Jewish immigrants from Russia."
+      }
+    ]
+  },
+  {
+    "id": "insulin-sequence",
+    "title": "Amino-acid sequence of insulin",
+    "year": 1955,
+    "yearLabel": "1951–55",
+    "category": "biology",
+    "summary": "Sanger determined the complete amino-acid sequence of insulin, proving for the first time that each protein has a precise, genetically specified sequence.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frederick Sanger",
+        "born": 1918,
+        "died": 2013,
+        "birthplace": {
+          "place": "Rendcomb, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.77,
+          "lng": -1.96
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rendcomb, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.77,
+          "lng": -1.96,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "protein-3d-structure",
+    "title": "First 3D protein structures",
+    "year": 1958,
+    "yearLabel": "1958–59",
+    "category": "biology",
+    "summary": "Kendrew solved the first three-dimensional atomic structure of a protein, myoglobin, by X-ray crystallography, and Perutz soon solved haemoglobin, founding structural biology.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Kendrew",
+        "born": 1917,
+        "died": 1997,
+        "birthplace": {
+          "place": "Oxford",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -1.26
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Oxford",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -1.26,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Max Perutz",
+        "born": 1914,
+        "died": 2002,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian (Jewish descent)",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese family of Jewish origin; emigrated to Britain in 1936."
+      }
+    ]
+  },
+  {
+    "id": "clonal-selection-theory",
+    "title": "Clonal selection theory",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "biology",
+    "summary": "Burnet proposed that each lymphocyte makes a single kind of antibody and that an antigen selects and multiplies the matching cells, the central theory of how adaptive immunity works.",
+    "location": {
+      "place": "Melbourne",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Macfarlane Burnet",
+        "born": 1899,
+        "died": 1985,
+        "birthplace": {
+          "place": "Traralgon, Victoria",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -38.2,
+          "lng": 146.54
+        },
+        "ethnicity": "Australian (Scottish father)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Father Frank Burnet was a Scottish-born bank manager who emigrated to Australia."
+      }
+    ]
+  },
+  {
+    "id": "taung-child",
+    "title": "Taung Child (Australopithecus africanus)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "biology",
+    "summary": "Dart described the fossil skull of a child from a quarry at Taung as Australopithecus africanus, an early human relative, arguing that humankind arose in Africa; the claim was dismissed for decades before being vindicated.",
+    "location": {
+      "place": "Johannesburg",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -26.2,
+      "lng": 28.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Raymond Dart",
+        "born": 1893,
+        "died": 1988,
+        "birthplace": {
+          "place": "Toowong, Brisbane",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -27.48,
+          "lng": 152.99
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "zinjanthropus",
+    "title": "Zinjanthropus (Paranthropus boisei) skull",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "biology",
+    "summary": "At Olduvai Gorge, Mary Leakey found the robust hominin skull nicknamed 'Zinj', later dated to about 1.75 million years, drawing worldwide attention to East Africa as a centre of human origins.",
+    "location": {
+      "place": "Olduvai Gorge",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "lat": -2.99,
+      "lng": 35.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mary Leakey",
+        "born": 1913,
+        "died": 1996,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Louis Leakey",
+        "born": 1903,
+        "died": 1972,
+        "birthplace": {
+          "place": "Kabete, near Nairobi",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -1.25,
+          "lng": 36.73
+        },
+        "ethnicity": "British (English parents)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Kenya to English missionary parents."
+      }
+    ]
+  },
+  {
+    "id": "crop-centres-of-origin",
+    "title": "Centres of origin of cultivated plants",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "agriculture",
+    "summary": "From expeditions across five continents, Vavilov identified the geographic centres where crops were domesticated and built one of the world's first great seed banks, laying foundations for crop breeding and conservation.",
+    "location": {
+      "place": "Leningrad (St Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nikolai Vavilov",
+        "born": 1887,
+        "died": 1943,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "abo-blood-groups",
+    "title": "ABO blood groups",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "medicine",
+    "summary": "Landsteiner found that mixing blood from different people causes clumping in predictable patterns, defining the A, B and O blood groups and making safe blood transfusion possible.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Landsteiner",
+        "born": 1868,
+        "died": 1943,
+        "birthplace": {
+          "place": "Baden bei Wien",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.01,
+          "lng": 16.23
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Baden bei Wien",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.01,
+          "lng": 16.23,
+          "precision": "city"
+        },
+        "heritageNote": "Austrian-Jewish family; converted to Catholicism and emigrated to the US in 1923."
+      }
+    ]
+  },
+  {
+    "id": "electrocardiograph",
+    "title": "String-galvanometer electrocardiograph (ECG)",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "medicine",
+    "summary": "Einthoven's sensitive string galvanometer recorded the heart's electrical activity accurately, producing the first practical electrocardiograms and the P-QRS-T terminology still used today.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willem Einthoven",
+        "born": 1860,
+        "died": 1927,
+        "birthplace": {
+          "place": "Semarang, Java",
+          "country": "Indonesia",
+          "iso2": "ID",
+          "lat": -6.97,
+          "lng": 110.42
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Java (Dutch East Indies) to a Dutch family; moved to the Netherlands as a child."
+      }
+    ]
+  },
+  {
+    "id": "salvarsan",
+    "title": "Salvarsan, first modern chemotherapy",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "medicine",
+    "summary": "Screening hundreds of arsenic compounds, Ehrlich's laboratory, with Japanese bacteriologist Hata doing the key tests, found compound 606, Salvarsan, the first effective drug for syphilis and the first modern chemotherapeutic agent.",
+    "location": {
+      "place": "Frankfurt am Main",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.11,
+      "lng": 8.68
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Paul Ehrlich",
+        "born": 1854,
+        "died": 1915,
+        "birthplace": {
+          "place": "Strehlen (now Strzelin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.78,
+          "lng": 17.07
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Strehlen (now Strzelin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.78,
+          "lng": 17.07,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Silesia (now Poland)."
+      },
+      {
+        "name": "Sahachiro Hata",
+        "born": 1873,
+        "died": 1938,
+        "birthplace": {
+          "place": "Tsumo, Shimane Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.67,
+          "lng": 131.84
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tsumo, Shimane Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.67,
+          "lng": 131.84,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chagas-disease",
+    "title": "Chagas disease",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "medicine",
+    "summary": "During an anti-malaria campaign in rural Brazil, Chagas described an entire new disease: its parasite Trypanosoma cruzi, its insect vector and its clinical picture, a unique feat in medical history.",
+    "location": {
+      "place": "Lassance, Minas Gerais",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -17.89,
+      "lng": -44.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carlos Chagas",
+        "born": 1879,
+        "died": 1934,
+        "birthplace": {
+          "place": "Oliveira, Minas Gerais",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -20.7,
+          "lng": -44.83
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Oliveira, Minas Gerais",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -20.7,
+          "lng": -44.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bcg-vaccine",
+    "title": "BCG tuberculosis vaccine",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "medicine",
+    "summary": "Calmette and Guérin weakened a bovine tuberculosis bacterium through 13 years of repeated culture; their Bacille Calmette–Guérin vaccine was first given to an infant in 1921 and is still the world's TB vaccine.",
+    "location": {
+      "place": "Lille",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 50.63,
+      "lng": 3.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Albert Calmette",
+        "born": 1863,
+        "died": 1933,
+        "birthplace": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Camille Guérin",
+        "born": 1872,
+        "died": 1961,
+        "birthplace": {
+          "place": "Poitiers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.58,
+          "lng": 0.34
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Poitiers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.58,
+          "lng": 0.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "insulin",
+    "title": "Insulin therapy",
+    "year": 1921,
+    "yearLabel": "1921–22",
+    "category": "medicine",
+    "summary": "In Macleod's Toronto laboratory, Banting and Best extracted insulin from pancreases and Collip purified it; first given to a patient in January 1922, it turned type 1 diabetes from a fatal disease into a treatable one.",
+    "location": {
+      "place": "Toronto",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederick Banting",
+        "born": 1891,
+        "died": 1941,
+        "birthplace": {
+          "place": "Alliston, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.15,
+          "lng": -79.87
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Charles Best",
+        "born": 1899,
+        "died": 1978,
+        "birthplace": {
+          "place": "Pembroke, Maine",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.95,
+          "lng": -67.16
+        },
+        "ethnicity": "Canadian (born in the US)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Maine to Nova Scotian parents; ancestry not documented, inferred from the paternal surname line."
+      },
+      {
+        "name": "John James Rickard Macleod",
+        "born": 1876,
+        "died": 1935,
+        "birthplace": {
+          "place": "Cluny, Aberdeenshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.21,
+          "lng": -2.48
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Cluny, Aberdeenshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.21,
+          "lng": -2.48,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "James Collip",
+        "born": 1892,
+        "died": 1965,
+        "birthplace": {
+          "place": "Belleville, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.16,
+          "lng": -77.38
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "penicillin",
+    "title": "Penicillin",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "medicine",
+    "summary": "Fleming noticed that a Penicillium mould contaminating a culture plate killed the surrounding Staphylococcus bacteria and named the active substance penicillin, the first true antibiotic.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Fleming",
+        "born": 1881,
+        "died": 1955,
+        "birthplace": {
+          "place": "Lochfield, near Darvel, Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.61,
+          "lng": -4.28
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Lochfield, near Darvel, Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.61,
+          "lng": -4.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "penicillin-therapy",
+    "title": "Penicillin as a drug",
+    "year": 1940,
+    "yearLabel": "1940–41",
+    "category": "medicine",
+    "summary": "Florey, Chain and Heatley purified penicillin, showed it cured infected mice (1940) and treated the first patients (1941), turning Fleming's observation into a life-saving drug mass-produced by 1944.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Howard Florey",
+        "born": 1898,
+        "died": 1968,
+        "birthplace": {
+          "place": "Adelaide",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -34.93,
+          "lng": 138.6
+        },
+        "ethnicity": "Australian (English father)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Father Joseph Florey was an English immigrant shoe manufacturer."
+      },
+      {
+        "name": "Ernst Chain",
+        "born": 1906,
+        "died": 1979,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Russian-born Jewish chemist and a Berlin mother; fled to Britain in 1933."
+      },
+      {
+        "name": "Norman Heatley",
+        "born": 1911,
+        "died": 2004,
+        "birthplace": {
+          "place": "Woodbridge, Suffolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.09,
+          "lng": 1.32
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woodbridge, Suffolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.09,
+          "lng": 1.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sulfonamides",
+    "title": "Sulfonamide antibacterials (Prontosil)",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "medicine",
+    "summary": "At Bayer, Domagk found that the red dye Prontosil cured streptococcal infections in mice; sulfonamides became the first broadly effective antibacterial drugs, years before penicillin was widely available.",
+    "location": {
+      "place": "Elberfeld, Wuppertal",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.26,
+      "lng": 7.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerhard Domagk",
+        "born": 1895,
+        "died": 1964,
+        "birthplace": {
+          "place": "Lagow (now Łagów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.33,
+          "lng": 15.29
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lagow (now Łagów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.33,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Brandenburg, then Germany (now Poland)."
+      }
+    ]
+  },
+  {
+    "id": "streptomycin",
+    "title": "Streptomycin",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "medicine",
+    "summary": "Schatz, a graduate student in Waksman's soil-microbiology laboratory at Rutgers, isolated streptomycin from Streptomyces griseus; it was the first effective antibiotic against tuberculosis.",
+    "location": {
+      "place": "New Brunswick, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.49,
+      "lng": -74.45
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Selman Waksman",
+        "born": 1888,
+        "died": 1973,
+        "birthplace": {
+          "place": "Nova Pryluka, Podolia",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.36,
+          "lng": 28.8
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Nova Pryluka, Podolia",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.36,
+          "lng": 28.8,
+          "precision": "city"
+        },
+        "heritageNote": "Ukrainian-born Jewish émigré to the US (1910)."
+      },
+      {
+        "name": "Albert Schatz",
+        "born": 1920,
+        "died": 2005,
+        "birthplace": {
+          "place": "Norwich, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.52,
+          "lng": -72.08
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.0,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family of Eastern European origin; ancestral town not documented."
+      }
+    ]
+  },
+  {
+    "id": "polio-vaccine-salk",
+    "title": "Inactivated polio vaccine",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "medicine",
+    "summary": "Salk developed an inactivated (killed-virus) polio vaccine at the University of Pittsburgh; a 1954 field trial involving 1.8 million children proved it safe and effective, and it was licensed in April 1955.",
+    "location": {
+      "place": "Pittsburgh",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -79.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jonas Salk",
+        "born": 1914,
+        "died": 1995,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.0,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Parents were Ashkenazi Jewish immigrants from the Russian Empire; ancestral town not documented."
+      }
+    ]
+  },
+  {
+    "id": "oral-polio-vaccine",
+    "title": "Oral polio vaccine",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Sabin developed a live attenuated polio vaccine given by mouth; tested from 1957 and used in mass trials in the USSR in 1959, it became the main tool of the global polio eradication campaign.",
+    "location": {
+      "place": "Cincinnati, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.1,
+      "lng": -84.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Sabin",
+        "born": 1906,
+        "died": 1993,
+        "birthplace": {
+          "place": "Białystok",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.13,
+          "lng": 23.16
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Białystok",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.13,
+          "lng": 23.16,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-Jewish émigré to the US (1921)."
+      }
+    ]
+  },
+  {
+    "id": "yellow-fever-vaccine",
+    "title": "Yellow fever vaccine (17D)",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "medicine",
+    "summary": "At the Rockefeller Foundation, Theiler weakened yellow fever virus by repeated culture into the 17D strain, a safe and highly effective vaccine still used worldwide.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Max Theiler",
+        "born": 1899,
+        "died": 1972,
+        "birthplace": {
+          "place": "Pretoria",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -25.75,
+          "lng": 28.19
+        },
+        "ethnicity": "South African (Swiss parents)",
+        "heritage": {
+          "place": "Frick, Aargau",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.51,
+          "lng": 8.02,
+          "precision": "city"
+        },
+        "heritageNote": "Father Arnold Theiler was a Swiss veterinarian from Frick, Aargau; mother also Swiss."
+      }
+    ]
+  },
+  {
+    "id": "pap-smear",
+    "title": "Pap smear test",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "medicine",
+    "summary": "Papanicolaou showed that cancer cells can be detected in vaginal smears; his Pap test, widely adopted after 1943, has greatly reduced deaths from cervical cancer.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Papanicolaou",
+        "born": 1883,
+        "died": 1962,
+        "birthplace": {
+          "place": "Kymi, Euboea",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 38.63,
+          "lng": 24.1
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Kymi, Euboea",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 38.63,
+          "lng": 24.1,
+          "precision": "city"
+        },
+        "heritageNote": "Greek-born; emigrated to the US in 1913."
+      }
+    ]
+  },
+  {
+    "id": "cardiac-catheterization",
+    "title": "Cardiac catheterization",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "medicine",
+    "summary": "As a young surgical resident, Forssmann pushed a catheter through a vein in his own arm into his heart and confirmed its position by X-ray, showing that cardiac catheterization is possible in humans.",
+    "location": {
+      "place": "Eberswalde",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.83,
+      "lng": 13.82
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Werner Forssmann",
+        "born": 1904,
+        "died": 1979,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electroencephalography",
+    "title": "Human electroencephalogram (EEG)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "medicine",
+    "summary": "Berger recorded the first human electroencephalogram, detecting the brain's electrical rhythms, including the alpha wave, through the scalp; EEG became essential for diagnosing epilepsy and sleep disorders.",
+    "location": {
+      "place": "Jena",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.93,
+      "lng": 11.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Berger",
+        "born": 1873,
+        "died": 1941,
+        "birthplace": {
+          "place": "Neuses, Coburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.27,
+          "lng": 10.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Neuses, Coburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.27,
+          "lng": 10.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kidney-dialysis",
+    "title": "Artificial kidney (dialysis)",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "medicine",
+    "summary": "In German-occupied Netherlands, Kolff built the first practical artificial kidney from sausage casing, orange-juice cans and a washing-machine part; in 1945 it saved its first patient.",
+    "location": {
+      "place": "Kampen",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.55,
+      "lng": 5.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willem Kolff",
+        "born": 1911,
+        "died": 2009,
+        "birthplace": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "heart-lung-machine",
+    "title": "Heart–lung machine",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "medicine",
+    "summary": "After two decades of development, Gibbon used his heart–lung machine to keep a patient alive while he closed a hole in her heart, the first successful open-heart operation with cardiopulmonary bypass.",
+    "location": {
+      "place": "Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Heysham Gibbon",
+        "born": 1903,
+        "died": 1973,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "blalock-thomas-taussig-shunt",
+    "title": "Blalock–Thomas–Taussig shunt",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "medicine",
+    "summary": "Cardiologist Taussig proposed, and surgeon Blalock and surgical technician Vivien Thomas devised, an operation linking an artery to the pulmonary artery, saving 'blue babies' born with heart defects.",
+    "location": {
+      "place": "Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Helen B. Taussig",
+        "born": 1898,
+        "died": 1986,
+        "birthplace": {
+          "place": "Cambridge, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.37,
+          "lng": -71.11
+        },
+        "ethnicity": "American (Bohemian-Jewish paternal descent)",
+        "heritage": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal grandfather William Taussig was a Jewish immigrant from Prague."
+      },
+      {
+        "name": "Alfred Blalock",
+        "born": 1899,
+        "died": 1964,
+        "birthplace": {
+          "place": "Culloden, Georgia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.86,
+          "lng": -84.09
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Vivien Thomas",
+        "born": 1910,
+        "died": 1985,
+        "birthplace": {
+          "place": "Lake Providence, Louisiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.81,
+          "lng": -91.17
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kidney-transplant",
+    "title": "First successful organ transplant",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "medicine",
+    "summary": "Murray's team performed the first successful organ transplant, moving a kidney between identical twins at Boston's Peter Bent Brigham Hospital so that rejection was avoided.",
+    "location": {
+      "place": "Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joseph Murray",
+        "born": 1919,
+        "died": 2012,
+        "birthplace": {
+          "place": "Milford, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.14,
+          "lng": -71.52
+        },
+        "ethnicity": "Irish-American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Irish-American family (paternal line)."
+      }
+    ]
+  },
+  {
+    "id": "implantable-pacemaker",
+    "title": "Implantable cardiac pacemaker",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "Engineer Elmqvist and surgeon Senning implanted the first fully internal cardiac pacemaker in patient Arne Larsson, who went on to live until 2001.",
+    "location": {
+      "place": "Karolinska Hospital, Solna (Stockholm)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.03
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Rune Elmqvist",
+        "born": 1906,
+        "died": 1996,
+        "birthplace": {
+          "place": "Lund",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.7,
+          "lng": 13.19
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Lund",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.7,
+          "lng": 13.19,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Åke Senning",
+        "born": 1915,
+        "died": 2000,
+        "birthplace": {
+          "place": "Rättvik",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.89,
+          "lng": 15.12
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Rättvik",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.89,
+          "lng": 15.12,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chlorpromazine",
+    "title": "Chlorpromazine, first antipsychotic",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "medicine",
+    "summary": "Surgeon Laborit noticed the calming effect of chlorpromazine, and psychiatrists Delay and Deniker showed it relieved psychosis; the first antipsychotic drug transformed psychiatric care.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Henri Laborit",
+        "born": 1914,
+        "died": 1995,
+        "birthplace": {
+          "place": "Hanoi",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 21.03,
+          "lng": 105.85
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Born in French Indochina to French parents."
+      },
+      {
+        "name": "Jean Delay",
+        "born": 1907,
+        "died": 1987,
+        "birthplace": {
+          "place": "Bayonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.49,
+          "lng": -1.47
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bayonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.49,
+          "lng": -1.47,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Pierre Deniker",
+        "born": 1917,
+        "died": 1998,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "norethindrone",
+    "title": "Norethindrone (oral contraceptive progestin)",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "medicine",
+    "summary": "At Syntex in Mexico City, chemist Luis Miramontes, working with Djerassi and Rosenkranz, synthesized norethindrone, a potent oral progestin that became a key ingredient of early birth-control pills.",
+    "location": {
+      "place": "Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Luis E. Miramontes",
+        "born": 1925,
+        "died": 2004,
+        "birthplace": {
+          "place": "Tepic, Nayarit",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 21.5,
+          "lng": -104.89
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Tepic, Nayarit",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 21.5,
+          "lng": -104.89,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Carl Djerassi",
+        "born": 1923,
+        "died": 2015,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Sephardi Jewish (Bulgarian father, Austrian-Jewish mother)",
+        "heritage": {
+          "place": "Sofia",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 42.7,
+          "lng": 23.32,
+          "precision": "city"
+        },
+        "heritageNote": "Father was a Sephardi physician from Sofia, Bulgaria; mother Viennese Ashkenazi. Settled in the US in 1939."
+      },
+      {
+        "name": "George Rosenkranz",
+        "born": 1916,
+        "died": 2019,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish chemist who settled in Mexico in 1945."
+      }
+    ]
+  },
+  {
+    "id": "blood-plasma-banking",
+    "title": "Large-scale blood plasma banking",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "medicine",
+    "summary": "Drew developed methods for processing and storing blood plasma, directed the 'Blood for Britain' programme and then the first American Red Cross blood bank, shaping large-scale blood banking.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles R. Drew",
+        "born": 1904,
+        "died": 1950,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ball-method-leprosy",
+    "title": "Injectable leprosy treatment (Ball method)",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "medicine",
+    "summary": "Chemist Alice Ball made chaulmoogra oil injectable by converting it to ethyl esters, the most effective leprosy treatment until sulfone drugs arrived in the 1940s.",
+    "location": {
+      "place": "Honolulu, Hawaii",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 21.31,
+      "lng": -157.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alice Ball",
+        "born": 1892,
+        "died": 1916,
+        "birthplace": {
+          "place": "Seattle, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.33
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "urea-stibamine",
+    "title": "Urea stibamine for kala-azar",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "medicine",
+    "summary": "Brahmachari synthesized urea stibamine, an antimony compound that sharply cut deaths from kala-azar (visceral leishmaniasis), a disease then ravaging eastern India.",
+    "location": {
+      "place": "Calcutta (Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Upendranath Brahmachari",
+        "born": 1873,
+        "died": 1946,
+        "birthplace": {
+          "place": "Jamalpur, Munger (Bihar)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.31,
+          "lng": 86.49
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Jamalpur, Munger (Bihar)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.31,
+          "lng": 86.49,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

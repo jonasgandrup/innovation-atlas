@@ -1,0 +1,1438 @@
+[
+  {
+    "id": "hipparchus-precession",
+    "title": "Precession of the equinoxes",
+    "year": -130,
+    "yearLabel": "c. 130 BCE",
+    "category": "astronomy",
+    "summary": "Comparing his own star positions with records made 150 years earlier, Hipparchus discovered the slow precession of the equinoxes; he also compiled one of the first star catalogues with brightness classes.",
+    "location": {
+      "place": "Rhodes",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 36.43,
+      "lng": 28.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hipparchus",
+        "born": -190,
+        "died": -120,
+        "birthplace": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Nicaea in Bithynia, north-western Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "hipparchus-chord-table",
+    "title": "Trigonometry (table of chords)",
+    "year": -140,
+    "yearLabel": "c. 140 BCE",
+    "category": "mathematics",
+    "summary": "Hipparchus compiled the first known table of chords, the forerunner of sine tables, founding trigonometry and using it to model the motions of the Sun and Moon.",
+    "location": {
+      "place": "Rhodes",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 36.43,
+      "lng": 28.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hipparchus",
+        "born": -190,
+        "died": -120,
+        "birthplace": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Nicaea (now İznik)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.43,
+          "lng": 29.72,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Nicaea in Bithynia, north-western Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "antikythera-mechanism",
+    "title": "Antikythera mechanism",
+    "year": -150,
+    "yearLabel": "c. 2nd century BCE",
+    "category": "computing",
+    "summary": "A hand-cranked bronze device with at least 30 meshing gears that modelled the motions of the Sun and Moon, tracked calendars and predicted eclipses; it is the oldest known analogue computer.",
+    "location": {
+      "place": "Hellenistic Greek world (possibly Rhodes)",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 36.43,
+      "lng": 28.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hellenistic Greek astronomers and engineers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Hellenistic)",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "han-multi-tube-seed-drill",
+    "title": "Multi-tube seed drill",
+    "year": -100,
+    "yearLabel": "c. 2nd–1st century BCE",
+    "category": "agriculture",
+    "summary": "Han dynasty farmers used an ox-drawn seed drill with iron shares and several tubes that sowed seed in evenly spaced rows, cutting waste and raising yields compared with scattering by hand.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "roman-oyster-farming",
+    "title": "Oyster farming",
+    "year": -95,
+    "yearLabel": "early 1st century BCE",
+    "category": "agriculture",
+    "summary": "The Roman entrepreneur Gaius Sergius Orata built artificial oyster beds in the Lucrine Lake near Baiae and sold the produce, the first recorded commercial shellfish farming.",
+    "location": {
+      "place": "Lucrine Lake, near Baiae, Campania",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 40.83,
+      "lng": 14.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gaius Sergius Orata",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Roman businessman known from Pliny and others; birthplace undocumented."
+      }
+    ]
+  },
+  {
+    "id": "glassblowing",
+    "title": "Glassblowing",
+    "year": -50,
+    "yearLabel": "c. mid-1st century BCE",
+    "category": "engineering",
+    "summary": "Craftsmen on the Syro-Palestinian coast found that hot glass could be inflated on a blowpipe; the earliest evidence is a Jerusalem workshop, and blown glass soon became cheap and common across the Roman world.",
+    "location": {
+      "place": "Phoenician coast (Sidon region)",
+      "country": "Lebanon",
+      "iso2": "LB",
+      "lat": 33.56,
+      "lng": 35.37
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Syro-Phoenician glassmakers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Phoenician (Levantine)",
+        "heritage": {
+          "place": "Phoenicia (Lebanese coast)",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 34.12,
+          "lng": 35.65,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maya-script",
+    "title": "Maya writing",
+    "year": -250,
+    "yearLabel": "c. 300–200 BCE",
+    "category": "communication",
+    "summary": "Painted wall fragments at San Bartolo bear the earliest securely dated Maya writing, including a '7 Deer' date in the 260-day calendar; Maya script became the most complete writing system of the pre-Columbian Americas.",
+    "location": {
+      "place": "San Bartolo, Petén",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "lat": 17.33,
+      "lng": -89.39
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Maya",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Maya",
+        "heritage": {
+          "place": "Maya Lowlands (Petén)",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 17.22,
+          "lng": -89.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maya-blue-pigment",
+    "title": "Maya Blue pigment",
+    "year": -50,
+    "yearLabel": "c. 50 BCE",
+    "category": "chemistry",
+    "summary": "Maya Blue, made by heating indigo dye with palygorskite clay, is an exceptionally stable organic–inorganic hybrid pigment that resists fading and acids; its earliest known use is on architecture at Calakmul.",
+    "location": {
+      "place": "Calakmul, Campeche",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 18.11,
+      "lng": -89.81
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Maya",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Maya",
+        "heritage": {
+          "place": "Maya Lowlands (Petén)",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 17.22,
+          "lng": -89.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "long-count-positional-zero",
+    "title": "Long Count calendar with positional zero",
+    "year": -36,
+    "yearLabel": "36 BCE",
+    "category": "mathematics",
+    "summary": "Mesoamerican Long Count dates record days from a fixed epoch in a base-20 place-value system that needed zero as a placeholder; the earliest known contemporary date (36 BCE) is on Stela 2 at Chiapa de Corzo.",
+    "location": {
+      "place": "Chiapa de Corzo, Chiapas",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 16.71,
+      "lng": -93.01
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mixe-Zoquean (Epi-Olmec) peoples",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mixe-Zoquean (Mesoamerican)",
+        "heritage": {
+          "place": "Isthmus of Tehuantepec and Chiapas",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 16.71,
+          "lng": -93.01,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "julian-calendar",
+    "title": "Julian calendar",
+    "year": -46,
+    "yearLabel": "46 BCE",
+    "category": "astronomy",
+    "summary": "Julius Caesar, advised by the astronomer Sosigenes of Alexandria, introduced a 365-day solar year with a leap day every fourth year; with the 1582 Gregorian adjustment it is the calendar used worldwide today.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Julius Caesar",
+        "born": -100,
+        "died": -44,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sosigenes of Alexandria",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Greek astronomer of Alexandria; birthplace and dates unknown."
+      }
+    ]
+  },
+  {
+    "id": "han-sunspot-records",
+    "title": "Systematic sunspot records",
+    "year": -28,
+    "yearLabel": "28 BCE",
+    "category": "astronomy",
+    "summary": "Han dynasty court astronomers entered a dark 'vapour' seen on the Sun in 28 BCE in the official history, one of the earliest precisely dated sunspot records and the start of a long Chinese observing series.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty court astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "celsus-cardinal-signs-inflammation",
+    "title": "Cardinal signs of inflammation",
+    "year": 30,
+    "yearLabel": "c. 30 CE",
+    "category": "medicine",
+    "summary": "In De Medicina, a Latin encyclopedia of medicine and surgery, Aulus Cornelius Celsus defined inflammation by four signs, redness, heat, swelling and pain, still taught to medical students today.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aulus Cornelius Celsus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Roman encyclopedist; birthplace and exact dates unknown."
+      }
+    ]
+  },
+  {
+    "id": "water-powered-bellows",
+    "title": "Water-powered furnace bellows",
+    "year": 31,
+    "yearLabel": "31 CE",
+    "category": "energy",
+    "summary": "Du Shi, prefect of Nanyang, used water wheels to drive the bellows of iron-smelting furnaces, saving labour and raising output, an early use of water power in metallurgy.",
+    "location": {
+      "place": "Nanyang, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 33.0,
+      "lng": 112.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Du Shi",
+        "born": null,
+        "died": 38,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Han official; birthplace undocumented."
+      }
+    ]
+  },
+  {
+    "id": "sternpost-rudder",
+    "title": "Sternpost-mounted rudder",
+    "year": 50,
+    "yearLabel": "1st century CE",
+    "category": "transport",
+    "summary": "A pottery ship model from a Han tomb in Guangzhou shows a rudder mounted at the stern on the ship's centreline, the earliest known depiction of this steering method that later spread worldwide.",
+    "location": {
+      "place": "Guangzhou, Guangdong",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 23.13,
+      "lng": 113.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty shipwrights of Lingnan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Han dynasty)",
+        "heritage": {
+          "place": "Lingnan (Pearl River delta)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.13,
+          "lng": 113.26,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nine-chapters-negative-numbers",
+    "title": "Negative numbers and elimination method (Nine Chapters)",
+    "year": 50,
+    "yearLabel": "c. 1st century CE",
+    "category": "mathematics",
+    "summary": "The Nine Chapters on the Mathematical Art, compiled in the Han dynasty, solved systems of linear equations by a method equivalent to Gaussian elimination and used negative numbers with explicit sign rules.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty mathematicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "roman-codex",
+    "title": "Codex (bound book)",
+    "year": 85,
+    "yearLabel": "c. 1st century CE",
+    "category": "communication",
+    "summary": "Romans began binding folded sheets of parchment or papyrus between covers to form the codex; the poet Martial praised pocket codices around 85 CE, and the format later replaced the scroll.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gallo-roman-reaper",
+    "title": "Mechanical reaper (vallus)",
+    "year": 50,
+    "yearLabel": "1st century CE",
+    "category": "agriculture",
+    "summary": "The vallus, a cart with a toothed comb pushed by an ox, stripped the ears off standing grain; described by Pliny and shown on reliefs from Roman Gaul, it was the first known harvesting machine.",
+    "location": {
+      "place": "Buzenol (Treveri territory)",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 49.63,
+      "lng": 5.59
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gallo-Roman farmers of northern Gaul",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Gallo-Roman (Treveri)",
+        "heritage": {
+          "place": "Treveri lands, northern Gaul",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.75,
+          "lng": 6.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "las-medulas-hydraulic-mining",
+    "title": "Hydraulic mining (ruina montium)",
+    "year": 50,
+    "yearLabel": "1st century CE",
+    "category": "engineering",
+    "summary": "Roman engineers in Hispania brought water through long canals and released it in tunnels to collapse whole hillsides for gold at Las Médulas, the largest gold mine of the Roman Empire.",
+    "location": {
+      "place": "Las Médulas, León",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 42.47,
+      "lng": -6.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Roman mining engineers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hero-aeolipile",
+    "title": "Aeolipile (steam reaction turbine)",
+    "year": 60,
+    "yearLabel": "c. 60 CE",
+    "category": "energy",
+    "summary": "Hero of Alexandria described the aeolipile, a sphere that spun when steam escaped from two bent nozzles, the first recorded device turning steam into rotary motion, though it remained a curiosity.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hero of Alexandria",
+        "born": 10,
+        "died": 70,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek of Roman-era Alexandria; plotted at the Greek homeland as his family's origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "hero-vending-machine",
+    "title": "Coin-operated vending machine",
+    "year": 60,
+    "yearLabel": "c. 60 CE",
+    "category": "everyday",
+    "summary": "Hero described a temple dispenser in which a coin dropped through a slot tipped a lever that opened a valve and released a measured amount of holy water, the first known vending machine.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hero of Alexandria",
+        "born": 10,
+        "died": 70,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek of Roman-era Alexandria; plotted at the Greek homeland as his family's origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "hero-programmable-cart",
+    "title": "Programmable automaton cart",
+    "year": 60,
+    "yearLabel": "c. 60 CE",
+    "category": "computing",
+    "summary": "Hero designed a cart driven by a falling weight whose cord, wound around the axle with pegs and reversals, set its sequence of movements in advance; it is often cited as the earliest programmable machine.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hero of Alexandria",
+        "born": 10,
+        "died": 70,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek of Roman-era Alexandria; plotted at the Greek homeland as his family's origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "dioscorides-materia-medica",
+    "title": "De Materia Medica (pharmacology)",
+    "year": 70,
+    "yearLabel": "c. 50–70 CE",
+    "category": "medicine",
+    "summary": "Dioscorides described about 600 plants and hundreds of animal and mineral drugs with their preparation and effects; De Materia Medica remained the leading pharmacology text for some 1,500 years.",
+    "location": {
+      "place": "Anazarbus, Cilicia",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.26,
+      "lng": 35.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pedanius Dioscorides",
+        "born": 40,
+        "died": 90,
+        "birthplace": {
+          "place": "Anazarbus, Cilicia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.26,
+          "lng": 35.9
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Anazarbus, Cilicia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.26,
+          "lng": 35.9,
+          "precision": "city"
+        },
+        "heritageNote": "Greek-speaking physician of Anazarbus in Cilicia, southern Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "cai-lun-papermaking",
+    "title": "Papermaking (Cai Lun's process)",
+    "year": 105,
+    "yearLabel": "105 CE",
+    "category": "communication",
+    "summary": "Cai Lun, an official of the Han court, standardised papermaking from bark, hemp, rags and old fishing nets; cheaper than silk or bamboo, paper spread across Asia and then the world. Cruder paper existed earlier.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cai Lun",
+        "born": 62,
+        "died": 121,
+        "birthplace": {
+          "place": "Guiyang (now Leiyang, Hunan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 26.42,
+          "lng": 112.86
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guiyang (now Leiyang, Hunan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 26.42,
+          "lng": 112.86,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "barbegal-mill-complex",
+    "title": "Barbegal water-mill complex",
+    "year": 110,
+    "yearLabel": "early 2nd century CE",
+    "category": "energy",
+    "summary": "At Barbegal near Arles an aqueduct drove sixteen water wheels in two cascading rows down a hillside, grinding grain on an industrial scale; it is the largest known ancient mill complex.",
+    "location": {
+      "place": "Barbegal, near Arles",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.7,
+      "lng": 4.7
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gallo-Roman millwrights",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Gallo-Roman",
+        "heritage": {
+          "place": "Provence (Roman Gaul)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.68,
+          "lng": 4.63,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhang-heng-water-powered-armillary",
+    "title": "Water-powered armillary sphere",
+    "year": 125,
+    "yearLabel": "c. 125 CE",
+    "category": "astronomy",
+    "summary": "Zhang Heng built an armillary sphere turned by water from a clepsydra through gearing, so it automatically followed the rotation of the sky, the first known water-driven astronomical instrument.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhang Heng",
+        "born": 78,
+        "died": 139,
+        "birthplace": {
+          "place": "Xi'e, Nanyang (now Nanyang, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.0,
+          "lng": 112.53
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xi'e, Nanyang (now Nanyang, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.0,
+          "lng": 112.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhang-heng-seismoscope",
+    "title": "Seismoscope",
+    "year": 132,
+    "yearLabel": "132 CE",
+    "category": "physics",
+    "summary": "Zhang Heng's bronze seismoscope used an internal pendulum to release a ball from one of eight dragons' mouths into a toad below, indicating the direction of a distant earthquake.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhang Heng",
+        "born": 78,
+        "died": 139,
+        "birthplace": {
+          "place": "Xi'e, Nanyang (now Nanyang, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.0,
+          "lng": 112.53
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xi'e, Nanyang (now Nanyang, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.0,
+          "lng": 112.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pantheon-concrete-dome",
+    "title": "Pantheon concrete dome",
+    "year": 125,
+    "yearLabel": "c. 113–125 CE",
+    "category": "engineering",
+    "summary": "The Pantheon's 43.3-metre dome is cast in unreinforced concrete graded with lighter aggregate toward an open oculus; nearly 1,900 years on, it is still the largest unreinforced concrete dome in the world.",
+    "location": {
+      "place": "Pantheon, Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.48
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "porcelain-eastern-han",
+    "title": "True porcelain",
+    "year": 150,
+    "yearLabel": "c. 2nd century CE",
+    "category": "engineering",
+    "summary": "Potters at kilns around Shangyu in Zhejiang fired a fine clay body and glaze at very high temperature to make the first true porcelain (early Yue ware), a material China later exported worldwide.",
+    "location": {
+      "place": "Shangyu, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.03,
+      "lng": 120.87
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Eastern Han potters of the Yue kilns",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Han dynasty)",
+        "heritage": {
+          "place": "Shaoxing–Ningbo region, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.03,
+          "lng": 120.87,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ptolemy-almagest",
+    "title": "Almagest (mathematical astronomy)",
+    "year": 150,
+    "yearLabel": "c. 150 CE",
+    "category": "astronomy",
+    "summary": "Ptolemy's Almagest gave a complete geometric model of the motions of the Sun, Moon and planets with epicycles and equants, plus a catalogue of 1,022 stars; it was the standard astronomy text for 1,400 years.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claudius Ptolemy",
+        "born": 100,
+        "died": 170,
+        "birthplace": null,
+        "ethnicity": "Greco-Egyptian (Roman Egypt)",
+        "heritage": {
+          "place": "Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.82,
+          "lng": 30.8,
+          "precision": "country"
+        },
+        "heritageNote": "Lived in Roman Egypt; birthplace and ancestry (Greek or Hellenised Egyptian) are uncertain."
+      }
+    ]
+  },
+  {
+    "id": "ptolemy-geography",
+    "title": "Coordinate-based cartography (Geography)",
+    "year": 150,
+    "yearLabel": "c. 150 CE",
+    "category": "communication",
+    "summary": "Ptolemy's Geography listed latitude and longitude for some 8,000 places and set out methods for projecting the curved Earth onto a flat map, the foundation of coordinate-based mapmaking.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claudius Ptolemy",
+        "born": 100,
+        "died": 170,
+        "birthplace": null,
+        "ethnicity": "Greco-Egyptian (Roman Egypt)",
+        "heritage": {
+          "place": "Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.82,
+          "lng": 30.8,
+          "precision": "country"
+        },
+        "heritageNote": "Lived in Roman Egypt; birthplace and ancestry (Greek or Hellenised Egyptian) are uncertain."
+      }
+    ]
+  },
+  {
+    "id": "elder-futhark-runes",
+    "title": "Runic alphabet (Elder Futhark)",
+    "year": 160,
+    "yearLabel": "c. 150–160 CE",
+    "category": "communication",
+    "summary": "Germanic peoples adapted Mediterranean alphabets into a 24-letter runic script; a bone comb from the Vimose bog in Denmark carries one of the oldest datable runic inscriptions.",
+    "location": {
+      "place": "Vimose bog, Funen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.45,
+      "lng": 10.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Germanic peoples of southern Scandinavia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Early Germanic",
+        "heritage": {
+          "place": "Southern Scandinavia (Denmark)",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.45,
+          "lng": 10.3,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "galen-experimental-physiology",
+    "title": "Experimental physiology",
+    "year": 170,
+    "yearLabel": "c. 160s–170s CE",
+    "category": "medicine",
+    "summary": "Through animal experiments Galen showed that arteries carry blood rather than air, that the kidneys make urine, and that cutting the recurrent laryngeal nerve silences the voice, founding experimental physiology.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Galen",
+        "born": 129,
+        "died": 216,
+        "birthplace": {
+          "place": "Pergamon (now Bergama)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 39.13,
+          "lng": 27.18
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Pergamon (now Bergama)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 39.13,
+          "lng": 27.18,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Pergamon in western Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "zhang-zhongjing-cold-damage",
+    "title": "Treatise on Cold Damage Disorders",
+    "year": 210,
+    "yearLabel": "c. 200–210 CE",
+    "category": "medicine",
+    "summary": "Zhang Zhongjing classified febrile illnesses by stage and matched each to specific herbal prescriptions; his treatise became a foundation of Chinese clinical medicine.",
+    "location": {
+      "place": "Nanyang, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 33.0,
+      "lng": 112.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhang Zhongjing",
+        "born": 150,
+        "died": 219,
+        "birthplace": {
+          "place": "Nieyang, Nanyang (now Dengzhou, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.68,
+          "lng": 112.08
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Nieyang, Nanyang (now Dengzhou, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.68,
+          "lng": 112.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maria-the-jewess-bain-marie",
+    "title": "Water bath (bain-marie) and three-armed still",
+    "year": 200,
+    "yearLabel": "c. 1st–3rd century CE",
+    "category": "chemistry",
+    "summary": "Maria the Jewess, an early alchemist of Alexandria, is credited with inventing the water bath (bain-marie), the tribikos, a three-armed still, and the kerotakis for treating metals with vapours.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria the Jewess",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Hellenistic Jewish",
+        "heritage": {
+          "place": "Alexandria, Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92,
+          "precision": "country"
+        },
+        "heritageNote": "Known only through later alchemical writers such as Zosimos; origins unknown, active in Alexandria."
+      }
+    ]
+  },
+  {
+    "id": "south-pointing-chariot",
+    "title": "South-pointing chariot",
+    "year": 235,
+    "yearLabel": "c. 230s CE",
+    "category": "engineering",
+    "summary": "Ma Jun built a two-wheeled carriage whose gear train kept a figure pointing south however the vehicle turned, a non-magnetic direction finder that probably used differential gearing.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ma Jun",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Fufeng Commandery (near Xingping, Shaanxi)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.3,
+          "lng": 108.49
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Fufeng Commandery (near Xingping, Shaanxi)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.3,
+          "lng": 108.49,
+          "precision": "region"
+        },
+        "heritageNote": "Native of Fufeng Commandery; exact birthplace and dates unknown."
+      }
+    ]
+  },
+  {
+    "id": "diophantus-arithmetica",
+    "title": "Arithmetica (syncopated algebra)",
+    "year": 250,
+    "yearLabel": "c. 250 CE",
+    "category": "mathematics",
+    "summary": "Diophantus's Arithmetica solved determinate and indeterminate equations and used abbreviations for the unknown and its powers, the first step from purely verbal toward symbolic algebra.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Diophantus of Alexandria",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek-speaking Alexandrian",
+        "heritage": {
+          "place": "Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.82,
+          "lng": 30.8,
+          "precision": "country"
+        },
+        "heritageNote": "Lived in Roman Alexandria; birthplace, dates and ancestry unknown."
+      }
+    ]
+  },
+  {
+    "id": "hierapolis-sawmill",
+    "title": "Water-powered sawmill with crank and connecting rod",
+    "year": 250,
+    "yearLabel": "3rd century CE",
+    "category": "energy",
+    "summary": "A relief on a sarcophagus at Hierapolis shows a water wheel driving two frame saws through a crank and connecting rods, the earliest known machine converting rotary into back-and-forth motion this way.",
+    "location": {
+      "place": "Hierapolis (near Pamukkale)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.92,
+      "lng": 29.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Roman-era engineers of Asia Minor",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greco-Roman (Anatolian)",
+        "heritage": {
+          "place": "Phrygia (Roman province of Asia)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.92,
+          "lng": 29.13,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "band-e-kaisar",
+    "title": "Band-e Kaisar dam-bridge",
+    "year": 260,
+    "yearLabel": "c. 260–280 CE",
+    "category": "engineering",
+    "summary": "Built at Shushtar under the Sasanian king Shapur I, reportedly with the labour of captured Roman soldiers, this weir-bridge about 500 m long raised the Karun River for irrigation.",
+    "location": {
+      "place": "Shushtar, Khuzestan",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.05,
+      "lng": 48.85
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sasanian Persians (with Roman captive engineers)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian (Sasanian)",
+        "heritage": {
+          "place": "Persis (Fars), Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 29.94,
+          "lng": 52.89,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "liu-hui-pi-polygons",
+    "title": "Polygon algorithm for π (Liu Hui)",
+    "year": 263,
+    "yearLabel": "263 CE",
+    "category": "mathematics",
+    "summary": "In his commentary on the Nine Chapters, Liu Hui inscribed regular polygons of up to 3,072 sides in a circle to compute π ≈ 3.1416, and supplied rigorous justifications for the book's methods.",
+    "location": {
+      "place": "Luoyang region (state of Cao Wei)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Liu Hui",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Zichuan, Zibo, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.64,
+          "lng": 117.97,
+          "precision": "region"
+        },
+        "heritageNote": "Birthplace undocumented; his family is linked to the Marquisate of Zi (Zichuan, Shandong)."
+      }
+    ]
+  },
+  {
+    "id": "pei-xiu-cartography",
+    "title": "Six principles of cartography",
+    "year": 268,
+    "yearLabel": "c. 268 CE",
+    "category": "communication",
+    "summary": "Pei Xiu, Minister of Works of the Jin dynasty, set out six principles of mapmaking, including graduated scale, a rectangular grid and measured distances, that guided Chinese cartography for centuries.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pei Xiu",
+        "born": 224,
+        "died": 271,
+        "birthplace": {
+          "place": "Wenxi, Shanxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.36,
+          "lng": 111.22
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Wenxi, Shanxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.36,
+          "lng": 111.22,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

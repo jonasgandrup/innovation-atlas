@@ -1,0 +1,1833 @@
+[
+  {
+    "id": "ice-making-machine",
+    "title": "Vapour-compression ice machine",
+    "year": 1855,
+    "yearLabel": "1855",
+    "category": "engineering",
+    "summary": "In Geelong, Australia, James Harrison built a practical ether vapour-compression refrigeration machine, patented in 1855, and used it to make ice and to cool beer at a brewery.",
+    "location": {
+      "place": "Geelong, Victoria",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -38.15,
+      "lng": 144.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Harrison",
+        "born": 1816,
+        "died": 1893,
+        "birthplace": {
+          "place": "Renton, Dunbartonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.97,
+          "lng": -4.59
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Renton, Dunbartonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.97,
+          "lng": -4.59,
+          "precision": "city"
+        },
+        "heritageNote": "Scottish-born; emigrated to Australia in 1837."
+      }
+    ]
+  },
+  {
+    "id": "bessemer-process",
+    "title": "Bessemer process",
+    "year": 1856,
+    "yearLabel": "1856",
+    "category": "engineering",
+    "summary": "Henry Bessemer blew air through molten pig iron to burn out carbon and impurities, making steel cheaply in large quantities for the first time. Cheap steel transformed railways, ships and buildings.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Bessemer",
+        "born": 1813,
+        "died": 1898,
+        "birthplace": {
+          "place": "Charlton, Hertfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.94,
+          "lng": -0.29
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Charlton, Hertfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.94,
+          "lng": -0.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mauveine",
+    "title": "Mauveine (first synthetic dye)",
+    "year": 1856,
+    "yearLabel": "1856",
+    "category": "chemistry",
+    "summary": "Eighteen-year-old William Henry Perkin made a purple dye while trying to synthesise quinine from coal-tar chemicals. Mauveine launched the synthetic dye industry and much of the organic chemical industry.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Henry Perkin",
+        "born": 1838,
+        "died": 1907,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "neanderthal-discovery",
+    "title": "Neanderthal man",
+    "year": 1856,
+    "yearLabel": "1856",
+    "category": "biology",
+    "summary": "Bones found by quarry workers in the Neander Valley were recognised by Johann Carl Fuhlrott and Hermann Schaaffhausen as an ancient form of human, the first fossil human species to be identified.",
+    "location": {
+      "place": "Neander Valley, near Mettmann",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.23,
+      "lng": 6.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Johann Carl Fuhlrott",
+        "born": 1803,
+        "died": 1877,
+        "birthplace": {
+          "place": "Leinefelde, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.39,
+          "lng": 10.32
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Leinefelde, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.39,
+          "lng": 10.32,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hermann Schaaffhausen",
+        "born": 1816,
+        "died": 1893,
+        "birthplace": {
+          "place": "Koblenz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.36,
+          "lng": 7.59
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Koblenz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.36,
+          "lng": 7.59,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "co2-greenhouse-effect",
+    "title": "Heat absorption by carbon dioxide",
+    "year": 1856,
+    "yearLabel": "1856–1859",
+    "category": "physics",
+    "summary": "Eunice Foote showed in 1856 that sunlit air containing carbon dioxide warms more than ordinary air and suggested it could affect climate. John Tyndall precisely measured infrared absorption by CO2 and water vapour in 1859.",
+    "location": {
+      "place": "Seneca Falls, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.91,
+      "lng": -76.8
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eunice Newton Foote",
+        "born": 1819,
+        "died": 1888,
+        "birthplace": {
+          "place": "Goshen, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.83,
+          "lng": -73.23
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from early English colonial settlers of Connecticut."
+      },
+      {
+        "name": "John Tyndall",
+        "born": 1820,
+        "died": 1893,
+        "birthplace": {
+          "place": "Leighlinbridge, County Carlow",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.74,
+          "lng": -6.97
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Leighlinbridge, County Carlow",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.74,
+          "lng": -6.97,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "parkesine",
+    "title": "Parkesine (first plastic)",
+    "year": 1856,
+    "yearLabel": "1856–1862",
+    "category": "engineering",
+    "summary": "Alexander Parkes patented Parkesine, a mouldable material made from cellulose nitrate, and showed it at the 1862 London exhibition. It was the first man-made plastic and led to celluloid.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.49,
+      "lng": -1.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Parkes",
+        "born": 1813,
+        "died": 1890,
+        "birthplace": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "phonautograph",
+    "title": "Phonautograph",
+    "year": 1857,
+    "yearLabel": "1857",
+    "category": "communication",
+    "summary": "Édouard-Léon Scott de Martinville patented a device that traced sound waves as lines on soot-blackened paper. It could not play sound back, but its tracings are the oldest known sound recordings.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Édouard-Léon Scott de Martinville",
+        "born": 1817,
+        "died": 1879,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "natural-selection",
+    "title": "Evolution by natural selection",
+    "year": 1858,
+    "yearLabel": "1858–1859",
+    "category": "biology",
+    "summary": "Charles Darwin and Alfred Russel Wallace jointly presented the theory of evolution by natural selection to the Linnean Society in 1858. Darwin's On the Origin of Species followed in 1859.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Darwin",
+        "born": 1809,
+        "died": 1882,
+        "birthplace": {
+          "place": "Shrewsbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -2.75
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Shrewsbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -2.75,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Alfred Russel Wallace",
+        "born": 1823,
+        "died": 1913,
+        "birthplace": {
+          "place": "Usk, Monmouthshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.7,
+          "lng": -2.9
+        },
+        "ethnicity": "English (born in Wales)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Usk to English parents; his father was probably of distant Scottish ancestry."
+      }
+    ]
+  },
+  {
+    "id": "lead-acid-battery",
+    "title": "Lead–acid battery",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "energy",
+    "summary": "Gaston Planté invented the first rechargeable battery, using lead plates in sulfuric acid. Improved versions are still used to start cars and store backup power.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gaston Planté",
+        "born": 1834,
+        "died": 1889,
+        "birthplace": {
+          "place": "Orthez",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.49,
+          "lng": -0.77
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Orthez",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.49,
+          "lng": -0.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spectral-analysis",
+    "title": "Spectral analysis of elements",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "chemistry",
+    "summary": "Gustav Kirchhoff and Robert Bunsen showed that each element emits light at characteristic wavelengths, letting them identify elements in flames and in the Sun. They used it to discover caesium and rubidium.",
+    "location": {
+      "place": "Heidelberg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.4,
+      "lng": 8.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gustav Kirchhoff",
+        "born": 1824,
+        "died": 1887,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "Königsberg was then in Prussia; now Kaliningrad, Russia."
+      },
+      {
+        "name": "Robert Bunsen",
+        "born": 1811,
+        "died": 1899,
+        "birthplace": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.54,
+          "lng": 9.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.54,
+          "lng": 9.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ictineo-submarine",
+    "title": "Ictineo submarines",
+    "year": 1859,
+    "yearLabel": "1859–1867",
+    "category": "transport",
+    "summary": "Narcís Monturiol launched the Ictineo submarine in Barcelona in 1859. His larger Ictineo II (1864) was later fitted with a chemically heated steam engine, the first air-independent engine used in a submarine.",
+    "location": {
+      "place": "Barcelona",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 41.39,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Narcís Monturiol",
+        "born": 1819,
+        "died": 1885,
+        "birthplace": {
+          "place": "Figueres, Catalonia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.27,
+          "lng": 2.96
+        },
+        "ethnicity": "Catalan",
+        "heritage": {
+          "place": "Figueres, Catalonia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.27,
+          "lng": 2.96,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nightingale-nursing-school",
+    "title": "Professional nurse training",
+    "year": 1860,
+    "yearLabel": "1860",
+    "category": "medicine",
+    "summary": "After her Crimean War service, Florence Nightingale founded a nursing school at St Thomas' Hospital, London, in 1860. It set the model for professional nurse training; she also pioneered statistical graphics.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Florence Nightingale",
+        "born": 1820,
+        "died": 1910,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Florence to English parents during a long tour of Europe."
+      }
+    ]
+  },
+  {
+    "id": "lenoir-gas-engine",
+    "title": "Internal combustion gas engine",
+    "year": 1860,
+    "yearLabel": "1860",
+    "category": "energy",
+    "summary": "Étienne Lenoir patented the first commercially produced internal combustion engine, which burned a mixture of coal gas and air ignited by an electric spark. Several hundred were sold.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Étienne Lenoir",
+        "born": 1822,
+        "died": 1900,
+        "birthplace": {
+          "place": "Mussy-la-Ville, Luxembourg province",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 49.57,
+          "lng": 5.64
+        },
+        "ethnicity": "Belgian (Walloon)",
+        "heritage": {
+          "place": "Mussy-la-Ville, Luxembourg province",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 49.57,
+          "lng": 5.64,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Luxembourg province (now Belgium); later a French citizen."
+      }
+    ]
+  },
+  {
+    "id": "broca-area",
+    "title": "Broca's area",
+    "year": 1861,
+    "yearLabel": "1861",
+    "category": "medicine",
+    "summary": "From the brain of a patient who could only say 'tan', Paul Broca located a centre of speech production in the left frontal lobe, the first clear evidence that brain functions are localised.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Broca",
+        "born": 1824,
+        "died": 1880,
+        "birthplace": {
+          "place": "Sainte-Foy-la-Grande",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.84,
+          "lng": 0.22
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Sainte-Foy-la-Grande",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.84,
+          "lng": 0.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "daedongyeojido",
+    "title": "Daedongyeojido",
+    "year": 1861,
+    "yearLabel": "1861",
+    "category": "communication",
+    "summary": "Kim Jeong-ho published the Daedongyeojido, a detailed map of Korea at roughly 1:160,000 printed from woodblocks in 22 folding sections. It was the most accurate map of Korea before modern surveys.",
+    "location": {
+      "place": "Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kim Jeong-ho",
+        "born": 1804,
+        "died": null,
+        "birthplace": {
+          "place": "Hwanghae Province",
+          "country": "North Korea",
+          "iso2": "KP",
+          "lat": 38.5,
+          "lng": 125.8
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hwanghae Province",
+          "country": "North Korea",
+          "iso2": "KP",
+          "lat": 38.5,
+          "lng": 125.8,
+          "precision": "region"
+        },
+        "heritageNote": "Born c. 1804, traditionally said to be from Hwanghae Province; date of death unknown."
+      }
+    ]
+  },
+  {
+    "id": "germ-theory-pasteur",
+    "title": "Refutation of spontaneous generation",
+    "year": 1861,
+    "yearLabel": "1859–1862",
+    "category": "biology",
+    "summary": "Louis Pasteur's swan-neck flask experiments showed that broth stays sterile unless microbes from the air reach it, refuting spontaneous generation and supporting the germ theory of fermentation and disease.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Pasteur",
+        "born": 1822,
+        "died": 1895,
+        "birthplace": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "london-underground",
+    "title": "Underground railway",
+    "year": 1863,
+    "yearLabel": "1863",
+    "category": "transport",
+    "summary": "The Metropolitan Railway, promoted by Charles Pearson and engineered by John Fowler, opened in London in January 1863. It was the world's first underground railway, using steam locomotives in shallow tunnels.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Pearson",
+        "born": 1793,
+        "died": 1862,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John Fowler",
+        "born": 1817,
+        "died": 1898,
+        "birthplace": {
+          "place": "Wadsley, Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.42,
+          "lng": -1.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wadsley, Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.42,
+          "lng": -1.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pasteurization",
+    "title": "Pasteurisation",
+    "year": 1864,
+    "yearLabel": "1864",
+    "category": "everyday",
+    "summary": "Louis Pasteur found that briefly heating wine to about 55 °C killed the microbes that spoiled it without ruining the taste. Pasteurisation was later applied to milk and became a key food-safety process.",
+    "location": {
+      "place": "Arbois, Jura",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 46.9,
+      "lng": 5.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Pasteur",
+        "born": 1822,
+        "died": 1895,
+        "birthplace": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maxwell-equations",
+    "title": "Maxwell's equations",
+    "year": 1865,
+    "yearLabel": "1865",
+    "category": "physics",
+    "summary": "James Clerk Maxwell unified electricity, magnetism and light in a set of equations predicting electromagnetic waves that travel at the speed of light. His 1865 paper laid the foundation for radio.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Clerk Maxwell",
+        "born": 1831,
+        "died": 1879,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mendelian-inheritance",
+    "title": "Laws of inheritance",
+    "year": 1865,
+    "yearLabel": "1865–1866",
+    "category": "biology",
+    "summary": "Gregor Mendel's experiments crossing pea plants at his monastery in Brno showed that traits are passed on as discrete units in predictable ratios. Ignored until 1900, his work became the foundation of genetics.",
+    "location": {
+      "place": "Brünn (now Brno)",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 49.2,
+      "lng": 16.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gregor Mendel",
+        "born": 1822,
+        "died": 1884,
+        "birthplace": {
+          "place": "Heinzendorf, Austrian Silesia (now Hynčice)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.64,
+          "lng": 17.89
+        },
+        "ethnicity": "German Silesian",
+        "heritage": {
+          "place": "Heinzendorf, Austrian Silesia (now Hynčice)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.64,
+          "lng": 17.89,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking family of Austrian Silesia (now Czech Republic)."
+      }
+    ]
+  },
+  {
+    "id": "benzene-ring",
+    "title": "Benzene ring structure",
+    "year": 1865,
+    "yearLabel": "1865",
+    "category": "chemistry",
+    "summary": "August Kekulé proposed that benzene is a ring of six carbon atoms, explaining the structure of aromatic compounds and guiding the synthetic dye and drug industries.",
+    "location": {
+      "place": "Ghent",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 51.05,
+      "lng": 3.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "August Kekulé",
+        "born": 1829,
+        "died": 1896,
+        "birthplace": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "entropy-second-law",
+    "title": "Entropy",
+    "year": 1865,
+    "yearLabel": "1850–1865",
+    "category": "physics",
+    "summary": "Rudolf Clausius formulated the second law of thermodynamics and in 1865 introduced entropy, a quantity that never decreases in an isolated system, explaining why heat flows from hot to cold.",
+    "location": {
+      "place": "Zurich",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.54
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf Clausius",
+        "born": 1822,
+        "died": 1888,
+        "birthplace": {
+          "place": "Köslin (now Koszalin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.19,
+          "lng": 16.17
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Köslin (now Koszalin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.19,
+          "lng": 16.17,
+          "precision": "city"
+        },
+        "heritageNote": "Köslin was then in Prussian Pomerania; now Koszalin, Poland."
+      }
+    ]
+  },
+  {
+    "id": "transatlantic-telegraph-cable",
+    "title": "Transatlantic telegraph cable",
+    "year": 1866,
+    "yearLabel": "1858–1866",
+    "category": "communication",
+    "summary": "Cyrus Field led the effort to lay a telegraph cable between Ireland and Newfoundland; after a short-lived 1858 link, the 1866 cable worked reliably. William Thomson's theory and instruments made it possible.",
+    "location": {
+      "place": "Valentia Island, County Kerry",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 51.91,
+      "lng": -10.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Cyrus West Field",
+        "born": 1819,
+        "died": 1892,
+        "birthplace": {
+          "place": "Stockbridge, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.29,
+          "lng": -73.32
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Old New England family of English colonial origin."
+      },
+      {
+        "name": "William Thomson, Lord Kelvin",
+        "born": 1824,
+        "died": 1907,
+        "birthplace": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93
+        },
+        "ethnicity": "Ulster Scots",
+        "heritage": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Belfast to an Ulster-Scots family; raised in Glasgow from 1832."
+      }
+    ]
+  },
+  {
+    "id": "self-propelled-torpedo",
+    "title": "Self-propelled torpedo",
+    "year": 1866,
+    "yearLabel": "1866",
+    "category": "engineering",
+    "summary": "Robert Whitehead developed Giovanni Luppis's idea for a coastal attack boat into the first self-propelled underwater torpedo, driven by compressed air, at Fiume (now Rijeka) in 1866.",
+    "location": {
+      "place": "Fiume (now Rijeka)",
+      "country": "Croatia",
+      "iso2": "HR",
+      "lat": 45.33,
+      "lng": 14.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Whitehead",
+        "born": 1823,
+        "died": 1905,
+        "birthplace": {
+          "place": "Bolton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.58,
+          "lng": -2.43
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bolton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.58,
+          "lng": -2.43,
+          "precision": "city"
+        },
+        "heritageNote": "English engineer who settled in Fiume (Rijeka) in 1856."
+      },
+      {
+        "name": "Giovanni Luppis",
+        "born": 1813,
+        "died": 1875,
+        "birthplace": {
+          "place": "Fiume (now Rijeka)",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.33,
+          "lng": 14.44
+        },
+        "ethnicity": "Fiuman (Croatian-Italian)",
+        "heritage": {
+          "place": "Fiume (now Rijeka)",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.33,
+          "lng": 14.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "self-excited-dynamo",
+    "title": "Self-excited dynamo",
+    "year": 1866,
+    "yearLabel": "1866",
+    "category": "energy",
+    "summary": "Werner von Siemens described the dynamo-electric principle, in which a generator feeds its own electromagnets, removing the need for permanent magnets and making large-scale electricity generation practical.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Werner von Siemens",
+        "born": 1816,
+        "died": 1892,
+        "birthplace": {
+          "place": "Lenthe, near Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.35,
+          "lng": 9.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lenthe, near Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.35,
+          "lng": 9.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dynamite",
+    "title": "Dynamite",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "engineering",
+    "summary": "Alfred Nobel stabilised nitroglycerin by absorbing it in diatomaceous earth, producing dynamite, a far safer explosive for mining, tunnelling and construction. His fortune later funded the Nobel Prizes.",
+    "location": {
+      "place": "Krümmel, Geesthacht, near Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.42,
+      "lng": 10.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Nobel",
+        "born": 1833,
+        "died": 1896,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "antiseptic-surgery",
+    "title": "Antiseptic surgery",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "medicine",
+    "summary": "Building on Pasteur's germ theory, Joseph Lister used carbolic acid to clean wounds, dressings and instruments at Glasgow Royal Infirmary, sharply reducing deaths from infection after surgery.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Lister",
+        "born": 1827,
+        "died": 1912,
+        "birthplace": {
+          "place": "Upton, West Ham, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": 0.02
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Upton, West Ham, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": 0.02,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reinforced-concrete",
+    "title": "Reinforced concrete",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "engineering",
+    "summary": "Paris gardener Joseph Monier patented concrete flower tubs strengthened with embedded iron mesh in 1867, then extended the idea to pipes, slabs and bridges. Reinforced concrete became a primary building material.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Monier",
+        "born": 1823,
+        "died": 1906,
+        "birthplace": {
+          "place": "Saint-Quentin-la-Poterie",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.04,
+          "lng": 4.44
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Quentin-la-Poterie",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.04,
+          "lng": 4.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "typewriter-sholes",
+    "title": "Practical typewriter",
+    "year": 1868,
+    "yearLabel": "1868",
+    "category": "communication",
+    "summary": "Christopher Latham Sholes, with Carlos Glidden and Samuel Soule, patented a typewriter in Milwaukee in 1868. Sold by Remington from 1874, it introduced the QWERTY keyboard layout still used today.",
+    "location": {
+      "place": "Milwaukee, Wisconsin",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.04,
+      "lng": -87.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christopher Latham Sholes",
+        "born": 1819,
+        "died": 1890,
+        "birthplace": {
+          "place": "Mooresburg, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.98,
+          "lng": -76.7
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "paper-bag-machine",
+    "title": "Flat-bottomed paper bag machine",
+    "year": 1868,
+    "yearLabel": "1868–1871",
+    "category": "engineering",
+    "summary": "Margaret Knight built a machine that folded and glued flat-bottomed paper bags. She won a patent dispute in 1871 against a man who copied her design and claimed a woman could not have invented it.",
+    "location": {
+      "place": "Springfield, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.1,
+      "lng": -72.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Margaret E. Knight",
+        "born": 1838,
+        "died": 1914,
+        "birthplace": {
+          "place": "York, Maine",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.16,
+          "lng": -70.65
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "helium-discovery",
+    "title": "Discovery of helium",
+    "year": 1868,
+    "yearLabel": "1868",
+    "category": "astronomy",
+    "summary": "During a solar eclipse observed at Guntur, India, Pierre Janssen saw an unknown yellow line in the Sun's spectrum; Norman Lockyer attributed it to a new element, helium, not found on Earth until 1895.",
+    "location": {
+      "place": "Guntur, Madras Presidency",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 16.31,
+      "lng": 80.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pierre Janssen",
+        "born": 1824,
+        "died": 1907,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Norman Lockyer",
+        "born": 1836,
+        "died": 1920,
+        "birthplace": {
+          "place": "Rugby, Warwickshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.37,
+          "lng": -1.26
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rugby, Warwickshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.37,
+          "lng": -1.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "periodic-table",
+    "title": "Periodic table",
+    "year": 1869,
+    "yearLabel": "1869",
+    "category": "chemistry",
+    "summary": "Dmitri Mendeleev arranged the elements by atomic weight into a periodic table, leaving gaps for undiscovered elements whose properties he predicted. Lothar Meyer published a similar table independently.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dmitri Mendeleev",
+        "born": 1834,
+        "died": 1907,
+        "birthplace": {
+          "place": "Tobolsk (village of Verkhnie Aremzyani)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.2,
+          "lng": 68.25
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tobolsk (village of Verkhnie Aremzyani)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.2,
+          "lng": 68.25,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Lothar Meyer",
+        "born": 1830,
+        "died": 1895,
+        "birthplace": {
+          "place": "Varel, Oldenburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.4,
+          "lng": 8.14
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Varel, Oldenburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.4,
+          "lng": 8.14,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nuclein-dna-discovery",
+    "title": "Discovery of nucleic acid (DNA)",
+    "year": 1869,
+    "yearLabel": "1869",
+    "category": "biology",
+    "summary": "Friedrich Miescher isolated a phosphorus-rich substance he called nuclein from the nuclei of white blood cells in pus-soaked bandages. It was the first identification of DNA.",
+    "location": {
+      "place": "Tübingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.52,
+      "lng": 9.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Miescher",
+        "born": 1844,
+        "died": 1895,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "suez-canal",
+    "title": "Suez Canal",
+    "year": 1869,
+    "yearLabel": "1859–1869",
+    "category": "engineering",
+    "summary": "The 164 km Suez Canal, opened in 1869, linked the Mediterranean and Red Seas and cut the sea route from Europe to Asia. Ferdinand de Lesseps built it on a plan by Alois Negrelli; Egyptian labourers did much of the digging.",
+    "location": {
+      "place": "Ismailia, Suez Canal",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.59,
+      "lng": 32.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ferdinand de Lesseps",
+        "born": 1805,
+        "died": 1894,
+        "birthplace": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Alois Negrelli",
+        "born": 1799,
+        "died": 1858,
+        "birthplace": {
+          "place": "Primiero, Trentino",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.18,
+          "lng": 11.83
+        },
+        "ethnicity": "Trentino (Austrian Tyrol)",
+        "heritage": {
+          "place": "Primiero, Trentino",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.18,
+          "lng": 11.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "railway-air-brake",
+    "title": "Railway air brake",
+    "year": 1869,
+    "yearLabel": "1869",
+    "category": "transport",
+    "summary": "George Westinghouse patented a compressed-air brake that let the driver stop all the cars of a train at once. It greatly improved railway safety and allowed longer, faster trains.",
+    "location": {
+      "place": "Pittsburgh, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -80.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Westinghouse",
+        "born": 1846,
+        "died": 1914,
+        "birthplace": {
+          "place": "Central Bridge, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.71,
+          "lng": -74.35
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line of German origin; mother of Dutch-English descent."
+      }
+    ]
+  },
+  {
+    "id": "ring-armature-dynamo",
+    "title": "Ring-armature dynamo",
+    "year": 1871,
+    "yearLabel": "1860–1871",
+    "category": "energy",
+    "summary": "Antonio Pacinotti built a ring-wound armature giving steady direct current in 1860; Zénobe Gramme independently developed it into the Gramme machine of 1871, the first commercially successful generator.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Antonio Pacinotti",
+        "born": 1841,
+        "died": 1912,
+        "birthplace": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Zénobe Gramme",
+        "born": 1826,
+        "died": 1901,
+        "birthplace": {
+          "place": "Jehay-Bodegnée, Liège province",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.58,
+          "lng": 5.32
+        },
+        "ethnicity": "Belgian (Walloon)",
+        "heritage": {
+          "place": "Jehay-Bodegnée, Liège province",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.58,
+          "lng": 5.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "automatic-lubricator",
+    "title": "Automatic lubricator",
+    "year": 1872,
+    "yearLabel": "1872",
+    "category": "transport",
+    "summary": "Elijah McCoy patented a lubricator that dripped oil into steam engines while they ran, so locomotives no longer had to stop for oiling. He went on to receive more than 50 patents.",
+    "location": {
+      "place": "Ypsilanti, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.24,
+      "lng": -83.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Elijah McCoy",
+        "born": 1844,
+        "died": 1929,
+        "birthplace": {
+          "place": "Colchester, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 42.0,
+          "lng": -82.93
+        },
+        "ethnicity": "African American (Canadian-born)",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Ontario to parents who had escaped slavery in Kentucky."
+      }
+    ]
+  },
+  {
+    "id": "leprosy-bacillus",
+    "title": "Leprosy bacterium",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "medicine",
+    "summary": "Gerhard Armauer Hansen identified Mycobacterium leprae as the cause of leprosy, the first bacterium linked to a chronic human disease, challenging the view that leprosy was hereditary.",
+    "location": {
+      "place": "Bergen",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 60.39,
+      "lng": 5.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerhard Armauer Hansen",
+        "born": 1841,
+        "died": 1912,
+        "birthplace": {
+          "place": "Bergen",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.39,
+          "lng": 5.32
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Bergen",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.39,
+          "lng": 5.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "riveted-jeans",
+    "title": "Riveted denim jeans",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "everyday",
+    "summary": "Tailor Jacob Davis reinforced work trousers with copper rivets and patented the idea with his fabric supplier Levi Strauss in 1873. Their riveted denim 'waist overalls' became blue jeans.",
+    "location": {
+      "place": "San Francisco, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacob Davis",
+        "born": 1831,
+        "died": 1908,
+        "birthplace": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11,
+          "precision": "city"
+        },
+        "heritageNote": "Riga-born Jewish tailor; emigrated to the United States in 1854."
+      },
+      {
+        "name": "Levi Strauss",
+        "born": 1829,
+        "died": 1902,
+        "birthplace": {
+          "place": "Buttenheim, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.8,
+          "lng": 11.03
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Buttenheim, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.8,
+          "lng": 11.03,
+          "precision": "city"
+        },
+        "heritageNote": "Bavarian Jewish family; emigrated to the United States in 1847."
+      }
+    ]
+  },
+  {
+    "id": "barbed-wire",
+    "title": "Barbed wire",
+    "year": 1874,
+    "yearLabel": "1874",
+    "category": "agriculture",
+    "summary": "Joseph Glidden patented a practical barbed wire with barbs locked between two twisted strands. Cheap fencing transformed ranching and settlement on the American Great Plains.",
+    "location": {
+      "place": "DeKalb, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.93,
+      "lng": -88.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Glidden",
+        "born": 1813,
+        "died": 1906,
+        "birthplace": {
+          "place": "Charlestown, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.24,
+          "lng": -72.42
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "New Hampshire family of English colonial descent."
+      }
+    ]
+  }
+]

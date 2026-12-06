@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hertzsprung-russell-diagram",
+    "person": "Henry Norris Russell",
+    "set": {
+      "ethnicity": "American (Scottish-Canadian paternal descent)",
+      "heritage": { "place": "Scotland", "country": "United Kingdom", "iso2": "GB", "lat": 56.49, "lng": -4.20, "precision": "country" },
+      "heritageNote": "Father Alexander Gatherer Russell (1845–1911), a Presbyterian minister, was a Scottish-Canadian immigrant to the US; paternal line Scottish."
+    },
+    "reason": "Paternal ancestry is documented, not unknown: Dictionary of Scientific Biography calls his father a Scottish-Canadian immigrant (Dalhousie archives: Alexander G. Russell, 1845–1911, of Nova Scotia). Heritage should be Scotland, not an England guess."
+  },
+  {
+    "id": "harvard-spectral-classification",
+    "person": "Annie Jump Cannon",
+    "set": {
+      "ethnicity": "American (Scottish descent)",
+      "heritage": { "place": "Scotland", "country": "United Kingdom", "iso2": "GB", "lat": 56.49, "lng": -4.20, "precision": "country" },
+      "heritageNote": "Father Wilson Lee Cannon, a Delaware shipbuilder and state senator, was of Scottish descent."
+    },
+    "reason": "Paternal ancestry is documented (Women in World History: father Wilson Cannon 'of Scottish descent'), so the surname-based England inference does not apply."
+  }
+]

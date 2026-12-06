@@ -1,0 +1,2136 @@
+[
+  {
+    "id": "quantum-hypothesis",
+    "title": "Quantum hypothesis (Planck's law)",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "physics",
+    "summary": "Planck explained black-body radiation by assuming energy is emitted in discrete packets (E = hν), introducing Planck's constant and launching quantum theory.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Max Planck",
+        "born": 1858,
+        "died": 1947,
+        "birthplace": {
+          "place": "Kiel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.32,
+          "lng": 10.14
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Kiel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.32,
+          "lng": 10.14,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "special-relativity",
+    "title": "Special relativity",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "physics",
+    "summary": "Einstein's theory that the laws of physics and the speed of light are the same for all uniformly moving observers, implying time dilation, length contraction and E = mc².",
+    "location": {
+      "place": "Bern",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.95,
+      "lng": 7.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Einstein",
+        "born": 1879,
+        "died": 1955,
+        "birthplace": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family long settled in Swabia; later Swiss and US citizen."
+      }
+    ]
+  },
+  {
+    "id": "general-relativity",
+    "title": "General relativity",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "physics",
+    "summary": "Einstein's theory of gravitation describes gravity as the curvature of spacetime by mass and energy; it explained Mercury's orbit and predicted light bending and gravitational waves.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Einstein",
+        "born": 1879,
+        "died": 1955,
+        "birthplace": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family long settled in Swabia; later Swiss and US citizen."
+      }
+    ]
+  },
+  {
+    "id": "radioactive-transmutation",
+    "title": "Radioactive decay as transmutation",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "physics",
+    "summary": "At McGill University, Rutherford and Soddy showed that radioactivity is the spontaneous transformation of one element into another, establishing radioactive decay and the idea of half-life.",
+    "location": {
+      "place": "Montreal",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -73.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ernest Rutherford",
+        "born": 1871,
+        "died": 1937,
+        "birthplace": {
+          "place": "Brightwater, Nelson",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -41.38,
+          "lng": 173.11
+        },
+        "ethnicity": "New Zealander (Scottish & English descent)",
+        "heritage": {
+          "place": "Perth, Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.4,
+          "lng": -3.43,
+          "precision": "city"
+        },
+        "heritageNote": "Father James Rutherford emigrated to New Zealand from Perth, Scotland; mother was English-born."
+      },
+      {
+        "name": "Frederick Soddy",
+        "born": 1877,
+        "died": 1956,
+        "birthplace": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "atomic-nucleus",
+    "title": "Atomic nucleus",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "physics",
+    "summary": "Geiger and Marsden's gold-foil experiments showed some alpha particles bounce back, leading Rutherford to propose that an atom's mass and positive charge sit in a tiny central nucleus.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ernest Rutherford",
+        "born": 1871,
+        "died": 1937,
+        "birthplace": {
+          "place": "Brightwater, Nelson",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -41.38,
+          "lng": 173.11
+        },
+        "ethnicity": "New Zealander (Scottish & English descent)",
+        "heritage": {
+          "place": "Perth, Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.4,
+          "lng": -3.43,
+          "precision": "city"
+        },
+        "heritageNote": "Father James Rutherford emigrated to New Zealand from Perth, Scotland; mother was English-born."
+      },
+      {
+        "name": "Hans Geiger",
+        "born": 1882,
+        "died": 1945,
+        "birthplace": {
+          "place": "Neustadt an der Haardt (now an der Weinstraße)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.35,
+          "lng": 8.14
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Neustadt an der Haardt (now an der Weinstraße)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.35,
+          "lng": 8.14,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ernest Marsden",
+        "born": 1889,
+        "died": 1970,
+        "birthplace": {
+          "place": "Rishton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.77,
+          "lng": -2.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rishton, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.77,
+          "lng": -2.42,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bohr-atomic-model",
+    "title": "Bohr model of the atom",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "physics",
+    "summary": "Bohr placed electrons in fixed energy levels around the nucleus, with light emitted or absorbed as they jump between levels; the model explained the hydrogen spectrum and bridged classical and quantum physics.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Niels Bohr",
+        "born": 1885,
+        "died": 1962,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish (Jewish maternal line)",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        },
+        "heritageNote": "Danish father; mother Ellen Adler came from a prominent Danish-Jewish family."
+      }
+    ]
+  },
+  {
+    "id": "superconductivity",
+    "title": "Superconductivity",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "physics",
+    "summary": "Kamerlingh Onnes, who first liquefied helium in 1908, found that mercury's electrical resistance vanishes completely below about 4 K, discovering superconductivity.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heike Kamerlingh Onnes",
+        "born": 1853,
+        "died": 1926,
+        "birthplace": {
+          "place": "Groningen",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.22,
+          "lng": 6.57
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Groningen",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.22,
+          "lng": 6.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "x-ray-crystallography",
+    "title": "X-ray diffraction and crystallography",
+    "year": 1912,
+    "yearLabel": "1912–13",
+    "category": "physics",
+    "summary": "Laue showed in 1912 that crystals diffract X-rays; the Braggs then derived Bragg's law and built the X-ray spectrometer (1913), founding X-ray crystallography for determining atomic structures.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Max von Laue",
+        "born": 1879,
+        "died": 1960,
+        "birthplace": {
+          "place": "Pfaffendorf, Koblenz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.35,
+          "lng": 7.61
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Pfaffendorf, Koblenz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.35,
+          "lng": 7.61,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "William Henry Bragg",
+        "born": 1862,
+        "died": 1942,
+        "birthplace": {
+          "place": "Westward, near Wigton, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.8,
+          "lng": -3.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Westward, near Wigton, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.8,
+          "lng": -3.12,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "William Lawrence Bragg",
+        "born": 1890,
+        "died": 1971,
+        "birthplace": {
+          "place": "Adelaide",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -34.93,
+          "lng": 138.6
+        },
+        "ethnicity": "Australian-born British (English descent)",
+        "heritage": {
+          "place": "Westward, near Wigton, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.8,
+          "lng": -3.12,
+          "precision": "city"
+        },
+        "heritageNote": "Son of the English-born physicist W. H. Bragg, who came from Cumberland."
+      }
+    ]
+  },
+  {
+    "id": "cosmic-rays",
+    "title": "Cosmic rays",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "physics",
+    "summary": "Carrying electroscopes on balloon flights up to 5 km, Hess found that ionizing radiation increases with altitude, proving that energetic 'cosmic rays' arrive from outer space.",
+    "location": {
+      "place": "Aussig (now Ústí nad Labem)",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 50.66,
+      "lng": 14.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Victor Francis Hess",
+        "born": 1883,
+        "died": 1964,
+        "birthplace": {
+          "place": "Schloss Waldstein, Deutschfeistritz, Styria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.2,
+          "lng": 15.33
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Schloss Waldstein, Deutschfeistritz, Styria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.2,
+          "lng": 15.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "matter-waves",
+    "title": "Matter waves (wave–particle duality)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "physics",
+    "summary": "In his doctoral thesis de Broglie proposed that electrons and all matter have wave properties, with wavelength inversely proportional to momentum; electron diffraction later confirmed it.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis de Broglie",
+        "born": 1892,
+        "died": 1987,
+        "birthplace": {
+          "place": "Dieppe",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.92,
+          "lng": 1.08
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dieppe",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.92,
+          "lng": 1.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bose-einstein-statistics",
+    "title": "Bose–Einstein statistics",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "physics",
+    "summary": "Bose derived Planck's radiation law by treating photons as indistinguishable particles; Einstein extended the method to atoms and predicted Bose–Einstein condensation. Such particles are called bosons.",
+    "location": {
+      "place": "Dacca (Dhaka)",
+      "country": "Bangladesh",
+      "iso2": "BD",
+      "lat": 23.81,
+      "lng": 90.41
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Satyendra Nath Bose",
+        "born": 1894,
+        "died": 1974,
+        "birthplace": {
+          "place": "Calcutta (Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Calcutta (Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Albert Einstein",
+        "born": 1879,
+        "died": 1955,
+        "birthplace": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family long settled in Swabia; later Swiss and US citizen."
+      }
+    ]
+  },
+  {
+    "id": "pauli-exclusion-principle",
+    "title": "Pauli exclusion principle",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "physics",
+    "summary": "Pauli's rule that no two electrons in an atom can share the same set of quantum numbers explains the structure of the periodic table and underpins the stability of matter.",
+    "location": {
+      "place": "Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.55,
+      "lng": 9.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wolfgang Pauli",
+        "born": 1900,
+        "died": 1958,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian (Jewish paternal ancestry)",
+        "heritage": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal family were Prague Jews (Pascheles); his father converted and moved to Vienna."
+      }
+    ]
+  },
+  {
+    "id": "matrix-mechanics",
+    "title": "Matrix mechanics",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "physics",
+    "summary": "The first complete formulation of quantum mechanics, begun by Heisenberg and developed with Born and Jordan, representing observable quantities as matrices; Heisenberg's uncertainty principle (1927) followed from it.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Werner Heisenberg",
+        "born": 1901,
+        "died": 1976,
+        "birthplace": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.95
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.95,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Max Born",
+        "born": 1882,
+        "died": 1970,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Breslau; emigrated to Britain in 1933."
+      },
+      {
+        "name": "Pascual Jordan",
+        "born": 1902,
+        "died": 1980,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "schrodinger-equation",
+    "title": "Schrödinger equation",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "physics",
+    "summary": "Schrödinger's wave equation describes how the quantum state of a system evolves; it reproduced the hydrogen spectrum and became the standard tool of atomic, molecular and solid-state physics.",
+    "location": {
+      "place": "Zurich",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.54
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Erwin Schrödinger",
+        "born": 1887,
+        "died": 1961,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dirac-equation",
+    "title": "Dirac equation and antimatter prediction",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "physics",
+    "summary": "Dirac's relativistic equation for the electron explained electron spin and implied the existence of antimatter, an anti-electron later found as the positron.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Dirac",
+        "born": 1902,
+        "died": 1984,
+        "birthplace": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59
+        },
+        "ethnicity": "English (Swiss paternal line)",
+        "heritage": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59,
+          "precision": "city"
+        },
+        "heritageNote": "Father Charles Dirac was a Swiss immigrant from Valais; mother English. Identified as British."
+      }
+    ]
+  },
+  {
+    "id": "positron",
+    "title": "Positron (antimatter) discovery",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "Studying cosmic-ray tracks in a cloud chamber, Anderson found a particle with the electron's mass but positive charge: the positron, the first known antimatter particle.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.15,
+      "lng": -118.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl David Anderson",
+        "born": 1905,
+        "died": 1991,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Swedish-American",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Swedish immigrants."
+      }
+    ]
+  },
+  {
+    "id": "neutron",
+    "title": "Neutron",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "Chadwick identified the penetrating neutral radiation from beryllium bombarded with alpha particles as a new particle, the neutron, explaining nuclear masses and opening the way to nuclear fission.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Chadwick",
+        "born": 1891,
+        "died": 1974,
+        "birthplace": {
+          "place": "Bollington, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.3,
+          "lng": -2.09
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bollington, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.3,
+          "lng": -2.09,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cyclotron",
+    "title": "Cyclotron",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "physics",
+    "summary": "Lawrence's circular accelerator spirals charged particles outward in a magnetic field, boosting them with an alternating voltage; it enabled high-energy nuclear research and medical isotope production.",
+    "location": {
+      "place": "Berkeley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ernest Lawrence",
+        "born": 1901,
+        "died": 1958,
+        "birthplace": {
+          "place": "Canton, South Dakota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.3,
+          "lng": -96.59
+        },
+        "ethnicity": "Norwegian-American",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Both parents were children of Norwegian immigrants."
+      }
+    ]
+  },
+  {
+    "id": "artificial-radioactivity",
+    "title": "Artificial radioactivity",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "physics",
+    "summary": "Irène and Frédéric Joliot-Curie found that bombarding aluminium and boron with alpha particles creates new radioactive isotopes, the first artificially produced radioactivity.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Irène Joliot-Curie",
+        "born": 1897,
+        "died": 1956,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French (Polish maternal line)",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "heritageNote": "Daughter of Pierre Curie (French) and Marie Skłodowska-Curie (Polish)."
+      },
+      {
+        "name": "Frédéric Joliot-Curie",
+        "born": 1900,
+        "died": 1958,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meson-theory",
+    "title": "Meson theory of the nuclear force",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "physics",
+    "summary": "Yukawa proposed that the strong nuclear force is carried by a massive particle, the meson, and predicted its mass; the pion found in 1947 confirmed it and made him Japan's first Nobel laureate.",
+    "location": {
+      "place": "Osaka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.69,
+      "lng": 135.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hideki Yukawa",
+        "born": 1907,
+        "died": 1981,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nuclear-fission",
+    "title": "Nuclear fission",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "physics",
+    "summary": "Hahn and Strassmann found barium among the products of neutron-bombarded uranium; Meitner and Frisch explained it as the splitting of the nucleus with a large release of energy and named it fission.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Otto Hahn",
+        "born": 1879,
+        "died": 1968,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Fritz Strassmann",
+        "born": 1902,
+        "died": 1980,
+        "birthplace": {
+          "place": "Boppard",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 7.59
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Boppard",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 7.59,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Lise Meitner",
+        "born": 1878,
+        "died": 1968,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family; fled Nazi Germany for Sweden in 1938."
+      },
+      {
+        "name": "Otto Robert Frisch",
+        "born": 1904,
+        "died": 1979,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family (Meitner's nephew); later worked in Britain."
+      }
+    ]
+  },
+  {
+    "id": "raman-effect",
+    "title": "Raman effect",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "physics",
+    "summary": "Raman and Krishnan discovered that a small fraction of light scattered by molecules changes wavelength, revealing molecular vibrations; Raman spectroscopy became a standard analytical method.",
+    "location": {
+      "place": "Calcutta (Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "C. V. Raman",
+        "born": 1888,
+        "died": 1970,
+        "birthplace": {
+          "place": "Tiruchirappalli",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.79,
+          "lng": 78.7
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Tiruchirappalli",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.79,
+          "lng": 78.7,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "K. S. Krishnan",
+        "born": 1898,
+        "died": 1961,
+        "birthplace": {
+          "place": "Watrap, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 9.63,
+          "lng": 77.64
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Watrap, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 9.63,
+          "lng": 77.64,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cherenkov-radiation",
+    "title": "Cherenkov radiation",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "physics",
+    "summary": "Working under Sergey Vavilov, Cherenkov observed the faint blue light emitted when charged particles move through a medium faster than light travels in it; the effect is widely used in particle detectors.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pavel Cherenkov",
+        "born": 1904,
+        "died": 1990,
+        "birthplace": {
+          "place": "Novaya Chigla, Voronezh Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.22,
+          "lng": 40.65
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Novaya Chigla, Voronezh Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.22,
+          "lng": 40.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quantum-electrodynamics",
+    "title": "Renormalized quantum electrodynamics",
+    "year": 1948,
+    "yearLabel": "1946–49",
+    "category": "physics",
+    "summary": "Tomonaga, Schwinger and Feynman independently made quantum electrodynamics workable by renormalization, and Dyson showed their methods equivalent; QED predicts electromagnetic effects with extraordinary precision.",
+    "location": {
+      "place": "Ithaca, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.44,
+      "lng": -76.5
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sin-Itiro Tomonaga",
+        "born": 1906,
+        "died": 1979,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Julian Schwinger",
+        "born": 1918,
+        "died": 1994,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Parents were Jewish immigrants from Poland."
+      },
+      {
+        "name": "Richard Feynman",
+        "born": 1918,
+        "died": 1988,
+        "birthplace": {
+          "place": "Queens, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.73,
+          "lng": -73.79
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Minsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.9,
+          "lng": 27.56,
+          "precision": "city"
+        },
+        "heritageNote": "Father Melville Feynman was born in Minsk; mother's family were Polish-Jewish immigrants."
+      },
+      {
+        "name": "Freeman Dyson",
+        "born": 1923,
+        "died": 2020,
+        "birthplace": {
+          "place": "Crowthorne, Berkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.37,
+          "lng": -0.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Crowthorne, Berkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.37,
+          "lng": -0.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "parity-violation",
+    "title": "Parity violation in the weak interaction",
+    "year": 1957,
+    "yearLabel": "1956–57",
+    "category": "physics",
+    "summary": "After Lee and Yang questioned whether the weak force respects mirror symmetry, Wu's cobalt-60 experiment at the US National Bureau of Standards showed that it does not, overturning a basic assumption of physics.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chien-Shiung Wu",
+        "born": 1912,
+        "died": 1997,
+        "birthplace": {
+          "place": "Liuhe, Taicang, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.51,
+          "lng": 121.3
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Liuhe, Taicang, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.51,
+          "lng": 121.3,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated from China to the US in 1936."
+      },
+      {
+        "name": "Tsung-Dao Lee",
+        "born": 1926,
+        "died": 2024,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Chen-Ning Yang",
+        "born": 1922,
+        "died": 2025,
+        "birthplace": {
+          "place": "Hefei, Anhui",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.82,
+          "lng": 117.23
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Hefei, Anhui",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.82,
+          "lng": 117.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pion",
+    "title": "Pion (pi-meson) discovery",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "physics",
+    "summary": "Using photographic emulsions exposed on mountain tops, Powell, Lattes and Occhialini discovered the pion, the particle Yukawa had predicted to carry the strong nuclear force.",
+    "location": {
+      "place": "Bristol",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.45,
+      "lng": -2.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Cecil Powell",
+        "born": 1903,
+        "died": 1969,
+        "birthplace": {
+          "place": "Tonbridge, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": 0.27
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Tonbridge, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": 0.27,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "César Lattes",
+        "born": 1924,
+        "died": 2005,
+        "birthplace": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27
+        },
+        "ethnicity": "Brazilian (Italian-Jewish parents)",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Italian-Jewish immigrants to Brazil."
+      },
+      {
+        "name": "Giuseppe Occhialini",
+        "born": 1907,
+        "died": 1993,
+        "birthplace": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maser",
+    "title": "Maser",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "physics",
+    "summary": "The maser amplifies microwaves by stimulated emission from excited molecules; built with ammonia at Columbia University and proposed independently by Basov and Prokhorov in Moscow, it led directly to the laser.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles H. Townes",
+        "born": 1915,
+        "died": 2015,
+        "birthplace": {
+          "place": "Greenville, South Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.85,
+          "lng": -82.4
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Nikolay Basov",
+        "born": 1922,
+        "died": 2001,
+        "birthplace": {
+          "place": "Usman, Voronezh Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.99,
+          "lng": 39.73
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Usman, Voronezh Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.99,
+          "lng": 39.73,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Alexander Prokhorov",
+        "born": 1916,
+        "died": 2002,
+        "birthplace": {
+          "place": "Atherton, Queensland",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -17.27,
+          "lng": 145.48
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Russia",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.0,
+          "lng": 38.0,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Australia to Russian émigré revolutionaries who returned to Soviet Russia in 1923."
+      }
+    ]
+  },
+  {
+    "id": "holography",
+    "title": "Holography",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "physics",
+    "summary": "While seeking to improve electron microscopes, Gabor invented holography, recording both the amplitude and phase of light waves so that a full three-dimensional image can be reconstructed.",
+    "location": {
+      "place": "Rugby, Warwickshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.37,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dennis Gabor",
+        "born": 1900,
+        "died": 1979,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish engineer who fled Germany for Britain in 1933."
+      }
+    ]
+  },
+  {
+    "id": "electron-microscope",
+    "title": "Electron microscope",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "physics",
+    "summary": "Ruska and Knoll built the first electron microscope, focusing electron beams with magnetic lenses; by 1933 it surpassed the resolution of light microscopes, bringing viruses and cell structures into view.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ernst Ruska",
+        "born": 1906,
+        "died": 1988,
+        "birthplace": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Max Knoll",
+        "born": 1897,
+        "died": 1969,
+        "birthplace": {
+          "place": "Wiesbaden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.08,
+          "lng": 8.24
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wiesbaden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.08,
+          "lng": 8.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "continental-drift",
+    "title": "Continental drift",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "physics",
+    "summary": "Wegener proposed that the continents were once joined in a supercontinent, Pangaea, and have since drifted apart, citing matching coastlines, fossils and rocks; plate tectonics later vindicated the idea.",
+    "location": {
+      "place": "Marburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.81,
+      "lng": 8.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Wegener",
+        "born": 1880,
+        "died": 1930,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mohorovicic-discontinuity",
+    "title": "Crust–mantle boundary (Moho)",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "physics",
+    "summary": "Analysing seismic waves from the 1909 Kupa Valley earthquake, Mohorovičić found a sharp jump in wave speed tens of kilometres down: the boundary between Earth's crust and mantle.",
+    "location": {
+      "place": "Zagreb",
+      "country": "Croatia",
+      "iso2": "HR",
+      "lat": 45.82,
+      "lng": 15.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrija Mohorovičić",
+        "born": 1857,
+        "died": 1936,
+        "birthplace": {
+          "place": "Volosko, Opatija",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.35,
+          "lng": 14.32
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Volosko, Opatija",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.35,
+          "lng": 14.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "earth-inner-core",
+    "title": "Earth's solid inner core",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "physics",
+    "summary": "From seismic waves of a 1929 New Zealand earthquake, Lehmann deduced that Earth's liquid core contains a solid inner core, published in her 1936 paper titled simply \"P′\".",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Inge Lehmann",
+        "born": 1888,
+        "died": 1993,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chicago-pile-1",
+    "title": "First nuclear reactor (Chicago Pile-1)",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "energy",
+    "summary": "The first artificial nuclear reactor, a pile of graphite and uranium built under the stands of a University of Chicago sports field, achieved a self-sustaining fission chain reaction on 2 December 1942.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Enrico Fermi",
+        "born": 1901,
+        "died": 1954,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Leo Szilard",
+        "born": 1898,
+        "died": 1964,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish émigré; settled in the US in 1938."
+      }
+    ]
+  },
+  {
+    "id": "cepheid-period-luminosity",
+    "title": "Cepheid period–luminosity relation",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "astronomy",
+    "summary": "Leavitt found that brighter Cepheid variable stars in the Magellanic Clouds pulsate more slowly, giving astronomers a 'standard candle' for measuring distances to other galaxies.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henrietta Swan Leavitt",
+        "born": 1868,
+        "died": 1921,
+        "birthplace": {
+          "place": "Lancaster, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.46,
+          "lng": -71.67
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from early English Puritan settlers of Massachusetts."
+      }
+    ]
+  },
+  {
+    "id": "harvard-spectral-classification",
+    "title": "Harvard spectral classification",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "astronomy",
+    "summary": "Cannon's scheme ordered stars by spectrum into the O, B, A, F, G, K, M sequence; she classified some 350,000 stars by eye, and the system remains the basis of stellar classification.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Annie Jump Cannon",
+        "born": 1863,
+        "died": 1941,
+        "birthplace": {
+          "place": "Dover, Delaware",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.16,
+          "lng": -75.52
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "hertzsprung-russell-diagram",
+    "title": "Hertzsprung–Russell diagram",
+    "year": 1911,
+    "yearLabel": "1911–13",
+    "category": "astronomy",
+    "summary": "Plotting stars' luminosity against colour or spectral type, Hertzsprung and Russell independently revealed the main sequence and the giant branch, the key diagram for understanding stellar evolution.",
+    "location": {
+      "place": "Potsdam",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.39,
+      "lng": 13.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ejnar Hertzsprung",
+        "born": 1873,
+        "died": 1967,
+        "birthplace": {
+          "place": "Frederiksberg, Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.53
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Frederiksberg, Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.53,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Henry Norris Russell",
+        "born": 1877,
+        "died": 1957,
+        "birthplace": {
+          "place": "Oyster Bay, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.87,
+          "lng": -73.53
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "stellar-composition-hydrogen",
+    "title": "Stars are mostly hydrogen",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "astronomy",
+    "summary": "In her doctoral thesis at Harvard, Payne showed that stars are made overwhelmingly of hydrogen and helium, overturning the belief that they had Earth-like compositions.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cecilia Payne-Gaposchkin",
+        "born": 1900,
+        "died": 1979,
+        "birthplace": {
+          "place": "Wendover, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.76,
+          "lng": -0.74
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wendover, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.76,
+          "lng": -0.74,
+          "precision": "city"
+        },
+        "heritageNote": "English-born; emigrated to the US in 1923."
+      }
+    ]
+  },
+  {
+    "id": "eclipse-light-deflection",
+    "title": "Eclipse test of general relativity",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "astronomy",
+    "summary": "Expeditions to Príncipe, led by Eddington, and to Sobral, Brazil, measured starlight bending around the Sun during the 29 May 1919 eclipse, confirming Einstein's general relativity.",
+    "location": {
+      "place": "Roça Sundy, Príncipe",
+      "country": "São Tomé and Príncipe",
+      "iso2": "ST",
+      "lat": 1.67,
+      "lng": 7.39
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arthur Eddington",
+        "born": 1882,
+        "died": 1944,
+        "birthplace": {
+          "place": "Kendal, Westmorland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.33,
+          "lng": -2.75
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kendal, Westmorland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.33,
+          "lng": -2.75,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Frank Watson Dyson",
+        "born": 1868,
+        "died": 1939,
+        "birthplace": {
+          "place": "Measham, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -1.51
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Measham, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -1.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "saha-ionization-equation",
+    "title": "Saha ionization equation",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "astronomy",
+    "summary": "Saha's equation relates the ionization of a hot gas to its temperature and pressure, letting astronomers read stellar temperatures from spectra and explaining the sequence of spectral classes.",
+    "location": {
+      "place": "Calcutta (Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Meghnad Saha",
+        "born": 1893,
+        "died": 1956,
+        "birthplace": {
+          "place": "Shaoratoli, near Dhaka",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.07,
+          "lng": 90.22
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Shaoratoli, near Dhaka",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.07,
+          "lng": 90.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chandrasekhar-limit",
+    "title": "Chandrasekhar limit",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "astronomy",
+    "summary": "Combining relativity and quantum statistics, Chandrasekhar showed that white dwarf stars cannot exceed about 1.4 solar masses; heavier cores must collapse further, foreshadowing neutron stars and black holes.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Subrahmanyan Chandrasekhar",
+        "born": 1910,
+        "died": 1995,
+        "birthplace": {
+          "place": "Lahore",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 31.55,
+          "lng": 74.34
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.13,
+          "lng": 78.66,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Lahore, where his Tamil father was posted; family from the Madras Presidency."
+      }
+    ]
+  }
+]

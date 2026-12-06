@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "sushruta-samhita-surgery",
+    "title": "Sushruta Samhita surgery (incl. rhinoplasty)",
+    "year": -500,
+    "yearLabel": "c. mid-1st millennium BCE (debated)",
+    "category": "medicine",
+    "summary": "The Suśruta Saṃhitā describes hundreds of surgical procedures and over a hundred instruments, including rebuilding the nose with a skin flap (rhinoplasty) and cataract couching; the text grew over centuries.",
+    "location": {
+      "place": "Kashi (Varanasi)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.32,
+      "lng": 83.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sushruta",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Kashi (Varanasi), Ganges plain",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.32,
+          "lng": 83.01,
+          "precision": "region"
+        },
+        "heritageNote": "Tradition links him to Kashi (Varanasi); his dates and birthplace are unknown."
+      }
+    ]
+  },
+  {
+    "id": "atomic-theory-democritus",
+    "title": "Atomic theory",
+    "year": -440,
+    "yearLabel": "c. 440 BCE",
+    "category": "physics",
+    "summary": "Leucippus and his student Democritus proposed that all matter consists of tiny, indivisible atoms moving in a void and differing only in shape, arrangement and position, the earliest atomic theory.",
+    "location": {
+      "place": "Abdera, Thrace",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 40.95,
+      "lng": 24.98
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Leucippus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek; ancient sources variously give Miletus, Elea or Abdera as his home."
+      },
+      {
+        "name": "Democritus",
+        "born": -460,
+        "died": -370,
+        "birthplace": {
+          "place": "Abdera, Thrace",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.95,
+          "lng": 24.98
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Abdera, Thrace",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.95,
+          "lng": 24.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hippocratic-medicine",
+    "title": "Hippocratic clinical medicine",
+    "year": -400,
+    "yearLabel": "c. 400 BCE",
+    "category": "medicine",
+    "summary": "Hippocrates and his school on Kos treated disease as having natural rather than divine causes, stressed observation, prognosis and case records, and set ethical standards echoed in the Hippocratic Oath.",
+    "location": {
+      "place": "Kos",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 36.89,
+      "lng": 27.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hippocrates of Kos",
+        "born": -460,
+        "died": -370,
+        "birthplace": {
+          "place": "Kos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 36.89,
+          "lng": 27.29
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Kos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 36.89,
+          "lng": 27.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anaxagoras-moonlight-eclipses",
+    "title": "Explanation of moonlight and eclipses",
+    "year": -450,
+    "yearLabel": "c. 450 BCE",
+    "category": "astronomy",
+    "summary": "Anaxagoras taught that the Moon shines by reflected sunlight and that eclipses happen when the Earth or Moon blocks the Sun's light, the first correct account of lunar phases and eclipses.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anaxagoras",
+        "born": -500,
+        "died": -428,
+        "birthplace": {
+          "place": "Klazomenai (near Urla)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.36,
+          "lng": 26.77
+        },
+        "ethnicity": "Greek (Ionian)",
+        "heritage": {
+          "place": "Klazomenai (near Urla)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.36,
+          "lng": 26.77,
+          "precision": "city"
+        },
+        "heritageNote": "Ionian Greek of Klazomenai on the Anatolian coast."
+      }
+    ]
+  },
+  {
+    "id": "metonic-cycle",
+    "title": "Metonic cycle",
+    "year": -432,
+    "yearLabel": "432 BCE",
+    "category": "astronomy",
+    "summary": "Meton of Athens found that 19 solar years almost exactly equal 235 lunar months, a cycle for keeping lunar calendars in step with the seasons (also used by Babylonian astronomers); it still underlies the date of Easter.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Meton of Athens",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Athens",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.98,
+          "lng": 23.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zeng-two-tone-chime-bells",
+    "title": "Two-tone bronze chime bells (bianzhong)",
+    "year": -433,
+    "yearLabel": "433 BCE",
+    "category": "physics",
+    "summary": "A set of 65 bronze bells from the tomb of Marquis Yi of Zeng, each shaped to give two distinct pitches depending on where it is struck, with inscriptions recording a twelve-tone pitch system.",
+    "location": {
+      "place": "Suizhou, Hubei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.69,
+      "lng": 113.38
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Bronze casters of the state of Zeng",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Zhou era)",
+        "heritage": {
+          "place": "Middle Yangtze region (state of Zeng)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.69,
+          "lng": 113.38,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mohist-camera-obscura",
+    "title": "Pinhole image (camera obscura) explained",
+    "year": -400,
+    "yearLabel": "c. 4th century BCE",
+    "category": "physics",
+    "summary": "The Mohist Canon describes how light passing through a small hole forms an inverted image and explains it by light travelling in straight lines, the earliest known account of the camera obscura.",
+    "location": {
+      "place": "Lu state region (Tengzhou, Shandong)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.08,
+      "lng": 117.15
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mohist school",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Warring States)",
+        "heritage": {
+          "place": "North China Plain (states of Lu and Song)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.08,
+          "lng": 117.15,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chinese-cast-iron",
+    "title": "Cast iron",
+    "year": -500,
+    "yearLabel": "c. 5th century BCE",
+    "category": "engineering",
+    "summary": "Chinese metalworkers melted iron in furnaces and poured it into moulds over a millennium before cast iron was common in Europe; the earliest cast-iron artefacts come from Luhe in Jiangsu.",
+    "location": {
+      "place": "Luhe, Jiangsu",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.32,
+      "lng": 118.84
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zhou-era Chinese ironworkers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Zhou era)",
+        "heritage": {
+          "place": "Lower Yangtze (state of Wu)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.32,
+          "lng": 118.84,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eudoxus-method-of-exhaustion",
+    "title": "Theory of proportion and method of exhaustion",
+    "year": -370,
+    "yearLabel": "c. 370 BCE",
+    "category": "mathematics",
+    "summary": "Eudoxus developed a rigorous theory of proportion that handled irrational magnitudes, and the method of exhaustion for areas and volumes, both later used by Euclid and Archimedes.",
+    "location": {
+      "place": "Knidos",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 36.69,
+      "lng": 27.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eudoxus of Knidos",
+        "born": -408,
+        "died": -355,
+        "birthplace": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Knidos in south-western Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "aristotle-syllogistic-logic",
+    "title": "Formal logic (the syllogism)",
+    "year": -350,
+    "yearLabel": "c. 350 BCE",
+    "category": "mathematics",
+    "summary": "Aristotle's Prior Analytics set out the syllogism, the first formal system of deductive reasoning, which dominated logic for more than two thousand years.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aristotle",
+        "born": -384,
+        "died": -322,
+        "birthplace": {
+          "place": "Stagira",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.53,
+          "lng": 23.75
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Stagira",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.53,
+          "lng": 23.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aristotle-zoology",
+    "title": "Systematic zoology",
+    "year": -345,
+    "yearLabel": "c. 345 BCE",
+    "category": "biology",
+    "summary": "Studying animals around the lagoon of Pyrrha on Lesbos, Aristotle described and classified some 500 kinds of animals and their anatomy and development, founding biology as an observational science.",
+    "location": {
+      "place": "Pyrrha lagoon (Gulf of Kalloni), Lesbos",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 39.17,
+      "lng": 26.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aristotle",
+        "born": -384,
+        "died": -322,
+        "birthplace": {
+          "place": "Stagira",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.53,
+          "lng": 23.75
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Stagira",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.53,
+          "lng": 23.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "panini-sanskrit-grammar",
+    "title": "Formal grammar of Sanskrit (Aṣṭādhyāyī)",
+    "year": -350,
+    "yearLabel": "c. 4th century BCE",
+    "category": "communication",
+    "summary": "Pāṇini's Aṣṭādhyāyī describes Sanskrit in nearly 4,000 concise rules using meta-rules, ordering and recursion, a generative grammar that anticipated modern linguistics and formal language theory.",
+    "location": {
+      "place": "Gandhara (Swabi region)",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 34.03,
+      "lng": 72.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pāṇini",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Shalatula (near Lahor, Swabi District)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 34.03,
+          "lng": 72.42
+        },
+        "ethnicity": "Indo-Aryan (Gandhāran)",
+        "heritage": {
+          "place": "Shalatula (near Lahor, Swabi District)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 34.03,
+          "lng": 72.42,
+          "precision": "city"
+        },
+        "heritageNote": "Birthplace per later tradition (Xuanzang), in ancient Gandhara; his dates are uncertain."
+      }
+    ]
+  },
+  {
+    "id": "theophrastus-botany",
+    "title": "Founding of botany",
+    "year": -300,
+    "yearLabel": "c. 300 BCE",
+    "category": "biology",
+    "summary": "Theophrastus, Aristotle's successor, wrote Enquiry into Plants and On the Causes of Plants, classifying some 500 plants by form, growth, reproduction and habitat, the founding works of botany.",
+    "location": {
+      "place": "Athens",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Theophrastus",
+        "born": -371,
+        "died": -287,
+        "birthplace": {
+          "place": "Eresos, Lesbos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.17,
+          "lng": 25.93
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Eresos, Lesbos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.17,
+          "lng": 25.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pytheas-tides-and-moon",
+    "title": "Link between tides and the Moon",
+    "year": -320,
+    "yearLabel": "c. 320 BCE",
+    "category": "physics",
+    "summary": "On a voyage to Britain and the far north Atlantic, Pytheas of Massalia observed large ocean tides and was the first known to connect their rise and fall with the phases of the Moon.",
+    "location": {
+      "place": "Massalia (now Marseille)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.3,
+      "lng": 5.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pytheas of Massalia",
+        "born": -350,
+        "died": -285,
+        "birthplace": {
+          "place": "Massalia (now Marseille)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.37
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Massalia (now Marseille)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.37,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Massalia, a Phocaean Greek colony founded c. 600 BCE."
+      }
+    ]
+  },
+  {
+    "id": "euclid-elements",
+    "title": "Euclid's Elements",
+    "year": -300,
+    "yearLabel": "c. 300 BCE",
+    "category": "mathematics",
+    "summary": "Euclid's Elements organised Greek geometry and number theory into a deductive system built from definitions, postulates and proofs; it remained a standard textbook for over 2,000 years.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Euclid",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek; birthplace and dates unknown; worked in Ptolemaic Alexandria."
+      }
+    ]
+  },
+  {
+    "id": "salamis-counting-board",
+    "title": "Counting board (Salamis tablet)",
+    "year": -300,
+    "yearLabel": "c. 300 BCE",
+    "category": "computing",
+    "summary": "A marble board found on Salamis, ruled with lines on which pebble counters stood for units, tens, hundreds and fractions; it is the oldest surviving counting board, the forerunner of the abacus.",
+    "location": {
+      "place": "Salamis Island",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.96,
+      "lng": 23.49
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alexandrian-human-dissection",
+    "title": "Systematic human dissection",
+    "year": -280,
+    "yearLabel": "c. 280 BCE",
+    "category": "medicine",
+    "summary": "In Alexandria Herophilus and Erasistratus dissected human bodies systematically, distinguishing nerves from tendons and sensory from motor nerves, and describing the brain's ventricles and the heart's valves.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Herophilus",
+        "born": -335,
+        "died": -280,
+        "birthplace": {
+          "place": "Chalcedon (now Kadıköy, Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.99,
+          "lng": 29.03
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Chalcedon (now Kadıköy, Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.99,
+          "lng": 29.03,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Chalcedon on the Bosporus."
+      },
+      {
+        "name": "Erasistratus",
+        "born": -304,
+        "died": -250,
+        "birthplace": {
+          "place": "Ioulis, Kea",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.66,
+          "lng": 24.32
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Ioulis, Kea",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.66,
+          "lng": 24.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pharos-lighthouse",
+    "title": "Lighthouse of Alexandria (Pharos)",
+    "year": -280,
+    "yearLabel": "c. 280 BCE",
+    "category": "transport",
+    "summary": "The Pharos of Alexandria, a tower estimated at over 100 m with a fire at its summit, guided ships into the harbour; designed by Sostratus of Knidos, it became the model for later lighthouses.",
+    "location": {
+      "place": "Pharos island, Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.21,
+      "lng": 29.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sostratus of Knidos",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Knidos",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.69,
+          "lng": 27.37,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Knidos in south-western Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "aristarchus-heliocentrism",
+    "title": "Heliocentric model",
+    "year": -270,
+    "yearLabel": "c. 270 BCE",
+    "category": "astronomy",
+    "summary": "Aristarchus of Samos proposed that the Earth and planets orbit a central Sun and that the stars are very far away; he also estimated the relative sizes and distances of the Sun and Moon by geometry.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aristarchus of Samos",
+        "born": -310,
+        "died": -230,
+        "birthplace": {
+          "place": "Samos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.69,
+          "lng": 26.95
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Samos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.69,
+          "lng": 26.95,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ctesibius-water-clock-regulator",
+    "title": "Float-regulated water clock (feedback control)",
+    "year": -270,
+    "yearLabel": "c. 270 BCE",
+    "category": "engineering",
+    "summary": "Ctesibius improved the water clock with a float valve that kept the inflow constant, one of the first feedback control devices, and added pointers and moving figures to display the hours.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ctesibius",
+        "born": -285,
+        "died": -222,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek born in Alexandria, a Greek settler city in Egypt; plotted at the Greek homeland as family origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "ctesibius-force-pump",
+    "title": "Force pump",
+    "year": -270,
+    "yearLabel": "c. 270 BCE",
+    "category": "engineering",
+    "summary": "Ctesibius invented a pump with two cylinders, pistons and valves that could raise water or drive a jet; the Romans later used such pumps for water supply and fire-fighting.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ctesibius",
+        "born": -285,
+        "died": -222,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek born in Alexandria, a Greek settler city in Egypt; plotted at the Greek homeland as family origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "ctesibius-hydraulis",
+    "title": "Hydraulis (water organ)",
+    "year": -250,
+    "yearLabel": "c. 3rd century BCE",
+    "category": "everyday",
+    "summary": "Ctesibius's hydraulis used water pressure in a reservoir to keep the air supply to a set of pipes steady while they were played from a keyboard; it was the first keyboard instrument and ancestor of the pipe organ.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ctesibius",
+        "born": -285,
+        "died": -222,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Greek born in Alexandria, a Greek settler city in Egypt; plotted at the Greek homeland as family origin is unknown."
+      }
+    ]
+  },
+  {
+    "id": "archimedes-principle",
+    "title": "Archimedes' principle (buoyancy)",
+    "year": -250,
+    "yearLabel": "c. 250 BCE",
+    "category": "physics",
+    "summary": "In On Floating Bodies Archimedes showed that a body immersed in a fluid is pushed up by a force equal to the weight of fluid it displaces, founding hydrostatics.",
+    "location": {
+      "place": "Syracuse, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.08,
+      "lng": 15.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archimedes",
+        "born": -287,
+        "died": -212,
+        "birthplace": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29
+        },
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Syracuse, a Greek city in Sicily since 734 BCE."
+      }
+    ]
+  },
+  {
+    "id": "archimedes-law-of-the-lever",
+    "title": "Law of the lever and centres of gravity",
+    "year": -250,
+    "yearLabel": "c. 250 BCE",
+    "category": "physics",
+    "summary": "In On the Equilibrium of Planes Archimedes proved that weights balance at distances inversely proportional to their magnitudes, and showed how to find the centres of gravity of plane figures.",
+    "location": {
+      "place": "Syracuse, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.08,
+      "lng": 15.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archimedes",
+        "born": -287,
+        "died": -212,
+        "birthplace": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29
+        },
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Syracuse, a Greek city in Sicily since 734 BCE."
+      }
+    ]
+  },
+  {
+    "id": "archimedes-pi-bounds",
+    "title": "Calculation of π by polygons",
+    "year": -250,
+    "yearLabel": "c. 250 BCE",
+    "category": "mathematics",
+    "summary": "Archimedes bounded π between 3 10/71 and 3 1/7 by computing the perimeters of 96-sided polygons inside and outside a circle, and used exhaustion to find areas and volumes such as the sphere's.",
+    "location": {
+      "place": "Syracuse, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 37.08,
+      "lng": 15.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archimedes",
+        "born": -287,
+        "died": -212,
+        "birthplace": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29
+        },
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Syracuse, a Greek city in Sicily since 734 BCE."
+      }
+    ]
+  },
+  {
+    "id": "archimedes-screw",
+    "title": "Archimedes' screw",
+    "year": -250,
+    "yearLabel": "c. 3rd century BCE",
+    "category": "engineering",
+    "summary": "A helical screw inside a tube that lifts water when turned, attributed to Archimedes (Diodorus says he devised it in Egypt; similar devices may be older); it is still used for irrigation and drainage.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archimedes",
+        "born": -287,
+        "died": -212,
+        "birthplace": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29
+        },
+        "ethnicity": "Greek (Sicilian)",
+        "heritage": {
+          "place": "Syracuse, Sicily",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 37.08,
+          "lng": 15.29,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Syracuse, a Greek city in Sicily since 734 BCE."
+      }
+    ]
+  },
+  {
+    "id": "eratosthenes-earth-circumference",
+    "title": "Measurement of the Earth's circumference",
+    "year": -240,
+    "yearLabel": "c. 240 BCE",
+    "category": "astronomy",
+    "summary": "Comparing the Sun's noon angle at Syene and Alexandria, Eratosthenes calculated the Earth's circumference as 252,000 stadia, close to the true value depending on the stadion length used.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eratosthenes",
+        "born": -276,
+        "died": -194,
+        "birthplace": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86
+        },
+        "ethnicity": "Greek (Cyrenaean)",
+        "heritage": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Cyrene, a Greek city in Cyrenaica founded c. 631 BCE."
+      }
+    ]
+  },
+  {
+    "id": "sieve-of-eratosthenes",
+    "title": "Sieve of Eratosthenes",
+    "year": -240,
+    "yearLabel": "c. 240 BCE",
+    "category": "mathematics",
+    "summary": "A simple algorithm that finds all prime numbers up to a limit by repeatedly crossing out the multiples of each prime; it is still used and taught today.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eratosthenes",
+        "born": -276,
+        "died": -194,
+        "birthplace": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86
+        },
+        "ethnicity": "Greek (Cyrenaean)",
+        "heritage": {
+          "place": "Cyrene",
+          "country": "Libya",
+          "iso2": "LY",
+          "lat": 32.82,
+          "lng": 21.86,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Cyrene, a Greek city in Cyrenaica founded c. 631 BCE."
+      }
+    ]
+  },
+  {
+    "id": "philo-gimbal",
+    "title": "Gimbal (cardan suspension)",
+    "year": -230,
+    "yearLabel": "c. 230 BCE",
+    "category": "engineering",
+    "summary": "Philo of Byzantium described an inkpot hung in a set of nested pivoting rings so that it stayed upright however it was turned, the earliest known description of a gimbal.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Philo of Byzantium",
+        "born": -280,
+        "died": -220,
+        "birthplace": {
+          "place": "Byzantium (now Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Byzantium (now Istanbul)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Byzantium (now Istanbul)."
+      }
+    ]
+  },
+  {
+    "id": "water-wheel",
+    "title": "Water wheel",
+    "year": -250,
+    "yearLabel": "c. 3rd century BCE",
+    "category": "energy",
+    "summary": "Hellenistic engineers developed the water wheel, first described by Philo of Byzantium; for two thousand years it was the main source of mechanical power beyond human and animal muscle.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hellenistic Greek engineers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Hellenistic)",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dujiangyan-irrigation",
+    "title": "Dujiangyan irrigation system",
+    "year": -256,
+    "yearLabel": "c. 256 BCE",
+    "category": "engineering",
+    "summary": "Li Bing, Qin governor of Shu, split the Min River with an artificial levee and cut a channel through a hill to irrigate the Chengdu Plain without a dam; the system still works today.",
+    "location": {
+      "place": "Dujiangyan, Sichuan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.0,
+      "lng": 103.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Bing",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Qin)",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Qin official; birthplace and dates undocumented."
+      }
+    ]
+  },
+  {
+    "id": "lingqu-canal",
+    "title": "Lingqu contour canal",
+    "year": -214,
+    "yearLabel": "214 BCE",
+    "category": "transport",
+    "summary": "Built for the First Emperor under the engineer Shi Lu, the Lingqu is a contour canal of about 36 km linking the Xiang (Yangtze basin) and Li (Pearl basin) rivers, one of the oldest canals still in use.",
+    "location": {
+      "place": "Xing'an, Guangxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 25.61,
+      "lng": 110.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Qin dynasty engineers (led by Shi Lu)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Qin)",
+        "heritage": {
+          "place": "Guanzhong (Qin heartland)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "apollonius-conic-sections",
+    "title": "Theory of conic sections",
+    "year": -200,
+    "yearLabel": "c. 200 BCE",
+    "category": "mathematics",
+    "summary": "Apollonius of Perga's Conics systematically studied the ellipse, parabola and hyperbola (names he introduced) as sections of a cone, work later essential to Kepler's planetary orbits.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Apollonius of Perga",
+        "born": -240,
+        "died": -190,
+        "birthplace": {
+          "place": "Perga (near Antalya)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.96,
+          "lng": 30.85
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Perga (near Antalya)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.96,
+          "lng": 30.85,
+          "precision": "city"
+        },
+        "heritageNote": "Greek of Perga in Pamphylia, southern Anatolia."
+      }
+    ]
+  },
+  {
+    "id": "pingala-binary-metres",
+    "title": "Binary enumeration of metres (Pingala)",
+    "year": -200,
+    "yearLabel": "c. 3rd–2nd century BCE",
+    "category": "mathematics",
+    "summary": "Pingala's Chandaḥśāstra listed Sanskrit poetic metres as sequences of short and long syllables, in effect a binary system, with counting rules that his commentators developed into Pascal's triangle.",
+    "location": {
+      "place": "India",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 20.59,
+      "lng": 78.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pingala",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Dates and birthplace are uncertain."
+      }
+    ]
+  },
+  {
+    "id": "roman-concrete",
+    "title": "Roman concrete (opus caementicium)",
+    "year": -200,
+    "yearLabel": "c. 2nd century BCE",
+    "category": "engineering",
+    "summary": "Romans mixed lime with volcanic ash (pozzolana) and rubble to make a strong hydraulic concrete that could set underwater, making possible vaults, domes and harbours on a new scale.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Romans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Latium (Rome)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aqua-appia",
+    "title": "Aqua Appia, Rome's first aqueduct",
+    "year": -312,
+    "yearLabel": "312 BCE",
+    "category": "engineering",
+    "summary": "Built under censor Appius Claudius Caecus, the Aqua Appia carried spring water about 16 km to Rome, mostly underground, beginning the aqueduct network that gave the city an unrivalled water supply.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Appius Claudius Caecus",
+        "born": -340,
+        "died": -273,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "via-appia",
+    "title": "Via Appia paved highway",
+    "year": -312,
+    "yearLabel": "312 BCE",
+    "category": "transport",
+    "summary": "The Appian Way, begun by Appius Claudius Caecus from Rome to Capua, was the first major Roman road; its layered, paved construction set the pattern for the empire's vast road network.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Appius Claudius Caecus",
+        "born": -340,
+        "died": -273,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Roman",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "south-indian-crucible-steel",
+    "title": "Crucible steel (wootz)",
+    "year": -300,
+    "yearLabel": "c. 3rd century BCE",
+    "category": "engineering",
+    "summary": "Crucibles from Kodumanal in Tamil Nadu show South Indian smiths melting iron with carbon in sealed crucibles to make high-carbon steel, later famed as wootz and used for Damascus blades.",
+    "location": {
+      "place": "Kodumanal, Erode district, Tamil Nadu",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 11.11,
+      "lng": 77.52
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Iron Age Tamil metalworkers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Tamil (ancient South Indian)",
+        "heritage": {
+          "place": "Kongu region, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.11,
+          "lng": 77.52,
+          "precision": "region"
+        }
+      }
+    ]
+  }
+]

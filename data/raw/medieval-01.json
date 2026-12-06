@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "algebra-al-khwarizmi",
+    "title": "Algebra (al-jabr)",
+    "year": 820,
+    "yearLabel": "c. 820",
+    "category": "mathematics",
+    "summary": "Al-Khwarizmi's 'Compendious Book on Calculation by Completion and Balancing' gave systematic methods for solving linear and quadratic equations; its title gave the word 'algebra'.",
+    "location": {
+      "place": "Baghdad (House of Wisdom)",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad ibn Musa al-Khwarizmi",
+        "born": 780,
+        "died": 850,
+        "birthplace": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36
+        },
+        "ethnicity": "Persian (Khwarazmian)",
+        "heritage": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36,
+          "precision": "region"
+        },
+        "heritageNote": "His nisba points to Khwarazm; the exact birthplace is not documented."
+      }
+    ]
+  },
+  {
+    "id": "hindu-arabic-numerals-al-khwarizmi",
+    "title": "Hindu–Arabic decimal reckoning (algorism)",
+    "year": 825,
+    "yearLabel": "c. 825",
+    "category": "mathematics",
+    "summary": "Al-Khwarizmi's treatise on calculating with Indian numerals explained place-value decimal arithmetic with zero; its Latin translation spread the system to Europe, and his name became 'algorithm'.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad ibn Musa al-Khwarizmi",
+        "born": 780,
+        "died": 850,
+        "birthplace": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36
+        },
+        "ethnicity": "Persian (Khwarazmian)",
+        "heritage": {
+          "place": "Khwarazm (near Khiva)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.38,
+          "lng": 60.36,
+          "precision": "region"
+        },
+        "heritageNote": "His nisba points to Khwarazm; the exact birthplace is not documented."
+      }
+    ]
+  },
+  {
+    "id": "jabirian-alchemy",
+    "title": "Jabirian alchemy and laboratory chemistry",
+    "year": 800,
+    "yearLabel": "c. 800–900",
+    "category": "chemistry",
+    "summary": "Writings attributed to Jabir ibn Hayyan classified substances, described distillation, crystallisation and sublimation, and proposed the sulfur–mercury theory of metals that shaped later alchemy and chemistry.",
+    "location": {
+      "place": "Kufa",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.03,
+      "lng": 44.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jabir ibn Hayyan (attributed)",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Tus, Khorasan (traditional)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52
+        },
+        "ethnicity": "Arab (Azd tribe, by tradition)",
+        "heritage": {
+          "place": "Kufa",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.03,
+          "lng": 44.4,
+          "precision": "city"
+        },
+        "heritageNote": "Tradition makes his father an Azdi Arab druggist of Kufa; Jabir's historicity is debated and the corpus is likely 9th–10th c."
+      }
+    ]
+  },
+  {
+    "id": "frequency-analysis-al-kindi",
+    "title": "Cryptanalysis by frequency analysis",
+    "year": 850,
+    "yearLabel": "c. 850",
+    "category": "mathematics",
+    "summary": "Al-Kindi's manuscript on deciphering cryptographic messages is the earliest known description of breaking substitution ciphers by counting how often each letter occurs.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Yusuf al-Kindi",
+        "born": 801,
+        "died": 873,
+        "birthplace": {
+          "place": "Kufa",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.03,
+          "lng": 44.4
+        },
+        "ethnicity": "Arab (Kinda tribe)",
+        "heritage": {
+          "place": "Kufa",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.03,
+          "lng": 44.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "book-of-ingenious-devices-banu-musa",
+    "title": "Book of Ingenious Devices",
+    "year": 850,
+    "yearLabel": "c. 850",
+    "category": "engineering",
+    "summary": "The three Banu Musa brothers described about a hundred mechanisms, including automatic valves, self-regulating fountains and self-trimming lamps, extending Greek pneumatics with new forms of automatic control.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Muhammad ibn Musa ibn Shakir",
+        "born": null,
+        "died": 873,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      },
+      {
+        "name": "Ahmad ibn Musa ibn Shakir",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      },
+      {
+        "name": "al-Hasan ibn Musa ibn Shakir",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "programmable-flute-player-banu-musa",
+    "title": "Programmable automatic flute player",
+    "year": 850,
+    "yearLabel": "9th century",
+    "category": "computing",
+    "summary": "The Banu Musa described a water-powered flute player whose melody was set by pins on an interchangeable rotating cylinder, the earliest known design for a programmable machine.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Muhammad ibn Musa ibn Shakir",
+        "born": null,
+        "died": 873,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      },
+      {
+        "name": "Ahmad ibn Musa ibn Shakir",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      },
+      {
+        "name": "al-Hasan ibn Musa ibn Shakir",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Khorasan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.3,
+          "lng": 59.6,
+          "precision": "region"
+        },
+        "heritageNote": "Sons of Musa ibn Shakir, a Khorasani in al-Ma'mun's service; the brothers' birthplaces are unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "ten-treatises-on-the-eye-hunayn",
+    "title": "Ten Treatises on the Eye",
+    "year": 860,
+    "yearLabel": "c. 860",
+    "category": "medicine",
+    "summary": "Hunayn ibn Ishaq's systematic textbook of ophthalmology included one of the earliest anatomical diagrams of the eye; he also led the translation of Galen's medical works into Arabic.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hunayn ibn Ishaq",
+        "born": 809,
+        "died": 873,
+        "birthplace": {
+          "place": "al-Hira",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.88,
+          "lng": 44.45
+        },
+        "ethnicity": "Arab (Nestorian Christian)",
+        "heritage": {
+          "place": "al-Hira",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.88,
+          "lng": 44.45,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "amicable-numbers-thabit-ibn-qurra",
+    "title": "Thabit's rule for amicable numbers",
+    "year": 870,
+    "yearLabel": "c. 870",
+    "category": "mathematics",
+    "summary": "Thabit ibn Qurra gave a formula that generates pairs of amicable numbers, the first general result about them, alongside influential work on statics and a generalisation of Pythagoras' theorem.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thabit ibn Qurra",
+        "born": 826,
+        "died": 901,
+        "birthplace": {
+          "place": "Harran",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.86,
+          "lng": 39.03
+        },
+        "ethnicity": "Sabian (Syriac-speaking)",
+        "heritage": {
+          "place": "Harran",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.86,
+          "lng": 39.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "solar-year-al-battani",
+    "title": "Precise solar year and moving solar apogee",
+    "year": 900,
+    "yearLabel": "c. 900",
+    "category": "astronomy",
+    "summary": "From decades of observations at Raqqa, al-Battani measured the tropical year as 365 days 5 h 46 min 24 s, refined the obliquity of the ecliptic and showed the Sun's apogee had shifted; Copernicus cited him.",
+    "location": {
+      "place": "Raqqa",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 35.95,
+      "lng": 39.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Abdallah al-Battani",
+        "born": 858,
+        "died": 929,
+        "birthplace": {
+          "place": "Harran",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.86,
+          "lng": 39.03
+        },
+        "ethnicity": "Arab (Sabian family)",
+        "heritage": {
+          "place": "Harran",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 36.86,
+          "lng": 39.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "algebra-irrationals-abu-kamil",
+    "title": "Algebra with irrational coefficients",
+    "year": 900,
+    "yearLabel": "c. 900",
+    "category": "mathematics",
+    "summary": "Abu Kamil of Egypt extended al-Khwarizmi's algebra to equations with irrational coefficients and solutions and to systems of equations; Fibonacci drew heavily on his work.",
+    "location": {
+      "place": "Fustat (Old Cairo)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.01,
+      "lng": 31.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Kamil Shuja ibn Aslam",
+        "born": 850,
+        "died": 930,
+        "birthplace": null,
+        "ethnicity": "Egyptian",
+        "heritage": {
+          "place": "Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 26.82,
+          "lng": 30.8,
+          "precision": "country"
+        },
+        "heritageNote": "Called 'the Egyptian calculator'; birthplace unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "persian-windmill",
+    "title": "Vertical-axis windmill",
+    "year": 900,
+    "yearLabel": "9th–10th century",
+    "category": "energy",
+    "summary": "In windswept Sistan, mills with sails on a vertical shaft, walled to channel the wind, ground grain and lifted water; 10th-century geographers such as al-Istakhri described them.",
+    "location": {
+      "place": "Sistan (near Zabol)",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 31.03,
+      "lng": 61.49
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Persians of Sistan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Sistan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 31.03,
+          "lng": 61.49,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lustreware-abbasid",
+    "title": "Lustreware glaze",
+    "year": 800,
+    "yearLabel": "9th century",
+    "category": "engineering",
+    "summary": "Potters in Abbasid Iraq fired silver and copper compounds into a thin metallic film on tin-glazed ceramics; lustreware spread to Egypt, Persia, Spain and Renaissance Italy.",
+    "location": {
+      "place": "Basra",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 30.51,
+      "lng": 47.81
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Abbasid potters of Iraq",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Arab (Abbasid Iraq)",
+        "heritage": {
+          "place": "Lower Mesopotamia (Basra)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 30.51,
+          "lng": 47.81,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "smallpox-measles-al-razi",
+    "title": "Distinguishing smallpox from measles",
+    "year": 910,
+    "yearLabel": "c. 910",
+    "category": "medicine",
+    "summary": "Al-Razi's 'Treatise on Smallpox and Measles' gave the first clear clinical account separating the two diseases, an early landmark of careful differential diagnosis.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Bakr al-Razi",
+        "born": 865,
+        "died": 925,
+        "birthplace": {
+          "place": "Rayy (near Tehran)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.59,
+          "lng": 51.44
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Rayy (near Tehran)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.59,
+          "lng": 51.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "viaticum-ibn-al-jazzar",
+    "title": "Provisions for the Traveller (Viaticum)",
+    "year": 950,
+    "yearLabel": "c. 950",
+    "category": "medicine",
+    "summary": "Ibn al-Jazzar of Kairouan wrote a practical handbook of diseases and treatments; translated into Latin as the Viaticum by Constantine the African, it became a core text of the Salerno school.",
+    "location": {
+      "place": "Kairouan",
+      "country": "Tunisia",
+      "iso2": "TN",
+      "lat": 35.68,
+      "lng": 10.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Jazzar",
+        "born": 895,
+        "died": 979,
+        "birthplace": {
+          "place": "Kairouan",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 35.68,
+          "lng": 10.1
+        },
+        "ethnicity": "North African (Ifriqiyan)",
+        "heritage": {
+          "place": "Kairouan",
+          "country": "Tunisia",
+          "iso2": "TN",
+          "lat": 35.68,
+          "lng": 10.1,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic origin (Arab or Berber) not documented; heritage placed at his birthplace."
+      }
+    ]
+  },
+  {
+    "id": "book-of-fixed-stars-al-sufi",
+    "title": "Book of Fixed Stars",
+    "year": 964,
+    "yearLabel": "964",
+    "category": "astronomy",
+    "summary": "Abd al-Rahman al-Sufi's illustrated star catalogue revised Ptolemy's star positions and magnitudes and contains the earliest known description of the Andromeda Galaxy, as a 'little cloud'.",
+    "location": {
+      "place": "Isfahan",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.65,
+      "lng": 51.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abd al-Rahman al-Sufi",
+        "born": 903,
+        "died": 986,
+        "birthplace": {
+          "place": "Rayy (near Tehran)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.59,
+          "lng": 51.44
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Rayy (near Tehran)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.59,
+          "lng": 51.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spherical-trigonometry-abu-al-wafa",
+    "title": "Spherical law of sines and tangent tables",
+    "year": 980,
+    "yearLabel": "c. 980",
+    "category": "mathematics",
+    "summary": "Abu al-Wafa Buzjani systematised trigonometry with all six functions, computed accurate sine and tangent tables and proved the spherical law of sines, a result also claimed by contemporaries.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu al-Wafa Buzjani",
+        "born": 940,
+        "died": 998,
+        "birthplace": {
+          "place": "Buzhgan (near Torbat-e Jam)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.24,
+          "lng": 60.62
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Buzhgan (near Torbat-e Jam)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.24,
+          "lng": 60.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kitab-al-tasrif-al-zahrawi",
+    "title": "Illustrated surgical treatise (Kitab al-Tasrif)",
+    "year": 1000,
+    "yearLabel": "c. 1000",
+    "category": "medicine",
+    "summary": "Al-Zahrawi's 30-part medical encyclopedia ends with a surgery volume illustrating some 200 instruments and procedures; in Latin it was a standard surgical text in Europe for centuries.",
+    "location": {
+      "place": "Córdoba",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 37.89,
+      "lng": -4.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu al-Qasim al-Zahrawi",
+        "born": 936,
+        "died": 1013,
+        "birthplace": {
+          "place": "Madinat al-Zahra, near Córdoba",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.89,
+          "lng": -4.87
+        },
+        "ethnicity": "Andalusian Arab",
+        "heritage": {
+          "place": "Madinat al-Zahra, near Córdoba",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.89,
+          "lng": -4.87,
+          "precision": "city"
+        },
+        "heritageNote": "Andalusian of Arab (Ansari) descent, from a family long settled in al-Andalus."
+      }
+    ]
+  },
+  {
+    "id": "hakimi-zij-ibn-yunus",
+    "title": "Hakimi astronomical tables",
+    "year": 1000,
+    "yearLabel": "c. 1000",
+    "category": "astronomy",
+    "summary": "Ibn Yunus compiled the Hakimi Zij for the Fatimid court in Cairo, recording precise eclipse and planetary observations later used to measure the slow acceleration of the Moon.",
+    "location": {
+      "place": "Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn Yunus",
+        "born": 950,
+        "died": 1009,
+        "birthplace": {
+          "place": "Fustat (Old Cairo)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.01,
+          "lng": 31.23
+        },
+        "ethnicity": "Egyptian Arab",
+        "heritage": {
+          "place": "Fustat (Old Cairo)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.01,
+          "lng": 31.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "book-of-optics-ibn-al-haytham",
+    "title": "Book of Optics",
+    "year": 1021,
+    "yearLabel": "1011–1021",
+    "category": "physics",
+    "summary": "Ibn al-Haytham showed that vision results from light entering the eye, analysed reflection, refraction and the camera obscura, and insisted on controlled experiments, laying foundations of modern optics.",
+    "location": {
+      "place": "Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Haytham (Alhazen)",
+        "born": 965,
+        "died": 1040,
+        "birthplace": {
+          "place": "Basra",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 30.51,
+          "lng": 47.81
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Basra",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 30.51,
+          "lng": 47.81,
+          "precision": "city"
+        },
+        "heritageNote": "Usually described as Arab; a Persian origin is occasionally claimed."
+      }
+    ]
+  },
+  {
+    "id": "canon-of-medicine-ibn-sina",
+    "title": "The Canon of Medicine",
+    "year": 1025,
+    "yearLabel": "c. 1025",
+    "category": "medicine",
+    "summary": "Ibn Sina's five-book synthesis of Greek and Islamic medicine covered physiology, contagion, pharmacology and rules for testing drugs; it was a standard textbook in Europe and Asia into the 17th century.",
+    "location": {
+      "place": "Hamadan",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 34.8,
+      "lng": 48.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn Sina (Avicenna)",
+        "born": 980,
+        "died": 1037,
+        "birthplace": {
+          "place": "Afshana, near Bukhara",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 39.77,
+          "lng": 64.42
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Afshana, near Bukhara",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 39.77,
+          "lng": 64.42,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "earth-radius-al-biruni",
+    "title": "Measuring Earth's radius from a mountain",
+    "year": 1025,
+    "yearLabel": "c. 1025",
+    "category": "astronomy",
+    "summary": "Al-Biruni measured the dip of the horizon from a hill near Nandana fort and, knowing the hill's height, used trigonometry to compute the Earth's radius close to the modern value.",
+    "location": {
+      "place": "Nandana fort, Punjab",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 32.72,
+      "lng": 73.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Rayhan al-Biruni",
+        "born": 973,
+        "died": 1050,
+        "birthplace": {
+          "place": "Kath, Khwarazm (now Beruniy)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.69,
+          "lng": 60.75
+        },
+        "ethnicity": "Persian (Khwarazmian)",
+        "heritage": {
+          "place": "Kath, Khwarazm (now Beruniy)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.69,
+          "lng": 60.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "specific-gravity-al-biruni",
+    "title": "Specific gravities of minerals",
+    "year": 1040,
+    "yearLabel": "c. 1040",
+    "category": "physics",
+    "summary": "Using an overflow vessel and balance, al-Biruni measured the specific gravities of precious stones and metals with notable accuracy, recording them in his treatise on mineralogy.",
+    "location": {
+      "place": "Ghazni",
+      "country": "Afghanistan",
+      "iso2": "AF",
+      "lat": 33.55,
+      "lng": 68.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Rayhan al-Biruni",
+        "born": 973,
+        "died": 1050,
+        "birthplace": {
+          "place": "Kath, Khwarazm (now Beruniy)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.69,
+          "lng": 60.75
+        },
+        "ethnicity": "Persian (Khwarazmian)",
+        "heritage": {
+          "place": "Kath, Khwarazm (now Beruniy)",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 41.69,
+          "lng": 60.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cubic-equations-khayyam",
+    "title": "Geometric solution of cubic equations",
+    "year": 1070,
+    "yearLabel": "1070",
+    "category": "mathematics",
+    "summary": "Omar Khayyam classified cubic equations and solved each type geometrically by intersecting conic sections, the most general treatment of cubics before the 16th century.",
+    "location": {
+      "place": "Samarkand",
+      "country": "Uzbekistan",
+      "iso2": "UZ",
+      "lat": 39.65,
+      "lng": 66.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Omar Khayyam",
+        "born": 1048,
+        "died": 1131,
+        "birthplace": {
+          "place": "Nishapur",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.21,
+          "lng": 58.8
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Nishapur",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.21,
+          "lng": 58.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jalali-calendar",
+    "title": "Jalali solar calendar",
+    "year": 1079,
+    "yearLabel": "1079",
+    "category": "astronomy",
+    "summary": "A calendar reform led by Omar Khayyam for Sultan Malik-Shah, based on observations at Isfahan; its year tracked the tropical year more closely than the Julian calendar, and its successor is still used in Iran.",
+    "location": {
+      "place": "Isfahan",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.65,
+      "lng": 51.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Omar Khayyam",
+        "born": 1048,
+        "died": 1131,
+        "birthplace": {
+          "place": "Nishapur",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.21,
+          "lng": 58.8
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Nishapur",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.21,
+          "lng": 58.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "universal-astrolabe-al-zarqali",
+    "title": "Universal astrolabe (azafea) and Toledan Tables",
+    "year": 1075,
+    "yearLabel": "c. 1060–1080",
+    "category": "astronomy",
+    "summary": "In Toledo al-Zarqali designed the azafea, an astrolabe usable at any latitude, and was a leading contributor to the Toledan Tables, which were widely used across Europe in Latin translation.",
+    "location": {
+      "place": "Toledo",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 39.86,
+      "lng": -4.02
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "al-Zarqali (Arzachel)",
+        "born": 1029,
+        "died": 1100,
+        "birthplace": {
+          "place": "near Toledo",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.86,
+          "lng": -4.02
+        },
+        "ethnicity": "Andalusian",
+        "heritage": {
+          "place": "Toledo",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.86,
+          "lng": -4.02,
+          "precision": "city"
+        },
+        "heritageNote": "Andalusian Muslim; usually said to be from a village near Toledo, though some sources give Córdoba."
+      }
+    ]
+  },
+  {
+    "id": "tabula-rogeriana-al-idrisi",
+    "title": "Tabula Rogeriana world map",
+    "year": 1154,
+    "yearLabel": "1154",
+    "category": "communication",
+    "summary": "Al-Idrisi compiled for Roger II of Sicily a world geography and map combining Arab, Greek and travellers' reports; it was among the most detailed world maps of the medieval period.",
+    "location": {
+      "place": "Palermo",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 38.12,
+      "lng": 13.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad al-Idrisi",
+        "born": 1100,
+        "died": 1165,
+        "birthplace": {
+          "place": "Ceuta",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 35.89,
+          "lng": -5.32
+        },
+        "ethnicity": "Arab (Hammudid lineage)",
+        "heritage": {
+          "place": "Ceuta",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 35.89,
+          "lng": -5.32,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ceuta to a family descended from the Arab Idrisid–Hammudid dynasty."
+      }
+    ]
+  },
+  {
+    "id": "kitab-al-filaha-ibn-al-awwam",
+    "title": "Book of Agriculture (Kitab al-Filaha)",
+    "year": 1180,
+    "yearLabel": "late 12th century",
+    "category": "agriculture",
+    "summary": "Ibn al-Awwam's treatise described the cultivation of hundreds of crop plants, along with soils, manures, irrigation and grafting, drawing on Andalusian practice and earlier agronomists.",
+    "location": {
+      "place": "Seville",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 37.39,
+      "lng": -5.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Awwam",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Seville",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.39,
+          "lng": -5.98
+        },
+        "ethnicity": "Andalusian Arab",
+        "heritage": {
+          "place": "Seville",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.39,
+          "lng": -5.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mechanical-devices-al-jazari",
+    "title": "Book of Knowledge of Ingenious Mechanical Devices",
+    "year": 1206,
+    "yearLabel": "1206",
+    "category": "engineering",
+    "summary": "Al-Jazari described and illustrated some 50 machines, including water clocks, automata and water-raising pumps driven through a crank and connecting rod, with camshafts and segmental gears, plus building instructions.",
+    "location": {
+      "place": "Diyarbakır (Amid)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.91,
+      "lng": 40.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ismail al-Jazari",
+        "born": 1136,
+        "died": 1206,
+        "birthplace": {
+          "place": "Cizre (Jazirat ibn Umar)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.33,
+          "lng": 42.19
+        },
+        "ethnicity": "Arab or Kurdish (undetermined)",
+        "heritage": {
+          "place": "Cizre (Jazirat ibn Umar)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.33,
+          "lng": 42.19,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic origin is undocumented; heritage placed at his birthplace in Upper Mesopotamia."
+      }
+    ]
+  },
+  {
+    "id": "materia-medica-ibn-al-baytar",
+    "title": "Compendium on Simple Medicaments and Foods",
+    "year": 1240,
+    "yearLabel": "c. 1240",
+    "category": "medicine",
+    "summary": "Ibn al-Baytar's alphabetical pharmacopoeia described about 1,400 plant, animal and mineral remedies, hundreds of them new, combining earlier sources with his own field observations.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Baytar",
+        "born": 1197,
+        "died": 1248,
+        "birthplace": {
+          "place": "Málaga",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 36.72,
+          "lng": -4.42
+        },
+        "ethnicity": "Andalusian Arab",
+        "heritage": {
+          "place": "Málaga",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 36.72,
+          "lng": -4.42,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pulmonary-circulation-ibn-al-nafis",
+    "title": "Pulmonary circulation",
+    "year": 1242,
+    "yearLabel": "c. 1242",
+    "category": "biology",
+    "summary": "In a commentary on Avicenna's anatomy, Ibn al-Nafis argued that blood passes from the right to the left side of the heart through the lungs, not through pores in the septum, the first known description of pulmonary circulation.",
+    "location": {
+      "place": "Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Nafis",
+        "born": 1213,
+        "died": 1288,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tusi-couple",
+    "title": "Tusi couple",
+    "year": 1247,
+    "yearLabel": "c. 1247",
+    "category": "mathematics",
+    "summary": "Nasir al-Din al-Tusi showed that a circle rolling inside one twice its size moves a point in a straight line, letting astronomers build planetary models without Ptolemy's equant; Copernicus later used the device.",
+    "location": {
+      "place": "Quhistan (Ismaili court)",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 33.73,
+      "lng": 59.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nasir al-Din al-Tusi",
+        "born": 1201,
+        "died": 1274,
+        "birthplace": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maragheh-observatory",
+    "title": "Maragheh Observatory",
+    "year": 1259,
+    "yearLabel": "1259",
+    "category": "astronomy",
+    "summary": "Founded by al-Tusi under the Ilkhanid ruler Hulagu, it combined large instruments, a library and a team of astronomers; its Ilkhanid Tables and planetary models influenced astronomy from Samarkand to Europe.",
+    "location": {
+      "place": "Maragheh",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 37.39,
+      "lng": 46.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nasir al-Din al-Tusi",
+        "born": 1201,
+        "died": 1274,
+        "birthplace": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rainbow-explanation",
+    "title": "Physical explanation of the rainbow",
+    "year": 1304,
+    "yearLabel": "c. 1300–1310",
+    "category": "physics",
+    "summary": "Kamal al-Din al-Farisi in Tabriz and Theodoric of Freiberg in Germany independently explained primary and secondary rainbows by refraction and reflection inside raindrops, using water-filled glass spheres as models.",
+    "location": {
+      "place": "Tabriz",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 38.08,
+      "lng": 46.29
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kamal al-Din al-Farisi",
+        "born": 1267,
+        "died": 1319,
+        "birthplace": {
+          "place": "Tabriz",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 38.08,
+          "lng": 46.29
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tabriz",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 38.08,
+          "lng": 46.29,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Theodoric of Freiberg",
+        "born": 1250,
+        "died": 1310,
+        "birthplace": {
+          "place": "Freiberg, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.92,
+          "lng": 13.34
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Freiberg, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.92,
+          "lng": 13.34,
+          "precision": "city"
+        },
+        "heritageNote": "Birthplace inferred from his name, Theodoricus Teutonicus de Vriberg."
+      }
+    ]
+  },
+  {
+    "id": "planetary-models-ibn-al-shatir",
+    "title": "Equant-free lunar and planetary models",
+    "year": 1350,
+    "yearLabel": "c. 1350",
+    "category": "astronomy",
+    "summary": "Ibn al-Shatir, timekeeper of the Umayyad Mosque in Damascus, built lunar and planetary models without Ptolemy's equant that are mathematically equivalent to those Copernicus later used.",
+    "location": {
+      "place": "Damascus",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 33.51,
+      "lng": 36.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibn al-Shatir",
+        "born": 1304,
+        "died": 1375,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pi-al-kashi",
+    "title": "π to 16 decimal places",
+    "year": 1424,
+    "yearLabel": "1424",
+    "category": "mathematics",
+    "summary": "Jamshid al-Kashi computed 2π correct to 16 decimal places using inscribed and circumscribed polygons of 3×2^28 sides, a record that stood for about 180 years; he also systematised decimal fractions.",
+    "location": {
+      "place": "Samarkand",
+      "country": "Uzbekistan",
+      "iso2": "UZ",
+      "lat": 39.65,
+      "lng": 66.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jamshid al-Kashi",
+        "born": 1380,
+        "died": 1429,
+        "birthplace": {
+          "place": "Kashan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 33.98,
+          "lng": 51.44
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Kashan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 33.98,
+          "lng": 51.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zij-i-sultani-ulugh-beg",
+    "title": "Samarkand Observatory star catalogue (Zij-i Sultani)",
+    "year": 1437,
+    "yearLabel": "1437",
+    "category": "astronomy",
+    "summary": "At his Samarkand observatory, with a giant meridian arc of about 40 m radius, Ulugh Beg's team catalogued 994 stars, the most accurate catalogue between Ptolemy's and Tycho Brahe's.",
+    "location": {
+      "place": "Samarkand",
+      "country": "Uzbekistan",
+      "iso2": "UZ",
+      "lat": 39.65,
+      "lng": 66.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ulugh Beg",
+        "born": 1394,
+        "died": 1449,
+        "birthplace": {
+          "place": "Soltaniyeh",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.43,
+          "lng": 48.79
+        },
+        "ethnicity": "Timurid (Turco-Mongol)",
+        "heritage": {
+          "place": "Shahrisabz (Kesh), Transoxiana",
+          "country": "Uzbekistan",
+          "iso2": "UZ",
+          "lat": 39.06,
+          "lng": 66.83,
+          "precision": "region"
+        },
+        "heritageNote": "Born on campaign in Persia; grandson of Timur, whose Barlas clan came from Kesh (Shahrisabz) in Transoxiana."
+      }
+    ]
+  }
+]

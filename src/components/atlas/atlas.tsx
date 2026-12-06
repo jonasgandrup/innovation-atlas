@@ -1,0 +1,337 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { AnimatePresence } from "motion/react";
+import { loadAtlas, type AtlasData } from "@/lib/data";
+import type { Dot, Innovation, Mode } from "@/lib/types";
+import { CATEGORIES, GROUPS, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
+import { usePalette } from "@/hooks/use-palette";
+import { useMediaQuery } from "@/hooks/use-media-query";
+import { MapCanvas, type Insets, type MapHandle } from "./map-canvas";
+import { TopBar } from "./top-bar";
+import { LegendPanel, LegendChips } from "./legend-panel";
+import { Timeline } from "./timeline";
+import { DetailPanel } from "./detail-panel";
+import { ListPanel } from "./list-panel";
+import { HoverCard } from "./hover-card";
+import { SearchDialog } from "./search-dialog";
+import { AboutDialog } from "./about-dialog";
+import { MapControls } from "./map-controls";
+import { LoadingScreen } from "./loading-screen";
+import { Hint } from "./hint";
+import { TooltipProvider } from "@/components/ui/tooltip";
+
+export type Stats = {
+  innovations: number;
+  people: number;
+  perGroup: Record<GroupId, number>;
+  totalInRange: number;
+};
+
+const ALL_GROUPS = GROUPS.map((g) => g.id) as GroupId[];
+const ALL_CATS = CATEGORIES.map((c) => c.id) as CategoryId[];
+
+export function Atlas() {
+  const [data, setData] = useState<AtlasData | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [bytes, setBytes] = useState(0);
+  const palette = usePalette();
+  const isMobile = useMediaQuery("(max-width: 720px)");
+
+  const [mode, setMode] = useState<Mode>("heritage");
+  const [range, setRange] = useState<[number, number]>([MIN_YEAR, MAX_YEAR]);
+  const [groups, setGroups] = useState<Set<GroupId>>(() => new Set(ALL_GROUPS));
+  const [cats, setCats] = useState<Set<CategoryId>>(() => new Set(ALL_CATS));
+  const [emphasis, setEmphasis] = useState<GroupId | null>(null);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [panel, setPanel] = useState<"detail" | "list" | null>(null);
+  const [hover, setHover] = useState<{ dot: Dot; x: number; y: number } | null>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [journeys, setJourneys] = useState(false);
+  const mapRef = useRef<MapHandle>(null);
+
+  useEffect(() => {
+    loadAtlas(setBytes).then(setData).catch((e) => setError(String(e?.message || e)));
+  }, []);
+
+  const selected: Innovation | null = (selectedId && data?.byId.get(selectedId)) || null;
+
+  // ---- filtering ---------------------------------------------------------------------------
+  const inFilter = useCallback(
+    (inv: Innovation) => inv.year >= range[0] && inv.year <= range[1] && cats.has(inv.category),
+    [range, cats],
+  );
+
+  const visible = useMemo(() => {
+    if (!data) return new Uint8Array(0);
+    const v = new Uint8Array(data.dots.length);
+    for (const d of data.dots) v[d.index] = inFilter(d.innovation) && groups.has(d.group) ? 1 : 0;
+    return v;
+  }, [data, inFilter, groups]);
+
+  const stats: Stats = useMemo(() => {
+    const perGroup = Object.fromEntries(ALL_GROUPS.map((g) => [g, 0])) as Record<GroupId, number>;
+    let people = 0, totalInRange = 0;
+    const invs = new Set<string>();
+    if (data) {
+      for (const d of data.dots) {
+        if (!inFilter(d.innovation)) continue;
+        perGroup[d.group]++;
+        totalInRange++;
+        if (groups.has(d.group)) {
+          people++;
+          invs.add(d.innovation.id);
+        }
+      }
+    }
+    return { innovations: invs.size, people, perGroup, totalInRange };
+  }, [data, inFilter, groups]);
+
+  const visibleInnovations = useMemo(() => {
+    if (!data) return [] as Innovation[];
+    return data.innovations.filter((inv) => inFilter(inv) && inv.people.some((p) => groups.has(p.group)));
+  }, [data, inFilter, groups]);
+
+  // ---- selection ---------------------------------------------------------------------------
+  const select = useCallback(
+    (id: string | null, opts: { fly?: boolean; ensureVisible?: boolean } = {}) => {
+      setSelectedId(id);
+      setHover(null);
+      if (!id || !data) {
+        setPanel((p) => (p === "detail" ? null : p));
+        try { history.replaceState(null, "", location.pathname + location.search); } catch {}
+        return;
+      }
+      const inv = data.byId.get(id);
+      if (!inv) return;
+      if (opts.ensureVisible) {
+        if (inv.year < range[0] || inv.year > range[1]) setRange([MIN_YEAR, MAX_YEAR]);
+        if (!cats.has(inv.category)) setCats(new Set(ALL_CATS));
+        if (!inv.people.some((p) => groups.has(p.group))) setGroups(new Set(ALL_GROUPS));
+      }
+      setPanel("detail");
+      try { history.replaceState(null, "", "#" + id); } catch {}
+      if (opts.fly) requestAnimationFrame(() => mapRef.current?.flyToInnovation(inv));
+    },
+    [data, range, cats, groups],
+  );
+
+  // deep link: #innovation-id
+  useEffect(() => {
+    if (!data) return;
+    const fromHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (id && data.byId.has(id) && id !== selectedId) select(id, { fly: true, ensureVisible: true });
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // step through visible innovations chronologically
+  const step = useCallback(
+    (dir: 1 | -1) => {
+      if (!selected || !visibleInnovations.length) return;
+      const idx = visibleInnovations.findIndex((i) => i.id === selected.id);
+      const next = visibleInnovations[(idx + dir + visibleInnovations.length) % visibleInnovations.length];
+      if (next) select(next.id, { fly: true });
+    },
+    [selected, visibleInnovations, select],
+  );
+
+  // keyboard shortcuts
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const typing = (e.target as HTMLElement)?.closest?.("input, textarea, [contenteditable]");
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchOpen((o) => !o);
+        return;
+      }
+      if (typing || searchOpen || aboutOpen) return;
+      if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
+      else if (e.key === "Escape") { if (selectedId) select(null); else if (panel) setPanel(null); }
+      else if (e.key === "ArrowRight" && selectedId) step(1);
+      else if (e.key === "ArrowLeft" && selectedId) step(-1);
+      else if (e.key === "1") setMode("heritage");
+      else if (e.key === "2") setMode("birthplace");
+      else if (e.key === "3") setMode("location");
+      else if (e.key.toLowerCase() === "j") setJourneys((j) => !j);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [searchOpen, aboutOpen, selectedId, panel, select, step]);
+
+  // ---- play through time ---------------------------------------------------------------------
+  const rangeRef = useRef(range);
+  useEffect(() => { rangeRef.current = range; }, [range]);
+  useEffect(() => {
+    if (!playing) return;
+    let raf = 0, last = 0;
+    const lo = rangeRef.current[0];
+    let t = rangeRef.current[1] >= MAX_YEAR - 1 ? yearToT(lo) + 0.004 : yearToT(rangeRef.current[1]);
+    const tick = (now: number) => {
+      const dt = last ? now - last : 16;
+      last = now;
+      t = Math.min(1, t + dt / 26000);
+      setRange([lo, tToYear(t)]);
+      if (t >= 1) { setPlaying(false); return; }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [playing]);
+
+  // ---- layout ------------------------------------------------------------------------------
+  const panelOpen = !!panel && !isMobile;
+  const [vh, setVh] = useState(800);
+  useEffect(() => {
+    const on = () => setVh(window.innerHeight);
+    on();
+    window.addEventListener("resize", on);
+    return () => window.removeEventListener("resize", on);
+  }, []);
+  const insets: Insets = useMemo(
+    () =>
+      isMobile
+        ? { top: 184, right: 0, bottom: panel ? Math.round(vh * 0.56) : 150, left: 0 }
+        : { top: 84, right: panelOpen ? 436 : 0, bottom: 150, left: 320 },
+    [isMobile, panelOpen, panel, vh],
+  );
+
+  const toggleGroup = useCallback((g: GroupId, solo: boolean) => {
+    setGroups((prev) => {
+      if (solo) return prev.size === 1 && prev.has(g) ? new Set(ALL_GROUPS) : new Set([g]);
+      const n = new Set(prev);
+      if (n.has(g)) n.delete(g); else n.add(g);
+      return n.size === 0 ? new Set(ALL_GROUPS) : n;
+    });
+  }, []);
+
+  const resetFilters = useCallback(() => {
+    setGroups(new Set(ALL_GROUPS));
+    setCats(new Set(ALL_CATS));
+    setRange([MIN_YEAR, MAX_YEAR]);
+  }, []);
+
+  const filtersActive = groups.size !== ALL_GROUPS.length || cats.size !== ALL_CATS.length || range[0] !== MIN_YEAR || range[1] !== MAX_YEAR;
+
+  if (error) return <LoadingScreen error={error} bytes={bytes} />;
+  if (!data || !palette) return <LoadingScreen bytes={bytes} />;
+
+  return (
+    <TooltipProvider delayDuration={300}>
+      <main className="fixed inset-0 overflow-hidden bg-background text-foreground">
+        <MapCanvas
+          ref={mapRef}
+          geo={data.geo}
+          dots={data.dots}
+          mode={mode}
+          visible={visible}
+          emphasis={emphasis}
+          selected={selected}
+          journeys={journeys}
+          palette={palette}
+          insets={insets}
+          project={data.project}
+          onHover={(dot, x, y) => setHover(dot ? { dot, x, y } : null)}
+          onSelect={(dot) => select(dot ? dot.innovation.id : null, { fly: false })}
+        />
+
+        <TopBar
+          mode={mode}
+          onMode={setMode}
+          stats={stats}
+          total={data.innovations.length}
+          isMobile={isMobile}
+          onSearch={() => setSearchOpen(true)}
+          onList={() => setPanel((p) => (p === "list" ? null : "list"))}
+          listOpen={panel === "list"}
+          onAbout={() => setAboutOpen(true)}
+        />
+
+        {isMobile ? (
+          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} filtersActive={filtersActive} onReset={resetFilters} />
+        ) : (
+          <LegendPanel
+            groups={groups}
+            stats={stats}
+            emphasis={emphasis}
+            onEmphasis={setEmphasis}
+            onToggle={toggleGroup}
+            cats={cats}
+            onCats={setCats}
+            filtersActive={filtersActive}
+            onReset={resetFilters}
+          />
+        )}
+
+        <MapControls
+          className={isMobile ? "bottom-[164px] right-3" : panelOpen ? "bottom-[164px] right-[452px]" : "bottom-[164px] right-4"}
+          onZoomIn={() => mapRef.current?.zoomBy(1.6)}
+          onZoomOut={() => mapRef.current?.zoomBy(1 / 1.6)}
+          onReset={() => mapRef.current?.reset()}
+          journeys={journeys}
+          onJourneys={() => setJourneys((j) => !j)}
+        />
+
+        <Timeline
+          dots={data.dots}
+          groups={groups}
+          cats={cats}
+          range={range}
+          onRange={(r) => { setPlaying(false); setRange(r); }}
+          playing={playing}
+          onPlay={() => setPlaying((p) => !p)}
+          stats={stats}
+          rightInset={panelOpen ? 436 : 0}
+          isMobile={isMobile}
+        />
+
+        <AnimatePresence>
+          {panel === "detail" && selected && (
+            <DetailPanel
+              key="detail"
+              inv={selected}
+              data={data}
+              isMobile={isMobile}
+              onClose={() => select(null)}
+              onSelect={(id) => select(id, { fly: true, ensureVisible: true })}
+              onPrev={() => step(-1)}
+              onNext={() => step(1)}
+              onBackToList={() => setPanel("list")}
+              position={visibleInnovations.findIndex((i) => i.id === selected.id)}
+              count={visibleInnovations.length}
+            />
+          )}
+          {panel === "list" && (
+            <ListPanel
+              key="list"
+              items={visibleInnovations}
+              isMobile={isMobile}
+              selectedId={selectedId}
+              onClose={() => setPanel(null)}
+              onSelect={(id) => select(id, { fly: true })}
+            />
+          )}
+        </AnimatePresence>
+
+        <Hint hidden={!!selectedId || !!panel || playing} isMobile={isMobile} />
+
+        {hover && !isMobile && <HoverCard dot={hover.dot} x={hover.x} y={hover.y} mode={mode} />}
+
+        {playing && (
+          <div className="pointer-events-none absolute inset-x-0 top-[18%] z-10 text-center font-semibold tracking-tight text-foreground/[0.08] tabular" style={{ fontSize: "clamp(72px, 14vw, 200px)", lineHeight: 1 }}>
+            {range[1] < 0 ? `${Math.abs(range[1])} BCE` : range[1]}
+          </div>
+        )}
+
+        <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} innovations={data.innovations} onSelect={(id) => { setSearchOpen(false); select(id, { fly: true, ensureVisible: true }); }} />
+        <AboutDialog open={aboutOpen} onOpenChange={setAboutOpen} total={data.innovations.length} people={data.dots.length} />
+      </main>
+    </TooltipProvider>
+  );
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "printing-press",
+    "title": "Movable-type printing press",
+    "year": 1440,
+    "yearLabel": "c. 1440",
+    "category": "communication",
+    "summary": "A screw press with reusable cast-metal type and oil-based ink that made mass production of books possible, spreading literacy and ideas across Europe.",
+    "location": { "place": "Mainz", "country": "Germany", "iso2": "DE", "lat": 49.99, "lng": 8.27 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Gutenberg",
+        "born": 1400, "died": 1468,
+        "birthplace": { "place": "Mainz", "country": "Germany", "iso2": "DE", "lat": 49.99, "lng": 8.27 },
+        "ethnicity": "German",
+        "heritage": { "place": "Mainz", "country": "Germany", "iso2": "DE", "lat": 49.99, "lng": 8.27, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "transistor",
+    "title": "Transistor",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "computing",
+    "summary": "The point-contact transistor, a solid-state device that amplifies and switches electrical signals; it replaced vacuum tubes and became the building block of all modern electronics.",
+    "location": { "place": "Murray Hill, New Jersey", "country": "United States", "iso2": "US", "lat": 40.68, "lng": -74.40 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Bardeen",
+        "born": 1908, "died": 1991,
+        "birthplace": { "place": "Madison, Wisconsin", "country": "United States", "iso2": "US", "lat": 43.07, "lng": -89.40 },
+        "ethnicity": "American (English & Dutch descent)",
+        "heritage": { "place": "England", "country": "United Kingdom", "iso2": "GB", "lat": 52.36, "lng": -1.17, "precision": "country" },
+        "heritageNote": "Family of mainly English colonial descent."
+      },
+      {
+        "name": "Walter Brattain",
+        "born": 1902, "died": 1987,
+        "birthplace": { "place": "Xiamen", "country": "China", "iso2": "CN", "lat": 24.48, "lng": 118.09 },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": { "place": "Scotland", "country": "United Kingdom", "iso2": "GB", "lat": 56.49, "lng": -4.20, "precision": "country" },
+        "heritageNote": "Born in China to American parents; paternal line of Scottish origin."
+      },
+      {
+        "name": "William Shockley",
+        "born": 1910, "died": 1989,
+        "birthplace": { "place": "London", "country": "United Kingdom", "iso2": "GB", "lat": 51.51, "lng": -0.13 },
+        "ethnicity": "American (English descent)",
+        "heritage": { "place": "England", "country": "United Kingdom", "iso2": "GB", "lat": 52.36, "lng": -1.17, "precision": "country" },
+        "heritageNote": "Born in London to American parents of English colonial ancestry."
+      }
+    ]
+  },
+  {
+    "id": "cuneiform-writing",
+    "title": "Cuneiform writing",
+    "year": -3200,
+    "yearLabel": "c. 3200 BCE",
+    "category": "communication",
+    "summary": "One of the world's first writing systems: wedge-shaped marks pressed into clay tablets, first for accounting and later for law, literature and science.",
+    "location": { "place": "Uruk", "country": "Iraq", "iso2": "IQ", "lat": 31.32, "lng": 45.64 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": { "place": "Uruk, Sumer", "country": "Iraq", "iso2": "IQ", "lat": 31.32, "lng": 45.64, "precision": "region" }
+      }
+    ]
+  }
+]

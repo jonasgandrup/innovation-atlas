@@ -1,0 +1,22 @@
+[
+  {
+    "id": "chagas-disease",
+    "person": "Carlos Chagas",
+    "set": {
+      "ethnicity": "Brazilian (Portuguese descent)",
+      "heritage": { "place": "Portugal", "country": "Portugal", "iso2": "PT", "lat": 39.4, "lng": -8.22, "precision": "country" },
+      "heritageNote": "Born in Oliveira, Minas Gerais. Ancestry not documented; inferred from the paternal surname line."
+    },
+    "reason": "Consistency: other Latin Americans of European descent (Ferreira, Ondetti, Caldas) are placed by their paternal surname line."
+  },
+  {
+    "id": "recombinant-hepatitis-b-vaccine",
+    "person": "Pablo Valenzuela",
+    "set": {
+      "ethnicity": "Chilean (Spanish descent)",
+      "heritage": { "place": "Spain", "country": "Spain", "iso2": "ES", "lat": 40.46, "lng": -3.75, "precision": "country" },
+      "heritageNote": "Born in Santiago, Chile. Ancestry not documented; inferred from the paternal surname line."
+    },
+    "reason": "Consistency: other Latin Americans of European descent are placed by their paternal surname line."
+  }
+]

@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "composition-of-white-light",
+    "title": "Composition of white light",
+    "year": 1672,
+    "yearLabel": "1672",
+    "category": "physics",
+    "summary": "Isaac Newton's prism experiments showed that white light is a mixture of colours that can be separated and recombined, founding modern optics and spectroscopy.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Isaac Newton",
+        "born": 1643,
+        "died": 1727,
+        "birthplace": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stepped-reckoner-leibniz",
+    "title": "Stepped reckoner",
+    "year": 1673,
+    "yearLabel": "1673",
+    "category": "computing",
+    "summary": "Leibniz's calculating machine used a stepped drum to perform all four arithmetic operations; the 'Leibniz wheel' was used in mechanical calculators for nearly three centuries.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gottfried Wilhelm Leibniz",
+        "born": 1646,
+        "died": 1716,
+        "birthplace": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "microorganisms-leeuwenhoek",
+    "title": "Discovery of microorganisms",
+    "year": 1676,
+    "yearLabel": "1676",
+    "category": "biology",
+    "summary": "Using single-lens microscopes he made himself, Antonie van Leeuwenhoek was the first to observe bacteria and protozoa, which he called 'animalcules'.",
+    "location": {
+      "place": "Delft",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.01,
+      "lng": 4.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antonie van Leeuwenhoek",
+        "born": 1632,
+        "died": 1723,
+        "birthplace": {
+          "place": "Delft",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.01,
+          "lng": 4.36
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Delft",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.01,
+          "lng": 4.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "speed-of-light-romer",
+    "title": "Finite speed of light",
+    "year": 1676,
+    "yearLabel": "1676",
+    "category": "physics",
+    "summary": "From timing eclipses of Jupiter's moon Io, Ole Rømer showed that light takes time to travel, giving the first quantitative estimate of its speed.",
+    "location": {
+      "place": "Paris Observatory",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ole Rømer",
+        "born": 1644,
+        "died": 1710,
+        "birthplace": {
+          "place": "Aarhus",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.16,
+          "lng": 10.2
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Aarhus",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.16,
+          "lng": 10.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wave-theory-of-light-huygens",
+    "title": "Wave theory of light (Huygens' principle)",
+    "year": 1678,
+    "yearLabel": "1678",
+    "category": "physics",
+    "summary": "Christiaan Huygens explained reflection and refraction by treating every point of a wavefront as a source of secondary wavelets; presented in 1678 and published in his Traité de la lumière (1690).",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christiaan Huygens",
+        "born": 1629,
+        "died": 1695,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pressure-cooker-steam-digester",
+    "title": "Steam digester (pressure cooker)",
+    "year": 1679,
+    "yearLabel": "1679",
+    "category": "everyday",
+    "summary": "Denis Papin's sealed 'digester' cooked food under steam pressure and softened bones; he fitted it with a safety valve, a device later adopted on steam engines.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Denis Papin",
+        "born": 1647,
+        "died": 1713,
+        "birthplace": {
+          "place": "Chitenay, near Blois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.5,
+          "lng": 1.37
+        },
+        "ethnicity": "French Huguenot",
+        "heritage": {
+          "place": "Chitenay, near Blois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.5,
+          "lng": 1.37,
+          "precision": "city"
+        },
+        "heritageNote": "Huguenot who left France and worked in England and Germany; death year approximate."
+      }
+    ]
+  },
+  {
+    "id": "canal-du-midi",
+    "title": "Canal du Midi",
+    "year": 1681,
+    "yearLabel": "1666–1681",
+    "category": "transport",
+    "summary": "Pierre-Paul Riquet's 240-km canal linked the Atlantic and the Mediterranean via the Garonne, fed at its summit by an ingenious system of reservoirs and channels.",
+    "location": {
+      "place": "Toulouse (western end of the canal)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.6,
+      "lng": 1.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre-Paul Riquet",
+        "born": 1609,
+        "died": 1680,
+        "birthplace": {
+          "place": "Béziers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.34,
+          "lng": 3.22
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Béziers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.34,
+          "lng": 3.22,
+          "precision": "city"
+        },
+        "heritageNote": "Some sources give his birth year as 1604."
+      }
+    ]
+  },
+  {
+    "id": "determinants-seki",
+    "title": "Determinants and elimination theory",
+    "year": 1683,
+    "yearLabel": "1683",
+    "category": "mathematics",
+    "summary": "Seki Takakazu described determinants for eliminating unknowns from systems of equations, about a decade before Leibniz's similar idea in Europe, within Japan's wasan tradition.",
+    "location": {
+      "place": "Edo (Tokyo)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Seki Takakazu",
+        "born": 1642,
+        "died": 1708,
+        "birthplace": {
+          "place": "Fujioka, Kōzuke Province (or Edo)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.26,
+          "lng": 139.07
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Japan",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.2,
+          "lng": 138.25,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace uncertain: Fujioka (Kōzuke) or Edo; birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "jokyo-calendar",
+    "title": "Jōkyō calendar",
+    "year": 1684,
+    "yearLabel": "1684",
+    "category": "astronomy",
+    "summary": "Shibukawa Harumi produced the first calendar made by a Japanese astronomer, replacing the 800-year-old Chinese Senmyō calendar using his own observations and Yuan-dynasty methods.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shibukawa Harumi",
+        "born": 1639,
+        "died": 1715,
+        "birthplace": {
+          "place": "Kyoto",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kyoto",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "biological-species-concept-ray",
+    "title": "Biological species concept",
+    "year": 1686,
+    "yearLabel": "1686",
+    "category": "biology",
+    "summary": "In Historia plantarum, John Ray defined a species as plants that breed true from seed, the first biological definition of species, and grouped plants by many shared characters.",
+    "location": {
+      "place": "Black Notley, Essex",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.86,
+      "lng": 0.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Ray",
+        "born": 1627,
+        "died": 1705,
+        "birthplace": {
+          "place": "Black Notley, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": 0.57
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Black Notley, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": 0.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "universal-gravitation-principia",
+    "title": "Laws of motion and universal gravitation",
+    "year": 1687,
+    "yearLabel": "1687",
+    "category": "physics",
+    "summary": "Newton's Principia set out three laws of motion and the inverse-square law of gravitation, explaining falling bodies, tides and planetary orbits within one mathematical framework.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Isaac Newton",
+        "born": 1643,
+        "died": 1727,
+        "birthplace": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "piston-steam-engine-papin",
+    "title": "Piston-and-cylinder steam engine concept",
+    "year": 1690,
+    "yearLabel": "1690",
+    "category": "energy",
+    "summary": "Denis Papin described a cylinder in which condensing steam lets air pressure drive a piston, the working principle later used in Newcomen's atmospheric engine.",
+    "location": {
+      "place": "Marburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.81,
+      "lng": 8.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Denis Papin",
+        "born": 1647,
+        "died": 1713,
+        "birthplace": {
+          "place": "Chitenay, near Blois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.5,
+          "lng": 1.37
+        },
+        "ethnicity": "French Huguenot",
+        "heritage": {
+          "place": "Chitenay, near Blois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.5,
+          "lng": 1.37,
+          "precision": "city"
+        },
+        "heritageNote": "Huguenot who left France and worked in England and Germany; death year approximate."
+      }
+    ]
+  },
+  {
+    "id": "nogyo-zensho",
+    "title": "Nōgyō Zensho farming encyclopedia",
+    "year": 1697,
+    "yearLabel": "1697",
+    "category": "agriculture",
+    "summary": "Drawing on his own farming experience in Chikuzen province, Miyazaki Yasusada wrote Japan's first comprehensive agricultural manual on crops, fertilisers and tools, widely reprinted in the Edo period.",
+    "location": {
+      "place": "Chikuzen Province (Fukuoka domain)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 33.59,
+      "lng": 130.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Miyazaki Yasusada",
+        "born": 1623,
+        "died": 1697,
+        "birthplace": {
+          "place": "Hiroshima",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.39,
+          "lng": 132.46
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Hiroshima",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.39,
+          "lng": 132.46,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "savery-steam-pump",
+    "title": "Savery steam pump",
+    "year": 1698,
+    "yearLabel": "1698",
+    "category": "energy",
+    "summary": "Thomas Savery patented 'the Miner's Friend', which raised water by condensing steam in a vessel to create suction, the first commercially used steam-powered device.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Savery",
+        "born": 1650,
+        "died": 1715,
+        "birthplace": {
+          "place": "Shilstone, Modbury, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.35,
+          "lng": -3.89
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Shilstone, Modbury, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.35,
+          "lng": -3.89,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "pianoforte-cristofori",
+    "title": "Piano (pianoforte)",
+    "year": 1700,
+    "yearLabel": "c. 1700",
+    "category": "everyday",
+    "summary": "Bartolomeo Cristofori, keeper of instruments to the Medici, built a keyboard whose hammers strike the strings, so players could vary loudness by touch; his action underlies the modern piano.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bartolomeo Cristofori",
+        "born": 1655,
+        "died": 1731,
+        "birthplace": {
+          "place": "Padua",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.41,
+          "lng": 11.88
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Padua",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.41,
+          "lng": 11.88,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "seed-drill-tull",
+    "title": "Horse-drawn seed drill",
+    "year": 1701,
+    "yearLabel": "1701",
+    "category": "agriculture",
+    "summary": "Jethro Tull built a seed drill that sowed seeds in neat rows at a set depth, reducing waste and allowing horse-hoeing between rows; it helped spark Britain's agricultural revolution.",
+    "location": {
+      "place": "Crowmarsh Gifford, near Wallingford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.6,
+      "lng": -1.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jethro Tull",
+        "born": 1674,
+        "died": 1741,
+        "birthplace": {
+          "place": "Basildon, Berkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -1.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Basildon, Berkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -1.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "binary-arithmetic-leibniz",
+    "title": "Binary arithmetic",
+    "year": 1703,
+    "yearLabel": "1703",
+    "category": "computing",
+    "summary": "Leibniz's 'Explication de l'arithmétique binaire' set out arithmetic using only the digits 0 and 1, the number system on which all modern digital computers run.",
+    "location": {
+      "place": "Hanover",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.37,
+      "lng": 9.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gottfried Wilhelm Leibniz",
+        "born": 1646,
+        "died": 1716,
+        "birthplace": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "insect-metamorphosis-merian",
+    "title": "Metamorphosis of the Insects of Suriname",
+    "year": 1705,
+    "yearLabel": "1705",
+    "category": "biology",
+    "summary": "After two years of fieldwork in Suriname, Maria Sibylla Merian published plates showing insects' full life cycles on their food plants, pioneering ecological study of metamorphosis.",
+    "location": {
+      "place": "Paramaribo, Suriname",
+      "country": "Suriname",
+      "iso2": "SR",
+      "lat": 5.85,
+      "lng": -55.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Sibylla Merian",
+        "born": 1647,
+        "died": 1717,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "German (Swiss descent)",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "heritageNote": "Daughter of Basel-born engraver Matthäus Merian, who settled in Frankfurt."
+      }
+    ]
+  },
+  {
+    "id": "periodic-comets-halley",
+    "title": "Periodic comets (Halley's comet)",
+    "year": 1705,
+    "yearLabel": "1705",
+    "category": "astronomy",
+    "summary": "Applying Newton's gravity, Edmond Halley argued that the comets of 1531, 1607 and 1682 were one object and predicted its return in 1758; its reappearance confirmed that comets can orbit the Sun.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edmond Halley",
+        "born": 1656,
+        "died": 1742,
+        "birthplace": {
+          "place": "Haggerston, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.07
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Haggerston, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "european-hard-paste-porcelain",
+    "title": "European hard-paste porcelain",
+    "year": 1708,
+    "yearLabel": "1708",
+    "category": "engineering",
+    "summary": "Working for Augustus the Strong alongside Ehrenfried Walther von Tschirnhaus, Johann Friedrich Böttger produced true porcelain from kaolin, ending China's monopoly; the Meissen works opened in 1710.",
+    "location": {
+      "place": "Dresden",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.05,
+      "lng": 13.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johann Friedrich Böttger",
+        "born": 1682,
+        "died": 1719,
+        "birthplace": {
+          "place": "Schleiz, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.58,
+          "lng": 11.81
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schleiz, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.58,
+          "lng": 11.81,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "coke-iron-smelting",
+    "title": "Smelting iron with coke",
+    "year": 1709,
+    "yearLabel": "1709",
+    "category": "engineering",
+    "summary": "Abraham Darby I fuelled his blast furnace with coke instead of scarce charcoal, producing cheap cast iron in quantity and opening the way to the iron age of the Industrial Revolution.",
+    "location": {
+      "place": "Coalbrookdale, Shropshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.64,
+      "lng": -2.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abraham Darby I",
+        "born": 1678,
+        "died": 1717,
+        "birthplace": {
+          "place": "Wren's Nest, Woodsetton, near Dudley",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.53,
+          "lng": -2.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wren's Nest, Woodsetton, near Dudley",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.53,
+          "lng": -2.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "passarola-hot-air-balloon-model",
+    "title": "Hot-air balloon model (Passarola)",
+    "year": 1709,
+    "yearLabel": "1709",
+    "category": "transport",
+    "summary": "Brazilian-born priest Bartolomeu de Gusmão flew a small hot-air balloon indoors before the Portuguese court, 74 years before the Montgolfiers; his 'Passarola' airship design never flew.",
+    "location": {
+      "place": "Lisbon",
+      "country": "Portugal",
+      "iso2": "PT",
+      "lat": 38.71,
+      "lng": -9.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bartolomeu de Gusmão",
+        "born": 1685,
+        "died": 1724,
+        "birthplace": {
+          "place": "Santos, São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.96,
+          "lng": -46.33
+        },
+        "ethnicity": "Luso-Brazilian",
+        "heritage": {
+          "place": "Portugal",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 39.4,
+          "lng": -8.22,
+          "precision": "country"
+        },
+        "heritageNote": "Born in colonial Brazil to a family of Portuguese descent; worked in Lisbon."
+      }
+    ]
+  },
+  {
+    "id": "newcomen-atmospheric-engine",
+    "title": "Newcomen atmospheric engine",
+    "year": 1712,
+    "yearLabel": "1712",
+    "category": "energy",
+    "summary": "Ironmonger Thomas Newcomen built the first practical piston steam engine to pump water from coal mines, near Dudley Castle; hundreds were built across Britain and Europe.",
+    "location": {
+      "place": "Dudley Castle, Staffordshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.51,
+      "lng": -2.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Newcomen",
+        "born": 1664,
+        "died": 1729,
+        "birthplace": {
+          "place": "Dartmouth, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.35,
+          "lng": -3.58
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dartmouth, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.35,
+          "lng": -3.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "smallpox-inoculation-boston",
+    "title": "Smallpox inoculation in Boston",
+    "year": 1721,
+    "yearLabel": "1721",
+    "category": "medicine",
+    "summary": "Onesimus, an enslaved West African man, described inoculation as practised in Africa to Cotton Mather; during Boston's 1721 epidemic Zabdiel Boylston inoculated about 240 people with far lower mortality.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Onesimus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "West African (probably Akan)",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Enslaved man born in West Africa; Mather called him 'Guramantee', probably Coromantee (Akan)."
+      },
+      {
+        "name": "Zabdiel Boylston",
+        "born": 1679,
+        "died": 1766,
+        "birthplace": {
+          "place": "Muddy River (now Brookline), Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.33,
+          "lng": -71.12
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Grandson of an English settler of Massachusetts Bay."
+      }
+    ]
+  },
+  {
+    "id": "smallpox-inoculation-britain",
+    "title": "Smallpox inoculation introduced to Britain",
+    "year": 1721,
+    "yearLabel": "1721",
+    "category": "medicine",
+    "summary": "Having seen variolation practised in the Ottoman Empire, Lady Mary Wortley Montagu had her daughter inoculated in London during the 1721 epidemic and promoted it to the English elite.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lady Mary Wortley Montagu",
+        "born": 1689,
+        "died": 1762,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jantar-mantar-observatories",
+    "title": "Jantar Mantar observatories",
+    "year": 1724,
+    "yearLabel": "1724–1735",
+    "category": "astronomy",
+    "summary": "Maharaja Jai Singh II built five observatories of giant masonry instruments, including a huge sundial at Jaipur, to measure time and celestial positions more accurately than metal instruments allowed.",
+    "location": {
+      "place": "Delhi",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 28.63,
+      "lng": 77.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sawai Jai Singh II",
+        "born": 1688,
+        "died": 1743,
+        "birthplace": {
+          "place": "Amber, Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 26.99,
+          "lng": 75.85
+        },
+        "ethnicity": "Rajput (Kachhwaha)",
+        "heritage": {
+          "place": "Amber, Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 26.99,
+          "lng": 75.85,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mercury-thermometer-fahrenheit",
+    "title": "Mercury thermometer and Fahrenheit scale",
+    "year": 1724,
+    "yearLabel": "1714–1724",
+    "category": "physics",
+    "summary": "Daniel Gabriel Fahrenheit made the first reliable mercury-in-glass thermometers and a standard temperature scale, so that readings taken in different places could be compared.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Gabriel Fahrenheit",
+        "born": 1686,
+        "died": 1736,
+        "birthplace": {
+          "place": "Danzig (now Gdańsk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.35,
+          "lng": 18.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Danzig (now Gdańsk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.35,
+          "lng": 18.65,
+          "precision": "city"
+        },
+        "heritageNote": "German merchant family settled in Danzig (now Gdańsk, Poland); he worked mainly in the Dutch Republic."
+      }
+    ]
+  },
+  {
+    "id": "punched-paper-loom-control",
+    "title": "Punched-paper control of looms",
+    "year": 1725,
+    "yearLabel": "1725–1728",
+    "category": "computing",
+    "summary": "Basile Bouchon controlled a draw loom's pattern with perforated paper tape, and Jean-Baptiste Falcon switched to linked punched cards in 1728, a line leading to the Jacquard loom and computer punch cards.",
+    "location": {
+      "place": "Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Basile Bouchon",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Lyon silk-loom worker, son of an organ maker; birth details unrecorded."
+      },
+      {
+        "name": "Jean-Baptiste Falcon",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Lyon master silk weaver and Bouchon's assistant; birth details unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "ottoman-turkish-printing-press",
+    "title": "First Ottoman Turkish printing press",
+    "year": 1727,
+    "yearLabel": "1727–1729",
+    "category": "communication",
+    "summary": "İbrahim Müteferrika, a Hungarian-born convert in Ottoman service, set up the first press to print books in Ottoman Turkish with Arabic script; its first book appeared in 1729.",
+    "location": {
+      "place": "Istanbul (Constantinople)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "İbrahim Müteferrika",
+        "born": 1674,
+        "died": 1745,
+        "birthplace": {
+          "place": "Kolozsvár (now Cluj-Napoca), Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 46.77,
+          "lng": 23.59
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Kolozsvár (now Cluj-Napoca), Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 46.77,
+          "lng": 23.59,
+          "precision": "city"
+        },
+        "heritageNote": "Transylvanian Hungarian who entered Ottoman service and converted to Islam; birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "norfolk-four-course-rotation",
+    "title": "Norfolk four-course crop rotation",
+    "year": 1730,
+    "yearLabel": "1730s",
+    "category": "agriculture",
+    "summary": "Charles 'Turnip' Townshend popularised rotating wheat, turnips, barley and clover, which restored soil fertility and provided winter fodder, ending the need to leave fields fallow.",
+    "location": {
+      "place": "Raynham, Norfolk",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.79,
+      "lng": 0.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Townshend, 2nd Viscount Townshend",
+        "born": 1674,
+        "died": 1738,
+        "birthplace": {
+          "place": "Raynham, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.79,
+          "lng": 0.79
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Raynham, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.79,
+          "lng": 0.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reflecting-octant-hadley",
+    "title": "Reflecting octant (forerunner of the sextant)",
+    "year": 1731,
+    "yearLabel": "1731",
+    "category": "transport",
+    "summary": "John Hadley's double-reflecting instrument let navigators measure the altitude of the Sun or stars precisely from a moving deck; Thomas Godfrey of Philadelphia devised a similar one independently.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Hadley",
+        "born": 1682,
+        "died": 1744,
+        "birthplace": {
+          "place": "London (Bloomsbury; some sources say Hertfordshire)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.52,
+          "lng": -0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        }
+      }
+    ]
+  },
+  {
+    "id": "flying-shuttle",
+    "title": "Flying shuttle",
+    "year": 1733,
+    "yearLabel": "1733",
+    "category": "engineering",
+    "summary": "John Kay's shuttle, knocked across the loom by hammers, let one weaver make wide cloth much faster, creating a hunger for yarn that spurred spinning inventions.",
+    "location": {
+      "place": "Bury, Lancashire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.59,
+      "lng": -2.3
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Kay",
+        "born": 1704,
+        "died": 1779,
+        "birthplace": {
+          "place": "Walmersley, near Bury, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.62,
+          "lng": -2.29
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Walmersley, near Bury, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.62,
+          "lng": -2.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic-squares-al-kishnawi",
+    "title": "Treatise on constructing magic squares",
+    "year": 1733,
+    "yearLabel": "1733",
+    "category": "mathematics",
+    "summary": "Muhammad al-Kishnawi, a Fulani scholar from Katsina, wrote Arabic treatises on constructing magic squares up to order 11, a rare well-documented mathematical work by a West African scholar.",
+    "location": {
+      "place": "Cairo",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad ibn Muhammad al-Fulani al-Kishnawi",
+        "born": null,
+        "died": 1741,
+        "birthplace": {
+          "place": "Katsina",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 12.99,
+          "lng": 7.6
+        },
+        "ethnicity": "Fulani",
+        "heritage": {
+          "place": "Katsina",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 12.99,
+          "lng": 7.6,
+          "precision": "city"
+        },
+        "heritageNote": "Scholar from Katsina (Hausaland) who settled in Cairo in the early 1730s; birth year uncertain."
+      }
+    ]
+  },
+  {
+    "id": "normal-distribution-de-moivre",
+    "title": "Normal distribution as a limit of the binomial",
+    "year": 1733,
+    "yearLabel": "1733",
+    "category": "mathematics",
+    "summary": "Abraham de Moivre showed that binomial probabilities for many trials follow a bell-shaped curve, the first appearance of the normal distribution that is central to modern statistics.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abraham de Moivre",
+        "born": 1667,
+        "died": 1754,
+        "birthplace": {
+          "place": "Vitry-le-François",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.72,
+          "lng": 4.59
+        },
+        "ethnicity": "French Huguenot",
+        "heritage": {
+          "place": "Vitry-le-François",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.72,
+          "lng": 4.59,
+          "precision": "city"
+        },
+        "heritageNote": "Huguenot who emigrated to London c. 1688 after the revocation of the Edict of Nantes."
+      }
+    ]
+  },
+  {
+    "id": "graph-theory-euler",
+    "title": "Graph theory (Seven Bridges of Königsberg)",
+    "year": 1736,
+    "yearLabel": "1736",
+    "category": "mathematics",
+    "summary": "Leonhard Euler proved that no walk could cross each of Königsberg's seven bridges exactly once, founding graph theory and foreshadowing topology.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonhard Euler",
+        "born": 1707,
+        "died": 1783,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bernoullis-principle",
+    "title": "Bernoulli's principle",
+    "year": 1738,
+    "yearLabel": "1738",
+    "category": "physics",
+    "summary": "In Hydrodynamica, Daniel Bernoulli showed that a moving fluid's pressure falls as its speed rises, a relation central to hydraulics, carburettors and aerodynamic lift.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Bernoulli",
+        "born": 1700,
+        "died": 1782,
+        "birthplace": {
+          "place": "Groningen",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.22,
+          "lng": 6.57
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Groningen, where his Basel-born father taught; Basel family of Flemish Protestant origin."
+      }
+    ]
+  },
+  {
+    "id": "crucible-steel-huntsman",
+    "title": "Crucible cast steel",
+    "year": 1740,
+    "yearLabel": "c. 1740",
+    "category": "engineering",
+    "summary": "Clockmaker Benjamin Huntsman melted blister steel in clay crucibles at very high temperatures, producing uniform cast steel that made Sheffield the centre of the steel trade.",
+    "location": {
+      "place": "Handsworth, Sheffield",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.37,
+      "lng": -1.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benjamin Huntsman",
+        "born": 1704,
+        "died": 1776,
+        "birthplace": {
+          "place": "Epworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.52,
+          "lng": -0.82
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Epworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.52,
+          "lng": -0.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vis-viva-du-chatelet",
+    "title": "Energy proportional to velocity squared (vis viva)",
+    "year": 1740,
+    "yearLabel": "1740",
+    "category": "physics",
+    "summary": "In Institutions de physique, Émilie du Châtelet used 's Gravesande's falling-ball experiments to argue that a body's 'living force' scales with mass times velocity squared, anticipating kinetic energy.",
+    "location": {
+      "place": "Cirey-sur-Blaise",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.33,
+      "lng": 4.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Émilie du Châtelet",
+        "born": 1706,
+        "died": 1749,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "indigo-cultivation-carolina",
+    "title": "Indigo as a South Carolina crop",
+    "year": 1744,
+    "yearLabel": "1744",
+    "category": "agriculture",
+    "summary": "After several years of trials, Eliza Lucas produced a successful indigo crop and dye on her family's plantation and shared the seed, making indigo a major colonial export grown with enslaved labour.",
+    "location": {
+      "place": "Wappoo plantation, near Charleston, South Carolina",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.78,
+      "lng": -79.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eliza Lucas Pinckney",
+        "born": 1722,
+        "died": 1793,
+        "birthplace": {
+          "place": "Antigua",
+          "country": "Antigua and Barbuda",
+          "iso2": "AG",
+          "lat": 17.07,
+          "lng": -61.8
+        },
+        "ethnicity": "British colonial (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Antigua to English parents; her father was a British Army officer and planter."
+      }
+    ]
+  },
+  {
+    "id": "lead-chamber-sulfuric-acid",
+    "title": "Lead-chamber process for sulfuric acid",
+    "year": 1746,
+    "yearLabel": "1746",
+    "category": "chemistry",
+    "summary": "John Roebuck replaced fragile glass vessels with large lead-lined chambers, making sulfuric acid cheaply in bulk for bleaching and dyeing, a cornerstone of the industrial chemical industry.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.49,
+      "lng": -1.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Roebuck",
+        "born": 1718,
+        "died": 1794,
+        "birthplace": {
+          "place": "Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -1.47
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -1.47,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

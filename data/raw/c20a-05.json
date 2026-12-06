@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "cramer-rao-bound",
+    "title": "Cramér–Rao bound",
+    "year": 1945,
+    "yearLabel": "1945–46",
+    "category": "mathematics",
+    "summary": "C. R. Rao in Calcutta (1945) and Harald Cramér in Stockholm (1946) independently proved a lower limit on the variance of unbiased estimators, a cornerstone of statistical estimation theory.",
+    "location": {
+      "place": "Calcutta (Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "C. R. Rao",
+        "born": 1920,
+        "died": 2023,
+        "birthplace": {
+          "place": "Huvina Hadagali, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.02,
+          "lng": 75.93
+        },
+        "ethnicity": "Telugu",
+        "heritage": {
+          "place": "Huvina Hadagali, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.02,
+          "lng": 75.93,
+          "precision": "city"
+        },
+        "heritageNote": "Later worked in Britain and the US."
+      },
+      {
+        "name": "Harald Cramér",
+        "born": 1893,
+        "died": 1985,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nash-equilibrium",
+    "title": "Nash equilibrium",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "mathematics",
+    "summary": "In his short Princeton doctoral thesis, Nash defined an equilibrium in which no player gains by changing strategy alone and proved that one always exists in finite games, transforming economics.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Forbes Nash Jr.",
+        "born": 1928,
+        "died": 2015,
+        "birthplace": {
+          "place": "Bluefield, West Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.27,
+          "lng": -81.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "monte-carlo-method",
+    "title": "Monte Carlo method",
+    "year": 1946,
+    "yearLabel": "1946–49",
+    "category": "mathematics",
+    "summary": "Ulam conceived, and von Neumann and Metropolis developed, the Monte Carlo method: solving complex problems by repeated random sampling on computers, first applied to neutron diffusion at Los Alamos.",
+    "location": {
+      "place": "Los Alamos, New Mexico",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.88,
+      "lng": -106.3
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Stanisław Ulam",
+        "born": 1909,
+        "died": 1984,
+        "birthplace": {
+          "place": "Lwów (now Lviv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.84,
+          "lng": 24.03
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Lwów (now Lviv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.84,
+          "lng": 24.03,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-Jewish family of Lwów; emigrated to the US in 1935."
+      },
+      {
+        "name": "John von Neumann",
+        "born": 1903,
+        "died": 1957,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest; emigrated to the US in 1930."
+      },
+      {
+        "name": "Nicholas Metropolis",
+        "born": 1915,
+        "died": 1999,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Greek-American",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Greek immigrants."
+      }
+    ]
+  },
+  {
+    "id": "enigma-cryptanalysis",
+    "title": "Breaking the Enigma cipher",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "mathematics",
+    "summary": "Polish Cipher Bureau mathematicians Rejewski, Różycki and Zygalski broke the German Enigma machine cipher using permutation theory; in 1939 they handed their methods to Britain and France, laying the ground for Bletchley Park.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marian Rejewski",
+        "born": 1905,
+        "died": 1980,
+        "birthplace": {
+          "place": "Bromberg (now Bydgoszcz)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.12,
+          "lng": 18.01
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Bromberg (now Bydgoszcz)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.12,
+          "lng": 18.01,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jerzy Różycki",
+        "born": 1909,
+        "died": 1942,
+        "birthplace": {
+          "place": "Olshana (now Vilshana), Kiev Governorate",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.21,
+          "lng": 31.21
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Born to a Polish family living in Russian-ruled Ukraine."
+      },
+      {
+        "name": "Henryk Zygalski",
+        "born": 1908,
+        "died": 1978,
+        "birthplace": {
+          "place": "Posen (now Poznań)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.41,
+          "lng": 16.93
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Posen (now Poznań)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.41,
+          "lng": 16.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "transatlantic-radio",
+    "title": "Transatlantic radio transmission",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "communication",
+    "summary": "On 12 December 1901, Marconi reported receiving at Signal Hill, Newfoundland, the Morse letter 'S' sent from Poldhu, Cornwall, the first transatlantic radio transmission.",
+    "location": {
+      "place": "Signal Hill, St. John's, Newfoundland",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 47.57,
+      "lng": -52.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guglielmo Marconi",
+        "born": 1874,
+        "died": 1937,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian (Irish mother)",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        },
+        "heritageNote": "Italian father; mother Annie Jameson was Irish."
+      }
+    ]
+  },
+  {
+    "id": "loading-coil",
+    "title": "Telephone loading coil",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "communication",
+    "summary": "Pupin's inductive loading coils, patented in 1900 and placed at intervals along telephone lines, greatly reduced signal loss and made long-distance telephony practical before electronic amplifiers.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mihajlo Pupin",
+        "born": 1858,
+        "died": 1935,
+        "birthplace": {
+          "place": "Idvor, Banat",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 45.19,
+          "lng": 20.51
+        },
+        "ethnicity": "Serbian",
+        "heritage": {
+          "place": "Idvor, Banat",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 45.19,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "Serbian-born; emigrated to the US in 1874."
+      }
+    ]
+  },
+  {
+    "id": "telekino",
+    "title": "Telekino radio remote control",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "communication",
+    "summary": "Torres Quevedo's Telekino, patented in 1903, decoded radio signals into commands to steer a machine, one of the first radio remote controls; in 1906 he used it to guide a boat in Bilbao harbour.",
+    "location": {
+      "place": "Bilbao",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 43.26,
+      "lng": -2.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonardo Torres Quevedo",
+        "born": 1852,
+        "died": 1936,
+        "birthplace": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.15,
+          "lng": -4.04
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.15,
+          "lng": -4.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vacuum-diode",
+    "title": "Thermionic valve (vacuum diode)",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "communication",
+    "summary": "Fleming's thermionic valve, a vacuum tube with a heated filament and a plate, let current flow in only one direction and detected radio signals; it was the first practical vacuum tube and began the electronics age.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Ambrose Fleming",
+        "born": 1849,
+        "died": 1945,
+        "birthplace": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "audion-triode",
+    "title": "Audion triode",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "communication",
+    "summary": "De Forest added a control grid between the filament and plate of a vacuum tube, creating the triode; developed as an amplifier from 1912, it made radio broadcasting, long-distance telephony and early computers possible.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lee de Forest",
+        "born": 1873,
+        "died": 1961,
+        "birthplace": {
+          "place": "Council Bluffs, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.26,
+          "lng": -95.86
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "am-radio-broadcast",
+    "title": "Amplitude-modulated voice radio",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "communication",
+    "summary": "Fessenden pioneered amplitude-modulated radio, transmitting speech by radio in 1900 and, by his account, broadcasting voice and music from Brant Rock, Massachusetts, on Christmas Eve 1906.",
+    "location": {
+      "place": "Brant Rock, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.08,
+      "lng": -70.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Reginald Fessenden",
+        "born": 1866,
+        "died": 1932,
+        "birthplace": {
+          "place": "East Bolton, Quebec",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.21,
+          "lng": -72.32
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "mechanical-television",
+    "title": "Mechanical television",
+    "year": 1926,
+    "yearLabel": "1925–26",
+    "category": "communication",
+    "summary": "Using a spinning-disc mechanical scanner, Baird transmitted the first recognizable moving television images of faces and demonstrated them publicly in London on 26 January 1926.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Logie Baird",
+        "born": 1888,
+        "died": 1946,
+        "birthplace": {
+          "place": "Helensburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.0,
+          "lng": -4.73
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Helensburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.0,
+          "lng": -4.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electronic-tv-display-takayanagi",
+    "title": "Cathode-ray television display",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "communication",
+    "summary": "On 25 December 1926, Takayanagi displayed the katakana character イ on a cathode-ray-tube receiver, an early electronic television display; he is known as the father of Japanese television.",
+    "location": {
+      "place": "Hamamatsu, Shizuoka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.71,
+      "lng": 137.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kenjiro Takayanagi",
+        "born": 1899,
+        "died": 1990,
+        "birthplace": {
+          "place": "Hamamatsu, Shizuoka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.71,
+          "lng": 137.73
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Hamamatsu, Shizuoka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.71,
+          "lng": 137.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "image-dissector",
+    "title": "Electronic television camera (image dissector)",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "communication",
+    "summary": "Farnsworth transmitted the first image with a fully electronic television system, using his image dissector camera tube, in his San Francisco laboratory on 7 September 1927.",
+    "location": {
+      "place": "San Francisco, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Philo Farnsworth",
+        "born": 1906,
+        "died": 1971,
+        "birthplace": {
+          "place": "Beaver, Utah",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.28,
+          "lng": -112.64
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line (maternal grandfather was a Danish immigrant)."
+      }
+    ]
+  },
+  {
+    "id": "iconoscope",
+    "title": "Iconoscope camera tube",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "communication",
+    "summary": "Zworykin's iconoscope at RCA was the first practical electronic television camera tube; it used the charge-storage principle that Hungarian engineer Kálmán Tihanyi had patented in 1926.",
+    "location": {
+      "place": "Camden, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.93,
+      "lng": -75.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vladimir Zworykin",
+        "born": 1888,
+        "died": 1982,
+        "birthplace": {
+          "place": "Murom",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.58,
+          "lng": 42.05
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Murom",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.58,
+          "lng": 42.05,
+          "precision": "city"
+        },
+        "heritageNote": "Russian émigré; settled in the US in 1919."
+      },
+      {
+        "name": "Kálmán Tihanyi",
+        "born": 1897,
+        "died": 1947,
+        "birthplace": {
+          "place": "Üzbég (now Úľany nad Žitavou)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.1,
+          "lng": 18.22
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Üzbég (now Úľany nad Žitavou)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.1,
+          "lng": 18.22,
+          "precision": "city"
+        },
+        "heritageNote": "Born in the Kingdom of Hungary in a village now in Slovakia."
+      }
+    ]
+  },
+  {
+    "id": "color-television-gonzalez-camarena",
+    "title": "Trichromatic colour television system",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "communication",
+    "summary": "At 23, González Camarena patented a field-sequential trichromatic colour television system in Mexico (1940; US patent 1942), and he went on to pioneer colour broadcasting in Mexico.",
+    "location": {
+      "place": "Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guillermo González Camarena",
+        "born": 1917,
+        "died": 1965,
+        "birthplace": {
+          "place": "Guadalajara",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 20.67,
+          "lng": -103.35
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Guadalajara",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 20.67,
+          "lng": -103.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yagi-uda-antenna",
+    "title": "Yagi–Uda antenna",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "communication",
+    "summary": "Uda and Yagi at Tohoku Imperial University devised a highly directional antenna of a driven element with parallel parasitic rods; the Yagi–Uda design became standard for television reception and radar.",
+    "location": {
+      "place": "Sendai",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 38.27,
+      "lng": 140.87
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Shintaro Uda",
+        "born": 1896,
+        "died": 1976,
+        "birthplace": {
+          "place": "Toyama Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.7,
+          "lng": 137.21
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Toyama Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.7,
+          "lng": 137.21,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hidetsugu Yagi",
+        "born": 1886,
+        "died": 1976,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fm-radio",
+    "title": "FM radio",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "communication",
+    "summary": "Armstrong patented wide-band frequency modulation, giving radio far less static and higher fidelity than AM; he had earlier invented the regenerative and superheterodyne receiver circuits.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Howard Armstrong",
+        "born": 1890,
+        "died": 1954,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "magnetic-tape",
+    "title": "Magnetic recording tape",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "communication",
+    "summary": "Pfleumer patented magnetic recording tape, coating paper strips with iron-oxide powder; developed by AEG and BASF into the Magnetophon, it transformed sound recording and later data storage.",
+    "location": {
+      "place": "Dresden",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.05,
+      "lng": 13.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fritz Pfleumer",
+        "born": 1881,
+        "died": 1945,
+        "birthplace": {
+          "place": "Salzburg",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.81,
+          "lng": 13.06
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Salzburg",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.81,
+          "lng": 13.06,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "frequency-hopping",
+    "title": "Frequency-hopping spread spectrum",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "communication",
+    "summary": "Actress-inventor Hedy Lamarr and composer George Antheil patented frequency hopping, rapidly switching radio channels to stop the jamming of torpedo guidance; spread-spectrum methods later underpinned wireless networking.",
+    "location": {
+      "place": "Los Angeles, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hedy Lamarr",
+        "born": 1914,
+        "died": 2000,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Lwów (now Lviv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.84,
+          "lng": 24.03,
+          "precision": "city"
+        },
+        "heritageNote": "Vienna-born to a Jewish family; father came from Lemberg (Lviv), mother from Budapest."
+      },
+      {
+        "name": "George Antheil",
+        "born": 1900,
+        "died": 1959,
+        "birthplace": {
+          "place": "Trenton, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.22,
+          "lng": -74.76
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "navajo-code",
+    "title": "Navajo code",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "communication",
+    "summary": "Twenty-nine Navajo Marine recruits, including Chester Nez, built a code based on the Navajo language for US Pacific operations; never broken, it carried battlefield messages faster than cipher machines.",
+    "location": {
+      "place": "Camp Pendleton, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.3,
+      "lng": -117.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chester Nez",
+        "born": 1921,
+        "died": 2014,
+        "birthplace": {
+          "place": "Two Wells (Chichiltah), New Mexico",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.4,
+          "lng": -108.7
+        },
+        "ethnicity": "Navajo (Diné)",
+        "heritage": {
+          "place": "Navajo Nation (Diné Bikéyah)",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.68,
+          "lng": -109.05,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "information-theory",
+    "title": "Information theory",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "communication",
+    "summary": "In 'A Mathematical Theory of Communication', Shannon defined information in bits, measured it by entropy, and proved the limits of reliable transmission over noisy channels, founding the theory behind digital communication.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claude Shannon",
+        "born": 1916,
+        "died": 2001,
+        "birthplace": {
+          "place": "Petoskey, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.37,
+          "lng": -84.96
+        },
+        "ethnicity": "American (German maternal descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Mother was the daughter of German immigrants; father descended from early New Jersey settlers."
+      }
+    ]
+  },
+  {
+    "id": "geostationary-communications-satellite",
+    "title": "Geostationary communications satellite concept",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "communication",
+    "summary": "In a 1945 Wireless World article, Clarke proposed relaying radio and television worldwide via three satellites in geostationary orbit about 36,000 km above the equator, the basis of later communications satellites.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur C. Clarke",
+        "born": 1917,
+        "died": 2008,
+        "birthplace": {
+          "place": "Minehead, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": -3.48
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Minehead, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": -3.48,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "airplane",
+    "title": "Powered, controlled airplane",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "transport",
+    "summary": "On 17 December 1903, the Wright brothers made the first controlled, sustained flights of a powered, heavier-than-air aircraft; their three-axis control system remains the basis of aircraft design.",
+    "location": {
+      "place": "Kill Devil Hills, Kitty Hawk, North Carolina",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36.02,
+      "lng": -75.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wilbur Wright",
+        "born": 1867,
+        "died": 1912,
+        "birthplace": {
+          "place": "Millville, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.97,
+          "lng": -85.27
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Wright line of English colonial origin; mother of German-Swiss descent."
+      },
+      {
+        "name": "Orville Wright",
+        "born": 1871,
+        "died": 1948,
+        "birthplace": {
+          "place": "Dayton, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.76,
+          "lng": -84.19
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Wright line of English colonial origin; mother of German-Swiss descent."
+      }
+    ]
+  },
+  {
+    "id": "rigid-airship",
+    "title": "Rigid airship (Zeppelin)",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "transport",
+    "summary": "Count Zeppelin's LZ 1, a rigid aluminium-framed airship with separate gas cells, first flew over Lake Constance on 2 July 1900; Zeppelins later carried the first commercial airline passengers.",
+    "location": {
+      "place": "Manzell, Friedrichshafen (Lake Constance)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 47.66,
+      "lng": 9.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ferdinand von Zeppelin",
+        "born": 1838,
+        "died": 1917,
+        "birthplace": {
+          "place": "Konstanz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.66,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Konstanz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.66,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "santos-dumont-14-bis",
+    "title": "14-bis airplane flights",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "transport",
+    "summary": "Brazilian aviator Santos-Dumont flew his 14-bis biplane at Bagatelle, Paris, in October and November 1906, the first officially witnessed powered aeroplane flights in Europe and the first aviation records.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alberto Santos-Dumont",
+        "born": 1873,
+        "died": 1932,
+        "birthplace": {
+          "place": "Palmira (now Santos Dumont), Minas Gerais",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -21.46,
+          "lng": -43.55
+        },
+        "ethnicity": "Brazilian (French paternal descent)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandfather was a French immigrant to Brazil; mother of Portuguese-Brazilian descent."
+      }
+    ]
+  },
+  {
+    "id": "knapsack-parachute",
+    "title": "Knapsack parachute",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "transport",
+    "summary": "After witnessing a fatal air crash, Kotelnikov invented the RK-1, the first parachute packed in a compact knapsack and deployed by a ripcord, the ancestor of modern aviation parachutes.",
+    "location": {
+      "place": "St Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gleb Kotelnikov",
+        "born": 1872,
+        "died": 1944,
+        "birthplace": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "autogiro",
+    "title": "Autogiro",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "transport",
+    "summary": "Cierva's C.4 autogiro, flown at Getafe in January 1923, used a freely turning rotor for lift and hinged blades to balance it; its rotor technology paved the way for the helicopter.",
+    "location": {
+      "place": "Getafe, Madrid",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 40.31,
+      "lng": -3.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Juan de la Cierva",
+        "born": 1895,
+        "died": 1936,
+        "birthplace": {
+          "place": "Murcia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.99,
+          "lng": -1.13
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Murcia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.99,
+          "lng": -1.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "practical-helicopter",
+    "title": "Practical helicopter",
+    "year": 1936,
+    "yearLabel": "1936–39",
+    "category": "transport",
+    "summary": "Focke's Fw 61 (1936) was the first practical, fully controllable helicopter, and Sikorsky's VS-300 (1939) introduced the single main rotor with tail rotor layout used by most helicopters today.",
+    "location": {
+      "place": "Bremen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.08,
+      "lng": 8.8
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Henrich Focke",
+        "born": 1890,
+        "died": 1979,
+        "birthplace": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.8
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.8,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Igor Sikorsky",
+        "born": 1889,
+        "died": 1972,
+        "birthplace": {
+          "place": "Kiev (now Kyiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52
+        },
+        "ethnicity": "Russian (born in Kyiv)",
+        "heritage": {
+          "place": "Kiev (now Kyiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Russian family in Kiev; emigrated to the US in 1919."
+      }
+    ]
+  },
+  {
+    "id": "jet-engine",
+    "title": "Turbojet engine",
+    "year": 1937,
+    "yearLabel": "1937–39",
+    "category": "transport",
+    "summary": "Whittle in Britain and von Ohain in Germany independently developed the turbojet; Whittle's engine first ran in April 1937, and von Ohain's powered the first jet aircraft flight, the Heinkel He 178, in August 1939.",
+    "location": {
+      "place": "Rugby, Warwickshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.37,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frank Whittle",
+        "born": 1907,
+        "died": 1996,
+        "birthplace": {
+          "place": "Earlsdon, Coventry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.4,
+          "lng": -1.53
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Earlsdon, Coventry",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.4,
+          "lng": -1.53,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hans von Ohain",
+        "born": 1911,
+        "died": 1998,
+        "birthplace": {
+          "place": "Dessau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.84,
+          "lng": 12.24
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Dessau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.84,
+          "lng": 12.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-position-traffic-signal",
+    "title": "Three-position traffic signal",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "transport",
+    "summary": "Garrett Morgan patented a three-position traffic signal with a warning stage between stop and go; he had earlier invented a smoke hood used in a famous 1916 tunnel rescue in Cleveland.",
+    "location": {
+      "place": "Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Garrett Morgan",
+        "born": 1877,
+        "died": 1963,
+        "birthplace": {
+          "place": "Paris, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.21,
+          "lng": -84.25
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Kentucky to formerly enslaved parents; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "cats-eyes",
+    "title": "Cat's eye road reflectors",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "transport",
+    "summary": "Shaw patented cat's eyes, glass-bead reflectors set in self-wiping rubber housings in the road surface that guide drivers at night; they spread across British roads during wartime blackouts.",
+    "location": {
+      "place": "Halifax, Yorkshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.72,
+      "lng": -1.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Percy Shaw",
+        "born": 1890,
+        "died": 1976,
+        "birthplace": {
+          "place": "Halifax, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Halifax, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "snowmobile",
+    "title": "Tracked snow vehicle (snowmobile)",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "transport",
+    "summary": "Bombardier patented the B7, an enclosed snow vehicle with a sprocket-and-track drive and front skis, giving rural Quebec winter transport; it led to the personal Ski-Doo snowmobile (1959).",
+    "location": {
+      "place": "Valcourt, Quebec",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -72.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph-Armand Bombardier",
+        "born": 1907,
+        "died": 1964,
+        "birthplace": {
+          "place": "Valcourt, Quebec",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -72.32
+        },
+        "ethnicity": "French Canadian",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Quebec family of French colonial descent."
+      }
+    ]
+  },
+  {
+    "id": "three-point-seat-belt",
+    "title": "Three-point seat belt",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "transport",
+    "summary": "Volvo engineer Bohlin designed the three-point seat belt, restraining both chest and pelvis with a one-handed buckle; Volvo made the patent freely available, and it has saved over a million lives.",
+    "location": {
+      "place": "Gothenburg",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 57.71,
+      "lng": 11.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nils Bohlin",
+        "born": 1920,
+        "died": 2002,
+        "birthplace": {
+          "place": "Härnösand",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 62.63,
+          "lng": 17.94
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Härnösand",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 62.63,
+          "lng": 17.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "flight-data-recorder",
+    "title": "Flight data recorder ('black box')",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "transport",
+    "summary": "Warren, a chemist at Australia's Aeronautical Research Laboratories, built a prototype recorder of cockpit voices and instrument readings to help investigate air crashes, the forerunner of the 'black box'.",
+    "location": {
+      "place": "Melbourne",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Warren",
+        "born": 1925,
+        "died": 2010,
+        "birthplace": {
+          "place": "Groote Eylandt, Northern Territory",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -13.97,
+          "lng": 136.46
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "beijing-zhangjiakou-railway",
+    "title": "Beijing–Zhangjiakou Railway",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "transport",
+    "summary": "Zhan Tianyou built the first major railway designed and constructed by Chinese engineers, climbing the mountains at Badaling with a zigzag switchback; it opened in 1909, ahead of schedule and under budget.",
+    "location": {
+      "place": "Qinglongqiao, Badaling (Beijing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 40.36,
+      "lng": 116.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Zhan Tianyou",
+        "born": 1861,
+        "died": 1919,
+        "birthplace": {
+          "place": "Nanhai, Guangzhou, Guangdong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.03,
+          "lng": 113.15
+        },
+        "ethnicity": "Han Chinese (Cantonese)",
+        "heritage": {
+          "place": "Nanhai, Guangzhou, Guangdong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.03,
+          "lng": 113.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "windshield-wiper",
+    "title": "Windshield wiper",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "transport",
+    "summary": "Mary Anderson patented a hand-operated windshield wiper, a rubber-edged arm swept across the glass by a lever inside the vehicle, after seeing a streetcar driver struggle to see through sleet.",
+    "location": {
+      "place": "Birmingham, Alabama",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.52,
+      "lng": -86.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mary Anderson",
+        "born": 1866,
+        "died": 1953,
+        "birthplace": {
+          "place": "Greene County, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.84,
+          "lng": -87.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "refrigerated-truck",
+    "title": "Refrigerated truck unit",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "transport",
+    "summary": "Jones designed a compact, shock-resistant roof-mounted refrigeration unit for trucks, patented in 1940, the basis of Thermo King; it made long-distance transport of fresh food, blood and medicine practical.",
+    "location": {
+      "place": "Minneapolis, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.98,
+      "lng": -93.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frederick McKinley Jones",
+        "born": 1893,
+        "died": 1961,
+        "birthplace": {
+          "place": "Cincinnati, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -84.51
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Mixed parentage (white father, African American mother); identified as African American."
+      }
+    ]
+  },
+  {
+    "id": "kaplan-turbine",
+    "title": "Kaplan turbine",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "energy",
+    "summary": "Kaplan's propeller-type water turbine with adjustable blades runs efficiently at low heads and varying flows, opening up lowland rivers to hydroelectric power.",
+    "location": {
+      "place": "Brünn (now Brno)",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 49.2,
+      "lng": 16.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Viktor Kaplan",
+        "born": 1876,
+        "died": 1934,
+        "birthplace": {
+          "place": "Mürzzuschlag",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.61,
+          "lng": 15.67
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Mürzzuschlag",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.61,
+          "lng": 15.67,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obninsk-nuclear-power-plant",
+    "title": "First grid-connected nuclear power plant",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "energy",
+    "summary": "The Obninsk plant, built within Kurchatov's Soviet nuclear programme and directed by Blokhintsev, began supplying electricity to the grid on 27 June 1954, the first nuclear power station to do so.",
+    "location": {
+      "place": "Obninsk",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.1,
+      "lng": 36.61
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Igor Kurchatov",
+        "born": 1903,
+        "died": 1960,
+        "birthplace": {
+          "place": "Sim, Ufa Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.99,
+          "lng": 57.69
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Sim, Ufa Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.99,
+          "lng": 57.69,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Dmitry Blokhintsev",
+        "born": 1908,
+        "died": 1979,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alkaline-fuel-cell",
+    "title": "Practical hydrogen fuel cell",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "energy",
+    "summary": "Bacon demonstrated a practical 5-kilowatt hydrogen–oxygen alkaline fuel cell after decades of work; licensed to Pratt & Whitney, his design powered the Apollo spacecraft.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francis Thomas Bacon",
+        "born": 1904,
+        "died": 1992,
+        "birthplace": {
+          "place": "Billericay, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.63,
+          "lng": 0.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Billericay, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.63,
+          "lng": 0.42,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

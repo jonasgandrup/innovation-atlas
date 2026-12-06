@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "dover-sun-house",
+    "title": "Dover Sun House (solar heating)",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "energy",
+    "summary": "Telkes designed the solar heating system of the Dover Sun House, built with architect Eleanor Raymond; it stored the sun's heat in Glauber's salt, an early use of phase-change thermal storage.",
+    "location": {
+      "place": "Dover, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.25,
+      "lng": -71.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mária Telkes",
+        "born": 1900,
+        "died": 1995,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-born; emigrated to the US in 1925."
+      }
+    ]
+  },
+  {
+    "id": "moving-assembly-line",
+    "title": "Moving assembly line",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "engineering",
+    "summary": "At Ford's Highland Park plant, a moving line brought work to workers at fixed stations, cutting Model T chassis assembly from about 12 hours to about 90 minutes and making cars affordable.",
+    "location": {
+      "place": "Highland Park, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.41,
+      "lng": -83.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Henry Ford",
+        "born": 1863,
+        "died": 1947,
+        "birthplace": {
+          "place": "Springwells Township (now Dearborn), Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.32,
+          "lng": -83.18
+        },
+        "ethnicity": "Irish-American",
+        "heritage": {
+          "place": "Ballinascarthy, County Cork",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 51.67,
+          "lng": -8.86,
+          "precision": "city"
+        },
+        "heritageNote": "Father William Ford emigrated from Ballinascarthy, County Cork, during the Great Famine."
+      }
+    ]
+  },
+  {
+    "id": "stainless-steel",
+    "title": "Stainless steel",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "engineering",
+    "summary": "Seeking erosion-resistant gun barrels in Sheffield, Brearley made a steel with about 13% chromium that did not rust, leading to stainless steel cutlery, tools and countless later uses.",
+    "location": {
+      "place": "Sheffield",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.38,
+      "lng": -1.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harry Brearley",
+        "born": 1871,
+        "died": 1948,
+        "birthplace": {
+          "place": "Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -1.47
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.38,
+          "lng": -1.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ks-magnet-steel",
+    "title": "KS magnet steel",
+    "year": 1917,
+    "yearLabel": "1917",
+    "category": "engineering",
+    "summary": "Honda at Tohoku Imperial University in Sendai invented KS steel, a cobalt–tungsten–chromium alloy that held magnetism about three times better than earlier magnet steels.",
+    "location": {
+      "place": "Sendai",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 38.27,
+      "lng": 140.87
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kotaro Honda",
+        "born": 1870,
+        "died": 1954,
+        "birthplace": {
+          "place": "Okazaki, Aichi",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.95,
+          "lng": 137.17
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Okazaki, Aichi",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.95,
+          "lng": 137.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "czochralski-process",
+    "title": "Czochralski crystal-growing process",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "engineering",
+    "summary": "Czochralski discovered how to grow a single crystal by slowly pulling a seed from molten metal; his method later became the standard way to make silicon crystals for semiconductor wafers.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Czochralski",
+        "born": 1885,
+        "died": 1953,
+        "birthplace": {
+          "place": "Exin (now Kcynia)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.0,
+          "lng": 17.49
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Exin (now Kcynia)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.0,
+          "lng": 17.49,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-born; worked in Germany 1904–28, then returned to Poland."
+      }
+    ]
+  },
+  {
+    "id": "toyoda-automatic-loom",
+    "title": "Toyoda Type G automatic loom",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "engineering",
+    "summary": "Toyoda's Type G loom changed shuttles automatically without stopping and halted itself when a thread broke; selling its patent rights to Platt Brothers in 1929 helped fund the founding of Toyota's car business.",
+    "location": {
+      "place": "Nagoya",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.18,
+      "lng": 136.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sakichi Toyoda",
+        "born": 1867,
+        "died": 1930,
+        "birthplace": {
+          "place": "Yamaguchi village, Kosai, Shizuoka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.72,
+          "lng": 137.53
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Yamaguchi village, Kosai, Shizuoka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.72,
+          "lng": 137.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "radar",
+    "title": "Radar (Daventry experiment)",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "engineering",
+    "summary": "Watson-Watt and Wilkins detected an RAF bomber using radio waves reflected from a BBC transmitter at Daventry, leading to Britain's Chain Home radar network that helped win the Battle of Britain.",
+    "location": {
+      "place": "Daventry, Northamptonshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.26,
+      "lng": -1.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Watson-Watt",
+        "born": 1892,
+        "died": 1973,
+        "birthplace": {
+          "place": "Brechin, Angus",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.73,
+          "lng": -2.66
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Brechin, Angus",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.73,
+          "lng": -2.66,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Arnold Wilkins",
+        "born": 1907,
+        "died": 1985,
+        "birthplace": {
+          "place": "Chorlton-cum-Hardy, Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.44,
+          "lng": -2.28
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chorlton-cum-Hardy, Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.44,
+          "lng": -2.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cavity-magnetron",
+    "title": "Cavity magnetron",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "engineering",
+    "summary": "Randall and Boot at the University of Birmingham built a cavity magnetron producing powerful 10-cm microwaves, making compact airborne radar possible; it was shared with the US in 1940 and later powered microwave ovens.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.49,
+      "lng": -1.89
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Randall",
+        "born": 1905,
+        "died": 1984,
+        "birthplace": {
+          "place": "Newton-le-Willows, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.45,
+          "lng": -2.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newton-le-Willows, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.45,
+          "lng": -2.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Harry Boot",
+        "born": 1917,
+        "died": 1983,
+        "birthplace": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "float-glass",
+    "title": "Float glass process",
+    "year": 1959,
+    "yearLabel": "1952–59",
+    "category": "engineering",
+    "summary": "Pilkington's process floats molten glass on a bath of molten tin, giving flat, distortion-free sheets without grinding or polishing; announced in 1959, it now makes nearly all the world's window glass.",
+    "location": {
+      "place": "St Helens, Lancashire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.45,
+      "lng": -2.74
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alastair Pilkington",
+        "born": 1920,
+        "died": 1995,
+        "birthplace": {
+          "place": "Calcutta (Kolkata)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 22.57,
+          "lng": 88.36
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Calcutta to English parents."
+      }
+    ]
+  },
+  {
+    "id": "atomic-bomb",
+    "title": "Atomic bomb (Manhattan Project)",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "engineering",
+    "summary": "The Los Alamos laboratory, directed by Oppenheimer, designed the first nuclear weapons; the Trinity test on 16 July 1945 was followed by the bombings of Hiroshima and Nagasaki.",
+    "location": {
+      "place": "Los Alamos, New Mexico",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.88,
+      "lng": -106.3
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "J. Robert Oppenheimer",
+        "born": 1904,
+        "died": 1967,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hanau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.13,
+          "lng": 8.92,
+          "precision": "city"
+        },
+        "heritageNote": "Father Julius Oppenheimer was a German-Jewish immigrant from Hanau."
+      }
+    ]
+  },
+  {
+    "id": "ultrasonic-sonar",
+    "title": "Ultrasonic sonar",
+    "year": 1917,
+    "yearLabel": "1915–18",
+    "category": "engineering",
+    "summary": "Langevin, working with Constantin Chilowsky, used vibrating quartz crystals to send and receive ultrasonic pulses underwater, creating active sonar to detect submarines by their echoes.",
+    "location": {
+      "place": "Toulon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.12,
+      "lng": 5.93
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Paul Langevin",
+        "born": 1872,
+        "died": 1946,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aqualung",
+    "title": "Aqua-Lung scuba regulator",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "engineering",
+    "summary": "Cousteau and engineer Gagnan adapted a gas regulator into a demand valve that supplies compressed air at the surrounding pressure as a diver inhales, creating the first practical open-circuit scuba.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacques-Yves Cousteau",
+        "born": 1910,
+        "died": 1997,
+        "birthplace": {
+          "place": "Saint-André-de-Cubzac",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.99,
+          "lng": -0.44
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-André-de-Cubzac",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.99,
+          "lng": -0.44,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Émile Gagnan",
+        "born": 1900,
+        "died": 1979,
+        "birthplace": null,
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "French engineer at Air Liquide; exact birthplace not verified."
+      }
+    ]
+  },
+  {
+    "id": "air-conditioning",
+    "title": "Modern air conditioning",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "engineering",
+    "summary": "Carrier designed a system for a Brooklyn printing plant that controlled both temperature and humidity by passing air over chilled coils, the first modern air conditioning, later scaled up for factories and cinemas.",
+    "location": {
+      "place": "Brooklyn, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willis Carrier",
+        "born": 1876,
+        "died": 1950,
+        "birthplace": {
+          "place": "Angola, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.64,
+          "lng": -79.03
+        },
+        "ethnicity": "American (Welsh paternal descent)",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal ancestor Thomas Carrier was born in Wales and settled in Massachusetts around 1663."
+      }
+    ]
+  },
+  {
+    "id": "printed-circuit-board",
+    "title": "Printed circuit board",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "engineering",
+    "summary": "Eisler, a refugee in London, built a radio using copper foil circuits etched onto an insulating board; printed circuits were mass-produced for wartime proximity fuzes and now hold nearly all electronics.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Eisler",
+        "born": 1907,
+        "died": 1992,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Austrian-Jewish engineer who fled to Britain in 1936."
+      }
+    ]
+  },
+  {
+    "id": "ddt-insecticide",
+    "title": "DDT as an insecticide",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "agriculture",
+    "summary": "At Geigy in Basel, Müller discovered that DDT was a potent, long-lasting insecticide; it was used against crop pests, malaria and typhus, but was later restricted for harming wildlife.",
+    "location": {
+      "place": "Basel",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.56,
+      "lng": 7.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Hermann Müller",
+        "born": 1899,
+        "died": 1965,
+        "birthplace": {
+          "place": "Olten",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.35,
+          "lng": 7.9
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Olten",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.35,
+          "lng": 7.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hybrid-corn",
+    "title": "Hybrid corn",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "agriculture",
+    "summary": "Shull showed that crossing two inbred lines of maize restores vigour and gives uniform, high-yielding plants; double-cross hybrids made the method practical and multiplied US corn yields.",
+    "location": {
+      "place": "Cold Spring Harbor, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.87,
+      "lng": -73.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Harrison Shull",
+        "born": 1874,
+        "died": 1954,
+        "birthplace": {
+          "place": "Clark County, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.92,
+          "lng": -83.81
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "three-point-hitch",
+    "title": "Three-point linkage",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "agriculture",
+    "summary": "Ferguson patented a three-point hitch that attaches implements rigidly to a tractor and uses hydraulics to control their depth, making tractors safer and more useful; it is still the world standard.",
+    "location": {
+      "place": "Belfast",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.6,
+      "lng": -5.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harry Ferguson",
+        "born": 1884,
+        "died": 1960,
+        "birthplace": {
+          "place": "Growell, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.36,
+          "lng": -6.1
+        },
+        "ethnicity": "Northern Irish (Ulster Scots)",
+        "heritage": {
+          "place": "Growell, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.36,
+          "lng": -6.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aiv-silage",
+    "title": "AIV silage method",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "agriculture",
+    "summary": "Virtanen preserved fresh green fodder by adding dilute acid to stop spoilage, keeping its protein and vitamins for winter feeding of cattle; the AIV method won him the 1945 Nobel Prize in Chemistry.",
+    "location": {
+      "place": "Helsinki",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 60.17,
+      "lng": 24.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Artturi Ilmari Virtanen",
+        "born": 1895,
+        "died": 1973,
+        "birthplace": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94
+        },
+        "ethnicity": "Finnish",
+        "heritage": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shuttle-breeding-wheat",
+    "title": "Shuttle breeding of wheat",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "agriculture",
+    "summary": "In Mexico, Borlaug bred wheat in two regions each year to speed selection and breed rust-resistant varieties; adding Japanese Norin 10 dwarfing genes later produced the semi-dwarf wheats of the Green Revolution.",
+    "location": {
+      "place": "Ciudad Obregón, Sonora",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 27.48,
+      "lng": -109.93
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Norman Borlaug",
+        "born": 1914,
+        "died": 2009,
+        "birthplace": {
+          "place": "Saude, near Cresco, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.38,
+          "lng": -92.11
+        },
+        "ethnicity": "Norwegian-American",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Grandson of Norwegian immigrants to Iowa."
+      }
+    ]
+  },
+  {
+    "id": "peanut-crop-rotation",
+    "title": "Peanut crop rotation for depleted soils",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "agriculture",
+    "summary": "At Tuskegee, Carver urged Southern farmers to rotate cotton with nitrogen-fixing peanuts, cowpeas and sweet potatoes to restore exhausted soils, publishing bulletins on growing and using these crops.",
+    "location": {
+      "place": "Tuskegee, Alabama",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.43,
+      "lng": -85.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Washington Carver",
+        "born": 1864,
+        "died": 1943,
+        "birthplace": {
+          "place": "Diamond, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.99,
+          "lng": -94.32
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Born into slavery in Missouri; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "powered-vacuum-cleaner",
+    "title": "Powered vacuum cleaner",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "everyday",
+    "summary": "Booth patented a powered suction cleaner that drew dust through a cloth filter; his large horse-drawn machine, nicknamed 'Puffing Billy', was parked outside buildings and cleaned them through long hoses.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hubert Cecil Booth",
+        "born": 1871,
+        "died": 1955,
+        "birthplace": {
+          "place": "Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "landlords-game",
+    "title": "The Landlord's Game",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "everyday",
+    "summary": "Magie patented a board game in which players buy property and charge rent, designed to show how land monopoly enriches landlords; it was the forerunner of Monopoly.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lizzie Magie",
+        "born": 1866,
+        "died": 1948,
+        "birthplace": {
+          "place": "Macomb, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.46,
+          "lng": -90.67
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "neon-lighting",
+    "title": "Neon lighting",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "everyday",
+    "summary": "Claude, who obtained neon as a by-product of liquefying air, showed neon tube lamps at the 1910 Paris Motor Show; their glowing red light soon spread to advertising signs worldwide.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georges Claude",
+        "born": 1870,
+        "died": 1960,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zipper",
+    "title": "Modern zipper",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "everyday",
+    "summary": "Swedish-American engineer Sundback designed the modern zipper, with interlocking teeth meshed by a slider, and a machine to make it; it spread to boots, clothing and bags.",
+    "location": {
+      "place": "Hoboken, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.74,
+      "lng": -74.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gideon Sundback",
+        "born": 1880,
+        "died": 1954,
+        "birthplace": {
+          "place": "Ödestugu, Jönköping County",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.67,
+          "lng": 14.25
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Ödestugu, Jönköping County",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.67,
+          "lng": 14.25,
+          "precision": "city"
+        },
+        "heritageNote": "Swedish-born; emigrated to the US in 1905."
+      }
+    ]
+  },
+  {
+    "id": "theremin",
+    "title": "Theremin",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "everyday",
+    "summary": "Theremin invented an electronic instrument played without being touched: the hands' distance from two antennas controls pitch and volume; it was one of the first electronic musical instruments.",
+    "location": {
+      "place": "Petrograd (St Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leon Theremin",
+        "born": 1896,
+        "died": 1993,
+        "birthplace": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Russian (French Huguenot ancestry)",
+        "heritage": {
+          "place": "St Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "permanent-wave-machine",
+    "title": "Permanent wave machine",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "everyday",
+    "summary": "Joyner, an instructor for Madam C. J. Walker's beauty company in Chicago, patented a machine to curl or straighten hair with heated rods, one of the first patents granted to an African American woman.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marjorie Joyner",
+        "born": 1896,
+        "died": 1994,
+        "birthplace": {
+          "place": "Monterey, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.41,
+          "lng": -79.58
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "leica-35mm-camera",
+    "title": "Leica 35 mm camera",
+    "year": 1913,
+    "yearLabel": "1913–25",
+    "category": "everyday",
+    "summary": "Barnack at Leitz in Wetzlar built a small camera using 35 mm cinema film; launched as the Leica I in 1925, it made the 35 mm format the standard for photography.",
+    "location": {
+      "place": "Wetzlar",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.56,
+      "lng": 8.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Oskar Barnack",
+        "born": 1879,
+        "died": 1936,
+        "birthplace": {
+          "place": "Lynow, Brandenburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.04,
+          "lng": 13.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lynow, Brandenburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.04,
+          "lng": 13.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ballpoint-pen",
+    "title": "Ballpoint pen",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "everyday",
+    "summary": "László Bíró and his brother György, a chemist, patented a pen with a rolling ball and quick-drying ink; after they moved to Argentina it was mass-produced, and 'birome' is still its name there.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "László Bíró",
+        "born": 1899,
+        "died": 1985,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish journalist; emigrated to Argentina in 1940."
+      }
+    ]
+  },
+  {
+    "id": "instant-noodles",
+    "title": "Instant noodles",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "everyday",
+    "summary": "In his backyard shed in Ikeda, Osaka, Ando invented Chicken Ramen, the first instant noodles, by flash-frying seasoned noodles so they cook in hot water in minutes; billions of servings are now eaten each year.",
+    "location": {
+      "place": "Ikeda, Osaka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.82,
+      "lng": 135.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Momofuku Ando",
+        "born": 1910,
+        "died": 2007,
+        "birthplace": {
+          "place": "Puzi, Chiayi",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 23.46,
+          "lng": 120.24
+        },
+        "ethnicity": "Taiwanese (Han Chinese)",
+        "heritage": {
+          "place": "Puzi, Chiayi",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 23.46,
+          "lng": 120.24,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Japanese-ruled Taiwan; moved to Japan and later took Japanese citizenship."
+      }
+    ]
+  },
+  {
+    "id": "microwave-oven",
+    "title": "Microwave oven",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "everyday",
+    "summary": "At Raytheon, Spencer noticed a chocolate bar melting near a radar magnetron and patented cooking with microwaves; the first commercial microwave oven, the Radarange, followed in 1947.",
+    "location": {
+      "place": "Waltham, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Percy Spencer",
+        "born": 1894,
+        "died": 1970,
+        "birthplace": {
+          "place": "Howland, Maine",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.24,
+          "lng": -68.66
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "instant-camera",
+    "title": "Instant camera",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "everyday",
+    "summary": "Land demonstrated one-step photography that developed a print inside the camera in about a minute; Polaroid's first instant camera, the Model 95, went on sale in 1948.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin H. Land",
+        "born": 1909,
+        "died": 1991,
+        "birthplace": {
+          "place": "Bridgeport, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.19,
+          "lng": -73.2
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.0,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family of Eastern European origin; ancestral town not documented."
+      }
+    ]
+  },
+  {
+    "id": "xerography",
+    "title": "Xerography (photocopying)",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "everyday",
+    "summary": "In Astoria, Queens, Carlson made the first dry electrostatic copy using a charged, light-sensitive plate and powder; after years of rejections, the process led to the Xerox 914 copier in 1959.",
+    "location": {
+      "place": "Astoria, Queens, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.77,
+      "lng": -73.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chester Carlson",
+        "born": 1906,
+        "died": 1968,
+        "birthplace": {
+          "place": "Seattle, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.33
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "velcro",
+    "title": "Velcro hook-and-loop fastener",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "everyday",
+    "summary": "Inspired by burdock burrs that stuck to his dog's fur, de Mestral developed a fastener of tiny nylon hooks and loops, patented in 1955 as Velcro.",
+    "location": {
+      "place": "Lausanne",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.52,
+      "lng": 6.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George de Mestral",
+        "born": 1907,
+        "died": 1990,
+        "birthplace": {
+          "place": "Lausanne",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.52,
+          "lng": 6.63
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Lausanne",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.52,
+          "lng": 6.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lego-brick",
+    "title": "LEGO brick",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "everyday",
+    "summary": "The LEGO company in Billund patented its interlocking plastic brick with studs on top and tubes underneath, giving a firm 'clutch power' grip; the design is still compatible with bricks made today.",
+    "location": {
+      "place": "Billund",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.73,
+      "lng": 9.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ole Kirk Christiansen",
+        "born": 1891,
+        "died": 1958,
+        "birthplace": {
+          "place": "Filskov",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.84,
+          "lng": 9.04
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Filskov",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.84,
+          "lng": 9.04,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Godtfred Kirk Christiansen",
+        "born": 1920,
+        "died": 1995,
+        "birthplace": {
+          "place": "Billund",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.73,
+          "lng": 9.12
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Billund",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.73,
+          "lng": 9.12,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

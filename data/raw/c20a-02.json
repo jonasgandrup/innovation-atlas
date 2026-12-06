@@ -1,0 +1,1968 @@
+[
+  {
+    "id": "expanding-universe",
+    "title": "Expanding universe (Hubble–Lemaître law)",
+    "year": 1929,
+    "yearLabel": "1927–29",
+    "category": "astronomy",
+    "summary": "Lemaître (1927) and Hubble (1929) showed that galaxies recede at speeds proportional to their distance, revealing an expanding universe; Lemaître then proposed its origin in a 'primeval atom', the seed of Big Bang theory.",
+    "location": {
+      "place": "Mount Wilson Observatory, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.22,
+      "lng": -118.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Georges Lemaître",
+        "born": 1894,
+        "died": 1966,
+        "birthplace": {
+          "place": "Charleroi",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.41,
+          "lng": 4.44
+        },
+        "ethnicity": "Belgian (Walloon)",
+        "heritage": {
+          "place": "Charleroi",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.41,
+          "lng": 4.44,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Edwin Hubble",
+        "born": 1889,
+        "died": 1953,
+        "birthplace": {
+          "place": "Marshfield, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.34,
+          "lng": -92.91
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "radio-astronomy",
+    "title": "Radio astronomy",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "astronomy",
+    "summary": "Investigating static that disturbed transatlantic radio telephony, Jansky traced a steady hiss to the centre of the Milky Way, the first detection of radio waves from space.",
+    "location": {
+      "place": "Holmdel, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Jansky",
+        "born": 1905,
+        "died": 1950,
+        "birthplace": {
+          "place": "Norman, Oklahoma",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.22,
+          "lng": -97.44
+        },
+        "ethnicity": "American (Czech descent)",
+        "heritage": {
+          "place": "Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.82,
+          "lng": 15.47,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandparents were Czech immigrants to Wisconsin."
+      }
+    ]
+  },
+  {
+    "id": "dark-matter",
+    "title": "Dark matter inferred",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "astronomy",
+    "summary": "Measuring galaxy speeds in the Coma Cluster, Zwicky found far too little visible mass to hold it together and inferred unseen 'dark matter', a problem still central to cosmology.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.15,
+      "lng": -118.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fritz Zwicky",
+        "born": 1898,
+        "died": 1974,
+        "birthplace": {
+          "place": "Varna",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 43.21,
+          "lng": 27.91
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Mollis, Glarus",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.09,
+          "lng": 9.07,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Bulgaria to a Swiss father from Mollis, Glarus; kept Swiss citizenship all his life."
+      }
+    ]
+  },
+  {
+    "id": "big-bang-nucleosynthesis",
+    "title": "Big Bang nucleosynthesis",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "astronomy",
+    "summary": "Alpher and Gamow's 'αβγ' paper argued that light elements formed in the hot, dense early universe; Alpher and Robert Herman also predicted leftover radiation, found in 1965 as the cosmic microwave background.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ralph Alpher",
+        "born": 1921,
+        "died": 2007,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vitebsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 55.19,
+          "lng": 30.2,
+          "precision": "city"
+        },
+        "heritageNote": "Father Samuel Alpher was a Jewish immigrant from Vitebsk (Russian Empire)."
+      },
+      {
+        "name": "George Gamow",
+        "born": 1904,
+        "died": 1968,
+        "birthplace": {
+          "place": "Odessa (now Odesa)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.72
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Odessa (now Odesa)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.72,
+          "precision": "city"
+        },
+        "heritageNote": "Russian family of Odessa; left the USSR in 1933 and settled in the US."
+      }
+    ]
+  },
+  {
+    "id": "stellar-nucleosynthesis-b2fh",
+    "title": "Stellar nucleosynthesis (B²FH)",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "astronomy",
+    "summary": "The 'B²FH' paper explained how nearly all chemical elements heavier than helium are forged by nuclear reactions inside stars and supernovae, founding the theory of stellar nucleosynthesis.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.15,
+      "lng": -118.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Margaret Burbidge",
+        "born": 1919,
+        "died": 2020,
+        "birthplace": {
+          "place": "Davenport, Stockport",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.39,
+          "lng": -2.16
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Davenport, Stockport",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.39,
+          "lng": -2.16,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Geoffrey Burbidge",
+        "born": 1925,
+        "died": 2010,
+        "birthplace": {
+          "place": "Chipping Norton, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.94,
+          "lng": -1.55
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chipping Norton, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.94,
+          "lng": -1.55,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "William A. Fowler",
+        "born": 1911,
+        "died": 1995,
+        "birthplace": {
+          "place": "Pittsburgh",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -79.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Fred Hoyle",
+        "born": 1915,
+        "died": 2001,
+        "birthplace": {
+          "place": "Gilstead, Bingley, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.85,
+          "lng": -1.82
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Gilstead, Bingley, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.85,
+          "lng": -1.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "milankovitch-cycles",
+    "title": "Milankovitch cycles",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "astronomy",
+    "summary": "Milanković calculated how slow cycles in Earth's orbital eccentricity, axial tilt and precession change the sunlight reaching high latitudes, giving an astronomical explanation of the ice ages.",
+    "location": {
+      "place": "Belgrade",
+      "country": "Serbia",
+      "iso2": "RS",
+      "lat": 44.79,
+      "lng": 20.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Milutin Milanković",
+        "born": 1879,
+        "died": 1958,
+        "birthplace": {
+          "place": "Dalj",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.48,
+          "lng": 18.98
+        },
+        "ethnicity": "Serbian",
+        "heritage": {
+          "place": "Dalj",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.48,
+          "lng": 18.98,
+          "precision": "city"
+        },
+        "heritageNote": "From the long-established Serb community of Dalj, then Austria-Hungary (now Croatia)."
+      }
+    ]
+  },
+  {
+    "id": "rocket-equation",
+    "title": "Rocket equation and spaceflight theory",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "astronomy",
+    "summary": "In 'Exploration of Outer Space by Means of Reaction Devices', Tsiolkovsky derived the rocket equation linking speed to exhaust velocity and mass ratio, and proposed liquid-fuelled, multi-stage rockets.",
+    "location": {
+      "place": "Kaluga",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.51,
+      "lng": 36.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Konstantin Tsiolkovsky",
+        "born": 1857,
+        "died": 1935,
+        "birthplace": {
+          "place": "Izhevskoye, Ryazan Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.47,
+          "lng": 40.53
+        },
+        "ethnicity": "Russian (Polish paternal line)",
+        "heritage": {
+          "place": "Izhevskoye, Ryazan Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.47,
+          "lng": 40.53,
+          "precision": "city"
+        },
+        "heritageNote": "Father of Polish noble descent, mother Russian; he lived and identified as Russian."
+      }
+    ]
+  },
+  {
+    "id": "liquid-fuel-rocket",
+    "title": "Liquid-fuelled rocket",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "astronomy",
+    "summary": "Goddard launched the first liquid-fuelled rocket, burning gasoline and liquid oxygen, at Auburn, Massachusetts, on 16 March 1926; the brief flight proved the principle behind modern rocketry.",
+    "location": {
+      "place": "Auburn, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.19,
+      "lng": -71.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert H. Goddard",
+        "born": 1882,
+        "died": 1945,
+        "birthplace": {
+          "place": "Worcester, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.26,
+          "lng": -71.8
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "v2-rocket",
+    "title": "V-2 ballistic rocket",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "astronomy",
+    "summary": "Developed by von Braun's team, the V-2 was the first long-range ballistic missile and in 1944 the first human-made object to reach space; built with concentration-camp forced labour, it later seeded US and Soviet rocketry.",
+    "location": {
+      "place": "Peenemünde",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.14,
+      "lng": 13.77
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wernher von Braun",
+        "born": 1912,
+        "died": 1977,
+        "birthplace": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wirsitz (now Wyrzysk)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.15,
+          "lng": 17.27,
+          "precision": "city"
+        },
+        "heritageNote": "Prussian noble family; born in Wirsitz, then Germany (now Poland)."
+      }
+    ]
+  },
+  {
+    "id": "sputnik-1",
+    "title": "Sputnik 1, first artificial satellite",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "astronomy",
+    "summary": "Launched on 4 October 1957 on Korolev's R-7 rocket, Sputnik 1 was the first artificial satellite; its radio beeps opened the space age and set off the US–Soviet space race.",
+    "location": {
+      "place": "Baikonur Cosmodrome (Tyuratam)",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sergei Korolev",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66
+        },
+        "ethnicity": "Russian-Ukrainian",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine."
+      }
+    ]
+  },
+  {
+    "id": "haber-bosch-process",
+    "title": "Haber–Bosch ammonia synthesis",
+    "year": 1909,
+    "yearLabel": "1909–13",
+    "category": "chemistry",
+    "summary": "Haber synthesized ammonia from atmospheric nitrogen and hydrogen over a catalyst at high pressure (1909), and Bosch scaled it up at BASF by 1913; the fertilizer it supplies now feeds roughly half of humanity.",
+    "location": {
+      "place": "Karlsruhe",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.01,
+      "lng": 8.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Fritz Haber",
+        "born": 1868,
+        "died": 1934,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Breslau (now Wrocław, Poland); converted to Christianity in 1892."
+      },
+      {
+        "name": "Carl Bosch",
+        "born": 1874,
+        "died": 1940,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "birkeland-eyde-process",
+    "title": "Birkeland–Eyde nitrogen fixation",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "chemistry",
+    "summary": "Birkeland and Eyde fixed atmospheric nitrogen as nitric oxide in a magnetically spread electric arc powered by cheap hydroelectricity; the first industrial nitrogen fixation for fertilizer, it founded Norsk Hydro.",
+    "location": {
+      "place": "Christiania (now Oslo)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kristian Birkeland",
+        "born": 1867,
+        "died": 1917,
+        "birthplace": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sam Eyde",
+        "born": 1866,
+        "died": 1940,
+        "birthplace": {
+          "place": "Arendal",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 58.46,
+          "lng": 8.77
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Arendal",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 58.46,
+          "lng": 8.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bakelite",
+    "title": "Bakelite, first fully synthetic plastic",
+    "year": 1907,
+    "yearLabel": "1907",
+    "category": "engineering",
+    "summary": "Baekeland's phenol-formaldehyde resin was the first fully synthetic plastic; heat-resistant and electrically insulating, it was moulded into telephones, radios and countless everyday goods.",
+    "location": {
+      "place": "Yonkers, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.93,
+      "lng": -73.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leo Baekeland",
+        "born": 1863,
+        "died": 1944,
+        "birthplace": {
+          "place": "Ghent",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.05,
+          "lng": 3.72
+        },
+        "ethnicity": "Belgian (Flemish)",
+        "heritage": {
+          "place": "Ghent",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.05,
+          "lng": 3.72,
+          "precision": "city"
+        },
+        "heritageNote": "Belgian-born; emigrated to the US in 1889."
+      }
+    ]
+  },
+  {
+    "id": "nylon",
+    "title": "Nylon",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "engineering",
+    "summary": "Carothers' team at DuPont created nylon 6,6, the first commercially successful fully synthetic fibre; launched in stockings in 1939, it soon replaced silk in parachutes and many textiles.",
+    "location": {
+      "place": "Wilmington, Delaware",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.74,
+      "lng": -75.55
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wallace Carothers",
+        "born": 1896,
+        "died": 1937,
+        "birthplace": {
+          "place": "Burlington, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.81,
+          "lng": -91.11
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "ziegler-natta-catalysts",
+    "title": "Ziegler–Natta catalysts",
+    "year": 1953,
+    "yearLabel": "1953–54",
+    "category": "chemistry",
+    "summary": "Ziegler's organometallic catalysts polymerized ethylene at low pressure (1953) and Natta used them to make ordered polypropylene (1954), making these cheap plastics practical on a vast scale.",
+    "location": {
+      "place": "Mülheim an der Ruhr",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.43,
+      "lng": 6.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Karl Ziegler",
+        "born": 1898,
+        "died": 1973,
+        "birthplace": {
+          "place": "Helsa, near Kassel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.26,
+          "lng": 9.69
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Helsa, near Kassel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.26,
+          "lng": 9.69,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Giulio Natta",
+        "born": 1903,
+        "died": 1979,
+        "birthplace": {
+          "place": "Imperia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.89,
+          "lng": 8.03
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Imperia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.89,
+          "lng": 8.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ph-scale",
+    "title": "pH scale",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "chemistry",
+    "summary": "At the Carlsberg Laboratory, Sørensen introduced pH, the negative logarithm of hydrogen-ion concentration, giving chemists, biologists and brewers a simple measure of acidity.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Søren P. L. Sørensen",
+        "born": 1868,
+        "died": 1939,
+        "birthplace": {
+          "place": "Havrebjerg, Zealand",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.43,
+          "lng": 11.37
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Havrebjerg, Zealand",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.43,
+          "lng": 11.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chromatography",
+    "title": "Chromatography",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "chemistry",
+    "summary": "Tsvet separated plant pigments by washing an extract through a column of chalk powder, where they formed coloured bands; he named the technique chromatography, now fundamental to chemical analysis.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikhail Tsvet",
+        "born": 1872,
+        "died": 1919,
+        "birthplace": {
+          "place": "Asti",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.9,
+          "lng": 8.21
+        },
+        "ethnicity": "Russian (Italian mother)",
+        "heritage": {
+          "place": "Russia",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.0,
+          "lng": 38.0,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Italy to a Russian official father and an Italian mother; raised in Geneva, worked in Warsaw."
+      }
+    ]
+  },
+  {
+    "id": "polarography",
+    "title": "Polarography",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "chemistry",
+    "summary": "Heyrovský's polarography measures the current through a dropping-mercury electrode as voltage rises, identifying and quantifying dissolved substances; it founded modern electroanalytical chemistry.",
+    "location": {
+      "place": "Prague",
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "lat": 50.08,
+      "lng": 14.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jaroslav Heyrovský",
+        "born": 1890,
+        "died": 1967,
+        "birthplace": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44
+        },
+        "ethnicity": "Czech",
+        "heritage": {
+          "place": "Prague",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 50.08,
+          "lng": 14.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "radiocarbon-dating",
+    "title": "Radiocarbon dating",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "chemistry",
+    "summary": "Libby showed that the steady decay of carbon-14 in dead organisms can date organic material up to tens of thousands of years old, revolutionizing archaeology and geology.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Willard Libby",
+        "born": 1908,
+        "died": 1980,
+        "birthplace": {
+          "place": "Grand Valley, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.45,
+          "lng": -108.05
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "plutonium",
+    "title": "Plutonium (element 94)",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "chemistry",
+    "summary": "Seaborg, with Edwin McMillan, Joseph Kennedy and Arthur Wahl, produced and identified plutonium at Berkeley; it became a nuclear fuel, and Seaborg later recast the periodic table with the actinide series.",
+    "location": {
+      "place": "Berkeley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Glenn T. Seaborg",
+        "born": 1912,
+        "died": 1999,
+        "birthplace": {
+          "place": "Ishpeming, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 46.49,
+          "lng": -87.67
+        },
+        "ethnicity": "Swedish-American",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Mother was a Swedish immigrant and his father's parents were Swedish."
+      }
+    ]
+  },
+  {
+    "id": "technetium",
+    "title": "Technetium, first artificial element",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "chemistry",
+    "summary": "Analysing molybdenum irradiated in Lawrence's cyclotron, Perrier and Segrè identified element 43, technetium, the first artificially produced element; its isotope Tc-99m is now the most used medical tracer.",
+    "location": {
+      "place": "Palermo",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 38.12,
+      "lng": 13.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carlo Perrier",
+        "born": 1886,
+        "died": 1948,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Emilio Segrè",
+        "born": 1905,
+        "died": 1989,
+        "birthplace": {
+          "place": "Tivoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.96,
+          "lng": 12.8
+        },
+        "ethnicity": "Italian Jewish",
+        "heritage": {
+          "place": "Tivoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.96,
+          "lng": 12.8,
+          "precision": "city"
+        },
+        "heritageNote": "Italian-Jewish family; emigrated to the US in 1938."
+      }
+    ]
+  },
+  {
+    "id": "francium",
+    "title": "Francium (element 87)",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "chemistry",
+    "summary": "While purifying actinium at the Curie Institute, Perey discovered francium, the last element found in nature; in 1962 she became the first woman elected to the French Academy of Sciences (as a corresponding member).",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marguerite Perey",
+        "born": 1909,
+        "died": 1975,
+        "birthplace": {
+          "place": "Villemomble",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.88,
+          "lng": 2.51
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Villemomble",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.88,
+          "lng": 2.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "triphenylmethyl-radical",
+    "title": "Stable organic free radical",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "chemistry",
+    "summary": "Trying to make hexaphenylethane, Gomberg obtained the triphenylmethyl radical, the first stable organic free radical, proving that carbon can exist with only three bonds and founding radical chemistry.",
+    "location": {
+      "place": "Ann Arbor, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Moses Gomberg",
+        "born": 1866,
+        "died": 1947,
+        "birthplace": {
+          "place": "Yelisavetgrad (now Kropyvnytskyi)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.51,
+          "lng": 32.26
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Yelisavetgrad (now Kropyvnytskyi)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.51,
+          "lng": 32.26,
+          "precision": "city"
+        },
+        "heritageNote": "Russian-Jewish family; fled to the US in 1884."
+      }
+    ]
+  },
+  {
+    "id": "alpha-helix",
+    "title": "Alpha helix and beta sheet",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "biology",
+    "summary": "Pauling, Corey and Branson proposed the alpha helix and the beta sheet, the main structural motifs of proteins, deduced from precise bond geometries; X-ray studies soon confirmed them.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.15,
+      "lng": -118.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Linus Pauling",
+        "born": 1901,
+        "died": 1994,
+        "birthplace": {
+          "place": "Portland, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandparents were German immigrants."
+      },
+      {
+        "name": "Robert Corey",
+        "born": 1897,
+        "died": 1971,
+        "birthplace": {
+          "place": "Springfield, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.1,
+          "lng": -72.59
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Herman Branson",
+        "born": 1914,
+        "died": 1995,
+        "birthplace": {
+          "place": "Pocahontas, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.31,
+          "lng": -81.34
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "isotopes",
+    "title": "Isotopes and the displacement law",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "chemistry",
+    "summary": "Soddy and Fajans formulated the radioactive displacement law and showed that chemically identical elements can have different atomic weights; Soddy named them isotopes.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederick Soddy",
+        "born": 1877,
+        "died": 1956,
+        "birthplace": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eastbourne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.77,
+          "lng": 0.28,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Kazimierz Fajans",
+        "born": 1887,
+        "died": 1975,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Polish-Jewish chemist; emigrated to the US in 1936."
+      }
+    ]
+  },
+  {
+    "id": "radioactive-tracers",
+    "title": "Radioactive tracers",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "chemistry",
+    "summary": "Hevesy and Friedrich Paneth used radioactive lead to follow the behaviour of ordinary lead, inventing the tracer method later used to track chemical and biological processes and in nuclear medicine.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George de Hevesy",
+        "born": 1885,
+        "died": 1966,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian (Jewish descent)",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "umami-msg",
+    "title": "Umami and monosodium glutamate",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "chemistry",
+    "summary": "Ikeda identified glutamate as the source of the savoury taste of kombu seaweed broth, named the taste umami, and patented monosodium glutamate (MSG) as a seasoning.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kikunae Ikeda",
+        "born": 1864,
+        "died": 1936,
+        "birthplace": {
+          "place": "Kyoto",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kyoto",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fischer-tropsch-process",
+    "title": "Fischer–Tropsch synthesis",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "energy",
+    "summary": "At the Kaiser Wilhelm Institute for Coal Research, Fischer and Tropsch converted carbon monoxide and hydrogen into liquid hydrocarbons over metal catalysts, a route to synthetic fuels still used today.",
+    "location": {
+      "place": "Mülheim an der Ruhr",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.43,
+      "lng": 6.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Franz Fischer",
+        "born": 1877,
+        "died": 1947,
+        "birthplace": {
+          "place": "Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.99,
+          "lng": 7.84
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.99,
+          "lng": 7.84,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hans Tropsch",
+        "born": 1889,
+        "died": 1935,
+        "birthplace": {
+          "place": "Plan (now Planá), Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.87,
+          "lng": 12.74
+        },
+        "ethnicity": "Bohemian German",
+        "heritage": {
+          "place": "Plan (now Planá), Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.87,
+          "lng": 12.74,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking family of western Bohemia, then Austria-Hungary (now Czech Republic)."
+      }
+    ]
+  },
+  {
+    "id": "abe-fermentation",
+    "title": "Acetone–butanol fermentation",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "chemistry",
+    "summary": "Weizmann isolated a bacterium, Clostridium acetobutylicum, that ferments starch into acetone, butanol and ethanol; it supplied Britain's acetone for explosives in World War I and pioneered industrial biotechnology.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chaim Weizmann",
+        "born": 1874,
+        "died": 1952,
+        "birthplace": {
+          "place": "Motal, near Pinsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 52.31,
+          "lng": 25.6
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Motal, near Pinsk",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 52.31,
+          "lng": 25.6,
+          "precision": "city"
+        },
+        "heritageNote": "Born in the Pale of Settlement (now Belarus); worked in Britain; later first President of Israel."
+      }
+    ]
+  },
+  {
+    "id": "hou-process",
+    "title": "Hou's process for soda ash",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "chemistry",
+    "summary": "Hou Debang's combined process improved the Solvay method by co-producing sodium carbonate and ammonium chloride fertilizer, using salt far more efficiently; it was developed by China's Yongli company in wartime Sichuan.",
+    "location": {
+      "place": "Wutongqiao, Leshan, Sichuan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.41,
+      "lng": 103.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hou Debang",
+        "born": 1890,
+        "died": 1974,
+        "birthplace": {
+          "place": "Fuzhou, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 26.07,
+          "lng": 119.3
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Fuzhou, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 26.07,
+          "lng": 119.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "frontier-orbital-theory",
+    "title": "Frontier molecular orbital theory",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "chemistry",
+    "summary": "Fukui showed that chemical reactivity is governed largely by the highest occupied and lowest unoccupied molecular orbitals, the 'frontier orbitals'; he became Asia's first Nobel laureate in chemistry.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kenichi Fukui",
+        "born": 1918,
+        "died": 1998,
+        "birthplace": {
+          "place": "Nara",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.8
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nara",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b12-structure",
+    "title": "Structure of vitamin B12",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "chemistry",
+    "summary": "Using X-ray crystallography and early computers, Hodgkin solved the complex structure of vitamin B12, after penicillin in 1945, showing the method could decode large biological molecules.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dorothy Crowfoot Hodgkin",
+        "born": 1910,
+        "died": 1994,
+        "birthplace": {
+          "place": "Cairo",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.04,
+          "lng": 31.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Cairo to English parents working in Egypt."
+      }
+    ]
+  },
+  {
+    "id": "mendel-rediscovery",
+    "title": "Rediscovery of Mendel's laws",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "biology",
+    "summary": "Hugo de Vries, Carl Correns and Erich von Tschermak independently rediscovered Gregor Mendel's forgotten laws of inheritance in 1900, launching the science of genetics.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hugo de Vries",
+        "born": 1848,
+        "died": 1935,
+        "birthplace": {
+          "place": "Haarlem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.38,
+          "lng": 4.64
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Haarlem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.38,
+          "lng": 4.64,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Carl Correns",
+        "born": 1864,
+        "died": 1933,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Erich von Tschermak",
+        "born": 1871,
+        "died": 1962,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "conditioned-reflex",
+    "title": "Conditioned reflex",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "biology",
+    "summary": "Studying digestion in dogs, Pavlov showed that a neutral stimulus repeatedly paired with food comes to trigger salivation on its own, the conditioned reflex, a foundation of behavioural science.",
+    "location": {
+      "place": "St Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ivan Pavlov",
+        "born": 1849,
+        "died": 1936,
+        "birthplace": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "secretin-hormones",
+    "title": "Secretin, the first hormone",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "biology",
+    "summary": "Bayliss and Starling found that the intestine releases secretin into the blood to stimulate the pancreas, the first hormone identified; Starling coined the word 'hormone' in 1905.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Bayliss",
+        "born": 1860,
+        "died": 1924,
+        "birthplace": {
+          "place": "Wolverhampton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.59,
+          "lng": -2.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wolverhampton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.59,
+          "lng": -2.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ernest Starling",
+        "born": 1866,
+        "died": 1927,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chromosome-theory-of-inheritance",
+    "title": "Chromosome theory of inheritance",
+    "year": 1902,
+    "yearLabel": "1902–03",
+    "category": "biology",
+    "summary": "Sutton and Boveri independently proposed that chromosomes carry Mendel's hereditary factors, explaining inheritance through the behaviour of chromosomes during cell division.",
+    "location": {
+      "place": "Würzburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.79,
+      "lng": 9.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Walter Sutton",
+        "born": 1877,
+        "died": 1916,
+        "birthplace": {
+          "place": "Utica, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.1,
+          "lng": -75.23
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Theodor Boveri",
+        "born": 1862,
+        "died": 1915,
+        "birthplace": {
+          "place": "Bamberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.89,
+          "lng": 10.89
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bamberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.89,
+          "lng": 10.89,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sex-chromosomes",
+    "title": "Sex determination by chromosomes",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "biology",
+    "summary": "Studying mealworms, Nettie Stevens showed that sex is determined by chromosomes, males carrying a small Y with an X and females two Xs, one of the first links between a trait and a specific chromosome.",
+    "location": {
+      "place": "Bryn Mawr, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.02,
+      "lng": -75.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nettie Stevens",
+        "born": 1861,
+        "died": 1912,
+        "birthplace": {
+          "place": "Cavendish, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.38,
+          "lng": -72.61
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "sex-linked-inheritance",
+    "title": "Sex-linked inheritance in fruit flies",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "biology",
+    "summary": "In his 'fly room' at Columbia, Morgan found a white-eyed fruit fly whose trait was inherited with the X chromosome, showing that genes lie on chromosomes and making Drosophila the model organism of genetics.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Hunt Morgan",
+        "born": 1866,
+        "died": 1945,
+        "birthplace": {
+          "place": "Lexington, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.04,
+          "lng": -84.5
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "hardy-weinberg-principle",
+    "title": "Hardy–Weinberg principle",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "biology",
+    "summary": "Hardy and Weinberg independently showed that allele and genotype frequencies stay constant across generations unless evolutionary forces act, the founding principle of population genetics.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "G. H. Hardy",
+        "born": 1877,
+        "died": 1947,
+        "birthplace": {
+          "place": "Cranleigh, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.14,
+          "lng": -0.49
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cranleigh, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.14,
+          "lng": -0.49,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Wilhelm Weinberg",
+        "born": 1862,
+        "died": 1937,
+        "birthplace": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lactobacillus-bulgaricus",
+    "title": "Yogurt bacterium (Lactobacillus bulgaricus)",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "biology",
+    "summary": "Examining Bulgarian yogurt in Geneva, medical student Stamen Grigorov identified the rod-shaped bacterium that ferments it, now known as Lactobacillus delbrueckii subsp. bulgaricus.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stamen Grigorov",
+        "born": 1878,
+        "died": 1945,
+        "birthplace": {
+          "place": "Studen Izvor, Pernik Province",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 42.9,
+          "lng": 22.7
+        },
+        "ethnicity": "Bulgarian",
+        "heritage": {
+          "place": "Studen Izvor, Pernik Province",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 42.9,
+          "lng": 22.7,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

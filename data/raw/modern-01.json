@@ -1,0 +1,2152 @@
+[
+ {
+  "id": "mosfet",
+  "title": "MOSFET (metal–oxide–semiconductor transistor)",
+  "year": 1960,
+  "yearLabel": "1959–60",
+  "category": "computing",
+  "summary": "A transistor that switches current through a silicon channel controlled by an insulated gate. Scaled down by the billions, it became the basic switch in almost every modern chip.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mohamed M. Atalla",
+    "born": 1924,
+    "died": 2009,
+    "birthplace": {
+     "place": "Port Said",
+     "country": "Egypt",
+     "iso2": "EG",
+     "lat": 31.26,
+     "lng": 32.3
+    },
+    "ethnicity": "Egyptian",
+    "heritage": {
+     "place": "Port Said",
+     "country": "Egypt",
+     "iso2": "EG",
+     "lat": 31.26,
+     "lng": 32.3,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Dawon Kahng",
+    "born": 1931,
+    "died": 1992,
+    "birthplace": {
+     "place": "Seoul",
+     "country": "South Korea",
+     "iso2": "KR",
+     "lat": 37.57,
+     "lng": 126.98
+    },
+    "ethnicity": "Korean",
+    "heritage": {
+     "place": "Seoul",
+     "country": "South Korea",
+     "iso2": "KR",
+     "lat": 37.57,
+     "lng": 126.98,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cmos-logic",
+  "title": "CMOS logic",
+  "year": 1963,
+  "yearLabel": "1963",
+  "category": "computing",
+  "summary": "Complementary MOS circuits pair n- and p-type transistors so almost no power is drawn except while switching; CMOS later became the dominant technology for processors and memory.",
+  "location": {
+   "place": "Palo Alto, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.44,
+   "lng": -122.14
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Frank Wanlass",
+    "born": 1933,
+    "died": 2010,
+    "birthplace": {
+     "place": "Thatcher, Arizona",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 32.85,
+     "lng": -109.76
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Scotland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 56.49,
+     "lng": -4.2,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Chih-Tang Sah",
+    "born": 1932,
+    "died": null,
+    "birthplace": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Beijing; his father's family came from Fuzhou, Fujian."
+   }
+  ]
+ },
+ {
+  "id": "dram",
+  "title": "One-transistor DRAM cell",
+  "year": 1966,
+  "yearLabel": "1966",
+  "category": "computing",
+  "summary": "A memory cell made of a single transistor and a capacitor, storing one bit as charge. Its density made dynamic RAM the standard main memory of computers.",
+  "location": {
+   "place": "Yorktown Heights, New York (IBM Research)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 41.27,
+   "lng": -73.78
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Robert H. Dennard",
+    "born": 1932,
+    "died": 2024,
+    "birthplace": {
+     "place": "Terrell, Texas",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 32.74,
+     "lng": -96.28
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "flash-memory",
+  "title": "Flash memory",
+  "year": 1980,
+  "yearLabel": "1980",
+  "category": "computing",
+  "summary": "Non-volatile memory that can be electrically erased in large blocks at once (NOR, then NAND flash), the basis of USB sticks, memory cards, smartphones and solid-state drives.",
+  "location": {
+   "place": "Kawasaki",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.53,
+   "lng": 139.7
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Fujio Masuoka",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Takasaki",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.32,
+     "lng": 139.0
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Takasaki",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.32,
+     "lng": 139.0,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "intel-4004-microprocessor",
+  "title": "Microprocessor (Intel 4004)",
+  "year": 1971,
+  "yearLabel": "1971",
+  "category": "computing",
+  "summary": "The first commercial single-chip microprocessor, a complete 4-bit CPU on one chip, designed at Intel with Stanley Mazor for the Japanese calculator maker Busicom.",
+  "location": {
+   "place": "Santa Clara, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.35,
+   "lng": -121.96
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Federico Faggin",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Vicenza",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.55,
+     "lng": 11.55
+    },
+    "ethnicity": "Italian",
+    "heritage": {
+     "place": "Vicenza",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.55,
+     "lng": 11.55,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Marcian 'Ted' Hoff",
+    "born": 1937,
+    "died": null,
+    "birthplace": {
+     "place": "Rochester, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 43.16,
+     "lng": -77.61
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Masatoshi Shima",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Shizuoka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.98,
+     "lng": 138.38
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Shizuoka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.98,
+     "lng": 138.38,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "apple-ii",
+  "title": "Apple II personal computer",
+  "year": 1977,
+  "yearLabel": "1977",
+  "category": "computing",
+  "summary": "One of the first mass-produced, ready-to-use personal computers, with colour graphics and expansion slots; together with the earlier Apple I it helped launch the home computer market.",
+  "location": {
+   "place": "Cupertino, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.32,
+   "lng": -122.03
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Steve Wozniak",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "San Jose, California",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.34,
+     "lng": -121.89
+    },
+    "ethnicity": "American (Polish descent)",
+    "heritage": {
+     "place": "Poland",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 51.92,
+     "lng": 19.15,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal line of Polish origin (surname Woźniak)."
+   },
+   {
+    "name": "Steve Jobs",
+    "born": 1955,
+    "died": 2011,
+    "birthplace": {
+     "place": "San Francisco",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.77,
+     "lng": -122.42
+    },
+    "ethnicity": "American (Syrian & German-Swiss descent)",
+    "heritage": {
+     "place": "Homs",
+     "country": "Syria",
+     "iso2": "SY",
+     "lat": 34.73,
+     "lng": 36.72,
+     "precision": "city"
+    },
+    "heritageNote": "Adopted at birth; biological father Abdulfattah Jandali was born in Homs, Syria; biological mother of German-Swiss descent."
+   }
+  ]
+ },
+ {
+  "id": "computer-mouse",
+  "title": "Computer mouse",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "computing",
+  "summary": "A hand-held pointing device built at SRI by Douglas Engelbart's group with engineer Bill English; shown in the 1968 'Mother of All Demos' alongside hypertext and video conferencing.",
+  "location": {
+   "place": "Menlo Park, California (SRI)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.46,
+   "lng": -122.18
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Douglas Engelbart",
+    "born": 1925,
+    "died": 2013,
+    "birthplace": {
+     "place": "Portland, Oregon",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 45.52,
+     "lng": -122.68
+    },
+    "ethnicity": "American (German, Norwegian & Swedish descent)",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Father of German descent; mother of Norwegian and Swedish descent."
+   }
+  ]
+ },
+ {
+  "id": "arm-architecture",
+  "title": "ARM processor architecture",
+  "year": 1985,
+  "yearLabel": "1985",
+  "category": "computing",
+  "summary": "A simple, power-efficient RISC processor design created at Acorn Computers; ARM chips now run nearly all smartphones and billions of embedded devices.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Sophie Wilson",
+    "born": 1957,
+    "died": null,
+    "birthplace": {
+     "place": "Leeds",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.8,
+     "lng": -1.55
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Leeds",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.8,
+     "lng": -1.55,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Steve Furber",
+    "born": 1953,
+    "died": null,
+    "birthplace": {
+     "place": "Manchester",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.48,
+     "lng": -2.24
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Manchester",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.48,
+     "lng": -2.24,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "unix",
+  "title": "Unix operating system",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "computing",
+  "summary": "A compact, portable multi-user operating system, rewritten in the new C language in 1972-73; its design ideas live on in Linux, macOS, Android and iOS.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ken Thompson",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "New Orleans",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 29.95,
+     "lng": -90.07
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Dennis Ritchie",
+    "born": 1941,
+    "died": 2011,
+    "birthplace": {
+     "place": "Bronxville, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.94,
+     "lng": -73.83
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Scotland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 56.49,
+     "lng": -4.2,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "basic-language",
+  "title": "BASIC programming language",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "computing",
+  "summary": "A simple language designed so that non-specialist students could program on Dartmouth's time-sharing system; it became the first language of the home-computer generation.",
+  "location": {
+   "place": "Hanover, New Hampshire (Dartmouth College)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 43.7,
+   "lng": -72.29
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "John G. Kemeny",
+    "born": 1926,
+    "died": 1992,
+    "birthplace": {
+     "place": "Budapest",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.5,
+     "lng": 19.04
+    },
+    "ethnicity": "Hungarian Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Budapest",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.5,
+     "lng": 19.04,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Thomas E. Kurtz",
+    "born": 1928,
+    "died": 2024,
+    "birthplace": {
+     "place": "Oak Park, Illinois",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.89,
+     "lng": -87.78
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "relational-database-model",
+  "title": "Relational database model",
+  "year": 1970,
+  "yearLabel": "1970",
+  "category": "computing",
+  "summary": "Edgar Codd's model of storing data in tables queried with relational algebra, the foundation of SQL and of most business databases.",
+  "location": {
+   "place": "San Jose, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.34,
+   "lng": -121.89
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Edgar F. Codd",
+    "born": 1923,
+    "died": 2003,
+    "birthplace": {
+     "place": "Fortuneswell, Isle of Portland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 50.56,
+     "lng": -2.44
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Fortuneswell, Isle of Portland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 50.56,
+     "lng": -2.44,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "packet-switching",
+  "title": "Packet switching",
+  "year": 1965,
+  "yearLabel": "1965",
+  "category": "communication",
+  "summary": "Breaking messages into small addressed packets that travel independently through a network. Donald Davies coined the term at NPL; Paul Baran had developed a similar scheme at RAND in 1960-64.",
+  "location": {
+   "place": "Teddington (National Physical Laboratory)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.43,
+   "lng": -0.33
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Donald Davies",
+    "born": 1924,
+    "died": 2000,
+    "birthplace": {
+     "place": "Treorchy, Wales",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.66,
+     "lng": -3.51
+    },
+    "ethnicity": "Welsh",
+    "heritage": {
+     "place": "Treorchy, Wales",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.66,
+     "lng": -3.51,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Paul Baran",
+    "born": 1926,
+    "died": 2011,
+    "birthplace": {
+     "place": "Grodno (now Hrodna)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.68,
+     "lng": 23.83
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Grodno (now Hrodna)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.68,
+     "lng": 23.83,
+     "precision": "city"
+    },
+    "heritageNote": "Born to a Jewish family in Grodno (then Poland, now Belarus); emigrated to the US as a child."
+   }
+  ]
+ },
+ {
+  "id": "arpanet",
+  "title": "ARPANET",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "communication",
+  "summary": "The first wide-area packet-switched computer network; its first message was sent from UCLA to SRI in October 1969. It grew into the core of the early Internet.",
+  "location": {
+   "place": "Los Angeles (UCLA)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.07,
+   "lng": -118.44
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Leonard Kleinrock",
+    "born": 1934,
+    "died": null,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Ukraine",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.38,
+     "lng": 31.17,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Ukrainian Jewish immigrants."
+   },
+   {
+    "name": "Lawrence Roberts",
+    "born": 1937,
+    "died": 2018,
+    "birthplace": {
+     "place": "Westport, Connecticut",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.14,
+     "lng": -73.36
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Wales",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.13,
+     "lng": -3.78,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "tcp-ip",
+  "title": "TCP/IP Internet protocols",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "communication",
+  "summary": "The Transmission Control Protocol design for linking separate packet networks into one 'network of networks'; split into TCP and IP, it became the standard of the Internet in 1983.",
+  "location": {
+   "place": "Stanford, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.43,
+   "lng": -122.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Vint Cerf",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "New Haven, Connecticut",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.31,
+     "lng": -72.92
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "France",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 46.23,
+     "lng": 2.21,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Robert Kahn",
+    "born": 1938,
+    "died": null,
+    "birthplace": {
+     "place": "Brooklyn, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.68,
+     "lng": -73.94
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "world-wide-web",
+  "title": "World Wide Web",
+  "year": 1989,
+  "yearLabel": "1989–91",
+  "category": "communication",
+  "summary": "A system of hyperlinked documents addressed by URLs and fetched over HTTP, proposed at CERN in 1989 and released freely in 1991; it made the Internet usable by everyone.",
+  "location": {
+   "place": "CERN, Meyrin (Geneva)",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 46.23,
+   "lng": 6.05
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Tim Berners-Lee",
+    "born": 1955,
+    "died": null,
+    "birthplace": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Robert Cailliau",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Tongeren",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.78,
+     "lng": 5.46
+    },
+    "ethnicity": "Belgian (Flemish)",
+    "heritage": {
+     "place": "Tongeren",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.78,
+     "lng": 5.46,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "linux-kernel",
+  "title": "Linux kernel",
+  "year": 1991,
+  "yearLabel": "1991",
+  "category": "computing",
+  "summary": "A free, open-source Unix-like operating-system kernel begun by a Helsinki student; it now runs most servers, supercomputers and Android phones.",
+  "location": {
+   "place": "Helsinki",
+   "country": "Finland",
+   "iso2": "FI",
+   "lat": 60.17,
+   "lng": 24.94
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Linus Torvalds",
+    "born": 1969,
+    "died": null,
+    "birthplace": {
+     "place": "Helsinki",
+     "country": "Finland",
+     "iso2": "FI",
+     "lat": 60.17,
+     "lng": 24.94
+    },
+    "ethnicity": "Finland-Swedish",
+    "heritage": {
+     "place": "Helsinki",
+     "country": "Finland",
+     "iso2": "FI",
+     "lat": 60.17,
+     "lng": 24.94,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rsa-cryptosystem",
+  "title": "RSA public-key cryptosystem",
+  "year": 1977,
+  "yearLabel": "1977",
+  "category": "computing",
+  "summary": "A public-key encryption and signature scheme based on the difficulty of factoring large numbers, following Diffie and Hellman's 1976 key-exchange idea; it secured e-commerce and the web.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.37,
+   "lng": -71.11
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ron Rivest",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Schenectady, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.81,
+     "lng": -73.94
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "France",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 46.23,
+     "lng": 2.21,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Adi Shamir",
+    "born": 1952,
+    "died": null,
+    "birthplace": {
+     "place": "Tel Aviv",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 32.09,
+     "lng": 34.78
+    },
+    "ethnicity": "Israeli Jewish",
+    "heritage": {
+     "place": "Israel",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.05,
+     "lng": 34.85,
+     "precision": "country"
+    },
+    "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+   },
+   {
+    "name": "Leonard Adleman",
+    "born": 1945,
+    "died": null,
+    "birthplace": {
+     "place": "San Francisco",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.77,
+     "lng": -122.42
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "lempel-ziv-compression",
+  "title": "Lempel–Ziv data compression",
+  "year": 1977,
+  "yearLabel": "1977–78",
+  "category": "computing",
+  "summary": "Dictionary-based lossless compression algorithms (LZ77, LZ78) that underlie ZIP, gzip, PNG and GIF files.",
+  "location": {
+   "place": "Haifa",
+   "country": "Israel",
+   "iso2": "IL",
+   "lat": 32.79,
+   "lng": 34.99
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Abraham Lempel",
+    "born": 1936,
+    "died": 2023,
+    "birthplace": {
+     "place": "Lwów (now Lviv)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 49.84,
+     "lng": 24.03
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Lwów (now Lviv)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 49.84,
+     "lng": 24.03,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Lwów (then Poland, now Ukraine); emigrated to Israel."
+   },
+   {
+    "name": "Jacob Ziv",
+    "born": 1931,
+    "died": 2023,
+    "birthplace": {
+     "place": "Tiberias",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 32.79,
+     "lng": 35.53
+    },
+    "ethnicity": "Israeli Jewish",
+    "heritage": {
+     "place": "Israel",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.05,
+     "lng": 34.85,
+     "precision": "country"
+    },
+    "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+   }
+  ]
+ },
+ {
+  "id": "discrete-cosine-transform",
+  "title": "Discrete cosine transform (DCT)",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "computing",
+  "summary": "A mathematical transform for compacting image and signal energy, proposed by Nasir Ahmed with T. Natarajan and K. R. Rao; it is the core of JPEG, MPEG video and MP3 audio.",
+  "location": {
+   "place": "Manhattan, Kansas (Kansas State University)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.18,
+   "lng": -96.57
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Nasir Ahmed",
+    "born": 1940,
+    "died": null,
+    "birthplace": {
+     "place": "Bangalore (Bengaluru)",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 12.97,
+     "lng": 77.59
+    },
+    "ethnicity": "Indian",
+    "heritage": {
+     "place": "Bangalore (Bengaluru)",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 12.97,
+     "lng": 77.59,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "mp3-audio-coding",
+  "title": "MP3 audio compression",
+  "year": 1991,
+  "yearLabel": "1991",
+  "category": "communication",
+  "summary": "A perceptual audio codec that discards sounds the ear cannot hear, cutting file sizes about tenfold; standardised as MPEG-1 Audio Layer III, it enabled digital music downloads.",
+  "location": {
+   "place": "Erlangen",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 49.6,
+   "lng": 11.0
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Karlheinz Brandenburg",
+    "born": 1954,
+    "died": null,
+    "birthplace": {
+     "place": "Erlangen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 49.6,
+     "lng": 11.0
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Erlangen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 49.6,
+     "lng": 11.0,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "usb",
+  "title": "Universal Serial Bus (USB)",
+  "year": 1996,
+  "yearLabel": "1996",
+  "category": "computing",
+  "summary": "A standard plug-and-play connector and protocol that replaced a tangle of serial, parallel and keyboard ports for attaching devices to computers.",
+  "location": {
+   "place": "Hillsboro, Oregon (Intel)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 45.52,
+   "lng": -122.99
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ajay Bhatt",
+    "born": 1957,
+    "died": null,
+    "birthplace": {
+     "place": "Vadodara",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 22.31,
+     "lng": 73.18
+    },
+    "ethnicity": "Indian (Gujarati)",
+    "heritage": {
+     "place": "Vadodara",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 22.31,
+     "lng": 73.18,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "gpu",
+  "title": "Graphics processing unit (GeForce 256)",
+  "year": 1999,
+  "yearLabel": "1999",
+  "category": "computing",
+  "summary": "Nvidia's GeForce 256 put 3D geometry and lighting on a single graphics chip, marketed as the first GPU; massively parallel GPUs later powered scientific computing and deep learning.",
+  "location": {
+   "place": "Santa Clara, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.35,
+   "lng": -121.96
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Jensen Huang",
+    "born": 1963,
+    "died": null,
+    "birthplace": {
+     "place": "Tainan",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 22.99,
+     "lng": 120.21
+    },
+    "ethnicity": "Taiwanese (Han Chinese)",
+    "heritage": {
+     "place": "Tainan",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 22.99,
+     "lng": 120.21,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pagerank",
+  "title": "PageRank web search",
+  "year": 1998,
+  "yearLabel": "1996–98",
+  "category": "computing",
+  "summary": "An algorithm ranking web pages by the number and importance of links pointing to them, developed at Stanford and the basis of the Google search engine.",
+  "location": {
+   "place": "Stanford, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.43,
+   "lng": -122.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Larry Page",
+    "born": 1973,
+    "died": null,
+    "birthplace": {
+     "place": "East Lansing, Michigan",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.74,
+     "lng": -84.48
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Sergey Brin",
+    "born": 1973,
+    "died": null,
+    "birthplace": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Moscow to a Russian Jewish family that emigrated to the US in 1979."
+   }
+  ]
+ },
+ {
+  "id": "backpropagation",
+  "title": "Backpropagation for neural networks",
+  "year": 1986,
+  "yearLabel": "1986",
+  "category": "computing",
+  "summary": "A method for training multilayer neural networks by propagating error gradients backwards through the layers, popularised by a 1986 Nature paper; it remains the workhorse of deep learning.",
+  "location": {
+   "place": "San Diego (UC San Diego)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 32.88,
+   "lng": -117.23
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "David Rumelhart",
+    "born": 1942,
+    "died": 2011,
+    "birthplace": {
+     "place": "Wessington Springs, South Dakota",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 44.08,
+     "lng": -98.57
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Geoffrey Hinton",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Wimbledon, London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.42,
+     "lng": -0.21
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Wimbledon, London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.42,
+     "lng": -0.21,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "convolutional-neural-network",
+  "title": "Convolutional neural network (LeNet)",
+  "year": 1989,
+  "yearLabel": "1989",
+  "category": "computing",
+  "summary": "Neural networks with shared local filters, trained by backpropagation to read handwritten digits; building on Kunihiko Fukushima's 1979 neocognitron, they became the standard for computer vision.",
+  "location": {
+   "place": "Holmdel, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.37,
+   "lng": -74.18
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Yann LeCun",
+    "born": 1960,
+    "died": null,
+    "birthplace": {
+     "place": "Soisy-sous-Montmorency",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.99,
+     "lng": 2.3
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Soisy-sous-Montmorency",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.99,
+     "lng": 2.3,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "imagenet",
+  "title": "ImageNet dataset",
+  "year": 2009,
+  "yearLabel": "2009",
+  "category": "computing",
+  "summary": "A database of millions of labelled photographs in thousands of categories; its annual challenge became the benchmark that triggered the deep-learning revolution.",
+  "location": {
+   "place": "Princeton, New Jersey",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.35,
+   "lng": -74.66
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Fei-Fei Li",
+    "born": 1976,
+    "died": null,
+    "birthplace": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "alexnet",
+  "title": "AlexNet deep learning breakthrough",
+  "year": 2012,
+  "yearLabel": "2012",
+  "category": "computing",
+  "summary": "A deep convolutional network trained on GPUs by Alex Krizhevsky with Ilya Sutskever and Geoffrey Hinton that won ImageNet 2012 by a wide margin, convincing the field to adopt deep learning.",
+  "location": {
+   "place": "Toronto",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 43.65,
+   "lng": -79.38
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ilya Sutskever",
+    "born": 1986,
+    "died": null,
+    "birthplace": {
+     "place": "Gorky (now Nizhny Novgorod)",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 56.33,
+     "lng": 44.0
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Gorky (now Nizhny Novgorod)",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 56.33,
+     "lng": 44.0,
+     "precision": "city"
+    },
+    "heritageNote": "Born in the USSR to a Jewish family; grew up in Israel and Canada."
+   },
+   {
+    "name": "Geoffrey Hinton",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Wimbledon, London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.42,
+     "lng": -0.21
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Wimbledon, London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.42,
+     "lng": -0.21,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "transformer-architecture",
+  "title": "Transformer neural network",
+  "year": 2017,
+  "yearLabel": "2017",
+  "category": "computing",
+  "summary": "The 'Attention Is All You Need' architecture, built entirely on self-attention, introduced by an eight-author Google team; it underlies modern large language models.",
+  "location": {
+   "place": "Mountain View, California (Google)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.39,
+   "lng": -122.08
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ashish Vaswani",
+    "born": null,
+    "died": null,
+    "birthplace": {
+     "place": "India",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 20.59,
+     "lng": 78.96
+    },
+    "ethnicity": "Indian",
+    "heritage": {
+     "place": "India",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 20.59,
+     "lng": 78.96,
+     "precision": "country"
+    },
+    "heritageNote": "Born and educated in India; exact birthplace not documented in sources checked."
+   },
+   {
+    "name": "Niki Parmar",
+    "born": null,
+    "died": null,
+    "birthplace": {
+     "place": "India",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 20.59,
+     "lng": 78.96
+    },
+    "ethnicity": "Indian",
+    "heritage": {
+     "place": "India",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 20.59,
+     "lng": 78.96,
+     "precision": "country"
+    },
+    "heritageNote": "Indian-born; exact birthplace not documented in sources checked."
+   },
+   {
+    "name": "Jakob Uszkoreit",
+    "born": null,
+    "died": null,
+    "birthplace": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "German; exact birthplace not documented in sources checked."
+   },
+   {
+    "name": "Illia Polosukhin",
+    "born": null,
+    "died": null,
+    "birthplace": {
+     "place": "Ukraine",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.38,
+     "lng": 31.17
+    },
+    "ethnicity": "Ukrainian",
+    "heritage": {
+     "place": "Ukraine",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.38,
+     "lng": 31.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ukrainian; exact birthplace not documented in sources checked."
+   }
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "title": "ChatGPT large language model assistant",
+  "year": 2022,
+  "yearLabel": "2022",
+  "category": "computing",
+  "summary": "A conversational assistant built on OpenAI's GPT large language models and tuned with human feedback; its 2022 release brought generative AI to hundreds of millions of users.",
+  "location": {
+   "place": "San Francisco",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.77,
+   "lng": -122.42
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ilya Sutskever",
+    "born": 1986,
+    "died": null,
+    "birthplace": {
+     "place": "Gorky (now Nizhny Novgorod)",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 56.33,
+     "lng": 44.0
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Gorky (now Nizhny Novgorod)",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 56.33,
+     "lng": 44.0,
+     "precision": "city"
+    },
+    "heritageNote": "Born in the USSR to a Jewish family; grew up in Israel and Canada."
+   }
+  ]
+ },
+ {
+  "id": "alphafold",
+  "title": "AlphaFold protein structure prediction",
+  "year": 2020,
+  "yearLabel": "2020",
+  "category": "biology",
+  "summary": "A deep-learning system that predicts a protein's 3D structure from its amino-acid sequence with near-experimental accuracy, solving a 50-year-old problem in biology.",
+  "location": {
+   "place": "London (DeepMind)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.53,
+   "lng": -0.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Demis Hassabis",
+    "born": 1976,
+    "died": null,
+    "birthplace": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13
+    },
+    "ethnicity": "British (Greek Cypriot & Chinese Singaporean)",
+    "heritage": {
+     "place": "Cyprus",
+     "country": "Cyprus",
+     "iso2": "CY",
+     "lat": 35.13,
+     "lng": 33.43,
+     "precision": "country"
+    },
+    "heritageNote": "Father Greek Cypriot; mother Chinese Singaporean."
+   },
+   {
+    "name": "John Jumper",
+    "born": 1985,
+    "died": null,
+    "birthplace": {
+     "place": "Little Rock, Arkansas",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 34.75,
+     "lng": -92.29
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "optical-fiber-communication",
+  "title": "Low-loss optical fibre communication",
+  "year": 1966,
+  "yearLabel": "1966",
+  "category": "communication",
+  "summary": "Charles Kao and George Hockham showed that glass fibres purified of impurities could carry light signals over long distances, the basis of today's fibre-optic Internet backbone.",
+  "location": {
+   "place": "Harlow (Standard Telecommunication Laboratories)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.77,
+   "lng": 0.1
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Charles K. Kao",
+    "born": 1933,
+    "died": 2018,
+    "birthplace": {
+     "place": "Shanghai",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 31.23,
+     "lng": 121.47
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Jinshan, Shanghai",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 30.74,
+     "lng": 121.34,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Shanghai; family's ancestral home is Jinshan, Shanghai."
+   },
+   {
+    "name": "George Hockham",
+    "born": 1938,
+    "died": 2013,
+    "birthplace": {
+     "place": "Epsom",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.33,
+     "lng": -0.27
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Epsom",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.33,
+     "lng": -0.27,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "handheld-mobile-phone",
+  "title": "Handheld mobile phone",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "communication",
+  "summary": "Motorola's DynaTAC prototype, used by Martin Cooper on 3 April 1973 to make the first public call from a handheld cellular phone on a New York street.",
+  "location": {
+   "place": "New York City",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.71,
+   "lng": -74.01
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Martin Cooper",
+    "born": 1928,
+    "died": null,
+    "birthplace": {
+     "place": "Chicago",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.88,
+     "lng": -87.63
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Ukraine",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.38,
+     "lng": 31.17,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Chicago to Ukrainian Jewish immigrants."
+   }
+  ]
+ },
+ {
+  "id": "gps",
+  "title": "Global Positioning System (GPS)",
+  "year": 1973,
+  "yearLabel": "1973–78",
+  "category": "transport",
+  "summary": "A satellite navigation system in which receivers fix their position from precise timing signals sent by orbiting satellites; designed from 1973, first satellite 1978, opened to civilian use in the 1980s-90s.",
+  "location": {
+   "place": "El Segundo, California (Los Angeles Air Force Station)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 33.92,
+   "lng": -118.42
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Bradford Parkinson",
+    "born": 1935,
+    "died": null,
+    "birthplace": {
+     "place": "Madison, Wisconsin",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 43.07,
+     "lng": -89.4
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Ivan Getting",
+    "born": 1912,
+    "died": 2003,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Slovak American",
+    "heritage": {
+     "place": "Bytča",
+     "country": "Slovakia",
+     "iso2": "SK",
+     "lat": 49.22,
+     "lng": 18.56,
+     "precision": "city"
+    },
+    "heritageNote": "Son of Slovak immigrants from Bytča."
+   },
+   {
+    "name": "Gladys West",
+    "born": 1930,
+    "died": null,
+    "birthplace": {
+     "place": "Sutherland, Dinwiddie County, Virginia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.2,
+     "lng": -77.59
+    },
+    "ethnicity": "African American",
+    "heritage": {
+     "place": "West & Central Africa (ancestral)",
+     "country": "West Africa",
+     "iso2": "XA",
+     "lat": 8.0,
+     "lng": 0.0,
+     "precision": "region"
+    },
+    "heritageNote": "African American; specific African origin not documented. Her geodetic Earth models underpin GPS accuracy."
+   }
+  ]
+ },
+ {
+  "id": "iphone",
+  "title": "iPhone multi-touch smartphone",
+  "year": 2007,
+  "yearLabel": "2007",
+  "category": "communication",
+  "summary": "A smartphone controlled almost entirely through a multi-touch screen, with a full web browser and later an app store; it set the template for modern smartphones.",
+  "location": {
+   "place": "Cupertino, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.32,
+   "lng": -122.03
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Steve Jobs",
+    "born": 1955,
+    "died": 2011,
+    "birthplace": {
+     "place": "San Francisco",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.77,
+     "lng": -122.42
+    },
+    "ethnicity": "American (Syrian & German-Swiss descent)",
+    "heritage": {
+     "place": "Homs",
+     "country": "Syria",
+     "iso2": "SY",
+     "lat": 34.73,
+     "lng": 36.72,
+     "precision": "city"
+    },
+    "heritageNote": "Adopted at birth; biological father Abdulfattah Jandali was born in Homs, Syria; biological mother of German-Swiss descent."
+   }
+  ]
+ },
+ {
+  "id": "blackberry",
+  "title": "BlackBerry wireless email device",
+  "year": 1999,
+  "yearLabel": "1999",
+  "category": "communication",
+  "summary": "Research In Motion's two-way pager and later smartphones that pushed email to a handheld device with a thumb keyboard, popularising mobile email.",
+  "location": {
+   "place": "Waterloo, Ontario",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 43.46,
+   "lng": -80.52
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mike Lazaridis",
+    "born": 1961,
+    "died": null,
+    "birthplace": {
+     "place": "Istanbul",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 41.01,
+     "lng": 28.98
+    },
+    "ethnicity": "Greek (Istanbul Greek)",
+    "heritage": {
+     "place": "Istanbul",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 41.01,
+     "lng": 28.98,
+     "precision": "city"
+    },
+    "heritageNote": "Born to an ethnic Greek family in Istanbul; emigrated to Canada in 1966."
+   }
+  ]
+ },
+ {
+  "id": "walkman",
+  "title": "Sony Walkman portable cassette player",
+  "year": 1979,
+  "yearLabel": "1979",
+  "category": "everyday",
+  "summary": "A pocket-sized stereo cassette player with lightweight headphones, developed at Sony; it created the habit of carrying personal music everywhere.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Nobutoshi Kihara",
+    "born": 1926,
+    "died": 2011,
+    "birthplace": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.68,
+     "lng": 139.69
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.68,
+     "lng": 139.69,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Masaru Ibuka",
+    "born": 1908,
+    "died": 1997,
+    "birthplace": {
+     "place": "Nikkō",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.72,
+     "lng": 139.7
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Nikkō",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.72,
+     "lng": 139.7,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Akio Morita",
+    "born": 1921,
+    "died": 1999,
+    "birthplace": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ccd-image-sensor",
+  "title": "Charge-coupled device (CCD)",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "engineering",
+  "summary": "A semiconductor device that shifts packets of charge across a chip; used as an image sensor it made digital cameras, astronomical imaging and the Hubble images possible.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Willard Boyle",
+    "born": 1924,
+    "died": 2011,
+    "birthplace": {
+     "place": "Amherst, Nova Scotia",
+     "country": "Canada",
+     "iso2": "CA",
+     "lat": 45.83,
+     "lng": -64.21
+    },
+    "ethnicity": "Canadian",
+    "heritage": {
+     "place": "Ireland",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 53.41,
+     "lng": -8.24,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "George E. Smith",
+    "born": 1930,
+    "died": null,
+    "birthplace": {
+     "place": "White Plains, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.03,
+     "lng": -73.76
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "atm-cash-machine",
+  "title": "Automated teller machine (ATM)",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "everyday",
+  "summary": "The first cash dispenser, installed by Barclays in Enfield, London, in June 1967; it used radioactively marked cheques and a PIN, and led to 24-hour banking worldwide.",
+  "location": {
+   "place": "Enfield, London (Barclays branch)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.65,
+   "lng": -0.08
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "John Shepherd-Barron",
+    "born": 1925,
+    "died": 2010,
+    "birthplace": {
+     "place": "Shillong",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 25.58,
+     "lng": 91.89
+    },
+    "ethnicity": "Scottish",
+    "heritage": {
+     "place": "Scotland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 56.49,
+     "lng": -4.2,
+     "precision": "country"
+    },
+    "heritageNote": "Born in British India to a Scottish father."
+   }
+  ]
+ },
+ {
+  "id": "micius-quantum-satellite",
+  "title": "Micius quantum communication satellite",
+  "year": 2017,
+  "yearLabel": "2016–17",
+  "category": "communication",
+  "summary": "The first quantum-science satellite, which distributed entangled photons over 1,200 km and demonstrated satellite-based quantum key distribution between China and Austria.",
+  "location": {
+   "place": "Hefei",
+   "country": "China",
+   "iso2": "CN",
+   "lat": 31.82,
+   "lng": 117.23
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Pan Jianwei",
+    "born": 1970,
+    "died": null,
+    "birthplace": {
+     "place": "Dongyang, Zhejiang",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 29.29,
+     "lng": 120.24
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Dongyang, Zhejiang",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 29.29,
+     "lng": 120.24,
+     "precision": "city"
+    }
+   }
+  ]
+ }
+]

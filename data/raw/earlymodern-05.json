@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "mysorean-iron-rockets",
+    "title": "Iron-cased Mysorean rockets",
+    "year": 1780,
+    "yearLabel": "1780s",
+    "category": "engineering",
+    "summary": "Under Hyder Ali and Tipu Sultan, Mysore's army used rockets with iron casings that held higher pressure and flew up to about 2 km against British forces; they inspired the British Congreve rocket.",
+    "location": {
+      "place": "Srirangapatna, Mysore",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 12.42,
+      "lng": 76.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hyder Ali",
+        "born": 1720,
+        "died": 1782,
+        "birthplace": {
+          "place": "Budikote, Kolar district, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 12.93,
+          "lng": 78.07
+        },
+        "ethnicity": "Indian Muslim (Deccani)",
+        "heritage": {
+          "place": "Budikote, Kolar district, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 12.93,
+          "lng": 78.07,
+          "precision": "city"
+        },
+        "heritageNote": "Earlier family origins are debated (Punjabi, Arab or Persian claims); birth year approximate."
+      },
+      {
+        "name": "Tipu Sultan",
+        "born": 1751,
+        "died": 1799,
+        "birthplace": {
+          "place": "Devanahalli, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 13.25,
+          "lng": 77.71
+        },
+        "ethnicity": "Indian Muslim (Deccani)",
+        "heritage": {
+          "place": "Devanahalli, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 13.25,
+          "lng": 77.71,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-uranus",
+    "title": "Discovery of Uranus",
+    "year": 1781,
+    "yearLabel": "1781",
+    "category": "astronomy",
+    "summary": "With a home-built reflecting telescope, William Herschel discovered Uranus, the first planet found since antiquity, doubling the known size of the Solar System.",
+    "location": {
+      "place": "Bath",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.38,
+      "lng": -2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Herschel",
+        "born": 1738,
+        "died": 1822,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74,
+          "precision": "city"
+        },
+        "heritageNote": "Hanover-born musician who settled in England in 1757."
+      }
+    ]
+  },
+  {
+    "id": "rotative-steam-engine",
+    "title": "Rotative double-acting steam engine",
+    "year": 1782,
+    "yearLabel": "1781–1788",
+    "category": "energy",
+    "summary": "Boulton & Watt engines added sun-and-planet gearing (with William Murdoch), double action and later a centrifugal governor, turning steam into rotary power for mills and factories.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.49,
+      "lng": -1.89
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Watt",
+        "born": 1736,
+        "died": 1819,
+        "birthplace": {
+          "place": "Greenock",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -4.76
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Greenock",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -4.76,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Matthew Boulton",
+        "born": 1728,
+        "died": 1809,
+        "birthplace": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.49,
+          "lng": -1.89,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "William Murdoch",
+        "born": 1754,
+        "died": 1839,
+        "birthplace": {
+          "place": "Lugar (Bello Mill), Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.21
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Lugar (Bello Mill), Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.21,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dark-stars-michell",
+    "title": "Dark stars (black hole concept)",
+    "year": 1783,
+    "yearLabel": "1783",
+    "category": "astronomy",
+    "summary": "John Michell reasoned that a sufficiently massive star would have an escape velocity above the speed of light and be invisible, an early conception of black holes; Laplace argued similarly in 1796.",
+    "location": {
+      "place": "Thornhill, Yorkshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.66,
+      "lng": -1.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Michell",
+        "born": 1724,
+        "died": 1793,
+        "birthplace": {
+          "place": "Eakring, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.15,
+          "lng": -0.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eakring, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.15,
+          "lng": -0.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hydrogen-balloon-charles",
+    "title": "Hydrogen balloon",
+    "year": 1783,
+    "yearLabel": "1783",
+    "category": "transport",
+    "summary": "Physicist Jacques Charles and the Robert brothers built a rubber-coated silk balloon filled with hydrogen; in December 1783 Charles and Nicolas-Louis Robert made a two-hour manned flight.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacques Charles",
+        "born": 1746,
+        "died": 1823,
+        "birthplace": {
+          "place": "Beaugency",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.78,
+          "lng": 1.63
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaugency",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.78,
+          "lng": 1.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Nicolas-Louis Robert",
+        "born": 1760,
+        "died": 1820,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "isolation-of-tungsten",
+    "title": "Isolation of tungsten",
+    "year": 1783,
+    "yearLabel": "1783",
+    "category": "chemistry",
+    "summary": "The brothers Juan José and Fausto Elhuyar reduced tungstic acid from wolframite with charcoal to obtain metallic tungsten, the only chemical element first isolated in Spain.",
+    "location": {
+      "place": "Bergara, Basque Country",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 43.12,
+      "lng": -2.41
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Juan José Elhuyar",
+        "born": 1754,
+        "died": 1796,
+        "birthplace": {
+          "place": "Logroño",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.47,
+          "lng": -2.45
+        },
+        "ethnicity": "Spanish (French Basque descent)",
+        "heritage": {
+          "place": "Hasparren, French Basque Country",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.38,
+          "lng": -1.3,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a surgeon from Hasparren in the French Basque Country who settled in Logroño."
+      },
+      {
+        "name": "Fausto Elhuyar",
+        "born": 1755,
+        "died": 1833,
+        "birthplace": {
+          "place": "Logroño",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.47,
+          "lng": -2.45
+        },
+        "ethnicity": "Spanish (French Basque descent)",
+        "heritage": {
+          "place": "Hasparren, French Basque Country",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.38,
+          "lng": -1.3,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a surgeon from Hasparren in the French Basque Country who settled in Logroño."
+      }
+    ]
+  },
+  {
+    "id": "montgolfier-hot-air-balloon",
+    "title": "Hot-air balloon",
+    "year": 1783,
+    "yearLabel": "1783",
+    "category": "transport",
+    "summary": "Paper-makers Joseph-Michel and Jacques-Étienne Montgolfier publicly flew a large hot-air balloon at Annonay in June 1783; that November their balloon carried the first people aloft in Paris.",
+    "location": {
+      "place": "Annonay",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.24,
+      "lng": 4.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joseph-Michel Montgolfier",
+        "born": 1740,
+        "died": 1810,
+        "birthplace": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jacques-Étienne Montgolfier",
+        "born": 1745,
+        "died": 1799,
+        "birthplace": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Annonay",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.24,
+          "lng": 4.67,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pyroscaphe-steamboat",
+    "title": "Pyroscaphe paddle steamer",
+    "year": 1783,
+    "yearLabel": "1783",
+    "category": "transport",
+    "summary": "Claude de Jouffroy d'Abbans's paddle-wheel steamboat Pyroscaphe travelled upstream on the Saône at Lyon for about fifteen minutes, the first demonstration of a working steamboat.",
+    "location": {
+      "place": "Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claude de Jouffroy d'Abbans",
+        "born": 1751,
+        "died": 1832,
+        "birthplace": {
+          "place": "Roches-sur-Rognon, Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.3,
+          "lng": 5.22
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Roches-sur-Rognon, Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.3,
+          "lng": 5.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bifocal-spectacles",
+    "title": "Bifocal spectacles",
+    "year": 1784,
+    "yearLabel": "1784",
+    "category": "everyday",
+    "summary": "Benjamin Franklin had distance and reading lenses cut in half and mounted together in one frame, so he could see far and near without changing glasses.",
+    "location": {
+      "place": "Passy, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benjamin Franklin",
+        "born": 1706,
+        "died": 1790,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "Ecton, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.27,
+          "lng": -0.79,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Josiah Franklin, who emigrated from Ecton, Northamptonshire, to Boston c. 1683."
+      }
+    ]
+  },
+  {
+    "id": "puddling-process",
+    "title": "Puddling process for wrought iron",
+    "year": 1784,
+    "yearLabel": "1783–1784",
+    "category": "engineering",
+    "summary": "Henry Cort patented stirring molten pig iron in a coal-fired reverberatory furnace and rolling it, making wrought iron cheaply; similar methods were reportedly used earlier by Black metalworkers in Jamaica.",
+    "location": {
+      "place": "Fontley (Funtley), near Fareham, Hampshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.87,
+      "lng": -1.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Cort",
+        "born": 1740,
+        "died": 1800,
+        "birthplace": {
+          "place": "Lancaster (probably)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace uncertain (probably Lancaster); birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "coulombs-law",
+    "title": "Coulomb's law",
+    "year": 1785,
+    "yearLabel": "1785",
+    "category": "physics",
+    "summary": "Using a sensitive torsion balance, Charles-Augustin de Coulomb showed that electric and magnetic forces weaken with the square of distance, putting electrostatics on a quantitative footing.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles-Augustin de Coulomb",
+        "born": 1736,
+        "died": 1806,
+        "birthplace": {
+          "place": "Angoulême",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.65,
+          "lng": 0.16
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Angoulême",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.65,
+          "lng": 0.16,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "digitalis-for-heart-failure",
+    "title": "Digitalis for heart failure",
+    "year": 1785,
+    "yearLabel": "1785",
+    "category": "medicine",
+    "summary": "Investigating a Shropshire folk remedy, William Withering showed that foxglove (digitalis) relieves dropsy caused by heart failure, carefully recording doses and toxic effects.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.49,
+      "lng": -1.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Withering",
+        "born": 1741,
+        "died": 1799,
+        "birthplace": {
+          "place": "Wellington, Shropshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.7,
+          "lng": -2.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wellington, Shropshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.7,
+          "lng": -2.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "interchangeable-parts-blanc",
+    "title": "Interchangeable parts",
+    "year": 1785,
+    "yearLabel": "c. 1778–1785",
+    "category": "engineering",
+    "summary": "Gunsmith Honoré Blanc made musket locks from parts filed to gauges so they could be swapped between guns, demonstrating this to Thomas Jefferson in 1785; the idea underpins mass production.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Honoré Blanc",
+        "born": 1736,
+        "died": 1801,
+        "birthplace": {
+          "place": "Avignon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.95,
+          "lng": 4.81
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Avignon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.95,
+          "lng": 4.81,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "power-loom",
+    "title": "Power loom",
+    "year": 1785,
+    "yearLabel": "1785",
+    "category": "engineering",
+    "summary": "Clergyman Edmund Cartwright patented a mechanically driven loom; after much refinement by others it automated weaving and, with powered spinning, completed the mechanisation of textiles.",
+    "location": {
+      "place": "Doncaster",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.52,
+      "lng": -1.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edmund Cartwright",
+        "born": 1743,
+        "died": 1823,
+        "birthplace": {
+          "place": "Marnham, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.22,
+          "lng": -0.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Marnham, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.22,
+          "lng": -0.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "comet-discoveries-caroline-herschel",
+    "title": "Comet discoveries by Caroline Herschel",
+    "year": 1786,
+    "yearLabel": "1786",
+    "category": "astronomy",
+    "summary": "Caroline Herschel became the first woman to discover a comet, finding eight in all along with several nebulae; she was also the first woman in Britain paid for scientific work.",
+    "location": {
+      "place": "Slough",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Caroline Herschel",
+        "born": 1750,
+        "died": 1848,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74,
+          "precision": "city"
+        },
+        "heritageNote": "Hanover-born; joined her brother William in England in 1772."
+      }
+    ]
+  },
+  {
+    "id": "embossed-books-for-the-blind",
+    "title": "Embossed books and a school for the blind",
+    "year": 1786,
+    "yearLabel": "1784–1786",
+    "category": "communication",
+    "summary": "Valentin Haüy founded the first school for blind children in Paris and printed books in raised letters read by touch; Louis Braille later developed his code at the same institution.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Valentin Haüy",
+        "born": 1745,
+        "died": 1822,
+        "birthplace": {
+          "place": "Saint-Just-en-Chaussée",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.5,
+          "lng": 2.43
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Just-en-Chaussée",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.5,
+          "lng": 2.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "threshing-machine",
+    "title": "Threshing machine",
+    "year": 1786,
+    "yearLabel": "1786",
+    "category": "agriculture",
+    "summary": "Scottish millwright Andrew Meikle built a rotary drum machine that beat grain from straw, replacing hand flailing; it was soon driven by horses, water and later steam.",
+    "location": {
+      "place": "Houston Mill, East Linton, East Lothian",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.99,
+      "lng": -2.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrew Meikle",
+        "born": 1719,
+        "died": 1811,
+        "birthplace": {
+          "place": "Saltoun, East Lothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.9,
+          "lng": -2.83
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Saltoun, East Lothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.9,
+          "lng": -2.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fitch-steamboat",
+    "title": "Steamboat service on the Delaware",
+    "year": 1787,
+    "yearLabel": "1787–1790",
+    "category": "transport",
+    "summary": "John Fitch demonstrated a steam-driven boat on the Delaware River to delegates of the Constitutional Convention in 1787 and ran a regular passenger service in 1790.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Fitch",
+        "born": 1743,
+        "died": 1798,
+        "birthplace": {
+          "place": "Windsor (now South Windsor), Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.82,
+          "lng": -72.62
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Old Connecticut colonial family; paternal ancestors reportedly came from Essex, England."
+      }
+    ]
+  },
+  {
+    "id": "lagrangian-mechanics",
+    "title": "Analytical (Lagrangian) mechanics",
+    "year": 1788,
+    "yearLabel": "1788",
+    "category": "physics",
+    "summary": "Joseph-Louis Lagrange's Mécanique analytique reformulated Newtonian mechanics using energy and generalised coordinates, a method now used throughout physics and engineering.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph-Louis Lagrange",
+        "born": 1736,
+        "died": 1813,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian (Piedmontese)",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        },
+        "heritageNote": "Turin-born, with French ancestry on his father's side; worked in Berlin and Paris."
+      }
+    ]
+  },
+  {
+    "id": "conservation-of-mass-traite",
+    "title": "Conservation of mass and modern chemical nomenclature",
+    "year": 1789,
+    "yearLabel": "1789",
+    "category": "chemistry",
+    "summary": "Lavoisier's Traité élémentaire de chimie stated that mass is conserved in reactions, listed the known elements and used a systematic nomenclature; Marie-Anne Paulze Lavoisier recorded experiments and drew its plates.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Antoine Lavoisier",
+        "born": 1743,
+        "died": 1794,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Marie-Anne Paulze Lavoisier",
+        "born": 1758,
+        "died": 1836,
+        "birthplace": {
+          "place": "Montbrison",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.61,
+          "lng": 4.07
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montbrison",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.61,
+          "lng": 4.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-uranium",
+    "title": "Discovery of uranium",
+    "year": 1789,
+    "yearLabel": "1789",
+    "category": "chemistry",
+    "summary": "Analysing the mineral pitchblende, Martin Heinrich Klaproth identified a new element he named uranium after the recently discovered planet; he also discovered zirconium the same year.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Martin Heinrich Klaproth",
+        "born": 1743,
+        "died": 1817,
+        "birthplace": {
+          "place": "Wernigerode",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.84,
+          "lng": 10.79
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wernigerode",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.84,
+          "lng": 10.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "animal-electricity-galvani",
+    "title": "Animal electricity",
+    "year": 1791,
+    "yearLabel": "1791",
+    "category": "biology",
+    "summary": "Luigi Galvani found that frog leg muscles twitch when touched with two different metals or exposed to electric discharges, revealing the electrical nature of nerve and muscle action.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Luigi Galvani",
+        "born": 1737,
+        "died": 1798,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "banneker-almanac",
+    "title": "Banneker's astronomical almanac",
+    "year": 1791,
+    "yearLabel": "1791 (for 1792)",
+    "category": "astronomy",
+    "summary": "Largely self-taught, Benjamin Banneker calculated positions of the Sun, Moon and planets and predicted eclipses for almanacs published for 1792–1797, early scientific work by an African American.",
+    "location": {
+      "place": "Near Ellicott's Mills, Baltimore County, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.27,
+      "lng": -76.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benjamin Banneker",
+        "born": 1731,
+        "died": 1806,
+        "birthplace": {
+          "place": "Baltimore County, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.27,
+          "lng": -76.79
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Father Robert was a freed African reportedly from Guinea; his mother was free-born of mixed ancestry."
+      }
+    ]
+  },
+  {
+    "id": "leblanc-soda-process",
+    "title": "Leblanc soda process",
+    "year": 1791,
+    "yearLabel": "1791",
+    "category": "chemistry",
+    "summary": "Nicolas Leblanc's method made soda ash (sodium carbonate) from salt, sulfuric acid, limestone and coal, supplying glass, soap and textile makers and launching large-scale industrial chemistry.",
+    "location": {
+      "place": "Saint-Denis, near Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.94,
+      "lng": 2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas Leblanc",
+        "born": 1742,
+        "died": 1806,
+        "birthplace": {
+          "place": "Ivoy-le-Pré",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.35,
+          "lng": 2.58
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Ivoy-le-Pré",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.35,
+          "lng": 2.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "coal-gas-lighting",
+    "title": "Coal-gas lighting",
+    "year": 1792,
+    "yearLabel": "1792",
+    "category": "energy",
+    "summary": "William Murdoch lit his house in Redruth with gas distilled from coal and later lit factories; in France Philippe Lebon patented a gas 'thermolamp' in 1799, beginning the era of gas lighting.",
+    "location": {
+      "place": "Redruth, Cornwall",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.23,
+      "lng": -5.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Murdoch",
+        "born": 1754,
+        "died": 1839,
+        "birthplace": {
+          "place": "Lugar (Bello Mill), Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.21
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Lugar (Bello Mill), Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.21,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geojunggi-crane",
+    "title": "Geojunggi pulley crane",
+    "year": 1792,
+    "yearLabel": "1792",
+    "category": "engineering",
+    "summary": "Jeong Yak-yong designed a pulley-based crane, drawing on Western books, to lift stone for Hwaseong Fortress in Suwon; with other devices it greatly cut construction time and cost.",
+    "location": {
+      "place": "Suwon (Hwaseong Fortress)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.29,
+      "lng": 127.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jeong Yak-yong (Dasan)",
+        "born": 1762,
+        "died": 1836,
+        "birthplace": {
+          "place": "Majae, Gwangju (now Namyangju), Gyeonggi",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.52,
+          "lng": 127.3
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Majae, Gwangju (now Namyangju), Gyeonggi",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.52,
+          "lng": 127.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cotton-gin",
+    "title": "Cotton gin",
+    "year": 1793,
+    "yearLabel": "1793",
+    "category": "agriculture",
+    "summary": "Eli Whitney's gin used wire teeth to pull short-staple cotton fibres from their seeds, making upland cotton profitable and greatly expanding plantation slavery in the American South.",
+    "location": {
+      "place": "Mulberry Grove, near Savannah, Georgia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.08,
+      "lng": -81.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eli Whitney",
+        "born": 1765,
+        "died": 1825,
+        "birthplace": {
+          "place": "Westborough, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.27,
+          "lng": -71.62
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descendant of John Whitney, who emigrated from London to Watertown, Massachusetts, in 1635."
+      }
+    ]
+  },
+  {
+    "id": "moral-treatment-psychiatry",
+    "title": "Moral treatment of the mentally ill",
+    "year": 1793,
+    "yearLabel": "1793–1800",
+    "category": "medicine",
+    "summary": "At Bicêtre and the Salpêtrière, Philippe Pinel, with hospital superintendent Jean-Baptiste Pussin, removed patients' chains and introduced humane, observation-based psychiatric care.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Philippe Pinel",
+        "born": 1745,
+        "died": 1826,
+        "birthplace": {
+          "place": "Jonquières, near Saint-Paul-Cap-de-Joux, Tarn",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.65,
+          "lng": 1.98
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Jonquières, near Saint-Paul-Cap-de-Joux, Tarn",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.65,
+          "lng": 1.98,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jean-Baptiste Pussin",
+        "born": 1745,
+        "died": 1811,
+        "birthplace": {
+          "place": "Lons-le-Saunier",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.67,
+          "lng": 5.55
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lons-le-Saunier",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.67,
+          "lng": 5.55,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "optical-telegraph-chappe",
+    "title": "Optical semaphore telegraph",
+    "year": 1794,
+    "yearLabel": "1794",
+    "category": "communication",
+    "summary": "Claude Chappe and his brothers built chains of towers with movable arms read by telescope; the Paris–Lille line relayed messages over 200 km in minutes and inspired networks across Europe.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Claude Chappe",
+        "born": 1763,
+        "died": 1805,
+        "birthplace": {
+          "place": "Brûlon, Maine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.97,
+          "lng": -0.23
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Brûlon, Maine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.97,
+          "lng": -0.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yttria-first-rare-earth",
+    "title": "Yttria, the first rare-earth element",
+    "year": 1794,
+    "yearLabel": "1794",
+    "category": "chemistry",
+    "summary": "Johan Gadolin analysed a black mineral from Ytterby, Sweden, and identified a new 'earth', yttria, opening the discovery of the rare-earth elements now vital to electronics and magnets.",
+    "location": {
+      "place": "Åbo (Turku)",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 60.45,
+      "lng": 22.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johan Gadolin",
+        "born": 1760,
+        "died": 1852,
+        "birthplace": {
+          "place": "Åbo (Turku)",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.45,
+          "lng": 22.27
+        },
+        "ethnicity": "Finnish (Swedish-speaking)",
+        "heritage": {
+          "place": "Åbo (Turku)",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.45,
+          "lng": 22.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "graphite-clay-pencil-conte",
+    "title": "Modern pencil lead (Conté process)",
+    "year": 1795,
+    "yearLabel": "1795",
+    "category": "everyday",
+    "summary": "Nicolas-Jacques Conté mixed powdered graphite with clay and fired it, allowing pencils of graded hardness without pure English graphite; the method is still used today.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas-Jacques Conté",
+        "born": 1755,
+        "died": 1805,
+        "birthplace": {
+          "place": "Saint-Céneri-près-Sées (now Aunou-sur-Orne), Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.61,
+          "lng": 0.23
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Céneri-près-Sées (now Aunou-sur-Orne), Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.61,
+          "lng": 0.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "metric-system",
+    "title": "Metric system",
+    "year": 1795,
+    "yearLabel": "1791–1799",
+    "category": "everyday",
+    "summary": "Revolutionary France defined the metre from the Earth's meridian, surveyed by Delambre and Méchain with instruments by Borda, and built decimal units of mass and volume on it; it became the world standard.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jean-Baptiste Delambre",
+        "born": 1749,
+        "died": 1822,
+        "birthplace": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Pierre Méchain",
+        "born": 1744,
+        "died": 1804,
+        "birthplace": {
+          "place": "Laon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.56,
+          "lng": 3.62
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Laon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.56,
+          "lng": 3.62,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jean-Charles de Borda",
+        "born": 1733,
+        "died": 1799,
+        "birthplace": {
+          "place": "Dax",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.71,
+          "lng": -1.05
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dax",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.71,
+          "lng": -1.05,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "extinction-cuvier",
+    "title": "Extinction of species",
+    "year": 1796,
+    "yearLabel": "1796",
+    "category": "biology",
+    "summary": "Comparing living elephants with mammoth and mastodon fossils, Georges Cuvier showed that whole species had died out, establishing extinction as a fact of the history of life.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georges Cuvier",
+        "born": 1769,
+        "died": 1832,
+        "birthplace": {
+          "place": "Montbéliard",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.51,
+          "lng": 6.8
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montbéliard",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.51,
+          "lng": 6.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lithography",
+    "title": "Lithography",
+    "year": 1796,
+    "yearLabel": "1796",
+    "category": "communication",
+    "summary": "Alois Senefelder found that a drawing in greasy ink on limestone could be inked and printed because grease and water repel each other, a cheap method later developed into offset printing.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alois Senefelder",
+        "born": 1771,
+        "died": 1834,
+        "birthplace": {
+          "place": "Prague",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 50.09,
+          "lng": 14.42
+        },
+        "ethnicity": "German (Bavarian)",
+        "heritage": {
+          "place": "Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.79,
+          "lng": 11.5,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Prague while his father, an actor at the Munich court theatre, was on tour."
+      }
+    ]
+  },
+  {
+    "id": "smallpox-vaccination-jenner",
+    "title": "Smallpox vaccination",
+    "year": 1796,
+    "yearLabel": "1796",
+    "category": "medicine",
+    "summary": "Edward Jenner inoculated James Phipps with cowpox and showed it protected against smallpox; vaccination spread worldwide and eventually led to smallpox's eradication in 1980.",
+    "location": {
+      "place": "Berkeley, Gloucestershire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.69,
+      "lng": -2.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward Jenner",
+        "born": 1749,
+        "died": 1823,
+        "birthplace": {
+          "place": "Berkeley, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.69,
+          "lng": -2.46
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Berkeley, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.69,
+          "lng": -2.46,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "garnerin-parachute",
+    "title": "Frameless parachute jump",
+    "year": 1797,
+    "yearLabel": "1797",
+    "category": "transport",
+    "summary": "André-Jacques Garnerin cut loose from a hydrogen balloon about 1,000 m above Paris's Parc Monceau and descended under a silk canopy, the first recorded parachute jump from great height.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "André-Jacques Garnerin",
+        "born": 1769,
+        "died": 1823,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "law-of-definite-proportions",
+    "title": "Law of definite proportions",
+    "year": 1797,
+    "yearLabel": "1794–1799",
+    "category": "chemistry",
+    "summary": "Working in Spain, Joseph Proust showed that a chemical compound always contains its elements in the same fixed proportions by mass, a key step toward atomic theory.",
+    "location": {
+      "place": "Segovia",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 40.95,
+      "lng": -4.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Louis Proust",
+        "born": 1754,
+        "died": 1826,
+        "birthplace": {
+          "place": "Angers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.47,
+          "lng": -0.55
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Angers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.47,
+          "lng": -0.55,
+          "precision": "city"
+        },
+        "heritageNote": "French chemist who worked in Spain for about two decades."
+      }
+    ]
+  },
+  {
+    "id": "heat-as-motion-rumford",
+    "title": "Heat as a form of motion",
+    "year": 1798,
+    "yearLabel": "1798",
+    "category": "physics",
+    "summary": "Boring cannon at the Munich arsenal, Count Rumford found friction produced heat seemingly without limit, undermining the caloric-fluid theory and pointing toward heat as a form of energy.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benjamin Thompson, Count Rumford",
+        "born": 1753,
+        "died": 1814,
+        "birthplace": {
+          "place": "Woburn, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.48,
+          "lng": -71.15
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Massachusetts-born Loyalist of English colonial ancestry; served Bavaria from 1785."
+      }
+    ]
+  },
+  {
+    "id": "voltaic-pile",
+    "title": "Voltaic pile (electric battery)",
+    "year": 1799,
+    "yearLabel": "1799 (announced 1800)",
+    "category": "energy",
+    "summary": "Alessandro Volta stacked zinc and copper discs separated by brine-soaked cloth to produce a steady electric current, the first battery, which opened the way to electrochemistry.",
+    "location": {
+      "place": "Como",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.81,
+      "lng": 9.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alessandro Volta",
+        "born": 1745,
+        "died": 1827,
+        "birthplace": {
+          "place": "Como",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.81,
+          "lng": 9.09
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Como",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.81,
+          "lng": 9.09,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

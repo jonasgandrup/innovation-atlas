@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "egyptian-civil-calendar",
+    "title": "365-day civil calendar",
+    "year": -2500,
+    "yearLabel": "by c. 2500 BCE",
+    "category": "astronomy",
+    "summary": "Egypt's civil year of twelve 30-day months plus five extra days, attested by the Fourth Dynasty, was the first 365-day calendar; via Julius Caesar's reform it is the ancestor of the modern calendar.",
+    "location": {
+      "place": "Memphis",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.84,
+      "lng": 31.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mesopotamian-glass",
+    "title": "Glassmaking",
+    "year": -2500,
+    "yearLabel": "c. 2500 BCE",
+    "category": "engineering",
+    "summary": "Mesopotamian craftsmen made the first true glass, at first as beads; by about 1500 BCE core-formed glass vessels were being produced in Mesopotamia and Egypt.",
+    "location": {
+      "place": "Mesopotamia",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.0,
+      "lng": 44.0
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mesopotamians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesopotamian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sexagesimal-place-value",
+    "title": "Sexagesimal place-value numerals",
+    "year": -2100,
+    "yearLabel": "c. 2100 BCE",
+    "category": "mathematics",
+    "summary": "Sumerian and Babylonian scribes developed a base-60 notation in which a digit's position set its value; it underpinned Mesopotamian astronomy and survives in our 60-minute hour and 360-degree circle.",
+    "location": {
+      "place": "Nippur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.13,
+      "lng": 45.23
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerian and Babylonian scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian / Babylonian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "horse-domestication",
+    "title": "Domestication of the horse",
+    "year": -2200,
+    "yearLabel": "c. 2200 BCE",
+    "category": "transport",
+    "summary": "Ancient-DNA studies show that the lineage of all modern domestic horses arose on the steppe of the lower Volga–Don region and spread across Eurasia within a few centuries, transforming transport and warfare.",
+    "location": {
+      "place": "Lower Volga–Don steppe",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 48.7,
+      "lng": 44.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Bronze Age steppe pastoralists",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Bronze Age Pontic–Caspian steppe",
+        "heritage": {
+          "place": "Lower Volga–Don steppe",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 48.7,
+          "lng": 44.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spoked-wheel-chariot",
+    "title": "Spoked-wheel chariot",
+    "year": -2000,
+    "yearLabel": "c. 2000 BCE",
+    "category": "transport",
+    "summary": "Burials of the Sintashta culture in the southern Urals contain the earliest known spoked-wheel chariots, light two-wheeled horse-drawn vehicles that spread rapidly across Eurasia.",
+    "location": {
+      "place": "Sintashta, Chelyabinsk Oblast",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 52.5,
+      "lng": 60.2
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sintashta culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Bronze Age Eurasian steppe (Sintashta)",
+        "heritage": {
+          "place": "Southern Trans-Urals steppe",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.5,
+          "lng": 60.2,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "egyptian-synthetic-lead-cosmetics",
+    "title": "Wet-chemical synthesis of lead compounds",
+    "year": -2000,
+    "yearLabel": "c. 2000–1200 BCE",
+    "category": "chemistry",
+    "summary": "Analyses of Egyptian eye make-up found laurionite and phosgenite, lead chlorides rare in nature that were deliberately produced by wet chemical reactions, among the earliest known chemical syntheses.",
+    "location": {
+      "place": "Nile Valley, Egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 27.18,
+      "lng": 31.18
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "proto-sinaitic-alphabet",
+    "title": "First alphabet (Proto-Sinaitic)",
+    "year": -1850,
+    "yearLabel": "c. 1850 BCE",
+    "category": "communication",
+    "summary": "Semitic-speaking workers in Egypt adapted hieroglyphs to write the sounds of their own language, creating the first alphabet; inscriptions at Serabit el-Khadim and Wadi el-Hol preserve it.",
+    "location": {
+      "place": "Serabit el-Khadim, Sinai",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.04,
+      "lng": 33.46
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Canaanite (Semitic-speaking) workers in Egypt",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Canaanite",
+        "heritage": {
+          "place": "Canaan (southern Levant)",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.59,
+          "lng": 35.18,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "moscow-papyrus-frustum-volume",
+    "title": "Volume of a truncated pyramid",
+    "year": -1850,
+    "yearLabel": "c. 1850 BCE",
+    "category": "mathematics",
+    "summary": "Problem 14 of the Moscow Mathematical Papyrus gives the correct rule for the volume of a frustum of a square pyramid, a notable achievement of Middle Kingdom Egyptian geometry.",
+    "location": {
+      "place": "Thebes (Luxor)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.7,
+      "lng": 32.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plimpton-322",
+    "title": "Pythagorean triples (Plimpton 322)",
+    "year": -1800,
+    "yearLabel": "c. 1800 BCE",
+    "category": "mathematics",
+    "summary": "An Old Babylonian clay tablet listing fifteen rows of numbers related to Pythagorean triples, showing knowledge of the relation behind the Pythagorean theorem over a millennium before Pythagoras.",
+    "location": {
+      "place": "Larsa (probable provenance)",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.29,
+      "lng": 45.85
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mesoamerican-rubber",
+    "title": "Processed rubber",
+    "year": -1600,
+    "yearLabel": "c. 1600 BCE",
+    "category": "chemistry",
+    "summary": "Mesoamericans mixed latex from the Castilla tree with juice of morning-glory vines to make tough, bouncy rubber; balls preserved at El Manatí are the oldest known, used in the Mesoamerican ballgame.",
+    "location": {
+      "place": "El Manatí, near San Lorenzo, Veracruz",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 17.75,
+      "lng": -94.76
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Olmec and earlier peoples of the Gulf Coast",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Olmec (Mesoamerican)",
+        "heritage": {
+          "place": "Olmec heartland, southern Gulf Coast",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 17.75,
+          "lng": -94.76,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "edwin-smith-surgical-papyrus",
+    "title": "Edwin Smith Surgical Papyrus",
+    "year": -1600,
+    "yearLabel": "c. 1600 BCE",
+    "category": "medicine",
+    "summary": "A surgical treatise of 48 injury cases, each with examination, diagnosis, prognosis and treatment, including the first written descriptions of the brain and its coverings; copied from older texts.",
+    "location": {
+      "place": "Thebes (Luxor)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.7,
+      "lng": 32.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nebra-sky-disc",
+    "title": "Nebra sky disc",
+    "year": -1600,
+    "yearLabel": "c. 1600 BCE",
+    "category": "astronomy",
+    "summary": "A bronze disc inlaid with gold Sun or full Moon, crescent and stars including the Pleiades, widely regarded as the oldest concrete depiction of the cosmos, though its dating has been debated.",
+    "location": {
+      "place": "Nebra, Saxony-Anhalt",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.28,
+      "lng": 11.52
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Únětice culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Bronze Age central European (Únětice)",
+        "heritage": {
+          "place": "Central Germany (Únětice culture)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.28,
+          "lng": 11.52,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rhind-mathematical-papyrus",
+    "title": "Rhind Mathematical Papyrus",
+    "year": -1550,
+    "yearLabel": "c. 1550 BCE",
+    "category": "mathematics",
+    "summary": "Copied by the scribe Ahmes from an older text, it sets out 84 problems on unit fractions, linear equations, areas and volumes, including an approximation of π as (16/9)² ≈ 3.16.",
+    "location": {
+      "place": "Thebes (Luxor)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.7,
+      "lng": 32.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ebers-papyrus",
+    "title": "Ebers Medical Papyrus",
+    "year": -1550,
+    "yearLabel": "c. 1550 BCE",
+    "category": "medicine",
+    "summary": "One of the oldest and longest medical documents, listing some 700 remedies and describing the heart as the centre of a system of vessels; it records Egyptian pharmacology and diagnosis.",
+    "location": {
+      "place": "Thebes (Luxor)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.7,
+      "lng": 32.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "egyptian-shadow-clock",
+    "title": "Shadow clocks and sundials",
+    "year": -1500,
+    "yearLabel": "c. 1500 BCE",
+    "category": "astronomy",
+    "summary": "Egyptians measured daytime hours with portable shadow clocks and sundials, among the oldest surviving timekeeping instruments, dividing daylight into twelve hours.",
+    "location": {
+      "place": "Thebes (Luxor)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.7,
+      "lng": 32.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "karnak-water-clock",
+    "title": "Water clock (clepsydra)",
+    "year": -1400,
+    "yearLabel": "c. 1400 BCE",
+    "category": "engineering",
+    "summary": "A stone outflow vessel from Karnak, made under Amenhotep III, told the hours of the night by the falling water level against scales marked inside; it is the oldest surviving water clock.",
+    "location": {
+      "place": "Karnak, Luxor",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.72,
+      "lng": 32.66
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cairo-toe-prosthesis",
+    "title": "Functional prosthetic toe",
+    "year": -900,
+    "yearLabel": "c. 950–710 BCE",
+    "category": "medicine",
+    "summary": "A wood-and-leather big toe, refitted several times, found on the mummy of a priest's daughter at Thebes; tests show it aided walking, making it one of the oldest known functional prostheses.",
+    "location": {
+      "place": "Sheikh Abd el-Qurna, Thebes",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.73,
+      "lng": 32.61
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lapita-ocean-voyaging",
+    "title": "Open-ocean voyaging canoes (Lapita expansion)",
+    "year": -1300,
+    "yearLabel": "c. 1300 BCE",
+    "category": "transport",
+    "summary": "Austronesian-speaking Lapita seafarers sailed outrigger canoes from the Bismarck Archipelago into Remote Oceania, reaching Vanuatu, Fiji, Tonga and Samoa across long stretches of open sea.",
+    "location": {
+      "place": "Mussau Islands, Bismarck Archipelago",
+      "country": "Papua New Guinea",
+      "iso2": "PG",
+      "lat": -1.43,
+      "lng": 149.63
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Lapita people",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Austronesian (Lapita)",
+        "heritage": {
+          "place": "Bismarck Archipelago",
+          "country": "Papua New Guinea",
+          "iso2": "PG",
+          "lat": -1.43,
+          "lng": 149.63,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tapputi-perfume-chemistry",
+    "title": "Recorded perfume chemistry (Tapputi)",
+    "year": -1200,
+    "yearLabel": "c. 1200 BCE",
+    "category": "chemistry",
+    "summary": "A Middle Assyrian tablet records the perfumer Tapputi-Belatekallim preparing scent by extraction, filtration and repeated treatment with solvents; she is the earliest chemist known by name.",
+    "location": {
+      "place": "Assur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 35.46,
+      "lng": 43.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tapputi-Belatekallim",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Assyrian",
+        "heritage": {
+          "place": "Assyria (northern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 35.46,
+          "lng": 43.26,
+          "precision": "region"
+        },
+        "heritageNote": "Known only from a Middle Assyrian cuneiform tablet; birthplace unknown."
+      }
+    ]
+  },
+  {
+    "id": "oracle-bone-script",
+    "title": "Oracle bone script",
+    "year": -1250,
+    "yearLabel": "c. 1250 BCE",
+    "category": "communication",
+    "summary": "Divination texts carved on turtle plastrons and ox bones at the late Shang capital near Anyang are the earliest substantial Chinese writing and the direct ancestor of modern Chinese characters.",
+    "location": {
+      "place": "Yinxu, Anyang, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 36.13,
+      "lng": 114.32
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shang dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Shang Chinese",
+        "heritage": {
+          "place": "Central Plain (Shang heartland, Anyang)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.13,
+          "lng": 114.32,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chicken-domestication",
+    "title": "Domestication of the chicken",
+    "year": -1500,
+    "yearLabel": "c. 1650–1250 BCE",
+    "category": "agriculture",
+    "summary": "Red junglefowl attracted to rice and millet fields in mainland Southeast Asia became domestic chickens; the earliest unambiguous domestic chicken bones come from Ban Non Wat in Thailand.",
+    "location": {
+      "place": "Ban Non Wat, Nakhon Ratchasima Province",
+      "country": "Thailand",
+      "iso2": "TH",
+      "lat": 15.18,
+      "lng": 102.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Rice-farming communities of mainland Southeast Asia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Prehistoric Southeast Asian",
+        "heritage": {
+          "place": "Upper Mun River valley, north-east Thailand",
+          "country": "Thailand",
+          "iso2": "TH",
+          "lat": 15.18,
+          "lng": 102.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "phoenician-alphabet",
+    "title": "Phoenician alphabet",
+    "year": -1050,
+    "yearLabel": "c. 1050 BCE",
+    "category": "communication",
+    "summary": "A 22-letter consonantal script used by the Phoenicians of Byblos, Tyre and Sidon; spread by their sea trade, it became the ancestor of the Greek, Latin, Aramaic, Hebrew and Arabic alphabets.",
+    "location": {
+      "place": "Byblos",
+      "country": "Lebanon",
+      "iso2": "LB",
+      "lat": 34.12,
+      "lng": 35.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Phoenicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Phoenician",
+        "heritage": {
+          "place": "Phoenicia (Lebanese coast)",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 34.12,
+          "lng": 35.65,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babylonian-diagnostic-handbook",
+    "title": "Diagnostic Handbook (Sakikkû)",
+    "year": -1050,
+    "yearLabel": "c. 1050 BCE",
+    "category": "medicine",
+    "summary": "Esagil-kin-apli, chief scholar of King Adad-apla-iddina, compiled a 40-tablet handbook that diagnosed illnesses systematically from observed symptoms and gave a prognosis for each.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Esagil-kin-apli",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        },
+        "heritageNote": "Babylonian court scholar of the 11th century BCE; birthplace not documented."
+      }
+    ]
+  },
+  {
+    "id": "qanat-irrigation",
+    "title": "Qanat underground aqueducts",
+    "year": -1000,
+    "yearLabel": "early 1st millennium BCE",
+    "category": "engineering",
+    "summary": "Gently sloping tunnels tap groundwater and carry it to the surface by gravity, letting farms and towns flourish in arid Iran; the method spread to Arabia, North Africa and Spain. A south-east Arabian origin is also argued.",
+    "location": {
+      "place": "Iranian Plateau",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.43,
+      "lng": 53.69
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Iranians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Iranian",
+        "heritage": {
+          "place": "Iranian Plateau",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "greek-alphabet-vowels",
+    "title": "Greek alphabet with vowels",
+    "year": -800,
+    "yearLabel": "c. 800 BCE",
+    "category": "communication",
+    "summary": "Greeks adapted the Phoenician script and turned some consonant signs into vowels, creating the first alphabet to write both vowels and consonants; it is the ancestor of the Latin and Cyrillic alphabets.",
+    "location": {
+      "place": "Greece",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 39.07,
+      "lng": 21.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Greeks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Aegean Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "baudhayana-sulba-sutra",
+    "title": "Śulbasūtra geometry (Baudhāyana)",
+    "year": -800,
+    "yearLabel": "c. 800–500 BCE",
+    "category": "mathematics",
+    "summary": "The Baudhāyana Śulbasūtra, a manual for building Vedic fire altars, states the general Pythagorean theorem and gives a rational approximation of √2 correct to five decimal places.",
+    "location": {
+      "place": "Gangetic plain, northern India",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 26.85,
+      "lng": 80.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Baudhāyana",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Vedic Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Vedic priest-geometer; dates and birthplace are unknown."
+      }
+    ]
+  },
+  {
+    "id": "marib-dam",
+    "title": "Great Dam of Marib",
+    "year": -750,
+    "yearLabel": "c. 8th century BCE",
+    "category": "engineering",
+    "summary": "The Sabaeans built a great earth-and-stone dam across Wadi Adhanah to divert seasonal floods onto their fields, sustaining the kingdom of Saba for over a millennium until its final breach around 570 CE.",
+    "location": {
+      "place": "Marib",
+      "country": "Yemen",
+      "iso2": "YE",
+      "lat": 15.4,
+      "lng": 45.27
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sabaeans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sabaean (South Arabian)",
+        "heritage": {
+          "place": "Saba (Marib oasis)",
+          "country": "Yemen",
+          "iso2": "YE",
+          "lat": 15.4,
+          "lng": 45.27,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jerwan-aqueduct",
+    "title": "Jerwan aqueduct bridge",
+    "year": -690,
+    "yearLabel": "c. 703–690 BCE",
+    "category": "engineering",
+    "summary": "Part of Sennacherib's canal system bringing water to Nineveh, the Jerwan aqueduct carried a stone-paved channel across a valley on arches, the earliest known aqueduct bridge.",
+    "location": {
+      "place": "Jerwan, Nineveh Governorate",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 36.67,
+      "lng": 43.39
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Assyrians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Assyrian",
+        "heritage": {
+          "place": "Assyria (northern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 35.46,
+          "lng": 43.26,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babylonian-astronomical-diaries",
+    "title": "Babylonian Astronomical Diaries",
+    "year": -652,
+    "yearLabel": "from 652 BCE",
+    "category": "astronomy",
+    "summary": "Babylonian astronomers logged planetary positions, eclipses, weather and prices night by night from at least 652 BCE to the 1st century BCE, the longest series of systematic observations from antiquity.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonian (Chaldean) astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lydian-coinage",
+    "title": "Coinage",
+    "year": -630,
+    "yearLabel": "c. 630–600 BCE",
+    "category": "everyday",
+    "summary": "The kingdom of Lydia struck the first coins, stamped pieces of electrum of guaranteed weight, an invention that quickly spread through the Greek world and transformed trade.",
+    "location": {
+      "place": "Sardis",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 38.49,
+      "lng": 28.04
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Lydians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Lydian",
+        "heritage": {
+          "place": "Lydia (western Anatolia)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.49,
+          "lng": 28.04,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "diolkos-ship-trackway",
+    "title": "Diolkos ship trackway",
+    "year": -600,
+    "yearLabel": "c. 600 BCE",
+    "category": "transport",
+    "summary": "A paved trackway with guide grooves across the Isthmus of Corinth, over which ships or their cargoes were hauled between two seas on wheeled carriers; an ancient precursor of the railway.",
+    "location": {
+      "place": "Isthmus of Corinth",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.95,
+      "lng": 22.96
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Corinthians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Greek (Corinthian)",
+        "heritage": {
+          "place": "Corinthia",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.91,
+          "lng": 22.88,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babylonian-map-of-the-world",
+    "title": "Babylonian Map of the World",
+    "year": -600,
+    "yearLabel": "c. 600 BCE",
+    "category": "communication",
+    "summary": "A clay tablet showing Babylon on the Euphrates inside a circular ocean, with distant regions beyond; it is the oldest known map of the world.",
+    "location": {
+      "place": "Sippar",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.06,
+      "lng": 44.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tunnel-of-eupalinos",
+    "title": "Tunnel of Eupalinos",
+    "year": -530,
+    "yearLabel": "c. 530 BCE",
+    "category": "engineering",
+    "summary": "A 1,036-metre water tunnel through Mount Kastro on Samos, dug simultaneously from both ends by two teams who met with only a small error; the first known tunnel driven from two ends by geometric planning.",
+    "location": {
+      "place": "Pythagoreio, Samos",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 37.69,
+      "lng": 26.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eupalinos of Megara",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Megara",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 38.0,
+          "lng": 23.34
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Megara",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 38.0,
+          "lng": 23.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pythagorean-musical-ratios",
+    "title": "Numerical ratios of musical intervals",
+    "year": -530,
+    "yearLabel": "c. 530 BCE",
+    "category": "physics",
+    "summary": "Tradition credits Pythagoras and his school with finding that consonant intervals match simple whole-number ratios of string lengths (2:1 octave, 3:2 fifth, 4:3 fourth), an early mathematical law of nature.",
+    "location": {
+      "place": "Croton (now Crotone), Calabria",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 39.08,
+      "lng": 17.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pythagoras",
+        "born": -570,
+        "died": -495,
+        "birthplace": {
+          "place": "Samos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.69,
+          "lng": 26.95
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Samos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.69,
+          "lng": 26.95,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "achaemenid-relay-post",
+    "title": "Relay postal system (angarium)",
+    "year": -500,
+    "yearLabel": "c. 500 BCE",
+    "category": "communication",
+    "summary": "The Achaemenid Persians stationed fresh riders and horses at relay posts along the Royal Road from Susa to Sardis, so official messages crossed the empire in days rather than months.",
+    "location": {
+      "place": "Susa",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.19,
+      "lng": 48.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Achaemenid Persians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Persis (Fars), Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 29.94,
+          "lng": 52.89,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meroe-iron-smelting",
+    "title": "Large-scale iron smelting at Meroë",
+    "year": -600,
+    "yearLabel": "by c. 7th–6th century BCE",
+    "category": "engineering",
+    "summary": "The Kushite kingdom smelted iron on a large scale at Meroë on the Middle Nile, leaving enormous slag heaps; it was one of the major centres of ancient African iron production.",
+    "location": {
+      "place": "Meroë",
+      "country": "Sudan",
+      "iso2": "SD",
+      "lat": 16.94,
+      "lng": 33.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Kushites (Meroitic)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Kushite (Nubian)",
+        "heritage": {
+          "place": "Kush (Middle Nile)",
+          "country": "Sudan",
+          "iso2": "SD",
+          "lat": 16.94,
+          "lng": 33.75,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nok-iron-smelting",
+    "title": "Iron smelting of the Nok culture",
+    "year": -500,
+    "yearLabel": "c. 500 BCE",
+    "category": "engineering",
+    "summary": "Furnaces of the Nok culture in central Nigeria show iron smelting by at least the mid-1st millennium BCE, among the earliest in West Africa; whether it was invented independently is still debated.",
+    "location": {
+      "place": "Nok culture area, central Nigeria",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 9.5,
+      "lng": 8.0
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Nok culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Nok (ancient West African)",
+        "heritage": {
+          "place": "Jos Plateau and environs, central Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 9.5,
+          "lng": 8.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pearl-millet-domestication",
+    "title": "Domestication of pearl millet",
+    "year": -2500,
+    "yearLabel": "c. 2500 BCE",
+    "category": "agriculture",
+    "summary": "Domesticated grains impressed in pottery from the Tilemsi Valley in Mali show West African farmers domesticated pearl millet, a hardy cereal that spread across the Sahel and on to India.",
+    "location": {
+      "place": "Lower Tilemsi Valley, north of Gao",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 16.9,
+      "lng": 0.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sahelian herders and farmers of the Tilemsi Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient West African (Sahelian)",
+        "heritage": {
+          "place": "Tilemsi Valley, eastern Mali",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 16.9,
+          "lng": 0.1,
+          "precision": "region"
+        }
+      }
+    ]
+  }
+]

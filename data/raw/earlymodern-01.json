@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "munjong-hwacha",
+    "title": "Munjong hwacha rocket launcher",
+    "year": 1451,
+    "yearLabel": "1451",
+    "category": "engineering",
+    "summary": "King Munjong of Joseon redesigned the hwacha, a wheeled cart that fired up to 100 gunpowder rocket-arrows in a single volley, and had hundreds deployed across Korea.",
+    "location": {
+      "place": "Hanseong (Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Munjong of Joseon",
+        "born": 1414,
+        "died": 1452,
+        "birthplace": {
+          "place": "Hanseong (Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hanseong (Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "imperial-postal-network-taxis",
+    "title": "Imperial relay postal network",
+    "year": 1490,
+    "yearLabel": "1490",
+    "category": "communication",
+    "summary": "Franz von Taxis organised a relay courier line with regular horse-changing posts linking Innsbruck to the Low Countries for Maximilian I, the origin of Europe's public postal services.",
+    "location": {
+      "place": "Innsbruck",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.27,
+      "lng": 11.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Franz von Taxis (Francesco de Tassis)",
+        "born": 1459,
+        "died": 1517,
+        "birthplace": {
+          "place": "Camerata Cornello, near Bergamo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.9,
+          "lng": 9.65
+        },
+        "ethnicity": "Italian (Bergamasque)",
+        "heritage": {
+          "place": "Camerata Cornello, near Bergamo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.9,
+          "lng": 9.65,
+          "precision": "city"
+        },
+        "heritageNote": "Italian-born courier master who served the Habsburgs in Innsbruck and Brussels."
+      }
+    ]
+  },
+  {
+    "id": "mitre-lock-gates",
+    "title": "Mitre lock gates",
+    "year": 1497,
+    "yearLabel": "c. 1497",
+    "category": "engineering",
+    "summary": "Leonardo da Vinci designed pairs of angled lock gates that seal against each other under water pressure, reportedly first used on Milan's canals; mitre gates are still standard on locks.",
+    "location": {
+      "place": "Milan",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.46,
+      "lng": 9.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonardo da Vinci",
+        "born": 1452,
+        "died": 1519,
+        "birthplace": {
+          "place": "Anchiano, Vinci",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.8,
+          "lng": 10.93
+        },
+        "ethnicity": "Italian (Tuscan)",
+        "heritage": {
+          "place": "Anchiano, Vinci",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.8,
+          "lng": 10.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tantrasangraha-planetary-model",
+    "title": "Tantrasaṅgraha revised planetary model",
+    "year": 1500,
+    "yearLabel": "1500–1501",
+    "category": "astronomy",
+    "summary": "Nilakantha Somayaji's treatise revised the motions of Mercury and Venus so that the inner planets effectively circle the Sun, which circles the Earth, a scheme resembling Tycho Brahe's of 1588.",
+    "location": {
+      "place": "Trikkantiyur, near Tirur, Kerala",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 10.9,
+      "lng": 75.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nilakantha Somayaji",
+        "born": 1444,
+        "died": 1544,
+        "birthplace": {
+          "place": "Trikkantiyur, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.9,
+          "lng": 75.92
+        },
+        "ethnicity": "Malayali (Nambudiri)",
+        "heritage": {
+          "place": "Trikkantiyur, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.9,
+          "lng": 75.92,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "waldseemuller-map-america",
+    "title": "Waldseemüller map naming America",
+    "year": 1507,
+    "yearLabel": "1507",
+    "category": "communication",
+    "summary": "Martin Waldseemüller's printed world map, made with Matthias Ringmann, was the first to show the New World as a separate continent and to call it 'America' after Amerigo Vespucci.",
+    "location": {
+      "place": "Saint-Dié-des-Vosges",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.28,
+      "lng": 6.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Martin Waldseemüller",
+        "born": 1470,
+        "died": 1520,
+        "birthplace": {
+          "place": "Wolfenweiler, near Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.96,
+          "lng": 7.75
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wolfenweiler, near Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.96,
+          "lng": 7.75,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "portable-watch-henlein",
+    "title": "Portable spring-driven watch",
+    "year": 1510,
+    "yearLabel": "c. 1505–1510",
+    "category": "everyday",
+    "summary": "Nuremberg locksmith Peter Henlein made small spring-powered clocks that could be carried or worn, such as pomander watches, among the first portable timepieces.",
+    "location": {
+      "place": "Nuremberg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.45,
+      "lng": 11.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Henlein",
+        "born": 1485,
+        "died": 1542,
+        "birthplace": {
+          "place": "Nuremberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.45,
+          "lng": 11.08
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Nuremberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.45,
+          "lng": 11.08,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "piri-reis-world-map",
+    "title": "Piri Reis world map",
+    "year": 1513,
+    "yearLabel": "1513",
+    "category": "transport",
+    "summary": "Ottoman admiral Piri Reis compiled a world chart from some twenty sources, including a lost map by Columbus, showing the Atlantic coasts of Europe, Africa and the Americas.",
+    "location": {
+      "place": "Gallipoli (Gelibolu)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 40.41,
+      "lng": 26.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Piri Reis",
+        "born": 1470,
+        "died": 1553,
+        "birthplace": {
+          "place": "Gallipoli (Gelibolu)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.41,
+          "lng": 26.67
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Gallipoli (Gelibolu)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.41,
+          "lng": 26.67,
+          "precision": "city"
+        },
+        "heritageNote": "Father, Hacı Mehmed, came from Karaman in central Anatolia; birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "iatrochemistry-paracelsus",
+    "title": "Chemical medicine (iatrochemistry)",
+    "year": 1527,
+    "yearLabel": "1527",
+    "category": "chemistry",
+    "summary": "Paracelsus rejected the theory of humours in favour of chemically prepared mineral remedies and argued that 'the dose makes the poison', founding iatrochemistry and toxicology.",
+    "location": {
+      "place": "Basel",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.56,
+      "lng": 7.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paracelsus (Theophrastus von Hohenheim)",
+        "born": 1493,
+        "died": 1541,
+        "birthplace": {
+          "place": "Einsiedeln",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.13,
+          "lng": 8.75
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Einsiedeln",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.13,
+          "lng": 8.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yuktibhasa-infinite-series-proofs",
+    "title": "Yuktibhāṣā proofs of infinite series",
+    "year": 1530,
+    "yearLabel": "c. 1530",
+    "category": "mathematics",
+    "summary": "Written in Malayalam, the Yuktibhāṣā gave step-by-step proofs of the Kerala school's infinite series for π, sine and cosine, reaching results of European calculus more than a century earlier.",
+    "location": {
+      "place": "Parangngottu family home, near Tirur, Kerala",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 10.91,
+      "lng": 75.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jyeṣṭhadeva",
+        "born": 1500,
+        "died": 1575,
+        "birthplace": {
+          "place": "Parangngottu family home, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.91,
+          "lng": 75.93
+        },
+        "ethnicity": "Malayali (Nambudiri)",
+        "heritage": {
+          "place": "Parangngottu family home, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.91,
+          "lng": 75.93,
+          "precision": "city"
+        },
+        "heritageNote": "Nambudiri of the Parangngottu family near Tirur; birth and death years are approximate."
+      }
+    ]
+  },
+  {
+    "id": "first-printing-press-americas",
+    "title": "First printing press in the Americas",
+    "year": 1539,
+    "yearLabel": "1539",
+    "category": "communication",
+    "summary": "Sent by the Seville printer Juan Cromberger, Juan Pablos set up the first press in the Americas in Mexico City, printing religious, linguistic and scientific books, some in Nahuatl.",
+    "location": {
+      "place": "Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Juan Pablos (Giovanni Paoli)",
+        "born": 1500,
+        "died": 1560,
+        "birthplace": {
+          "place": "Brescia region, Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.54,
+          "lng": 10.21
+        },
+        "ethnicity": "Italian (Lombard)",
+        "heritage": {
+          "place": "Brescia region, Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.54,
+          "lng": 10.21,
+          "precision": "city"
+        },
+        "heritageNote": "Lombard printer who worked in Seville before emigrating to New Spain; dates approximate."
+      }
+    ]
+  },
+  {
+    "id": "de-humani-corporis-fabrica",
+    "title": "De humani corporis fabrica",
+    "year": 1543,
+    "yearLabel": "1543",
+    "category": "medicine",
+    "summary": "Andreas Vesalius's lavishly illustrated anatomy, based on his own dissections at Padua, corrected many of Galen's errors and made direct observation the foundation of anatomy.",
+    "location": {
+      "place": "Padua",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.41,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andreas Vesalius",
+        "born": 1514,
+        "died": 1564,
+        "birthplace": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35
+        },
+        "ethnicity": "Flemish",
+        "heritage": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "heliocentric-model-copernicus",
+    "title": "Heliocentric model of the Solar System",
+    "year": 1543,
+    "yearLabel": "1543",
+    "category": "astronomy",
+    "summary": "In De revolutionibus orbium coelestium, Nicolaus Copernicus placed the Sun near the centre of the cosmos with the Earth as a moving planet, launching the astronomical revolution.",
+    "location": {
+      "place": "Frombork (Frauenburg), Warmia",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 54.36,
+      "lng": 19.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolaus Copernicus",
+        "born": 1473,
+        "died": 1543,
+        "birthplace": {
+          "place": "Toruń, Royal Prussia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.01,
+          "lng": 18.6
+        },
+        "ethnicity": "Polish (German-speaking Prussian family)",
+        "heritage": {
+          "place": "Toruń, Royal Prussia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.01,
+          "lng": 18.6,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Royal Prussia under the Polish crown; his national identity has long been debated."
+      }
+    ]
+  },
+  {
+    "id": "cubic-equation-solution",
+    "title": "General solution of cubic equations",
+    "year": 1545,
+    "yearLabel": "1545",
+    "category": "mathematics",
+    "summary": "Formulas for solving cubic equations, found by Scipione del Ferro and Niccolò Tartaglia and published by Gerolamo Cardano in Ars Magna with Ferrari's quartic method; a landmark of Renaissance algebra.",
+    "location": {
+      "place": "Milan",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.46,
+      "lng": 9.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gerolamo Cardano",
+        "born": 1501,
+        "died": 1576,
+        "birthplace": {
+          "place": "Pavia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.19,
+          "lng": 9.16
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pavia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.19,
+          "lng": 9.16,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Niccolò Tartaglia",
+        "born": 1499,
+        "died": 1557,
+        "birthplace": {
+          "place": "Brescia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.54,
+          "lng": 10.21
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Brescia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.54,
+          "lng": 10.21,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Scipione del Ferro",
+        "born": 1465,
+        "died": 1526,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wound-care-ligature-pare",
+    "title": "Gentle wound treatment and arterial ligature",
+    "year": 1545,
+    "yearLabel": "1545–1564",
+    "category": "medicine",
+    "summary": "Military surgeon Ambroise Paré replaced boiling oil for gunshot wounds with soothing dressings and revived tying off arteries (ligature) in amputations instead of cauterising them.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ambroise Paré",
+        "born": 1510,
+        "died": 1590,
+        "birthplace": {
+          "place": "Bourg-Hersent, Laval",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.07,
+          "lng": -0.77
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bourg-Hersent, Laval",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.07,
+          "lng": -0.77,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "contagion-theory-fracastoro",
+    "title": "Theory of contagion by 'seeds' of disease",
+    "year": 1546,
+    "yearLabel": "1546",
+    "category": "medicine",
+    "summary": "In De contagione, Girolamo Fracastoro proposed that epidemics spread through tiny self-multiplying 'seeds' passed by direct contact, objects or air, an early forerunner of germ theory.",
+    "location": {
+      "place": "Verona",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.44,
+      "lng": 10.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Girolamo Fracastoro",
+        "born": 1478,
+        "died": 1553,
+        "birthplace": {
+          "place": "Verona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.44,
+          "lng": 10.99
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Verona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.44,
+          "lng": 10.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "historiae-animalium-gessner",
+    "title": "Historiae animalium",
+    "year": 1551,
+    "yearLabel": "1551–1558",
+    "category": "biology",
+    "summary": "Conrad Gessner's five-volume illustrated encyclopedia of animals combined ancient sources with new observations and is regarded as the starting point of modern zoology.",
+    "location": {
+      "place": "Zürich",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.54
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Conrad Gessner",
+        "born": 1516,
+        "died": 1565,
+        "birthplace": {
+          "place": "Zürich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Zürich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "badianus-manuscript-aztec-herbal",
+    "title": "Libellus de medicinalibus Indorum herbis (Aztec herbal)",
+    "year": 1552,
+    "yearLabel": "1552",
+    "category": "medicine",
+    "summary": "Nahua physician Martín de la Cruz described about 250 Aztec medicinal plants and remedies, and Juan Badiano translated them into Latin at the Colegio de Santa Cruz de Tlatelolco.",
+    "location": {
+      "place": "Tlatelolco, Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.45,
+      "lng": -99.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Martín de la Cruz",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Tlatelolco, Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.45,
+          "lng": -99.14
+        },
+        "ethnicity": "Nahua (Mexica)",
+        "heritage": {
+          "place": "Tlatelolco, Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.45,
+          "lng": -99.14,
+          "precision": "city"
+        },
+        "heritageNote": "Indigenous physician of the Colegio de Santa Cruz de Tlatelolco; dates unknown."
+      },
+      {
+        "name": "Juan Badiano",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Xochimilco",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.26,
+          "lng": -99.1
+        },
+        "ethnicity": "Nahua",
+        "heritage": {
+          "place": "Xochimilco",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.26,
+          "lng": -99.1,
+          "precision": "city"
+        },
+        "heritageNote": "Nahua Latin teacher at Tlatelolco who translated the text; dates uncertain."
+      }
+    ]
+  },
+  {
+    "id": "pulmonary-circulation-servetus-colombo",
+    "title": "Pulmonary circulation described in Europe",
+    "year": 1553,
+    "yearLabel": "1553–1559",
+    "category": "medicine",
+    "summary": "Michael Servetus (1553) and Realdo Colombo (1559) described blood passing from the heart through the lungs and back, rediscovering in Europe what Ibn al-Nafis had written in the 13th century.",
+    "location": {
+      "place": "Vienne, Dauphiné",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.53,
+      "lng": 4.87
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael Servetus",
+        "born": 1511,
+        "died": 1553,
+        "birthplace": {
+          "place": "Villanueva de Sigena, Aragon",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.71,
+          "lng": -0.01
+        },
+        "ethnicity": "Spanish (Aragonese)",
+        "heritage": {
+          "place": "Villanueva de Sigena, Aragon",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.71,
+          "lng": -0.01,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Realdo Colombo",
+        "born": 1516,
+        "died": 1559,
+        "birthplace": {
+          "place": "Cremona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.13,
+          "lng": 10.02
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Cremona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.13,
+          "lng": 10.02,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "patio-process-silver",
+    "title": "Patio process for silver",
+    "year": 1554,
+    "yearLabel": "1554",
+    "category": "chemistry",
+    "summary": "Bartolomé de Medina extracted silver from crushed ore by mixing it with mercury, salt and copper sulfate on open patios; the method powered Mexican and Andean silver mining for three centuries.",
+    "location": {
+      "place": "Pachuca, New Spain",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 20.12,
+      "lng": -98.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bartolomé de Medina",
+        "born": 1497,
+        "died": 1585,
+        "birthplace": {
+          "place": "Seville",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.39,
+          "lng": -5.98
+        },
+        "ethnicity": "Spanish (Andalusian)",
+        "heritage": {
+          "place": "Seville",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 37.39,
+          "lng": -5.98,
+          "precision": "city"
+        },
+        "heritageNote": "Seville merchant who emigrated to New Spain in 1553; birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "violin-amati",
+    "title": "Violin",
+    "year": 1555,
+    "yearLabel": "c. 1550s",
+    "category": "everyday",
+    "summary": "Andrea Amati of Cremona made the earliest surviving violins in essentially their modern four-string form, founding the Cremonese school of Stradivari and Guarneri.",
+    "location": {
+      "place": "Cremona",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.13,
+      "lng": 10.02
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrea Amati",
+        "born": 1505,
+        "died": 1577,
+        "birthplace": {
+          "place": "Cremona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.13,
+          "lng": 10.02
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Cremona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.13,
+          "lng": 10.02,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "de-re-metallica",
+    "title": "De re metallica",
+    "year": 1556,
+    "yearLabel": "1556",
+    "category": "engineering",
+    "summary": "Georgius Agricola's illustrated treatise systematically described mining, ore assaying, smelting, pumps and mine ventilation, remaining the standard mining text for about two centuries.",
+    "location": {
+      "place": "Chemnitz, Saxony",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.83,
+      "lng": 12.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georgius Agricola",
+        "born": 1494,
+        "died": 1555,
+        "birthplace": {
+          "place": "Glauchau, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.82,
+          "lng": 12.54
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Glauchau, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.82,
+          "lng": 12.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mercator-projection",
+    "title": "Mercator projection",
+    "year": 1569,
+    "yearLabel": "1569",
+    "category": "mathematics",
+    "summary": "A cylindrical map projection on which lines of constant compass bearing are straight, letting navigators plot courses with a ruler; it remains the basis of many nautical and web maps.",
+    "location": {
+      "place": "Duisburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.43,
+      "lng": 6.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerardus Mercator",
+        "born": 1512,
+        "died": 1594,
+        "birthplace": {
+          "place": "Rupelmonde, Flanders",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.13,
+          "lng": 4.29
+        },
+        "ethnicity": "Flemish",
+        "heritage": {
+          "place": "Rupelmonde, Flanders",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.13,
+          "lng": 4.29,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-modern-atlas-ortelius",
+    "title": "First modern atlas (Theatrum Orbis Terrarum)",
+    "year": 1570,
+    "yearLabel": "1570",
+    "category": "communication",
+    "summary": "Abraham Ortelius gathered uniformly engraved maps into one bound book with a list of sources, the first modern atlas, which ran to dozens of editions.",
+    "location": {
+      "place": "Antwerp",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 51.22,
+      "lng": 4.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abraham Ortelius",
+        "born": 1527,
+        "died": 1598,
+        "birthplace": {
+          "place": "Antwerp",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 4.4
+        },
+        "ethnicity": "Flemish (German descent)",
+        "heritage": {
+          "place": "Augsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.37,
+          "lng": 10.9,
+          "precision": "city"
+        },
+        "heritageNote": "Grandfather Willem Ortels moved from Augsburg to Antwerp in 1460; he styled himself 'Belgo-Germanus'."
+      }
+    ]
+  },
+  {
+    "id": "complex-numbers-bombelli",
+    "title": "Rules for calculating with complex numbers",
+    "year": 1572,
+    "yearLabel": "1572",
+    "category": "mathematics",
+    "summary": "In L'Algebra, Rafael Bombelli set out the first consistent rules for arithmetic with square roots of negative numbers, showing they could yield the real solutions of cubic equations.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rafael Bombelli",
+        "born": 1526,
+        "died": 1572,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tychos-supernova-sn-1572",
+    "title": "Tycho's supernova (SN 1572)",
+    "year": 1572,
+    "yearLabel": "1572",
+    "category": "astronomy",
+    "summary": "Tycho Brahe's precise measurements showed that the 'new star' of 1572 had no parallax and lay far beyond the Moon, refuting the unchanging heavens; his later observations supplied Kepler's data.",
+    "location": {
+      "place": "Herrevad Abbey, Scania (then Denmark)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 56.08,
+      "lng": 13.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tycho Brahe",
+        "born": 1546,
+        "died": 1601,
+        "birthplace": {
+          "place": "Knutstorp Castle, Scania (then Denmark)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.97,
+          "lng": 13.1
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Knutstorp Castle, Scania (then Denmark)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.97,
+          "lng": 13.1,
+          "precision": "city"
+        },
+        "heritageNote": "Danish noble family of Scania, which was part of Denmark until 1658."
+      }
+    ]
+  },
+  {
+    "id": "constantinople-observatory-taqi-al-din",
+    "title": "Constantinople Observatory",
+    "year": 1577,
+    "yearLabel": "1577",
+    "category": "astronomy",
+    "summary": "Taqi al-Din founded a major observatory in Istanbul with large instruments and mechanical clocks for timing observations; it produced astronomical tables before being demolished in 1580.",
+    "location": {
+      "place": "Tophane, Istanbul",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.03,
+      "lng": 28.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Taqi al-Din Muhammad ibn Ma'ruf",
+        "born": 1526,
+        "died": 1585,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Ottoman Syrian (Arab, Kurdish or Turkish origin debated)",
+        "heritage": {
+          "place": "Syria",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 34.8,
+          "lng": 38.99,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic origin debated; he claimed descent from the Ayyubid dynasty."
+      }
+    ]
+  },
+  {
+    "id": "bencao-gangmu",
+    "title": "Bencao Gangmu (Compendium of Materia Medica)",
+    "year": 1578,
+    "yearLabel": "1578",
+    "category": "medicine",
+    "summary": "Li Shizhen spent nearly three decades compiling and classifying about 1,900 medicinal substances from plants, animals and minerals; it remains the most comprehensive work of Chinese pharmacology.",
+    "location": {
+      "place": "Qizhou (now Qichun), Hubei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.23,
+      "lng": 115.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Shizhen",
+        "born": 1518,
+        "died": 1593,
+        "birthplace": {
+          "place": "Qizhou (now Qichun), Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.23,
+          "lng": 115.43
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Qizhou (now Qichun), Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.23,
+          "lng": 115.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equal-temperament-zhu-zaiyu",
+    "title": "Mathematical twelve-tone equal temperament",
+    "year": 1584,
+    "yearLabel": "1584",
+    "category": "physics",
+    "summary": "Ming prince Zhu Zaiyu computed string and pipe lengths using the twelfth root of two to many digits, the first precise mathematical account of equal temperament; Simon Stevin reached it independently c. 1605.",
+    "location": {
+      "place": "Huaiqing (now Qinyang), Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.09,
+      "lng": 112.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhu Zaiyu",
+        "born": 1536,
+        "died": 1611,
+        "birthplace": {
+          "place": "Huaiqing (now Qinyang), Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.09,
+          "lng": 112.94
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Huaiqing (now Qinyang), Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.09,
+          "lng": 112.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "decimal-fractions-stevin",
+    "title": "Decimal fractions (De Thiende)",
+    "year": 1585,
+    "yearLabel": "1585",
+    "category": "mathematics",
+    "summary": "Simon Stevin's pamphlet De Thiende showed how to calculate with decimal fractions in everyday work and urged decimal coinage and measures, paving the way for the metric system.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Simon Stevin",
+        "born": 1548,
+        "died": 1620,
+        "birthplace": {
+          "place": "Bruges",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.21,
+          "lng": 3.22
+        },
+        "ethnicity": "Flemish",
+        "heritage": {
+          "place": "Bruges",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.21,
+          "lng": 3.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "seamless-celestial-globe",
+    "title": "Seamless metal celestial globe",
+    "year": 1589,
+    "yearLabel": "1589–90",
+    "category": "engineering",
+    "summary": "Ali Kashmiri ibn Luqman cast a hollow metal celestial globe in one piece without seams, a metallurgical feat continued by later Mughal globe-makers in Lahore.",
+    "location": {
+      "place": "Kashmir (Srinagar)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 34.08,
+      "lng": 74.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ali Kashmiri ibn Luqman",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Kashmiri",
+        "heritage": {
+          "place": "Kashmir",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 34.08,
+          "lng": 74.8,
+          "precision": "region"
+        },
+        "heritageNote": "Known from his signed globes; personal details unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "stocking-frame-knitting-machine",
+    "title": "Stocking frame knitting machine",
+    "year": 1589,
+    "yearLabel": "1589",
+    "category": "engineering",
+    "summary": "Clergyman William Lee built a hand-operated machine that knitted stockings many times faster than by hand; refused a patent by Elizabeth I, it later founded the hosiery industry.",
+    "location": {
+      "place": "Calverton, Nottinghamshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.04,
+      "lng": -1.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Lee",
+        "born": 1563,
+        "died": 1614,
+        "birthplace": {
+          "place": "Calverton, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.04,
+          "lng": -1.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Calverton, Nottinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.04,
+          "lng": -1.08,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "symbolic-algebra-viete",
+    "title": "Symbolic algebra with letters",
+    "year": 1591,
+    "yearLabel": "1591",
+    "category": "mathematics",
+    "summary": "François Viète's In artem analyticem isagoge used vowels for unknowns and consonants for known quantities, turning algebra into a general symbolic language for whole classes of equations.",
+    "location": {
+      "place": "Tours",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.39,
+      "lng": 0.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "François Viète",
+        "born": 1540,
+        "died": 1603,
+        "birthplace": {
+          "place": "Fontenay-le-Comte",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.47,
+          "lng": -0.81
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Fontenay-le-Comte",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.47,
+          "lng": -0.81,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geobukseon-turtle-ship",
+    "title": "Geobukseon (turtle ship)",
+    "year": 1592,
+    "yearLabel": "1592",
+    "category": "transport",
+    "summary": "Admiral Yi Sun-sin's armoured warships, with a covered, spiked upper deck and a dragon-head prow, helped Korea defeat Japanese fleets during the Imjin War.",
+    "location": {
+      "place": "Yeosu, Jeolla",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 34.76,
+      "lng": 127.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yi Sun-sin",
+        "born": 1545,
+        "died": 1598,
+        "birthplace": {
+          "place": "Hanseong (Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hanseong (Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "suanfa-tongzong-abacus-manual",
+    "title": "Suanfa Tongzong abacus arithmetic",
+    "year": 1592,
+    "yearLabel": "1592",
+    "category": "mathematics",
+    "summary": "Cheng Dawei's comprehensive manual of calculation on the suanpan (Chinese abacus) became the standard arithmetic text in China, Japan and Korea for centuries.",
+    "location": {
+      "place": "Xiuning, Huizhou (Anhui)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.79,
+      "lng": 118.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cheng Dawei",
+        "born": 1533,
+        "died": 1606,
+        "birthplace": {
+          "place": "Xiuning, Huizhou (Anhui)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.79,
+          "lng": 118.19
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xiuning, Huizhou (Anhui)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.79,
+          "lng": 118.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wind-powered-sawmill",
+    "title": "Wind-powered sawmill",
+    "year": 1594,
+    "yearLabel": "1594",
+    "category": "engineering",
+    "summary": "Cornelis Corneliszoon used a crankshaft to turn a windmill's rotation into the up-and-down stroke of saw blades, cutting timber many times faster and fuelling Dutch shipbuilding.",
+    "location": {
+      "place": "Uitgeest",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.53,
+      "lng": 4.71
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cornelis Corneliszoon van Uitgeest",
+        "born": 1550,
+        "died": 1600,
+        "birthplace": {
+          "place": "Uitgeest",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.53,
+          "lng": 4.71
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Uitgeest",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.53,
+          "lng": 4.71,
+          "precision": "city"
+        },
+        "heritageNote": "Birth and death years approximate."
+      }
+    ]
+  },
+  {
+    "id": "fluyt-cargo-ship",
+    "title": "Fluyt cargo ship",
+    "year": 1595,
+    "yearLabel": "1595",
+    "category": "transport",
+    "summary": "A cheap, capacious merchant ship with a narrow deck and simple rigging that needed a small crew; first built at Hoorn, it became the workhorse of Dutch Golden Age trade.",
+    "location": {
+      "place": "Hoorn",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.64,
+      "lng": 5.06
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Dutch shipwrights of Hoorn",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Hoorn, West Friesland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.64,
+          "lng": 5.06,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "flush-toilet-harington",
+    "title": "Flush toilet (Ajax)",
+    "year": 1596,
+    "yearLabel": "1596",
+    "category": "everyday",
+    "summary": "Courtier Sir John Harington designed a water closet with a cistern and flushing valve, installed at his Kelston home and described in his book The Metamorphosis of Ajax.",
+    "location": {
+      "place": "Kelston, Somerset",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.4,
+      "lng": -2.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sir John Harington",
+        "born": 1560,
+        "died": 1612,
+        "birthplace": {
+          "place": "Kelston, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.4,
+          "lng": -2.43
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kelston, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.4,
+          "lng": -2.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "earth-magnetism-de-magnete",
+    "title": "Earth as a magnet (De Magnete)",
+    "year": 1600,
+    "yearLabel": "1600",
+    "category": "physics",
+    "summary": "William Gilbert's experiments with a magnetised sphere showed that the Earth itself is a giant magnet, explaining the compass; he also coined the Latin 'electricus' for amber-like attraction.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Gilbert",
+        "born": 1544,
+        "died": 1603,
+        "birthplace": {
+          "place": "Colchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Colchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obstetric-forceps",
+    "title": "Obstetric forceps",
+    "year": 1600,
+    "yearLabel": "c. 1600",
+    "category": "medicine",
+    "summary": "The Huguenot Chamberlen family of surgeons, probably Peter Chamberlen the elder, devised forceps to deliver babies in obstructed labour, keeping the design a family secret for over a century.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Chamberlen the elder",
+        "born": 1560,
+        "died": 1631,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French Huguenot",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "heritageNote": "Huguenot family that fled France for England in 1569."
+      }
+    ]
+  },
+  {
+    "id": "kunyu-wanguo-quantu-map",
+    "title": "Kunyu Wanguo Quantu world map",
+    "year": 1602,
+    "yearLabel": "1602",
+    "category": "communication",
+    "summary": "Matteo Ricci and Li Zhizao printed a large Chinese-language world map that combined European and Chinese geography, introducing the Americas and a spherical Earth to East Asian readers.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Matteo Ricci",
+        "born": 1552,
+        "died": 1610,
+        "birthplace": {
+          "place": "Macerata",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.3,
+          "lng": 13.45
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Macerata",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.3,
+          "lng": 13.45,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Li Zhizao",
+        "born": 1565,
+        "died": 1630,
+        "birthplace": {
+          "place": "Hangzhou (Renhe)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Hangzhou (Renhe)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

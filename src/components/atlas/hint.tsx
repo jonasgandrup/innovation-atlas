@@ -1,0 +1,55 @@
+"use client";
+import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
+import { MousePointerClick, X } from "lucide-react";
+
+const KEY = "innovation-atlas:hint-dismissed";
+
+/** A one-time tip; remembered per browser when storage is available. */
+export function Hint({ hidden, isMobile }: { hidden: boolean; isMobile: boolean }) {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    let dismissed = false;
+    try { dismissed = localStorage.getItem(KEY) === "1"; } catch {}
+    if (!dismissed) {
+      const t = setTimeout(() => setShow(true), 3400);
+      return () => clearTimeout(t);
+    }
+  }, []);
+  const dismiss = () => {
+    setShow(false);
+    try { localStorage.setItem(KEY, "1"); } catch {}
+  };
+  // once the visitor has opened something, the tip has done its job
+  const [prevHidden, setPrevHidden] = useState(hidden);
+  if (hidden !== prevHidden) {
+    setPrevHidden(hidden);
+    if (hidden && show) setShow(false);
+  }
+  useEffect(() => {
+    if (hidden) try { localStorage.setItem(KEY, "1"); } catch {}
+  }, [hidden]);
+  return (
+    <AnimatePresence>
+      {show && !hidden && (
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 8 }}
+          transition={{ type: "spring", stiffness: 300, damping: 30 }}
+          className="glass-strong absolute left-1/2 z-20 flex max-w-[calc(100%-24px)] -translate-x-1/2 items-center gap-3 rounded-full py-2 pr-2 pl-4 text-[13px] shadow-lg"
+          style={{ bottom: isMobile ? 176 : 170 }}
+          role="status"
+        >
+          <MousePointerClick className="size-4 shrink-0 text-muted-foreground" />
+          <span>
+            {isMobile ? "Tap a dot to meet the people behind it." : "Click any dot to meet the people behind it, then switch views to watch them move."}
+          </span>
+          <button onClick={dismiss} className="grid size-7 shrink-0 place-items-center rounded-full hover:bg-[var(--fill)]" aria-label="Dismiss tip">
+            <X className="size-3.5" />
+          </button>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
+}

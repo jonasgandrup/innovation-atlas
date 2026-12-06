@@ -1,0 +1,1860 @@
+[
+  {
+    "id": "set-theory-cantor",
+    "title": "Set theory and uncountable infinity",
+    "year": 1874,
+    "yearLabel": "1874",
+    "category": "mathematics",
+    "summary": "Georg Cantor proved that the real numbers cannot be put in one-to-one correspondence with the natural numbers, showing that some infinities are larger than others and founding set theory.",
+    "location": {
+      "place": "Halle",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.48,
+      "lng": 11.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georg Cantor",
+        "born": 1845,
+        "died": 1918,
+        "birthplace": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "German (Danish-born father)",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        },
+        "heritageNote": "Father was a Copenhagen-born merchant; the family moved from St Petersburg to Germany in 1856."
+      }
+    ]
+  },
+  {
+    "id": "tetrahedral-carbon",
+    "title": "Tetrahedral carbon atom",
+    "year": 1874,
+    "yearLabel": "1874",
+    "category": "chemistry",
+    "summary": "Jacobus van 't Hoff and Joseph Le Bel independently proposed that carbon's four bonds point to the corners of a tetrahedron, explaining mirror-image molecules and founding stereochemistry.",
+    "location": {
+      "place": "Utrecht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.09,
+      "lng": 5.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacobus van 't Hoff",
+        "born": 1852,
+        "died": 1911,
+        "birthplace": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Joseph Achille Le Bel",
+        "born": 1847,
+        "died": 1930,
+        "birthplace": {
+          "place": "Pechelbronn, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.93,
+          "lng": 7.88
+        },
+        "ethnicity": "French (Alsatian)",
+        "heritage": {
+          "place": "Pechelbronn, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.93,
+          "lng": 7.88,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cauchy-kovalevskaya-theorem",
+    "title": "Cauchy–Kovalevskaya theorem",
+    "year": 1874,
+    "yearLabel": "1874",
+    "category": "mathematics",
+    "summary": "Sofia Kovalevskaya proved a key existence theorem for partial differential equations in her 1874 doctorate from Göttingen, the first doctorate in mathematics awarded to a woman in modern Europe.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sofia Kovalevskaya",
+        "born": 1850,
+        "died": 1891,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "telephone",
+    "title": "Telephone",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "communication",
+    "summary": "Alexander Graham Bell patented the telephone in 1876, hours before Elisha Gray filed a rival caveat. Antonio Meucci had demonstrated voice transmission earlier, and Philipp Reis built a telephone in 1861 that sent sound and music.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexander Graham Bell",
+        "born": 1847,
+        "died": 1922,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        },
+        "heritageNote": "Edinburgh-born; emigrated to Canada in 1870 and the United States in 1871."
+      },
+      {
+        "name": "Antonio Meucci",
+        "born": 1808,
+        "died": 1889,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26,
+          "precision": "city"
+        },
+        "heritageNote": "Italian-born; lived in Havana and then Staten Island, New York."
+      },
+      {
+        "name": "Johann Philipp Reis",
+        "born": 1834,
+        "died": 1874,
+        "birthplace": {
+          "place": "Gelnhausen, Hesse",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.2,
+          "lng": 9.19
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Gelnhausen, Hesse",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.2,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "four-stroke-engine",
+    "title": "Four-stroke engine",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "energy",
+    "summary": "Nikolaus Otto built a compressed-charge four-stroke gas engine at the Deutz works near Cologne. Its intake, compression, power and exhaust cycle is still used in most car engines.",
+    "location": {
+      "place": "Cologne",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.94,
+      "lng": 6.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nikolaus Otto",
+        "born": 1832,
+        "died": 1891,
+        "birthplace": {
+          "place": "Holzhausen an der Haide, Nassau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.22,
+          "lng": 7.91
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Holzhausen an der Haide, Nassau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.22,
+          "lng": 7.91,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "linde-refrigeration",
+    "title": "Ammonia refrigeration machine",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "engineering",
+    "summary": "Carl von Linde developed a reliable ammonia-compression refrigerator, first used in breweries. His machines made industrial refrigeration practical; in 1895 he also liquefied air on a large scale.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl von Linde",
+        "born": 1842,
+        "died": 1934,
+        "birthplace": {
+          "place": "Berndorf, near Thurnau, Upper Franconia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.02,
+          "lng": 11.36
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berndorf, near Thurnau, Upper Franconia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.02,
+          "lng": 11.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "refrigerated-ship",
+    "title": "Refrigerated ship",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "agriculture",
+    "summary": "Charles Tellier fitted the ship Le Frigorifique with refrigeration machines and in 1876–77 carried chilled meat from Rouen to Buenos Aires, opening the way to long-distance trade in frozen food.",
+    "location": {
+      "place": "Rouen",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 49.44,
+      "lng": 1.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Tellier",
+        "born": 1828,
+        "died": 1913,
+        "birthplace": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "phonograph",
+    "title": "Phonograph",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "communication",
+    "summary": "Thomas Edison recorded 'Mary had a little lamb' on tinfoil wrapped around a grooved cylinder and played it back, the first machine that could both record and reproduce sound.",
+    "location": {
+      "place": "Menlo Park, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.56,
+      "lng": -74.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s."
+      }
+    ]
+  },
+  {
+    "id": "carbon-microphone",
+    "title": "Carbon microphone",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "communication",
+    "summary": "Emile Berliner and Thomas Edison independently developed microphones in which sound pressure varies the electrical resistance of a contact. Edison's carbon transmitters made telephone speech loud and clear for a century.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Emile Berliner",
+        "born": 1851,
+        "died": 1929,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish; emigrated to the United States in 1870."
+      },
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s."
+      }
+    ]
+  },
+  {
+    "id": "statistical-entropy-boltzmann",
+    "title": "Statistical definition of entropy",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "physics",
+    "summary": "Ludwig Boltzmann linked entropy to the number of microscopic arrangements of a system's atoms, giving the second law of thermodynamics a statistical explanation.",
+    "location": {
+      "place": "Graz",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.07,
+      "lng": 15.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludwig Boltzmann",
+        "born": 1844,
+        "died": 1906,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mosquito-transmission-filariasis",
+    "title": "Mosquito transmission of parasites",
+    "year": 1877,
+    "yearLabel": "1877",
+    "category": "medicine",
+    "summary": "Working in Amoy (Xiamen), China, Patrick Manson showed that mosquitoes take up filarial worms when feeding on infected people, the first evidence that an insect can carry a human parasite.",
+    "location": {
+      "place": "Amoy (now Xiamen)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 24.48,
+      "lng": 118.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Patrick Manson",
+        "born": 1844,
+        "died": 1922,
+        "birthplace": {
+          "place": "Oldmeldrum, Aberdeenshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.33,
+          "lng": -2.32
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Oldmeldrum, Aberdeenshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.33,
+          "lng": -2.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cream-separator",
+    "title": "Centrifugal cream separator",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "agriculture",
+    "summary": "Gustaf de Laval's continuous centrifugal separator spun milk to separate the cream quickly and efficiently, transforming the dairy industry.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gustaf de Laval",
+        "born": 1845,
+        "died": 1913,
+        "birthplace": {
+          "place": "Orsa, Dalarna",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 61.12,
+          "lng": 14.62
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Orsa, Dalarna",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 61.12,
+          "lng": 14.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "horse-in-motion",
+    "title": "Sequential motion photography",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "communication",
+    "summary": "Eadweard Muybridge used a row of cameras triggered by trip wires to photograph a galloping horse at Leland Stanford's Palo Alto farm, proving all four hooves leave the ground. It anticipated cinema.",
+    "location": {
+      "place": "Palo Alto, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.44,
+      "lng": -122.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eadweard Muybridge",
+        "born": 1830,
+        "died": 1904,
+        "birthplace": {
+          "place": "Kingston upon Thames",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.41,
+          "lng": -0.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kingston upon Thames",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.41,
+          "lng": -0.3,
+          "precision": "city"
+        },
+        "heritageNote": "English-born; did most of his work in the United States."
+      }
+    ]
+  },
+  {
+    "id": "incandescent-light-bulb",
+    "title": "Practical incandescent light bulb",
+    "year": 1879,
+    "yearLabel": "1878–1880",
+    "category": "energy",
+    "summary": "Joseph Swan in England and Thomas Edison in the United States each developed carbon-filament lamps in evacuated glass bulbs. Edison's long-lasting bulb and power system made electric lighting commercial.",
+    "location": {
+      "place": "Menlo Park, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.56,
+      "lng": -74.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s."
+      },
+      {
+        "name": "Joseph Swan",
+        "born": 1828,
+        "died": 1914,
+        "birthplace": {
+          "place": "Sunderland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.91,
+          "lng": -1.38
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sunderland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.91,
+          "lng": -1.38,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stefan-boltzmann-law",
+    "title": "Stefan–Boltzmann law",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "physics",
+    "summary": "Josef Stefan found from experimental data that the total radiation emitted by a hot body rises with the fourth power of its temperature; his former student Boltzmann derived the law theoretically in 1884.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Josef Stefan",
+        "born": 1835,
+        "died": 1893,
+        "birthplace": {
+          "place": "St. Peter, near Klagenfurt, Carinthia",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 46.62,
+          "lng": 14.34
+        },
+        "ethnicity": "Carinthian Slovene",
+        "heritage": {
+          "place": "St. Peter, near Klagenfurt, Carinthia",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 46.62,
+          "lng": 14.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "standard-time-zones",
+    "title": "Standard time zones",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "everyday",
+    "summary": "Railway engineer Sandford Fleming proposed dividing the world into 24 standard time zones. The idea shaped the 1884 International Meridian Conference and the system of time zones used today.",
+    "location": {
+      "place": "Toronto",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sandford Fleming",
+        "born": 1827,
+        "died": 1915,
+        "birthplace": {
+          "place": "Kirkcaldy, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.11,
+          "lng": -3.16
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Kirkcaldy, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.11,
+          "lng": -3.16,
+          "precision": "city"
+        },
+        "heritageNote": "Scottish-born; emigrated to Canada in 1845."
+      }
+    ]
+  },
+  {
+    "id": "horizontal-pendulum-seismograph",
+    "title": "Horizontal pendulum seismograph",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "physics",
+    "summary": "Teaching in Tokyo, where the Seismological Society of Japan was founded in 1880, John Milne and James Ewing developed horizontal pendulum seismographs that recorded earthquake motion over time.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Milne",
+        "born": 1850,
+        "died": 1913,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "James Alfred Ewing",
+        "born": 1855,
+        "died": 1935,
+        "birthplace": {
+          "place": "Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.46,
+          "lng": -2.97
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.46,
+          "lng": -2.97,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "malaria-parasite",
+    "title": "Malaria parasite",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "medicine",
+    "summary": "French army doctor Alphonse Laveran saw parasites in the blood of malaria patients at a military hospital in Constantine, Algeria, the first protozoan shown to cause human disease.",
+    "location": {
+      "place": "Constantine",
+      "country": "Algeria",
+      "iso2": "DZ",
+      "lat": 36.37,
+      "lng": 6.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alphonse Laveran",
+        "born": 1845,
+        "died": 1922,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yellow-fever-mosquito-hypothesis",
+    "title": "Mosquito transmission of yellow fever",
+    "year": 1881,
+    "yearLabel": "1881",
+    "category": "medicine",
+    "summary": "Cuban physician Carlos Finlay proposed that the Aedes mosquito transmits yellow fever. Walter Reed's commission confirmed it in 1900, and mosquito control then eliminated the disease from Havana.",
+    "location": {
+      "place": "Havana",
+      "country": "Cuba",
+      "iso2": "CU",
+      "lat": 23.11,
+      "lng": -82.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carlos Finlay",
+        "born": 1833,
+        "died": 1915,
+        "birthplace": {
+          "place": "Puerto Príncipe (now Camagüey)",
+          "country": "Cuba",
+          "iso2": "CU",
+          "lat": 21.38,
+          "lng": -77.92
+        },
+        "ethnicity": "Cuban (Scottish & French descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a Scottish physician father and a French mother; a national hero of Cuba."
+      }
+    ]
+  },
+  {
+    "id": "agar-culture-medium",
+    "title": "Agar culture medium",
+    "year": 1881,
+    "yearLabel": "1881",
+    "category": "biology",
+    "summary": "Fanny Hesse suggested agar, which she used in her kitchen to set jellies, as a solid medium for growing bacteria. Adopted in Robert Koch's laboratory, agar plates remain standard in microbiology.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Fanny Hesse",
+        "born": 1850,
+        "died": 1934,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Daughter of a Dutch-born import merchant; her mother was of French-Swiss descent."
+      },
+      {
+        "name": "Walther Hesse",
+        "born": 1846,
+        "died": 1911,
+        "birthplace": {
+          "place": "Bischofswerda, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.13,
+          "lng": 14.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bischofswerda, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.13,
+          "lng": 14.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carbon-filament-process",
+    "title": "Improved carbon filament manufacture",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "energy",
+    "summary": "Lewis Latimer patented a process for making carbon filaments for light bulbs that made them cheaper and longer lasting. He later worked for Edison and wrote one of the first books on electric lighting.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lewis Latimer",
+        "born": 1848,
+        "died": 1928,
+        "birthplace": {
+          "place": "Chelsea, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.39,
+          "lng": -71.03
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Son of George and Rebecca Latimer, who escaped slavery in Virginia in 1842."
+      }
+    ]
+  },
+  {
+    "id": "tuberculosis-bacterium",
+    "title": "Tuberculosis bacterium",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "medicine",
+    "summary": "Robert Koch identified Mycobacterium tuberculosis as the cause of tuberculosis, then the leading cause of death in Europe, and set out the criteria for linking a microbe to a disease.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Koch",
+        "born": 1843,
+        "died": 1910,
+        "birthplace": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mitosis",
+    "title": "Mitosis",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "biology",
+    "summary": "Using dyes to stain cell nuclei, Walther Flemming described how chromosomes divide during cell division, a process he named mitosis in his 1882 book.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walther Flemming",
+        "born": 1843,
+        "died": 1905,
+        "birthplace": {
+          "place": "Sachsenberg, Schwerin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.63,
+          "lng": 11.41
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Sachsenberg, Schwerin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.63,
+          "lng": 11.41,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shoe-lasting-machine",
+    "title": "Shoe lasting machine",
+    "year": 1883,
+    "yearLabel": "1883",
+    "category": "engineering",
+    "summary": "Jan Ernst Matzeliger, a Surinamese immigrant in Massachusetts, patented a machine that attached shoe uppers to soles, a task previously done by hand. It greatly increased output and cut shoe prices.",
+    "location": {
+      "place": "Lynn, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.47,
+      "lng": -70.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Ernst Matzeliger",
+        "born": 1852,
+        "died": 1889,
+        "birthplace": {
+          "place": "Paramaribo",
+          "country": "Suriname",
+          "iso2": "SR",
+          "lat": 5.85,
+          "lng": -55.2
+        },
+        "ethnicity": "Surinamese (Dutch & African descent)",
+        "heritage": {
+          "place": "Paramaribo",
+          "country": "Suriname",
+          "iso2": "SR",
+          "lat": 5.85,
+          "lng": -55.2,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Dutch engineer and an enslaved Black Surinamese mother; emigrated to the US around 1873."
+      }
+    ]
+  },
+  {
+    "id": "brooklyn-bridge",
+    "title": "Brooklyn Bridge",
+    "year": 1883,
+    "yearLabel": "1869–1883",
+    "category": "engineering",
+    "summary": "Designed by John A. Roebling and completed by his son Washington, the Brooklyn Bridge was the longest suspension bridge in the world when it opened in 1883. Emily Warren Roebling managed much of the work after her husband fell ill.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John A. Roebling",
+        "born": 1806,
+        "died": 1869,
+        "birthplace": {
+          "place": "Mühlhausen, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.21,
+          "lng": 10.45
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mühlhausen, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.21,
+          "lng": 10.45,
+          "precision": "city"
+        },
+        "heritageNote": "German-born; emigrated to the United States in 1831."
+      },
+      {
+        "name": "Washington Roebling",
+        "born": 1837,
+        "died": 1926,
+        "birthplace": {
+          "place": "Saxonburg, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.75,
+          "lng": -79.81
+        },
+        "ethnicity": "American (German parents)",
+        "heritage": {
+          "place": "Mühlhausen, Thuringia",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.21,
+          "lng": 10.45,
+          "precision": "city"
+        },
+        "heritageNote": "Son of German immigrant John A. Roebling from Mühlhausen."
+      },
+      {
+        "name": "Emily Warren Roebling",
+        "born": 1843,
+        "died": 1903,
+        "birthplace": {
+          "place": "Cold Spring, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.42,
+          "lng": -73.95
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "steam-turbine",
+    "title": "Steam turbine",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "energy",
+    "summary": "Charles Parsons built a multi-stage reaction steam turbine coupled to a dynamo at Gateshead. Turbines soon powered ships and became the main way of generating electricity.",
+    "location": {
+      "place": "Gateshead, Tyne and Wear",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.96,
+      "lng": -1.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Algernon Parsons",
+        "born": 1854,
+        "died": 1931,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "Anglo-Irish",
+        "heritage": {
+          "place": "Birr, County Offaly",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.1,
+          "lng": -7.91,
+          "precision": "city"
+        },
+        "heritageNote": "London-born son of the 3rd Earl of Rosse, of the Anglo-Irish Parsons family of Birr Castle."
+      }
+    ]
+  },
+  {
+    "id": "nipkow-disk",
+    "title": "Nipkow disk",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "communication",
+    "summary": "Student Paul Nipkow patented a spinning disc with a spiral of holes that scanned an image line by line, the principle used by the first mechanical television systems in the 1920s.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Nipkow",
+        "born": 1860,
+        "died": 1940,
+        "birthplace": {
+          "place": "Lauenburg, Pomerania (now Lębork)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.54,
+          "lng": 17.75
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lauenburg, Pomerania (now Lębork)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.54,
+          "lng": 17.75,
+          "precision": "city"
+        },
+        "heritageNote": "Lauenburg was then in Prussian Pomerania; now Lębork, Poland."
+      }
+    ]
+  },
+  {
+    "id": "linotype",
+    "title": "Linotype machine",
+    "year": 1884,
+    "yearLabel": "1884–1886",
+    "category": "communication",
+    "summary": "Ottmar Mergenthaler's Linotype cast whole lines of type from molten metal as an operator typed on a keyboard. First used by the New York Tribune in 1886, it transformed newspaper printing.",
+    "location": {
+      "place": "Baltimore, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ottmar Mergenthaler",
+        "born": 1854,
+        "died": 1899,
+        "birthplace": {
+          "place": "Hachtel, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.45,
+          "lng": 9.86
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hachtel, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.45,
+          "lng": 9.86,
+          "precision": "city"
+        },
+        "heritageNote": "German-born; emigrated to the United States in 1872."
+      }
+    ]
+  },
+  {
+    "id": "gram-stain",
+    "title": "Gram stain",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "medicine",
+    "summary": "Hans Christian Gram developed a staining method that divides bacteria into two groups, Gram-positive and Gram-negative, according to their cell walls. It remains a basic first step in identifying bacteria.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Christian Gram",
+        "born": 1853,
+        "died": 1938,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "local-anaesthesia-cocaine",
+    "title": "Local anaesthesia",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "medicine",
+    "summary": "Ophthalmologist Carl Koller showed that cocaine drops numb the eye, allowing painless eye surgery. It was the first effective local anaesthetic and led to safer synthetic ones such as procaine.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Koller",
+        "born": 1857,
+        "died": 1944,
+        "birthplace": {
+          "place": "Schüttenhofen (now Sušice), Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.23,
+          "lng": 13.52
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Schüttenhofen (now Sušice), Bohemia",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.23,
+          "lng": 13.52,
+          "precision": "city"
+        },
+        "heritageNote": "Bohemian Jewish family; Schüttenhofen is now Sušice, Czech Republic."
+      }
+    ]
+  },
+  {
+    "id": "espresso-machine",
+    "title": "Espresso machine",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "everyday",
+    "summary": "Angelo Moriondo patented a steam-driven machine that brewed coffee quickly in bulk, shown at the 1884 Turin General Exhibition, a forerunner of modern espresso machines.",
+    "location": {
+      "place": "Turin",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.07,
+      "lng": 7.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Angelo Moriondo",
+        "born": 1851,
+        "died": 1914,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stripper-harvester",
+    "title": "Stripper harvester",
+    "year": 1884,
+    "yearLabel": "1884–1885",
+    "category": "agriculture",
+    "summary": "Teenage farmer Hugh Victor McKay built a machine that stripped, threshed and cleaned grain in one pass. His Sunshine Harvester became Australia's leading farm machine.",
+    "location": {
+      "place": "Drummartin, near Raywood, Victoria",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -36.45,
+      "lng": 144.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hugh Victor McKay",
+        "born": 1865,
+        "died": 1926,
+        "birthplace": {
+          "place": "Raywood, Victoria",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -36.53,
+          "lng": 144.21
+        },
+        "ethnicity": "Australian (Irish descent)",
+        "heritage": {
+          "place": "County Monaghan, Ulster",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 54.25,
+          "lng": -6.97,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Protestant Irish immigrants from County Monaghan."
+      }
+    ]
+  },
+  {
+    "id": "steel-frame-skyscraper",
+    "title": "Steel-frame skyscraper",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "engineering",
+    "summary": "William Le Baron Jenney's Home Insurance Building in Chicago used a metal frame to carry its weight instead of thick masonry walls, and is widely regarded as the first skyscraper.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Le Baron Jenney",
+        "born": 1832,
+        "died": 1907,
+        "birthplace": {
+          "place": "Fairhaven, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.64,
+          "lng": -70.9
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Family of English Puritan descent."
+      }
+    ]
+  },
+  {
+    "id": "benz-patent-motorwagen",
+    "title": "Benz Patent-Motorwagen",
+    "year": 1885,
+    "yearLabel": "1885–1886",
+    "category": "transport",
+    "summary": "Karl Benz built a three-wheeled vehicle powered by his own petrol engine and patented it in January 1886. It is generally regarded as the first practical automobile.",
+    "location": {
+      "place": "Mannheim",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.49,
+      "lng": 8.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Benz",
+        "born": 1844,
+        "died": 1929,
+        "birthplace": {
+          "place": "Mühlburg, Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.36
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mühlburg, Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "high-speed-petrol-engine",
+    "title": "High-speed petrol engine",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "energy",
+    "summary": "Gottlieb Daimler and Wilhelm Maybach built a small, fast-running petrol engine and fitted it to the Reitwagen, the first motorcycle, in 1885. Their engines later powered cars and boats.",
+    "location": {
+      "place": "Cannstatt, Stuttgart",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.8,
+      "lng": 9.22
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gottlieb Daimler",
+        "born": 1834,
+        "died": 1900,
+        "birthplace": {
+          "place": "Schorndorf, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.8,
+          "lng": 9.53
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schorndorf, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.8,
+          "lng": 9.53,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Wilhelm Maybach",
+        "born": 1846,
+        "died": 1929,
+        "birthplace": {
+          "place": "Heilbronn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.14,
+          "lng": 9.22
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heilbronn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.14,
+          "lng": 9.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "safety-bicycle",
+    "title": "Safety bicycle",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "transport",
+    "summary": "John Kemp Starley's Rover had two wheels of similar size and a chain drive to the rear wheel. Safer than the high-wheeled penny-farthing, it set the basic design of the modern bicycle.",
+    "location": {
+      "place": "Coventry",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.41,
+      "lng": -1.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Kemp Starley",
+        "born": 1854,
+        "died": 1901,
+        "birthplace": {
+          "place": "Walthamstow, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.59,
+          "lng": -0.02
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Walthamstow, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.59,
+          "lng": -0.02,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zbd-transformer",
+    "title": "Closed-core transformer",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "energy",
+    "summary": "At the Ganz works in Budapest, Károly Zipernowsky, Ottó Bláthy and Miksa Déri built efficient closed-core transformers and a parallel-connected distribution system, key to alternating-current power networks.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Károly Zipernowsky",
+        "born": 1853,
+        "died": 1942,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Hungarian (Austrian-born)",
+        "heritage": {
+          "place": "Austria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.52,
+          "lng": 14.55,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Vienna; family origin not documented; spent his career in Budapest."
+      },
+      {
+        "name": "Ottó Bláthy",
+        "born": 1860,
+        "died": 1939,
+        "birthplace": {
+          "place": "Tata",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.65,
+          "lng": 18.32
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Tata",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.65,
+          "lng": 18.32,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Miksa Déri",
+        "born": 1854,
+        "died": 1938,
+        "birthplace": {
+          "place": "Bács (now Bač)",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 45.39,
+          "lng": 19.24
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Bács (now Bač)",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 45.39,
+          "lng": 19.24,
+          "precision": "city"
+        },
+        "heritageNote": "Bács was then in Hungary; now Bač, Serbia."
+      }
+    ]
+  },
+  {
+    "id": "rabies-vaccine",
+    "title": "Rabies vaccine",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "medicine",
+    "summary": "Louis Pasteur and Émile Roux developed a vaccine from dried spinal cord of infected rabbits. In 1885 it saved nine-year-old Joseph Meister, bitten by a rabid dog, the first human treated.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Louis Pasteur",
+        "born": 1822,
+        "died": 1895,
+        "birthplace": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dole, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.09,
+          "lng": 5.49,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Émile Roux",
+        "born": 1853,
+        "died": 1933,
+        "birthplace": {
+          "place": "Confolens, Charente",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.01,
+          "lng": 0.67
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Confolens, Charente",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.01,
+          "lng": 0.67,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ephedrine",
+    "title": "Ephedrine",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "chemistry",
+    "summary": "Nagai Nagayoshi isolated ephedrine from the herb ma huang, long used in Chinese medicine. It became an important drug for asthma and low blood pressure.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nagai Nagayoshi",
+        "born": 1844,
+        "died": 1929,
+        "birthplace": {
+          "place": "Awa Province (now Tokushima)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.07,
+          "lng": 134.55
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Awa Province (now Tokushima)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.07,
+          "lng": 134.55,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carrions-disease",
+    "title": "Carrión's self-experiment",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "medicine",
+    "summary": "Medical student Daniel Alcides Carrión inoculated himself with material from a verruga peruana lesion and developed fatal Oroya fever, proving they were one disease. He is honoured as a martyr of Peruvian medicine.",
+    "location": {
+      "place": "Lima",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -12.05,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Alcides Carrión",
+        "born": 1857,
+        "died": 1885,
+        "birthplace": {
+          "place": "Cerro de Pasco",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -10.68,
+          "lng": -76.26
+        },
+        "ethnicity": "Peruvian",
+        "heritage": {
+          "place": "Cerro de Pasco",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -10.68,
+          "lng": -76.26,
+          "precision": "city"
+        },
+        "heritageNote": "Son of an Ecuadorian-born father and a Peruvian mother; a national hero of Peru."
+      }
+    ]
+  }
+]

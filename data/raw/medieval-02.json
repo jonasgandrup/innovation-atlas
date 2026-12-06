@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "chaturanga",
+    "title": "Chaturanga, ancestor of chess",
+    "year": 600,
+    "yearLabel": "c. 600",
+    "category": "everyday",
+    "summary": "A war game with pieces for infantry, cavalry, elephants and chariots on an 8×8 board, played in India by the 6th–7th century; it passed to Persia as shatranj and became chess.",
+    "location": {
+      "place": "Kannauj, northern India",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 27.05,
+      "lng": 79.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Indians (Gupta–Harsha era)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Gangetic plain, northern India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 26.85,
+          "lng": 80.95,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zero-arithmetic-brahmagupta",
+    "title": "Arithmetic rules for zero and negative numbers",
+    "year": 628,
+    "yearLabel": "628",
+    "category": "mathematics",
+    "summary": "Brahmagupta's Brahmasphutasiddhanta treated zero as a number in its own right and gave rules for calculating with zero and with negative 'debts' as well as positive 'fortunes'.",
+    "location": {
+      "place": "Bhillamala (now Bhinmal), Rajasthan",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25,
+      "lng": 72.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brahmagupta",
+        "born": 598,
+        "died": 668,
+        "birthplace": {
+          "place": "Bhillamala (now Bhinmal), Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25,
+          "lng": 72.27
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Bhillamala (now Bhinmal), Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25,
+          "lng": 72.27,
+          "precision": "city"
+        },
+        "heritageNote": "Lived and worked at Bhillamala, generally taken as his birthplace."
+      }
+    ]
+  },
+  {
+    "id": "brahmagupta-formula-identity",
+    "title": "Brahmagupta's formula and identity",
+    "year": 628,
+    "yearLabel": "628",
+    "category": "mathematics",
+    "summary": "The same treatise gave the area of a cyclic quadrilateral from its sides and an identity for combining solutions of Nx² + 1 = y², beginning Indian work on what Europe later called Pell's equation.",
+    "location": {
+      "place": "Bhillamala (now Bhinmal), Rajasthan",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25,
+      "lng": 72.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brahmagupta",
+        "born": 598,
+        "died": 668,
+        "birthplace": {
+          "place": "Bhillamala (now Bhinmal), Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25,
+          "lng": 72.27
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Bhillamala (now Bhinmal), Rajasthan",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25,
+          "lng": 72.27,
+          "precision": "city"
+        },
+        "heritageNote": "Lived and worked at Bhillamala, generally taken as his birthplace."
+      }
+    ]
+  },
+  {
+    "id": "combinations-formula-mahavira",
+    "title": "General formula for combinations",
+    "year": 850,
+    "yearLabel": "c. 850",
+    "category": "mathematics",
+    "summary": "Mahavira's Ganita Sara Sangraha, the earliest Indian text devoted entirely to mathematics, stated the general rule for the number of combinations of n things taken r at a time.",
+    "location": {
+      "place": "Manyakheta (now Malkhed), Karnataka",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 17.2,
+      "lng": 77.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mahavira (Mahaviracharya)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian (Jain)",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Worked at the Rashtrakuta court of Amoghavarsha; birthplace uncertain (possibly near Mysore)."
+      }
+    ]
+  },
+  {
+    "id": "chakravala-method-bhaskara",
+    "title": "Chakravala method for Pell's equation",
+    "year": 1150,
+    "yearLabel": "1150",
+    "category": "mathematics",
+    "summary": "Bhaskara II's Bijaganita set out the cyclic chakravala algorithm, refining Jayadeva's earlier method, for solving Nx² + 1 = y² in integers, centuries before the problem was studied in Europe.",
+    "location": {
+      "place": "Patan, near Chalisgaon, Maharashtra",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 20.33,
+      "lng": 74.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bhaskara II",
+        "born": 1114,
+        "died": 1185,
+        "birthplace": {
+          "place": "Vijjadavida (probably near Patan, Maharashtra)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.33,
+          "lng": 74.9
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Vijjadavida (probably near Patan, Maharashtra)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.33,
+          "lng": 74.9,
+          "precision": "region"
+        },
+        "heritageNote": "Vijjadavida is variously identified with Patan (Chalisgaon), Beed or Bijapur."
+      }
+    ]
+  },
+  {
+    "id": "madhava-series-pi",
+    "title": "Infinite series for π (Madhava–Leibniz series)",
+    "year": 1400,
+    "yearLabel": "c. 1400",
+    "category": "mathematics",
+    "summary": "Madhava of Sangamagrama found the series π/4 = 1 − 1/3 + 1/5 − …, the general arctangent series and correction terms to speed convergence, about 250 years before Gregory and Leibniz.",
+    "location": {
+      "place": "Sangamagrama (Irinjalakuda), Kerala",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 10.34,
+      "lng": 76.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Madhava of Sangamagrama",
+        "born": 1340,
+        "died": 1425,
+        "birthplace": {
+          "place": "Sangamagrama (Irinjalakuda), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.34,
+          "lng": 76.21
+        },
+        "ethnicity": "Malayali",
+        "heritage": {
+          "place": "Sangamagrama (Irinjalakuda), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.34,
+          "lng": 76.21,
+          "precision": "city"
+        },
+        "heritageNote": "Sangamagrama is usually identified with Irinjalakuda, near Thrissur."
+      }
+    ]
+  },
+  {
+    "id": "madhava-sine-cosine-series",
+    "title": "Power series for sine and cosine",
+    "year": 1400,
+    "yearLabel": "c. 1400",
+    "category": "mathematics",
+    "summary": "Madhava derived infinite power series for sine and cosine, preserved in later Kerala-school texts such as Yuktibhasa; they are the earliest known series of this kind, a key ingredient of calculus.",
+    "location": {
+      "place": "Sangamagrama (Irinjalakuda), Kerala",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 10.34,
+      "lng": 76.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Madhava of Sangamagrama",
+        "born": 1340,
+        "died": 1425,
+        "birthplace": {
+          "place": "Sangamagrama (Irinjalakuda), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.34,
+          "lng": 76.21
+        },
+        "ethnicity": "Malayali",
+        "heritage": {
+          "place": "Sangamagrama (Irinjalakuda), Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.34,
+          "lng": 76.21,
+          "precision": "city"
+        },
+        "heritageNote": "Sangamagrama is usually identified with Irinjalakuda, near Thrissur."
+      }
+    ]
+  },
+  {
+    "id": "drigganita-parameshvara",
+    "title": "Drigganita observation-based astronomy",
+    "year": 1431,
+    "yearLabel": "1431",
+    "category": "astronomy",
+    "summary": "Parameshvara of the Kerala school corrected traditional planetary parameters using about 55 years of his own eclipse and planetary observations, publishing the revised Drigganita system in 1431.",
+    "location": {
+      "place": "Alathiyur, near Tirur, Kerala",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 10.88,
+      "lng": 75.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Parameshvara Nambudiri",
+        "born": 1380,
+        "died": 1460,
+        "birthplace": {
+          "place": "Alathiyur, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.88,
+          "lng": 75.93
+        },
+        "ethnicity": "Malayali",
+        "heritage": {
+          "place": "Alathiyur, near Tirur, Kerala",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 10.88,
+          "lng": 75.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "toilet-paper",
+    "title": "Toilet paper",
+    "year": 589,
+    "yearLabel": "589",
+    "category": "everyday",
+    "summary": "The scholar Yan Zhitui's remark in 589 that he would not use paper bearing quotations from the classics 'for toilet purposes' is the earliest record of toilet paper, which became common in later dynasties.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sui-era Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guanzhong (Chang'an region)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "grand-canal-sui",
+    "title": "Sui Grand Canal",
+    "year": 605,
+    "yearLabel": "605–610",
+    "category": "transport",
+    "summary": "Under Emperor Yang, vast numbers of labourers linked the Yellow and Yangtze river systems with canals radiating from Luoyang, creating the world's longest artificial waterway and a grain artery for imperial China.",
+    "location": {
+      "place": "Luoyang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sui dynasty engineers and labourers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Luoyang)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anji-bridge",
+    "title": "Anji Bridge (open-spandrel segmental arch)",
+    "year": 605,
+    "yearLabel": "c. 595–605",
+    "category": "engineering",
+    "summary": "Designed by the craftsman Li Chun, this stone bridge spans 37 m with a shallow segmental arch whose open spandrels save weight and pass floodwater; it is the world's oldest standing open-spandrel arch bridge.",
+    "location": {
+      "place": "Zhao County, Hebei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 37.7,
+      "lng": 114.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Chun",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Sui-dynasty craftsman; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "woodblock-printing",
+    "title": "Woodblock printing",
+    "year": 700,
+    "yearLabel": "c. 7th century",
+    "category": "communication",
+    "summary": "Carving whole pages in relief on wooden blocks allowed texts and images to be reproduced in quantity; the Diamond Sutra of 868, found at Dunhuang, is the oldest surviving dated printed book.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty printers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guanzhong (Chang'an region)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meridian-arc-survey-yi-xing",
+    "title": "Meridian arc survey",
+    "year": 724,
+    "yearLabel": "724–725",
+    "category": "astronomy",
+    "summary": "Yi Xing directed simultaneous gnomon-shadow and pole-star measurements at stations from present-day Mongolia to central Vietnam, overturning the traditional rule that shadow length changes one inch per thousand li.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yi Xing",
+        "born": 683,
+        "died": 727,
+        "birthplace": {
+          "place": "Changle, Weizhou (now Nanle, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.08,
+          "lng": 115.2
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Changle, Weizhou (now Nanle, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.08,
+          "lng": 115.2,
+          "precision": "city"
+        },
+        "heritageNote": "Some sources give Julu (now Pingxiang, Hebei) as his birthplace."
+      }
+    ]
+  },
+  {
+    "id": "water-driven-armillary-escapement",
+    "title": "Water-driven armillary sphere with escapement",
+    "year": 725,
+    "yearLabel": "725",
+    "category": "engineering",
+    "summary": "Yi Xing and the engineer Liang Lingzan built a bronze celestial globe turned by a waterwheel with an escapement-like linkage that also struck a drum and bell, a forerunner of mechanical clockwork.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yi Xing",
+        "born": 683,
+        "died": 727,
+        "birthplace": {
+          "place": "Changle, Weizhou (now Nanle, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.08,
+          "lng": 115.2
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Changle, Weizhou (now Nanle, Henan)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.08,
+          "lng": 115.2,
+          "precision": "city"
+        },
+        "heritageNote": "Some sources give Julu (now Pingxiang, Hebei) as his birthplace."
+      },
+      {
+        "name": "Liang Lingzan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Tang official and engineer; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "classic-of-tea-lu-yu",
+    "title": "The Classic of Tea",
+    "year": 760,
+    "yearLabel": "c. 760–780",
+    "category": "agriculture",
+    "summary": "Lu Yu's Chajing, the first monograph on tea, described tea plants, cultivation, processing, utensils and brewing, shaping tea production and tea culture across East Asia.",
+    "location": {
+      "place": "Huzhou, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.87,
+      "lng": 120.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lu Yu",
+        "born": 733,
+        "died": 804,
+        "birthplace": {
+          "place": "Jingling (now Tianmen), Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.66,
+          "lng": 113.17
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jingling (now Tianmen), Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.66,
+          "lng": 113.17,
+          "precision": "city"
+        },
+        "heritageNote": "A foundling raised by a Buddhist monk at Jingling; his parentage is unknown."
+      }
+    ]
+  },
+  {
+    "id": "gunpowder",
+    "title": "Gunpowder",
+    "year": 850,
+    "yearLabel": "c. 850",
+    "category": "chemistry",
+    "summary": "Taoist alchemists seeking elixirs found that mixtures of saltpetre, sulfur and charcoal burn violently; by 1044 the military compendium Wujing Zongyao printed the first explicit gunpowder recipes.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.34,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty alchemists",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Tang China (Chang'an)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.34,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pound-lock-qiao-weiyue",
+    "title": "Canal pound lock",
+    "year": 984,
+    "yearLabel": "984",
+    "category": "transport",
+    "summary": "Qiao Weiyue, a transport official, built a chamber with gates at each end on the canal near Huai'an so boats could be raised or lowered by filling and emptying it, replacing damaging double slipways.",
+    "location": {
+      "place": "Huai'an, Jiangsu",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 33.61,
+      "lng": 119.02
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Qiao Weiyue",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Song transport official; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "champa-rice",
+    "title": "Champa rice (early-ripening rice)",
+    "year": 1012,
+    "yearLabel": "introduced to China 1012",
+    "category": "agriculture",
+    "summary": "Quick-maturing, drought-tolerant rice varieties bred in the kingdom of Champa were distributed in China by Song emperor Zhenzong in 1012, enabling double-cropping and supporting population growth.",
+    "location": {
+      "place": "Champa (Vijaya, near Quy Nhon)",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "lat": 13.88,
+      "lng": 109.11
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Cham rice farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Cham",
+        "heritage": {
+          "place": "Champa (central Vietnam)",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 13.88,
+          "lng": 109.11,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "paper-money-jiaozi",
+    "title": "Government paper money (jiaozi)",
+    "year": 1024,
+    "yearLabel": "1024",
+    "category": "everyday",
+    "summary": "Sichuan merchants issued paper deposit receipts to avoid carrying heavy iron coins; in 1024 the Song state took over the notes, creating the first government-issued paper currency.",
+    "location": {
+      "place": "Chengdu, Sichuan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.66,
+      "lng": 104.07
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Song dynasty Sichuan merchants and officials",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Sichuan basin",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.66,
+          "lng": 104.07,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bronze-acupuncture-figures",
+    "title": "Bronze acupuncture teaching figures",
+    "year": 1027,
+    "yearLabel": "1027",
+    "category": "medicine",
+    "summary": "Court physician Wang Weiyi standardised the acupuncture points in an illustrated manual and had life-size bronze figures cast with the points marked, used to teach and examine students.",
+    "location": {
+      "place": "Kaifeng",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.8,
+      "lng": 114.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Weiyi",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Northern Song court physician; birthplace unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "movable-type-bi-sheng",
+    "title": "Movable type printing",
+    "year": 1040,
+    "yearLabel": "c. 1040",
+    "category": "communication",
+    "summary": "Bi Sheng, a commoner, made individual characters of baked clay, set them in an iron frame with wax and resin and printed from them, the earliest known movable type, as recorded by Shen Kuo.",
+    "location": {
+      "place": "Yingshan County, Hubei (Bi Sheng's home; workshop site unrecorded)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.74,
+      "lng": 115.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bi Sheng",
+        "born": null,
+        "died": 1051,
+        "birthplace": {
+          "place": "Yingshan County, Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.74,
+          "lng": 115.68
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Yingshan County, Hubei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.74,
+          "lng": 115.68,
+          "precision": "city"
+        },
+        "heritageNote": "Birthplace and death year from a 1990 tombstone find in Yingshan; some scholars instead suggest Hangzhou."
+      }
+    ]
+  },
+  {
+    "id": "jia-xian-triangle",
+    "title": "Binomial coefficient triangle (Jia Xian triangle)",
+    "year": 1050,
+    "yearLabel": "c. 1050",
+    "category": "mathematics",
+    "summary": "Jia Xian used a triangular table of binomial coefficients to extract square and cube roots and solve equations; preserved by Yang Hui in 1261, it predates Pascal's triangle by six centuries.",
+    "location": {
+      "place": "Kaifeng",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.8,
+      "lng": 114.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jia Xian",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Northern Song mathematician; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "magnetic-declination-shen-kuo",
+    "title": "Magnetic needle compass and magnetic declination",
+    "year": 1088,
+    "yearLabel": "1088",
+    "category": "physics",
+    "summary": "Shen Kuo's Dream Pool Essays describe a magnetised needle hung on a silk thread and note that it points slightly east of due south, the first record of magnetic declination.",
+    "location": {
+      "place": "Mengxi Garden, Zhenjiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.19,
+      "lng": 119.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shen Kuo",
+        "born": 1031,
+        "died": 1095,
+        "birthplace": {
+          "place": "Qiantang (now Hangzhou)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Qiantang (now Hangzhou)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.27,
+          "lng": 120.16,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "astronomical-clock-tower-su-song",
+    "title": "Astronomical clock tower",
+    "year": 1088,
+    "yearLabel": "1088–1092",
+    "category": "engineering",
+    "summary": "Su Song's tower at Kaifeng, about 12 m tall, drove an armillary sphere, a celestial globe and time-announcing figures from a waterwheel regulated by an escapement, using an endless chain drive.",
+    "location": {
+      "place": "Kaifeng",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.8,
+      "lng": 114.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Su Song",
+        "born": 1020,
+        "died": 1101,
+        "birthplace": {
+          "place": "Tong'an, Quanzhou (now Xiamen), Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 24.73,
+          "lng": 118.15
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Tong'an, Quanzhou (now Xiamen), Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 24.73,
+          "lng": 118.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yingzao-fashi-li-jie",
+    "title": "Yingzao Fashi building standards",
+    "year": 1103,
+    "yearLabel": "1103",
+    "category": "engineering",
+    "summary": "Li Jie's illustrated state manual of architecture standardised timber framing, bracket sets, materials and labour estimates using a modular unit system, guiding Chinese construction for centuries.",
+    "location": {
+      "place": "Kaifeng",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.8,
+      "lng": 114.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Jie",
+        "born": 1065,
+        "died": 1110,
+        "birthplace": {
+          "place": "Guancheng (now Zhengzhou), Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.75,
+          "lng": 113.63
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guancheng (now Zhengzhou), Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.75,
+          "lng": 113.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marine-compass-navigation",
+    "title": "Compass navigation at sea",
+    "year": 1117,
+    "yearLabel": "by 1117",
+    "category": "transport",
+    "summary": "Zhu Yu's Pingzhou Table Talks records that pilots of ships sailing from Guangzhou used a south-pointing needle in overcast weather, the earliest known account of the compass in sea navigation.",
+    "location": {
+      "place": "Guangzhou",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 23.13,
+      "lng": 113.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Song dynasty mariners",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Guangdong coast",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.13,
+          "lng": 113.26,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fire-lance",
+    "title": "Fire lance",
+    "year": 1132,
+    "yearLabel": "1132",
+    "category": "engineering",
+    "summary": "At the siege of De'an in 1132, Song defenders fitted gunpowder-filled bamboo tubes to spears to shoot flame, the earliest recorded fire lance and the ancestor of the gun.",
+    "location": {
+      "place": "De'an (now Anlu), Hubei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.26,
+      "lng": 113.68
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Song dynasty soldiers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Song China (Hubei)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.26,
+          "lng": 113.68,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "forensic-medicine-song-ci",
+    "title": "Forensic medicine handbook (Xi Yuan Ji Lu)",
+    "year": 1247,
+    "yearLabel": "1247",
+    "category": "medicine",
+    "summary": "Song Ci's Collected Cases of Injustice Rectified taught officials how to examine bodies, distinguish suicide, homicide and accidental death, and detect poisoning; it is the oldest surviving book on forensic medicine.",
+    "location": {
+      "place": "Hunan circuit",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 27.61,
+      "lng": 111.71
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Song Ci",
+        "born": 1186,
+        "died": 1249,
+        "birthplace": {
+          "place": "Jianyang, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.33,
+          "lng": 118.12
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jianyang, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 27.33,
+          "lng": 118.12,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chinese-remainder-qin-jiushao",
+    "title": "General Chinese remainder algorithm",
+    "year": 1247,
+    "yearLabel": "1247",
+    "category": "mathematics",
+    "summary": "Qin Jiushao's Mathematical Treatise in Nine Sections gave the dayan method for solving simultaneous congruences and a numerical method for polynomial equations equivalent to Horner's method.",
+    "location": {
+      "place": "Huzhou, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.87,
+      "lng": 120.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Qin Jiushao",
+        "born": 1202,
+        "died": 1261,
+        "birthplace": {
+          "place": "Puzhou (now Anyue), Sichuan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.1,
+          "lng": 105.34
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Puzhou (now Anyue), Sichuan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.1,
+          "lng": 105.34,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Sichuan; his family's ancestral home was in Shandong."
+      }
+    ]
+  },
+  {
+    "id": "simplified-armilla-guo-shoujing",
+    "title": "Simplified armilla (equatorial instrument)",
+    "year": 1276,
+    "yearLabel": "1276",
+    "category": "astronomy",
+    "summary": "Guo Shoujing separated the nested rings of the armillary sphere into a simpler, equatorially mounted instrument for measuring celestial positions, a design comparable to the later European torquetum.",
+    "location": {
+      "place": "Dadu (now Beijing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guo Shoujing",
+        "born": 1231,
+        "died": 1316,
+        "birthplace": {
+          "place": "Xingtai, Hebei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.07,
+          "lng": 114.5
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xingtai, Hebei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.07,
+          "lng": 114.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shoushi-calendar",
+    "title": "Shoushi calendar",
+    "year": 1281,
+    "yearLabel": "1281",
+    "category": "astronomy",
+    "summary": "Using observations from 27 stations across the Yuan empire and a giant gnomon, Guo Shoujing's calendar fixed the year at 365.2425 days, identical to the Gregorian value adopted in Europe in 1582.",
+    "location": {
+      "place": "Dadu (now Beijing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guo Shoujing",
+        "born": 1231,
+        "died": 1316,
+        "birthplace": {
+          "place": "Xingtai, Hebei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.07,
+          "lng": 114.5
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xingtai, Hebei",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.07,
+          "lng": 114.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hand-cannon-yuan",
+    "title": "Metal-barrelled hand cannon",
+    "year": 1288,
+    "yearLabel": "c. 1288",
+    "category": "engineering",
+    "summary": "Cast bronze guns such as the Heilongjiang hand cannon, dated by context to about 1288, are the oldest surviving firearms, turning the fire lance into a true gun that fires projectiles.",
+    "location": {
+      "place": "Acheng, Heilongjiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 45.54,
+      "lng": 126.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Yuan dynasty gunsmiths",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chinese (Yuan dynasty)",
+        "heritage": {
+          "place": "Northern China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.9,
+          "lng": 116.41,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cotton-textile-huang-daopo",
+    "title": "Improved cotton ginning, spinning and weaving",
+    "year": 1295,
+    "yearLabel": "c. 1295",
+    "category": "engineering",
+    "summary": "After decades among the Li people of Hainan, Huang Daopo brought home and improved cotton tools, including a roller gin and a treadle spinning wheel with three spindles, making Songjiang a centre of cotton cloth.",
+    "location": {
+      "place": "Wunijing (now Huajing), Shanghai",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.12,
+      "lng": 121.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Huang Daopo",
+        "born": 1245,
+        "died": 1330,
+        "birthplace": {
+          "place": "Wunijing (now Huajing), Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.12,
+          "lng": 121.45
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Wunijing (now Huajing), Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.12,
+          "lng": 121.45,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wooden-movable-type-wang-zhen",
+    "title": "Wooden movable type with revolving type tables",
+    "year": 1298,
+    "yearLabel": "1298",
+    "category": "communication",
+    "summary": "Magistrate Wang Zhen had some 60,000 wooden characters carved and arranged on revolving tables so compositors could reach them; about 100 copies of a local gazetteer were printed within a month.",
+    "location": {
+      "place": "Jingde, Anhui",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.29,
+      "lng": 118.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Zhen",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Dongping, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.94,
+          "lng": 116.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Dongping, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.94,
+          "lng": 116.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhu-shijie-four-unknowns",
+    "title": "Jade Mirror of the Four Unknowns",
+    "year": 1303,
+    "yearLabel": "1303",
+    "category": "mathematics",
+    "summary": "Zhu Shijie's treatise solved systems of polynomial equations in up to four unknowns by elimination and summed finite series, a high point of Chinese algebra.",
+    "location": {
+      "place": "Yangzhou",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.39,
+      "lng": 119.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhu Shijie",
+        "born": 1249,
+        "died": 1314,
+        "birthplace": {
+          "place": "Yanshan (Beijing area)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.9,
+          "lng": 116.41
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Yanshan (Beijing area)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.9,
+          "lng": 116.41,
+          "precision": "region"
+        },
+        "heritageNote": "Born near present-day Beijing; exact town unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "nong-shu-wang-zhen",
+    "title": "Nong Shu (Treatise on Agriculture)",
+    "year": 1313,
+    "yearLabel": "1313",
+    "category": "agriculture",
+    "summary": "Wang Zhen's illustrated agricultural encyclopedia described farming practices and hundreds of implements and machines, from ploughs and seed drills to water-powered mills and metallurgical bellows.",
+    "location": {
+      "place": "Jingde, Anhui (where it was begun)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.29,
+      "lng": 118.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Zhen",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Dongping, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.94,
+          "lng": 116.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Dongping, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.94,
+          "lng": 116.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blue-and-white-porcelain",
+    "title": "Blue-and-white porcelain",
+    "year": 1330,
+    "yearLabel": "c. 1320s–1330s",
+    "category": "engineering",
+    "summary": "Jingdezhen potters painted imported cobalt under a clear glaze on fine porcelain and fired it at high temperature, creating a ware that became a global trade good imitated from Persia to the Netherlands.",
+    "location": {
+      "place": "Jingdezhen, Jiangxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.27,
+      "lng": 117.18
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Yuan dynasty potters of Jingdezhen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jiangxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.27,
+          "lng": 117.18,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cheomseongdae",
+    "title": "Cheomseongdae observatory",
+    "year": 640,
+    "yearLabel": "c. 632–647",
+    "category": "astronomy",
+    "summary": "This bottle-shaped stone tower in Gyeongju, built in Queen Seondeok's reign, is the oldest surviving astronomical observatory structure in East Asia, though its exact use is debated.",
+    "location": {
+      "place": "Gyeongju",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 35.83,
+      "lng": 129.21
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Silla Koreans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean (Silla)",
+        "heritage": {
+          "place": "Silla (Gyeongju)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.83,
+          "lng": 129.21,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "inlaid-celadon-goryeo",
+    "title": "Inlaid celadon (sanggam)",
+    "year": 1150,
+    "yearLabel": "mid-12th century",
+    "category": "engineering",
+    "summary": "Goryeo potters incised designs into celadon bodies and filled them with white and black clays before glazing, a distinctively Korean inlay technique producing some of the finest ceramics of the age.",
+    "location": {
+      "place": "Gangjin",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 34.64,
+      "lng": 126.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Goryeo potters",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Goryeo (Gangjin kilns)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 34.64,
+          "lng": 126.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "metal-movable-type-goryeo",
+    "title": "Metal movable type",
+    "year": 1234,
+    "yearLabel": "by 1234",
+    "category": "communication",
+    "summary": "Goryeo printers cast type in bronze: a 1234 printing of ritual texts is recorded, and the Jikji of 1377 is the oldest extant book printed with metal movable type, decades before Gutenberg.",
+    "location": {
+      "place": "Ganghwa Island",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.75,
+      "lng": 126.49
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Goryeo printers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Goryeo (Ganghwa)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.75,
+          "lng": 126.49,
+          "precision": "region"
+        }
+      }
+    ]
+  }
+]

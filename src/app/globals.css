@@ -1,26 +1,190 @@
+/*
+  VOICE   calm, precise, museum-like — the data speaks; chrome recedes.
+  IDEA    a planetarium-style night map: every innovation is a point of light, placed where its people come from.
+  PICTURE full-bleed dotted Equal Earth map; glowing dots in eight heritage hues; arcs trace heritage → birth → work.
+  COLOUR  near-black ground (light: Apple paper grey), white ink, eight validated categorical hues; nothing else is coloured.
+  TYPE    the system UI face (SF Pro on Apple devices, Inter elsewhere); four sizes; tabular numerals for years.
+*/
 @import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) { @slot; }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) { @slot; }
+  }
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --background: #f5f5f7;
+  --foreground: #1d1d1f;
+  --muted-foreground: #6e6e73;
+  --primary: #1d1d1f;
+  --primary-foreground: #ffffff;
+  --ring: #0071e3;
+  --accent: #0071e3;
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-strong: rgba(255, 255, 255, 0.86);
+  --glass-hover: rgba(0, 0, 0, 0.05);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --fill: rgba(0, 0, 0, 0.05);
+  --fill-strong: rgba(0, 0, 0, 0.09);
+  --hairline: rgba(0, 0, 0, 0.08);
+  /* map */
+  --map-bg-1: #fbfbfd;
+  --map-bg-2: #ececf0;
+  --map-land-dot: rgba(29, 29, 31, 0.16);
+  --map-land-fill: rgba(29, 29, 31, 0.11);
+  --map-border: rgba(29, 29, 31, 0.16);
+  --map-ring: #f5f5f7;
+  --map-label-bg: rgba(255, 255, 255, 0.92);
+  --map-label-fg: #1d1d1f;
+  --map-glow: 0;
+  --g-nw-europe: #257de0;
+  --g-s-europe: #00b894;
+  --g-e-europe: #f47230;
+  --g-mena: #6a4ce2;
+  --g-ss-africa: #ec4647;
+  --g-s-asia: #f2a600;
+  --g-e-asia: #ee7fac;
+  --g-americas-oceania: #008a17;
+}
+
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #000000;
+  --foreground: #f5f5f7;
+  --muted-foreground: #98989d;
+  --primary: #f5f5f7;
+  --primary-foreground: #000000;
+  --ring: #2997ff;
+  --accent: #2997ff;
+  --glass: rgba(28, 28, 30, 0.62);
+  --glass-strong: rgba(36, 36, 38, 0.82);
+  --glass-hover: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), inset 0 0.5px 0 rgba(255, 255, 255, 0.08);
+  --fill: rgba(255, 255, 255, 0.07);
+  --fill-strong: rgba(255, 255, 255, 0.13);
+  --hairline: rgba(255, 255, 255, 0.1);
+  --map-bg-1: #0d0f14;
+  --map-bg-2: #000000;
+  --map-land-dot: rgba(235, 235, 245, 0.17);
+  --map-land-fill: rgba(235, 235, 245, 0.085);
+  --map-border: rgba(235, 235, 245, 0.14);
+  --map-ring: #050506;
+  --map-label-bg: rgba(28, 28, 30, 0.9);
+  --map-label-fg: #f5f5f7;
+  --map-glow: 1;
+  --g-nw-europe: #338ced;
+  --g-s-europe: #00a888;
+  --g-e-europe: #e76624;
+  --g-mena: #9887ef;
+  --g-ss-africa: #eb6263;
+  --g-s-asia: #d28e05;
+  --g-e-asia: #e24d8b;
+  --g-americas-oceania: #0aac23;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --background: #000000;
+    --foreground: #f5f5f7;
+    --muted-foreground: #98989d;
+    --primary: #f5f5f7;
+    --primary-foreground: #000000;
+    --ring: #2997ff;
+    --accent: #2997ff;
+    --glass: rgba(28, 28, 30, 0.62);
+    --glass-strong: rgba(36, 36, 38, 0.82);
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), inset 0 0.5px 0 rgba(255, 255, 255, 0.08);
+    --fill: rgba(255, 255, 255, 0.07);
+    --fill-strong: rgba(255, 255, 255, 0.13);
+    --hairline: rgba(255, 255, 255, 0.1);
+    --map-bg-1: #0d0f14;
+    --map-bg-2: #000000;
+    --map-land-dot: rgba(235, 235, 245, 0.17);
+    --map-land-fill: rgba(235, 235, 245, 0.085);
+    --map-border: rgba(235, 235, 245, 0.14);
+    --map-ring: #050506;
+    --map-label-bg: rgba(28, 28, 30, 0.9);
+    --map-label-fg: #f5f5f7;
+    --map-glow: 1;
+    --g-nw-europe: #338ced;
+    --g-s-europe: #00a888;
+    --g-e-europe: #e76624;
+    --g-mena: #9887ef;
+    --g-ss-africa: #eb6263;
+    --g-s-asia: #d28e05;
+    --g-e-asia: #e24d8b;
+    --g-americas-oceania: #0aac23;
+  }
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; }
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  overscroll-behavior: none;
+  font-feature-settings: "cv11", "ss01";
+}
+
+@utility glass {
+  background: var(--glass);
+  border: 0.5px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+}
+@utility glass-strong {
+  background: var(--glass-strong);
+  border: 0.5px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: saturate(180%) blur(30px);
+  backdrop-filter: saturate(180%) blur(30px);
+}
+@utility tabular { font-variant-numeric: tabular-nums; }
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+@utility thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--fill-strong) transparent;
+}
+
+:focus-visible { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media (forced-colors: active) {
+  .glass, .glass-strong { border: 1px solid CanvasText; }
 }

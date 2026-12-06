@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "leyden-jar",
+    "title": "Leyden jar (capacitor)",
+    "year": 1746,
+    "yearLabel": "1746",
+    "category": "physics",
+    "summary": "A glass jar with inner and outer conductors that stored a large static charge; found by Pieter van Musschenbroek at Leiden, after Ewald von Kleist's similar discovery in Pomerania in 1745. It was the first capacitor.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pieter van Musschenbroek",
+        "born": 1692,
+        "died": 1761,
+        "birthplace": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "scurvy-controlled-trial-lind",
+    "title": "Controlled clinical trial for scurvy",
+    "year": 1747,
+    "yearLabel": "1747",
+    "category": "medicine",
+    "summary": "Naval surgeon James Lind compared six treatments on twelve sailors with scurvy and found that oranges and lemons cured them, one of the first controlled clinical trials.",
+    "location": {
+      "place": "Aboard HMS Salisbury, Channel Fleet off Plymouth",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.37,
+      "lng": -4.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Lind",
+        "born": 1716,
+        "died": 1794,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sugar-from-beets",
+    "title": "Sugar from sugar beet",
+    "year": 1747,
+    "yearLabel": "1747",
+    "category": "agriculture",
+    "summary": "Andreas Marggraf showed that beet contains the same sugar as cane; his student Franz Karl Achard bred high-sugar beets from the 1780s and opened the first beet-sugar factory in 1801.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Andreas Sigismund Marggraf",
+        "born": 1709,
+        "died": 1782,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Franz Karl Achard",
+        "born": 1753,
+        "died": 1821,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German (Huguenot descent)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Berlin-born descendant of French Huguenot refugees."
+      }
+    ]
+  },
+  {
+    "id": "analytical-institutions-agnesi",
+    "title": "Instituzioni analitiche calculus textbook",
+    "year": 1748,
+    "yearLabel": "1748",
+    "category": "mathematics",
+    "summary": "Maria Gaetana Agnesi's two-volume textbook presented differential and integral calculus in a unified way for students; it was the first such work written by a woman and was widely translated.",
+    "location": {
+      "place": "Milan",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.46,
+      "lng": 9.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Gaetana Agnesi",
+        "born": 1718,
+        "died": 1799,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "encyclopedie-diderot-dalembert",
+    "title": "Encyclopédie",
+    "year": 1751,
+    "yearLabel": "1751–1772",
+    "category": "communication",
+    "summary": "Edited by Denis Diderot and Jean le Rond d'Alembert, this 28-volume encyclopedia gathered contemporary knowledge, with detailed plates of trades and crafts, and spread Enlightenment ideas.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Denis Diderot",
+        "born": 1713,
+        "died": 1784,
+        "birthplace": {
+          "place": "Langres",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.86,
+          "lng": 5.33
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Langres",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.86,
+          "lng": 5.33,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jean le Rond d'Alembert",
+        "born": 1717,
+        "died": 1783,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lightning-rod",
+    "title": "Lightning rod",
+    "year": 1752,
+    "yearLabel": "1752",
+    "category": "engineering",
+    "summary": "Having shown that lightning is electrical, Benjamin Franklin promoted grounded iron rods to protect buildings; Prokop Diviš independently erected a grounded lightning conductor in Moravia in 1754.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Benjamin Franklin",
+        "born": 1706,
+        "died": 1790,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "Ecton, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.27,
+          "lng": -0.79,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Josiah Franklin, who emigrated from Ecton, Northamptonshire, to Boston c. 1683."
+      },
+      {
+        "name": "Prokop Diviš",
+        "born": 1698,
+        "died": 1765,
+        "birthplace": {
+          "place": "Helvíkovice, near Žamberk, Bohemia",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 50.1,
+          "lng": 16.44
+        },
+        "ethnicity": "Czech",
+        "heritage": {
+          "place": "Helvíkovice, near Žamberk, Bohemia",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 50.1,
+          "lng": 16.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "southern-sky-catalogue-lacaille",
+    "title": "Survey of the southern sky",
+    "year": 1752,
+    "yearLabel": "1751–1752",
+    "category": "astronomy",
+    "summary": "Observing from the Cape of Good Hope, Nicolas-Louis de Lacaille catalogued nearly 10,000 southern stars and introduced 14 constellations still in use, while also measuring an arc of meridian.",
+    "location": {
+      "place": "Cape of Good Hope (Cape Town)",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -33.92,
+      "lng": 18.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas-Louis de Lacaille",
+        "born": 1713,
+        "died": 1762,
+        "birthplace": {
+          "place": "Rumigny, Ardennes",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.8,
+          "lng": 4.27
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Rumigny, Ardennes",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.8,
+          "lng": 4.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "binomial-nomenclature-linnaeus",
+    "title": "Binomial nomenclature",
+    "year": 1753,
+    "yearLabel": "1753",
+    "category": "biology",
+    "summary": "Carl Linnaeus's Species Plantarum consistently gave each plant a two-part Latin name of genus and species, the naming system now used for all living things.",
+    "location": {
+      "place": "Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Linnaeus",
+        "born": 1707,
+        "died": 1778,
+        "birthplace": {
+          "place": "Råshult, Småland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.61,
+          "lng": 14.17
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Råshult, Småland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.61,
+          "lng": 14.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carbon-dioxide-fixed-air",
+    "title": "Carbon dioxide ('fixed air')",
+    "year": 1754,
+    "yearLabel": "1754–1756",
+    "category": "chemistry",
+    "summary": "Joseph Black showed that heating magnesia alba released a distinct gas, 'fixed air' (carbon dioxide), present in breath and fermentation, a founding result of quantitative chemistry.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Black",
+        "born": 1728,
+        "died": 1799,
+        "birthplace": {
+          "place": "Bordeaux",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.84,
+          "lng": -0.58
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Bordeaux to a Belfast-born wine merchant of Scottish descent and a Scottish mother."
+      }
+    ]
+  },
+  {
+    "id": "nebular-hypothesis",
+    "title": "Nebular hypothesis of Solar System formation",
+    "year": 1755,
+    "yearLabel": "1755 / 1796",
+    "category": "astronomy",
+    "summary": "Immanuel Kant (1755) and Pierre-Simon Laplace (1796) independently proposed that the Sun and planets condensed from a rotating cloud of gas, the core idea of modern planet-formation theory.",
+    "location": {
+      "place": "Königsberg (now Kaliningrad)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.71,
+      "lng": 20.51
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Immanuel Kant",
+        "born": 1724,
+        "died": 1804,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German (East Prussian)",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "East Prussian German; Königsberg is now Kaliningrad, Russia."
+      },
+      {
+        "name": "Pierre-Simon Laplace",
+        "born": 1749,
+        "died": 1827,
+        "birthplace": {
+          "place": "Beaumont-en-Auge, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.27,
+          "lng": 0.12
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaumont-en-Auge, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.27,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obstetric-mannequin-du-coudray",
+    "title": "Obstetric training mannequin",
+    "year": 1756,
+    "yearLabel": "c. 1756",
+    "category": "medicine",
+    "summary": "Midwife Angélique du Coudray built a life-size fabric model of a woman's pelvis and baby to teach childbirth; with royal backing she trained thousands of rural midwives across France.",
+    "location": {
+      "place": "Clermont-Ferrand",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.78,
+      "lng": 3.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Angélique du Coudray",
+        "born": 1714,
+        "died": 1794,
+        "birthplace": {
+          "place": "Paris (probably)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace uncertain (Paris or Clermont-Ferrand)."
+      }
+    ]
+  },
+  {
+    "id": "eddystone-lighthouse-hydraulic-lime",
+    "title": "Eddystone lighthouse and hydraulic lime",
+    "year": 1759,
+    "yearLabel": "1756–1759",
+    "category": "engineering",
+    "summary": "John Smeaton built an interlocking granite lighthouse on the Eddystone reef and found that lime containing clay sets underwater, a key step toward modern hydraulic cement.",
+    "location": {
+      "place": "Eddystone Rocks, off Plymouth",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.18,
+      "lng": -4.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Smeaton",
+        "born": 1724,
+        "died": 1792,
+        "birthplace": {
+          "place": "Austhorpe, Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Austhorpe, Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.42,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "public-school-for-the-deaf",
+    "title": "Public school for the deaf using sign language",
+    "year": 1760,
+    "yearLabel": "c. 1760",
+    "category": "communication",
+    "summary": "Abbé Charles-Michel de l'Épée founded the first free public school for deaf children, teaching with 'methodical signs' built on the signs his pupils already used.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles-Michel de l'Épée",
+        "born": 1712,
+        "died": 1789,
+        "birthplace": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "selective-breeding-bakewell",
+    "title": "Systematic selective breeding of livestock",
+    "year": 1760,
+    "yearLabel": "1760s",
+    "category": "agriculture",
+    "summary": "Robert Bakewell improved sheep and cattle by mating chosen animals and keeping careful records, creating the New Leicester sheep and influencing Darwin's thinking on selection.",
+    "location": {
+      "place": "Dishley, Leicestershire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.79,
+      "lng": -1.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Bakewell",
+        "born": 1725,
+        "died": 1795,
+        "birthplace": {
+          "place": "Dishley, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.79,
+          "lng": -1.23
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dishley, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.79,
+          "lng": -1.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "atmosphere-of-venus-lomonosov",
+    "title": "Atmosphere of Venus",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "astronomy",
+    "summary": "Watching the 1761 transit of Venus from St Petersburg, Mikhail Lomonosov saw a luminous rim around the planet and concluded that Venus has a substantial atmosphere.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikhail Lomonosov",
+        "born": 1711,
+        "died": 1765,
+        "birthplace": {
+          "place": "Mishaninskaya (now Lomonosovo), near Kholmogory",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 64.22,
+          "lng": 41.65
+        },
+        "ethnicity": "Russian (Pomor)",
+        "heritage": {
+          "place": "Mishaninskaya (now Lomonosovo), near Kholmogory",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 64.22,
+          "lng": 41.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bridgewater-canal",
+    "title": "Bridgewater Canal",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "transport",
+    "summary": "Built for the Duke of Bridgewater by engineer James Brindley, the canal carried coal from Worsley to Manchester across an aqueduct, halving coal prices and launching Britain's canal age.",
+    "location": {
+      "place": "Worsley, near Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.5,
+      "lng": -2.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Brindley",
+        "born": 1716,
+        "died": 1772,
+        "birthplace": {
+          "place": "Tunstead, Wormhill, Derbyshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.27,
+          "lng": -1.83
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Tunstead, Wormhill, Derbyshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.27,
+          "lng": -1.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "latent-heat-black",
+    "title": "Latent heat",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "physics",
+    "summary": "Joseph Black showed that melting ice and boiling water absorb heat without changing temperature, distinguishing heat from temperature and informing James Watt's engine improvements.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Black",
+        "born": 1728,
+        "died": 1799,
+        "birthplace": {
+          "place": "Bordeaux",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.84,
+          "lng": -0.58
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Bordeaux to a Belfast-born wine merchant of Scottish descent and a Scottish mother."
+      }
+    ]
+  },
+  {
+    "id": "marine-chronometer-harrison",
+    "title": "Marine chronometer (H4)",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "transport",
+    "summary": "Self-taught clockmaker John Harrison's H4 sea watch kept time accurately enough on a voyage to Jamaica to find longitude at sea, solving one of navigation's great problems.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Harrison",
+        "born": 1693,
+        "died": 1776,
+        "birthplace": {
+          "place": "Foulby, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.66,
+          "lng": -1.43
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Foulby, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.66,
+          "lng": -1.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pathological-anatomy-morgagni",
+    "title": "Pathological anatomy",
+    "year": 1761,
+    "yearLabel": "1761",
+    "category": "medicine",
+    "summary": "In De sedibus et causis morborum, Giovanni Battista Morgagni linked some 700 autopsies to patients' symptoms, establishing that diseases arise in specific organs.",
+    "location": {
+      "place": "Padua",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.41,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giovanni Battista Morgagni",
+        "born": 1682,
+        "died": 1771,
+        "birthplace": {
+          "place": "Forlì",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.22,
+          "lng": 12.04
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Forlì",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.22,
+          "lng": 12.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bayes-theorem",
+    "title": "Bayes' theorem",
+    "year": 1763,
+    "yearLabel": "1763",
+    "category": "mathematics",
+    "summary": "Thomas Bayes's essay, published after his death by Richard Price, showed how to update the probability of a hypothesis in the light of evidence, the basis of Bayesian statistics.",
+    "location": {
+      "place": "Tunbridge Wells, Kent",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.13,
+      "lng": 0.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Bayes",
+        "born": 1701,
+        "died": 1761,
+        "birthplace": {
+          "place": "London (possibly Hertfordshire)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a London Presbyterian minister; exact birthplace uncertain."
+      }
+    ]
+  },
+  {
+    "id": "spinning-jenny",
+    "title": "Spinning jenny",
+    "year": 1764,
+    "yearLabel": "c. 1764",
+    "category": "engineering",
+    "summary": "James Hargreaves's hand-powered multi-spindle frame let one worker spin eight or more threads at once, transforming cottage textile production.",
+    "location": {
+      "place": "Stanhill, Oswaldtwistle, Lancashire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.75,
+      "lng": -2.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Hargreaves",
+        "born": 1720,
+        "died": 1778,
+        "birthplace": {
+          "place": "Oswaldtwistle, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -2.39
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Oswaldtwistle, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -2.39,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nishiki-e-colour-prints",
+    "title": "Nishiki-e full-colour woodblock prints",
+    "year": 1765,
+    "yearLabel": "1765",
+    "category": "communication",
+    "summary": "Suzuki Harunobu produced the first commercially successful full-colour ukiyo-e prints using many precisely registered blocks, the technique behind later masters such as Hokusai.",
+    "location": {
+      "place": "Edo (Tokyo)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Suzuki Harunobu",
+        "born": 1725,
+        "died": 1770,
+        "birthplace": {
+          "place": "Edo (Tokyo) (probably)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Japan",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.2,
+          "lng": 138.25,
+          "precision": "country"
+        },
+        "heritageNote": "Birth year and birthplace not firmly documented; active in Edo."
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-hydrogen",
+    "title": "Discovery of hydrogen",
+    "year": 1766,
+    "yearLabel": "1766",
+    "category": "chemistry",
+    "summary": "Henry Cavendish identified the 'inflammable air' released when metals dissolve in acid as a distinct substance, measured its density and later showed that it burns to form water.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Cavendish",
+        "born": 1731,
+        "died": 1810,
+        "birthplace": {
+          "place": "Nice (then Duchy of Savoy)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Nice while his English aristocratic parents were staying there."
+      }
+    ]
+  },
+  {
+    "id": "polzunov-steam-engine",
+    "title": "Two-cylinder steam engine",
+    "year": 1766,
+    "yearLabel": "1763–1766",
+    "category": "energy",
+    "summary": "Ivan Polzunov designed a two-cylinder engine that worked continuously to drive furnace bellows at the Barnaul smelting works, the first steam engine built in Russia.",
+    "location": {
+      "place": "Barnaul, Altai",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 53.35,
+      "lng": 83.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ivan Polzunov",
+        "born": 1728,
+        "died": 1766,
+        "birthplace": {
+          "place": "Yekaterinburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.84,
+          "lng": 60.61
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Yekaterinburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.84,
+          "lng": 60.61,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carbonated-water",
+    "title": "Carbonated (soda) water",
+    "year": 1767,
+    "yearLabel": "1767 (published 1772)",
+    "category": "everyday",
+    "summary": "Joseph Priestley dissolved carbon dioxide from a Leeds brewery's fermenting vats into water, creating sparkling water; his method underlies the soft-drink industry.",
+    "location": {
+      "place": "Leeds",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.8,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Priestley",
+        "born": 1733,
+        "died": 1804,
+        "birthplace": {
+          "place": "Birstall (Fieldhead), Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.73,
+          "lng": -1.66
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birstall (Fieldhead), Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.73,
+          "lng": -1.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sealed-flask-experiment-spallanzani",
+    "title": "Sealed-flask test of spontaneous generation",
+    "year": 1768,
+    "yearLabel": "1768",
+    "category": "biology",
+    "summary": "Lazzaro Spallanzani showed that broth boiled and sealed in flasks stayed free of microbes, refuting John Needham and anticipating Pasteur; he also studied digestion and regeneration.",
+    "location": {
+      "place": "Modena",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.65,
+      "lng": 10.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lazzaro Spallanzani",
+        "born": 1729,
+        "died": 1799,
+        "birthplace": {
+          "place": "Scandiano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.6,
+          "lng": 10.69
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Scandiano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.6,
+          "lng": 10.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cugnot-steam-carriage",
+    "title": "Cugnot steam carriage (fardier à vapeur)",
+    "year": 1769,
+    "yearLabel": "1769–1770",
+    "category": "transport",
+    "summary": "Military engineer Nicolas-Joseph Cugnot built a three-wheeled, steam-powered vehicle to haul artillery, the first full-size self-propelled road vehicle.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas-Joseph Cugnot",
+        "born": 1725,
+        "died": 1804,
+        "birthplace": {
+          "place": "Void, Lorraine (now Void-Vacon)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 5.62
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Void, Lorraine (now Void-Vacon)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 5.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "separate-condenser-watt",
+    "title": "Separate condenser steam engine",
+    "year": 1769,
+    "yearLabel": "1765–1769",
+    "category": "energy",
+    "summary": "James Watt condensed steam in a separate chamber so the cylinder stayed hot, more than doubling the fuel efficiency of Newcomen's engine; he patented it in 1769.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Watt",
+        "born": 1736,
+        "died": 1819,
+        "birthplace": {
+          "place": "Greenock",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -4.76
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Greenock",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -4.76,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "water-frame-factory-spinning",
+    "title": "Water frame and factory spinning",
+    "year": 1769,
+    "yearLabel": "1769",
+    "category": "engineering",
+    "summary": "Richard Arkwright patented a water-powered roller spinning frame making strong cotton yarn; at Cromford Mill (1771) he combined it with a regimented workforce in the first true factory system.",
+    "location": {
+      "place": "Preston, Lancashire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.76,
+      "lng": -2.7
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Arkwright",
+        "born": 1732,
+        "died": 1792,
+        "birthplace": {
+          "place": "Preston, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.76,
+          "lng": -2.7
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Preston, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.76,
+          "lng": -2.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-nitrogen",
+    "title": "Discovery of nitrogen",
+    "year": 1772,
+    "yearLabel": "1772",
+    "category": "chemistry",
+    "summary": "Daniel Rutherford isolated the 'noxious air' left after combustion and breathing once carbon dioxide was absorbed, the gas now called nitrogen that makes up most of the atmosphere.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Rutherford",
+        "born": 1749,
+        "died": 1819,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-oxygen",
+    "title": "Discovery of oxygen",
+    "year": 1774,
+    "yearLabel": "1771–1774",
+    "category": "chemistry",
+    "summary": "Carl Wilhelm Scheele (c. 1771–72, published 1777) and Joseph Priestley (1774) independently isolated oxygen; Scheele, a prolific discoverer, also identified chlorine and several organic acids.",
+    "location": {
+      "place": "Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carl Wilhelm Scheele",
+        "born": 1742,
+        "died": 1786,
+        "birthplace": {
+          "place": "Stralsund (then Swedish Pomerania)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.31,
+          "lng": 13.09
+        },
+        "ethnicity": "German (Swedish Pomeranian)",
+        "heritage": {
+          "place": "Stralsund (then Swedish Pomerania)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.31,
+          "lng": 13.09,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Swedish-ruled Stralsund to a German family; worked in Sweden."
+      },
+      {
+        "name": "Joseph Priestley",
+        "born": 1733,
+        "died": 1804,
+        "birthplace": {
+          "place": "Birstall (Fieldhead), Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.73,
+          "lng": -1.66
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Birstall (Fieldhead), Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.73,
+          "lng": -1.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kaitai-shinsho",
+    "title": "Kaitai Shinsho (New Text on Anatomy)",
+    "year": 1774,
+    "yearLabel": "1774",
+    "category": "medicine",
+    "summary": "After checking Dutch anatomy tables against a dissection, Sugita Genpaku and Maeno Ryōtaku translated them into Japanese, the first full translation of a Western medical text in Japan.",
+    "location": {
+      "place": "Edo (Tokyo)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sugita Genpaku",
+        "born": 1733,
+        "died": 1817,
+        "birthplace": {
+          "place": "Edo (Tokyo)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Edo (Tokyo)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Maeno Ryōtaku",
+        "born": 1723,
+        "died": 1803,
+        "birthplace": {
+          "place": "Edo (Tokyo)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Edo (Tokyo)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "messier-catalogue",
+    "title": "Messier catalogue",
+    "year": 1774,
+    "yearLabel": "1774–1781",
+    "category": "astronomy",
+    "summary": "Comet-hunter Charles Messier listed fuzzy objects that could be mistaken for comets; his catalogue of galaxies, nebulae and star clusters is still used by astronomers today.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Messier",
+        "born": 1730,
+        "died": 1817,
+        "birthplace": {
+          "place": "Badonviller, Lorraine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.5,
+          "lng": 6.9
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Badonviller, Lorraine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.5,
+          "lng": 6.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "writer-automaton-jaquet-droz",
+    "title": "The Writer programmable automaton",
+    "year": 1774,
+    "yearLabel": "c. 1774",
+    "category": "computing",
+    "summary": "A doll-sized clockwork automaton that writes any text of up to 40 characters set on an interchangeable wheel of cams, often cited as an early programmable machine.",
+    "location": {
+      "place": "La Chaux-de-Fonds",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.1,
+      "lng": 6.83
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pierre Jaquet-Droz",
+        "born": 1721,
+        "died": 1790,
+        "birthplace": {
+          "place": "La Chaux-de-Fonds",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.1,
+          "lng": 6.83
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "La Chaux-de-Fonds",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.1,
+          "lng": 6.83,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Henri-Louis Jaquet-Droz",
+        "born": 1752,
+        "died": 1791,
+        "birthplace": {
+          "place": "La Chaux-de-Fonds",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.1,
+          "lng": 6.83
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "La Chaux-de-Fonds",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.1,
+          "lng": 6.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "turtle-submarine",
+    "title": "Turtle submarine",
+    "year": 1775,
+    "yearLabel": "1775",
+    "category": "transport",
+    "summary": "David Bushnell's one-man, hand-cranked submersible was the first submarine used in combat, attempting to attach a mine to a British warship in New York Harbor in 1776.",
+    "location": {
+      "place": "Saybrook (now Westbrook), Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.28,
+      "lng": -72.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Bushnell",
+        "born": 1740,
+        "died": 1824,
+        "birthplace": {
+          "place": "Saybrook (now Westbrook), Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.28,
+          "lng": -72.45
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Descendant of early English Puritan settlers of Connecticut."
+      }
+    ]
+  },
+  {
+    "id": "oxygen-theory-of-combustion",
+    "title": "Oxygen theory of combustion",
+    "year": 1777,
+    "yearLabel": "1777",
+    "category": "chemistry",
+    "summary": "Antoine Lavoisier showed that burning and rusting combine substances with oxygen rather than releasing 'phlogiston', and named oxygen and hydrogen, overturning the old theory of chemistry.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antoine Lavoisier",
+        "born": 1743,
+        "died": 1794,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "photosynthesis-light-ingenhousz",
+    "title": "Role of light in photosynthesis",
+    "year": 1779,
+    "yearLabel": "1779",
+    "category": "biology",
+    "summary": "Building on Priestley's finding that plants 'restore' air, Jan Ingenhousz showed that only the green parts of plants do so, and only in light, revealing sunlight's role in photosynthesis.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Ingenhousz",
+        "born": 1730,
+        "died": 1799,
+        "birthplace": {
+          "place": "Breda",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.59,
+          "lng": 4.78
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Breda",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.59,
+          "lng": 4.78,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spinning-mule",
+    "title": "Spinning mule",
+    "year": 1779,
+    "yearLabel": "1779",
+    "category": "engineering",
+    "summary": "Samuel Crompton combined the jenny's moving carriage with the water frame's rollers to spin fine, strong yarn, allowing British mills to make muslin and dominate cotton manufacture.",
+    "location": {
+      "place": "Hall i' th' Wood, Bolton",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.59,
+      "lng": -2.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Crompton",
+        "born": 1753,
+        "died": 1827,
+        "birthplace": {
+          "place": "Firwood Fold, Bolton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.59,
+          "lng": -2.4
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Firwood Fold, Bolton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.59,
+          "lng": -2.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the-iron-bridge",
+    "title": "The Iron Bridge",
+    "year": 1779,
+    "yearLabel": "1779",
+    "category": "engineering",
+    "summary": "The first major bridge made of cast iron, spanning the River Severn with a 30-metre arch, designed by Thomas Farnolls Pritchard and cast and built by Abraham Darby III.",
+    "location": {
+      "place": "Ironbridge Gorge, Shropshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.63,
+      "lng": -2.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Thomas Farnolls Pritchard",
+        "born": 1723,
+        "died": 1777,
+        "birthplace": {
+          "place": "Shrewsbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -2.75
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Shrewsbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.71,
+          "lng": -2.75,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Abraham Darby III",
+        "born": 1750,
+        "died": 1789,
+        "birthplace": {
+          "place": "Coalbrookdale, Shropshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -2.49
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Coalbrookdale, Shropshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -2.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "argand-lamp",
+    "title": "Argand oil lamp",
+    "year": 1780,
+    "yearLabel": "1780",
+    "category": "everyday",
+    "summary": "Aimé Argand's lamp used a hollow cylindrical wick and a glass chimney to draw air through the flame, giving many times the light of a candle; it lit homes and lighthouses for a century.",
+    "location": {
+      "place": "Calvisson, near Nîmes",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.79,
+      "lng": 4.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aimé Argand",
+        "born": 1750,
+        "died": 1803,
+        "birthplace": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15
+        },
+        "ethnicity": "Swiss (Genevan)",
+        "heritage": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

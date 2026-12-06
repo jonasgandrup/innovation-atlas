@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "jagyeongnu-water-clock",
+    "title": "Jagyeongnu self-striking water clock",
+    "year": 1434,
+    "yearLabel": "1434",
+    "category": "engineering",
+    "summary": "Jang Yeong-sil built for King Sejong a water clock whose floats released metal balls that set figures striking a bell, gong and drum, announcing the hours automatically; it became Joseon's standard timekeeper.",
+    "location": {
+      "place": "Gyeongbokgung, Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.58,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jang Yeong-sil",
+        "born": 1390,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean (paternal Chinese ancestry)",
+        "heritage": {
+          "place": "Korea",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 36.5,
+          "lng": 127.8,
+          "precision": "country"
+        },
+        "heritageNote": "Raised in Dongnae (Busan) as son of a kisaeng; father reportedly of Chinese descent. Identified as Korean; birthplace unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "rain-gauge-cheugugi",
+    "title": "Standardised rain gauge (cheugugi)",
+    "year": 1441,
+    "yearLabel": "1441",
+    "category": "physics",
+    "summary": "Joseon Korea measured rainfall with a standard bronze vessel and ruler, first tried by the crown prince in 1441 and sent to every province in 1442, creating an early nationwide record of rainfall.",
+    "location": {
+      "place": "Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Munjong of Joseon (as crown prince)",
+        "born": 1414,
+        "died": 1452,
+        "birthplace": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sejong the Great",
+        "born": 1397,
+        "died": 1450,
+        "birthplace": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hangul-alphabet",
+    "title": "Hangul alphabet",
+    "year": 1443,
+    "yearLabel": "1443",
+    "category": "communication",
+    "summary": "King Sejong created a featural alphabet whose consonant shapes depict the speech organs, promulgated in 1446 as Hunminjeongeum so that ordinary Koreans could read and write their own language.",
+    "location": {
+      "place": "Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sejong the Great",
+        "born": 1397,
+        "died": 1450,
+        "birthplace": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Hanseong (now Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.57,
+          "lng": 126.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hyakumanto-darani",
+    "title": "Hyakumantō Darani mass printing",
+    "year": 770,
+    "yearLabel": "764–770",
+    "category": "communication",
+    "summary": "Empress Shōtoku ordered one million miniature wooden pagodas, each holding a printed Buddhist charm; they are among the oldest printed texts of known date and the first printing on such a scale.",
+    "location": {
+      "place": "Nara (Heijō-kyō)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.69,
+      "lng": 135.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Empress Shōtoku (Kōken)",
+        "born": 718,
+        "died": 770,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Yamato (Nara)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.8,
+          "precision": "region"
+        },
+        "heritageNote": "Imperial princess of the Nara court; exact birthplace unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "kana-syllabaries",
+    "title": "Kana syllabaries",
+    "year": 850,
+    "yearLabel": "9th century",
+    "category": "communication",
+    "summary": "Japanese scribes simplified Chinese characters into the phonetic hiragana and katakana scripts, allowing Japanese to be written natively; Heian court women used kana for classics such as The Tale of Genji.",
+    "location": {
+      "place": "Heian-kyō (now Kyoto)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Heian-period Japanese scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kinai (Kyoto–Nara region)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "folding-fan",
+    "title": "Folding fan",
+    "year": 877,
+    "yearLabel": "by 877",
+    "category": "everyday",
+    "summary": "Japanese craftsmen made folding fans of thin cypress slats (hiōgi), the oldest dated one found inside a statue at Tō-ji in Kyoto; paper folding fans followed and spread to China and later Europe.",
+    "location": {
+      "place": "Heian-kyō (now Kyoto)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Heian-period Japanese craftsmen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kinai (Kyoto–Nara region)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "japanese-curved-sword",
+    "title": "Differentially hardened curved sword (tachi)",
+    "year": 1000,
+    "yearLabel": "c. 10th–11th century",
+    "category": "engineering",
+    "summary": "Heian swordsmiths combined folded steel of graded hardness with clay-coated differential quenching, producing a hard edge, a tough spine and the characteristic curve of the Japanese sword.",
+    "location": {
+      "place": "Heian-kyō (now Kyoto)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Heian-period swordsmiths",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kinai (Kyoto–Nara region)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.01,
+          "lng": 135.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "angkor-barays",
+    "title": "Angkor baray reservoirs",
+    "year": 890,
+    "yearLabel": "c. 890–900",
+    "category": "engineering",
+    "summary": "Khmer kings built vast rectangular reservoirs and canal networks at Angkor, beginning with the 7 km-long East Baray under Yasovarman I, managing monsoon water for one of the largest pre-industrial cities.",
+    "location": {
+      "place": "Angkor (East Baray)",
+      "country": "Cambodia",
+      "iso2": "KH",
+      "lat": 13.44,
+      "lng": 103.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Khmer (Angkor)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Khmer",
+        "heritage": {
+          "place": "Angkor",
+          "country": "Cambodia",
+          "iso2": "KH",
+          "lat": 13.44,
+          "lng": 103.87,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "polynesian-wayfinding",
+    "title": "Polynesian long-distance voyaging and wayfinding",
+    "year": 1000,
+    "yearLabel": "c. 1000–1300",
+    "category": "transport",
+    "summary": "Navigating by stars, swells and birds in double-hulled canoes, Polynesians settled the most remote Pacific islands, including Hawaiʻi, Rapa Nui and finally Aotearoa New Zealand around 1250–1300.",
+    "location": {
+      "place": "Raiatea, Society Islands",
+      "country": "French Polynesia",
+      "iso2": "PF",
+      "lat": -16.83,
+      "lng": -151.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Eastern Polynesian voyagers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Polynesian",
+        "heritage": {
+          "place": "Society Islands, Eastern Polynesia",
+          "country": "French Polynesia",
+          "iso2": "PF",
+          "lat": -16.83,
+          "lng": -151.44,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "impetus-theory-philoponus",
+    "title": "Impetus theory of motion",
+    "year": 517,
+    "yearLabel": "c. 517",
+    "category": "physics",
+    "summary": "John Philoponus rejected Aristotle's idea that air keeps a thrown body moving, proposing an impressed force (impetus), and argued that bodies of different weight fall in nearly equal times.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Philoponus",
+        "born": 490,
+        "died": 570,
+        "birthplace": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92
+        },
+        "ethnicity": "Byzantine Greek (Alexandrian)",
+        "heritage": {
+          "place": "Alexandria",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.2,
+          "lng": 29.92,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hagia-sophia-dome",
+    "title": "Hagia Sophia's pendentive dome",
+    "year": 537,
+    "yearLabel": "532–537",
+    "category": "engineering",
+    "summary": "Anthemius of Tralles and Isidore of Miletus raised a dome about 31 m across over a square plan on pendentives, an unprecedented feat; Hagia Sophia remained the largest cathedral for nearly a thousand years.",
+    "location": {
+      "place": "Constantinople (now Istanbul)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anthemius of Tralles",
+        "born": 474,
+        "died": 534,
+        "birthplace": {
+          "place": "Tralles (now Aydın)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.85,
+          "lng": 27.85
+        },
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Tralles (now Aydın)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.85,
+          "lng": 27.85,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Isidore of Miletus",
+        "born": 442,
+        "died": 537,
+        "birthplace": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28
+        },
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Miletus",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.53,
+          "lng": 27.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "medical-compendium-paul-of-aegina",
+    "title": "Medical Compendium in Seven Books",
+    "year": 650,
+    "yearLabel": "c. 650",
+    "category": "medicine",
+    "summary": "Paul of Aegina's encyclopedia, above all its book on surgery, preserved and extended Greek medical practice; translated into Arabic, it strongly influenced al-Zahrawi and Islamic surgery.",
+    "location": {
+      "place": "Alexandria",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 31.2,
+      "lng": 29.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul of Aegina",
+        "born": 625,
+        "died": 690,
+        "birthplace": {
+          "place": "Aegina",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.75,
+          "lng": 23.43
+        },
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Aegina",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.75,
+          "lng": 23.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "greek-fire",
+    "title": "Greek fire",
+    "year": 672,
+    "yearLabel": "c. 672",
+    "category": "chemistry",
+    "summary": "A liquid incendiary, probably petroleum-based, projected through pressurised siphons from ships; Byzantine sources credit the refugee architect Kallinikos, and it helped repel Arab sieges of Constantinople.",
+    "location": {
+      "place": "Constantinople (now Istanbul)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kallinikos",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Heliopolis (now Baalbek)",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 34.01,
+          "lng": 36.21
+        },
+        "ethnicity": "Greek-speaking Syrian Christian",
+        "heritage": {
+          "place": "Heliopolis (now Baalbek)",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 34.01,
+          "lng": 36.21,
+          "precision": "city"
+        },
+        "heritageNote": "Theophanes calls him an architect from Heliopolis in Syria who fled to Byzantium."
+      }
+    ]
+  },
+  {
+    "id": "glagolitic-alphabet",
+    "title": "Glagolitic alphabet",
+    "year": 863,
+    "yearLabel": "c. 862–863",
+    "category": "communication",
+    "summary": "Created by the Byzantine missionaries Constantine-Cyril and Methodius to translate scripture into Old Church Slavonic for Great Moravia, it was the first alphabet designed for a Slavic language.",
+    "location": {
+      "place": "Constantinople (now Istanbul)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.98
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Cyril (Constantine) the Philosopher",
+        "born": 827,
+        "died": 869,
+        "birthplace": {
+          "place": "Thessaloniki",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94
+        },
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Thessaloniki",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Methodius",
+        "born": 815,
+        "died": 885,
+        "birthplace": {
+          "place": "Thessaloniki",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94
+        },
+        "ethnicity": "Byzantine Greek",
+        "heritage": {
+          "place": "Thessaloniki",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cyrillic-alphabet",
+    "title": "Cyrillic alphabet",
+    "year": 893,
+    "yearLabel": "c. 890s",
+    "category": "communication",
+    "summary": "Scholars of the Preslav Literary School in the First Bulgarian Empire adapted Greek uncial letters, adding some from Glagolitic, into the Cyrillic script now used for Russian, Bulgarian, Serbian and many other languages.",
+    "location": {
+      "place": "Preslav",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "lat": 43.16,
+      "lng": 26.81
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Bulgarian scholars of the Preslav Literary School",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Bulgarian",
+        "heritage": {
+          "place": "Preslav, First Bulgarian Empire",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 43.16,
+          "lng": 26.81,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "igbo-ukwu-bronzes",
+    "title": "Igbo-Ukwu lost-wax bronze casting",
+    "year": 900,
+    "yearLabel": "c. 9th–11th century",
+    "category": "engineering",
+    "summary": "Smiths at Igbo-Ukwu cast intricate leaded-bronze vessels and regalia by the lost-wax method from local copper and lead ores, a sophisticated West African metallurgical tradition; exact dating is debated.",
+    "location": {
+      "place": "Igbo-Ukwu",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 6.02,
+      "lng": 7.02
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Igbo-Ukwu people (ancestral Igbo)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Igbo",
+        "heritage": {
+          "place": "Igboland (Igbo-Ukwu)",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 6.02,
+          "lng": 7.02,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lalibela-rock-hewn-churches",
+    "title": "Rock-hewn churches of Lalibela",
+    "year": 1200,
+    "yearLabel": "c. 1200",
+    "category": "engineering",
+    "summary": "Eleven monolithic churches were carved downward out of solid volcanic rock, with drainage trenches and connecting tunnels; tradition credits the Zagwe king Lalibela (r. c. 1181–1221).",
+    "location": {
+      "place": "Lalibela (Roha)",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 12.03,
+      "lng": 39.04
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Zagwe-dynasty Ethiopians (under King Lalibela)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Agaw",
+        "heritage": {
+          "place": "Lasta, Ethiopian highlands",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 12.03,
+          "lng": 39.04,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe",
+    "title": "Great Zimbabwe dry-stone architecture",
+    "year": 1300,
+    "yearLabel": "14th century",
+    "category": "engineering",
+    "summary": "Ancestors of the Shona built mortarless granite walls up to about 11 m high at the capital of a gold-trading state; its Great Enclosure is the largest ancient structure in sub-Saharan Africa.",
+    "location": {
+      "place": "Great Zimbabwe, near Masvingo",
+      "country": "Zimbabwe",
+      "iso2": "ZW",
+      "lat": -20.27,
+      "lng": 30.93
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shona ancestors (Great Zimbabwe builders)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Shona",
+        "heritage": {
+          "place": "Zimbabwe plateau",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -20.27,
+          "lng": 30.93,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "khipu-wari",
+    "title": "Khipu knotted-cord records",
+    "year": 800,
+    "yearLabel": "c. 780–1020",
+    "category": "communication",
+    "summary": "Wari administrators recorded information in knotted, coloured cords; radiocarbon-dated Wari khipus predate the Inca, who later expanded the system into an empire-wide accounting tool.",
+    "location": {
+      "place": "Huari, near Ayacucho",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -13.05,
+      "lng": -74.2
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Wari",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Wari (Andean)",
+        "heritage": {
+          "place": "Ayacucho highlands",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -13.05,
+          "lng": -74.2,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chaco-great-houses",
+    "title": "Chacoan great houses and road network",
+    "year": 850,
+    "yearLabel": "c. 850–1150",
+    "category": "engineering",
+    "summary": "Ancestral Puebloans built planned multi-storey masonry great houses such as Pueblo Bonito, with hundreds of rooms and solar alignments, linked across the region by straight engineered roads.",
+    "location": {
+      "place": "Chaco Canyon, New Mexico",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36.06,
+      "lng": -107.96
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancestral Puebloans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancestral Puebloan",
+        "heritage": {
+          "place": "Chaco Canyon, San Juan Basin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.06,
+          "lng": -107.96,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maya-venus-eclipse-tables",
+    "title": "Maya Venus and eclipse tables (Dresden Codex)",
+    "year": 1200,
+    "yearLabel": "c. 13th century",
+    "category": "astronomy",
+    "summary": "The Dresden Codex, painted around the 13th century from older sources, contains tables tracking Venus's 584-day cycle with long-term corrections and tables of dates when solar eclipses were possible.",
+    "location": {
+      "place": "Yucatán Peninsula",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 20.68,
+      "lng": -88.57
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Maya",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Maya (Yucatec)",
+        "heritage": {
+          "place": "Northern Yucatán",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 20.68,
+          "lng": -88.57,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chinampa-agriculture",
+    "title": "Chinampa raised-field agriculture",
+    "year": 1150,
+    "yearLabel": "c. 1150–1350",
+    "category": "agriculture",
+    "summary": "In the shallow lakes of the Basin of Mexico, farmers built narrow plots of mud and vegetation between canals that yielded several harvests a year and later fed Tenochtitlan's large population.",
+    "location": {
+      "place": "Xochimilco, Basin of Mexico",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.26,
+      "lng": -99.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Nahua farmers of the Basin of Mexico",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Nahua",
+        "heritage": {
+          "place": "Basin of Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.26,
+          "lng": -99.1,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dike-of-nezahualcoyotl",
+    "title": "Dike of Nezahualcoyotl",
+    "year": 1449,
+    "yearLabel": "1449",
+    "category": "engineering",
+    "summary": "After floods struck Tenochtitlan, the Texcocan ruler Nezahualcoyotl designed a dike some 16 km long of stone, earth and timber across Lake Texcoco, holding back salty floodwater and protecting the city.",
+    "location": {
+      "place": "Lake Texcoco, near Tenochtitlan",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.44,
+      "lng": -99.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nezahualcoyotl",
+        "born": 1402,
+        "died": 1472,
+        "birthplace": {
+          "place": "Texcoco",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.51,
+          "lng": -98.88
+        },
+        "ethnicity": "Acolhua (Nahua)",
+        "heritage": {
+          "place": "Texcoco",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.51,
+          "lng": -98.88,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tide-mill-nendrum",
+    "title": "Tide mill",
+    "year": 619,
+    "yearLabel": "c. 619",
+    "category": "energy",
+    "summary": "Monks at Nendrum on Strangford Lough built a mill driven by water impounded at high tide; tree-ring dating of its timbers to about 619 makes it the oldest known tide mill.",
+    "location": {
+      "place": "Nendrum Monastery, Strangford Lough",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.5,
+      "lng": -5.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early medieval Irish monks",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Ulster (Strangford Lough)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.5,
+          "lng": -5.65,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carolingian-minuscule",
+    "title": "Carolingian minuscule",
+    "year": 780,
+    "yearLabel": "c. 780",
+    "category": "communication",
+    "summary": "Scribes at Corbie and other Frankish centres developed a clear, rounded script with consistent letterforms and spacing between words; Renaissance printers revived it as the model for today's lowercase letters.",
+    "location": {
+      "place": "Corbie Abbey",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 49.91,
+      "lng": 2.51
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Carolingian scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Frankish",
+        "heritage": {
+          "place": "Northern Francia (Corbie)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.91,
+          "lng": 2.51,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-field-rotation",
+    "title": "Three-field crop rotation",
+    "year": 800,
+    "yearLabel": "c. 800",
+    "category": "agriculture",
+    "summary": "Frankish estates rotated land between a winter grain, a spring crop such as oats or legumes, and fallow, raising output and feeding horses, a key driver of medieval European population growth.",
+    "location": {
+      "place": "Paris Basin",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Frankish farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Frankish",
+        "heritage": {
+          "place": "Northern France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "viking-longship",
+    "title": "Viking longship",
+    "year": 800,
+    "yearLabel": "c. 800",
+    "category": "transport",
+    "summary": "Norse shipwrights built light, flexible clinker-planked ships with a keel and square sail that could cross open seas yet be rowed up shallow rivers, enabling voyages from North America to the Caspian.",
+    "location": {
+      "place": "Vestfold (Oseberg find)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.27,
+      "lng": 10.41
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Norse (Vikings)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Norse",
+        "heritage": {
+          "place": "Scandinavia (Vestfold)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.27,
+          "lng": 10.41,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "staff-notation-guido",
+    "title": "Staff notation and solmization",
+    "year": 1025,
+    "yearLabel": "c. 1025",
+    "category": "communication",
+    "summary": "Guido of Arezzo placed neumes on a staff of lines a third apart and taught sight-singing with the syllables ut–re–mi–fa–sol–la, cutting the training of choristers from years to months.",
+    "location": {
+      "place": "Arezzo",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.46,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guido of Arezzo",
+        "born": 991,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace uncertain: Arezzo or Pomposa Abbey are the main candidates."
+      }
+    ]
+  },
+  {
+    "id": "gothic-architecture-saint-denis",
+    "title": "Gothic architecture",
+    "year": 1144,
+    "yearLabel": "1140–1144",
+    "category": "engineering",
+    "summary": "Abbot Suger's rebuilding of the Saint-Denis choir combined pointed arches, ribbed vaults and slender supports to open walls for stained glass, launching the Gothic style; flying buttresses soon followed.",
+    "location": {
+      "place": "Basilica of Saint-Denis",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.94,
+      "lng": 2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abbot Suger",
+        "born": 1081,
+        "died": 1151,
+        "birthplace": {
+          "place": "Chennevières-lès-Louvres (probable)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.04,
+          "lng": 2.55
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Île-de-France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.04,
+          "lng": 2.55,
+          "precision": "region"
+        },
+        "heritageNote": "Son of minor knights holding land at Chennevières-lès-Louvres, his probable birthplace."
+      }
+    ]
+  },
+  {
+    "id": "physica-hildegard",
+    "title": "Physica: medicinal natural history",
+    "year": 1150,
+    "yearLabel": "c. 1150–1158",
+    "category": "biology",
+    "summary": "Abbess Hildegard of Bingen catalogued the properties and medical uses of hundreds of plants, animals, stones and metals, and in Causae et Curae discussed the causes and treatment of disease.",
+    "location": {
+      "place": "Rupertsberg, Bingen am Rhein",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.97,
+      "lng": 7.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hildegard of Bingen",
+        "born": 1098,
+        "died": 1179,
+        "birthplace": {
+          "place": "Bermersheim vor der Höhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 8.17
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bermersheim vor der Höhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 8.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trotula-womens-medicine",
+    "title": "Trota of Salerno and the Trotula",
+    "year": 1150,
+    "yearLabel": "12th century",
+    "category": "medicine",
+    "summary": "Trota, a woman physician of Salerno, is credited with a practical treatise on treatment, and her teaching underlies the Trotula, the most widely used medieval compendium on women's medicine.",
+    "location": {
+      "place": "Salerno",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 40.68,
+      "lng": 14.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Trota of Salerno",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian (Salernitan)",
+        "heritage": {
+          "place": "Salerno",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 40.68,
+          "lng": 14.77,
+          "precision": "region"
+        },
+        "heritageNote": "Known only as a practitioner of Salerno; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "distilled-alcohol-salerno",
+    "title": "Distilled alcohol (aqua ardens)",
+    "year": 1150,
+    "yearLabel": "12th century",
+    "category": "chemistry",
+    "summary": "Recipes from the medical school of Salerno are the earliest clear Latin descriptions of distilling wine into a burning spirit, made possible by better cooling of the still; Arabic texts suggest earlier experiments.",
+    "location": {
+      "place": "Salerno",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 40.68,
+      "lng": 14.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Salernitan physicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian (Salernitan)",
+        "heritage": {
+          "place": "Campania (Salerno)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 40.68,
+          "lng": 14.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blast-furnace-lapphyttan",
+    "title": "Blast furnace in Europe",
+    "year": 1150,
+    "yearLabel": "c. 1150–1350",
+    "category": "engineering",
+    "summary": "Excavations at Lapphyttan in Sweden revealed a water-powered blast furnace that produced liquid cast iron, then fined into wrought iron; it is the oldest known blast furnace in Europe.",
+    "location": {
+      "place": "Lapphyttan, Norberg",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 60.1,
+      "lng": 15.86
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Medieval Swedish ironworkers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Bergslagen",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.1,
+          "lng": 15.86,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "post-windmill",
+    "title": "Post windmill",
+    "year": 1185,
+    "yearLabel": "1185",
+    "category": "energy",
+    "summary": "A windmill recorded at Weedley in Yorkshire in 1185 is among the earliest in Europe; post mills turned their whole body on a central post to face the wind, unlike earlier vertical-axis Persian mills.",
+    "location": {
+      "place": "Weedley, East Riding of Yorkshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.78,
+      "lng": -0.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "English millwrights",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Yorkshire, England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.78,
+          "lng": -0.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "liber-abaci-fibonacci",
+    "title": "Liber Abaci",
+    "year": 1202,
+    "yearLabel": "1202",
+    "category": "mathematics",
+    "summary": "Leonardo of Pisa (Fibonacci) introduced Hindu–Arabic numerals and place-value arithmetic to European merchants, with practical problems including the rabbit puzzle that gives the Fibonacci sequence.",
+    "location": {
+      "place": "Pisa",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.72,
+      "lng": 10.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonardo of Pisa (Fibonacci)",
+        "born": 1170,
+        "died": 1250,
+        "birthplace": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "arsenic-albertus-magnus",
+    "title": "Isolation of arsenic",
+    "year": 1250,
+    "yearLabel": "c. 1250",
+    "category": "chemistry",
+    "summary": "Albertus Magnus is credited with first isolating elemental arsenic, by heating orpiment with soap; his writings on minerals, plants and animals also advanced medieval natural science.",
+    "location": {
+      "place": "Cologne",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.94,
+      "lng": 6.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albertus Magnus",
+        "born": 1200,
+        "died": 1280,
+        "birthplace": {
+          "place": "Lauingen, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.57,
+          "lng": 10.43
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lauingen, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.57,
+          "lng": 10.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "opus-majus-roger-bacon",
+    "title": "Opus Majus and experimental science",
+    "year": 1267,
+    "yearLabel": "1267",
+    "category": "physics",
+    "summary": "Roger Bacon's Opus Majus, written for Pope Clement IV, argued that claims about nature must be tested by experience and experiment, and gave a detailed account of optics, lenses and vision.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roger Bacon",
+        "born": 1219,
+        "died": 1292,
+        "birthplace": {
+          "place": "Ilchester, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51,
+          "lng": -2.68
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Ilchester, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51,
+          "lng": -2.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "epistola-de-magnete-peregrinus",
+    "title": "Experimental treatise on magnetism",
+    "year": 1269,
+    "yearLabel": "1269",
+    "category": "physics",
+    "summary": "Peter Peregrinus described magnetic poles and how to locate them, attraction of unlike poles, and a pivoted compass with a graduated scale, in Europe's first systematic experimental study of magnetism.",
+    "location": {
+      "place": "Lucera (siege camp)",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.51,
+      "lng": 15.33
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Petrus Peregrinus de Maricourt",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Maricourt, Picardy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.98,
+          "lng": 2.79
+        },
+        "ethnicity": "French (Picard)",
+        "heritage": {
+          "place": "Maricourt, Picardy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.98,
+          "lng": 2.79,
+          "precision": "region"
+        },
+        "heritageNote": "Birthplace inferred from his name; biographical details are scant."
+      }
+    ]
+  }
+]

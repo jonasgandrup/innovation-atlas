@@ -1,0 +1,2160 @@
+[
+ {
+  "id": "sted-microscopy",
+  "title": "STED super-resolution fluorescence microscopy",
+  "year": 2000,
+  "yearLabel": "1994–2000",
+  "category": "chemistry",
+  "summary": "Stimulated emission depletion microscopy, proposed by Stefan Hell in 1994 and demonstrated in Göttingen, beats the diffraction limit of light to image structures inside living cells at nanometre scale.",
+  "location": {
+   "place": "Göttingen (Max Planck Institute for Biophysical Chemistry)",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 51.54,
+   "lng": 9.93
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Stefan Hell",
+    "born": 1962,
+    "died": null,
+    "birthplace": {
+     "place": "Arad",
+     "country": "Romania",
+     "iso2": "RO",
+     "lat": 46.18,
+     "lng": 21.31
+    },
+    "ethnicity": "Banat Swabian (German)",
+    "heritage": {
+     "place": "Arad",
+     "country": "Romania",
+     "iso2": "RO",
+     "lat": 46.18,
+     "lng": 21.31,
+     "precision": "city"
+    },
+    "heritageNote": "Born to a Banat Swabian German family in Arad, Romania; emigrated to West Germany in 1978."
+   }
+  ]
+ },
+ {
+  "id": "femtochemistry",
+  "title": "Femtochemistry",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "chemistry",
+  "summary": "Ahmed Zewail used femtosecond laser flashes to watch chemical bonds breaking and forming in real time, founding the study of reaction dynamics on their natural timescale.",
+  "location": {
+   "place": "Pasadena, California (Caltech)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.14,
+   "lng": -118.13
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Ahmed Zewail",
+    "born": 1946,
+    "died": 2016,
+    "birthplace": {
+     "place": "Damanhur",
+     "country": "Egypt",
+     "iso2": "EG",
+     "lat": 31.03,
+     "lng": 30.47
+    },
+    "ethnicity": "Egyptian",
+    "heritage": {
+     "place": "Damanhur",
+     "country": "Egypt",
+     "iso2": "EG",
+     "lat": 31.03,
+     "lng": 30.47,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cfc-ozone-depletion",
+  "title": "CFC destruction of the ozone layer",
+  "year": 1974,
+  "yearLabel": "1970–74",
+  "category": "chemistry",
+  "summary": "Molina and Rowland showed that chlorofluorocarbons from sprays and refrigerants break down stratospheric ozone, building on Crutzen's work on nitrogen oxides; it led to the 1987 Montreal Protocol.",
+  "location": {
+   "place": "Irvine, California (UC Irvine)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 33.64,
+   "lng": -117.84
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mario Molina",
+    "born": 1943,
+    "died": 2020,
+    "birthplace": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13
+    },
+    "ethnicity": "Mexican",
+    "heritage": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "F. Sherwood Rowland",
+    "born": 1927,
+    "died": 2012,
+    "birthplace": {
+     "place": "Delaware, Ohio",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.3,
+     "lng": -83.07
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Paul Crutzen",
+    "born": 1933,
+    "died": 2021,
+    "birthplace": {
+     "place": "Amsterdam",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.37,
+     "lng": 4.9
+    },
+    "ethnicity": "Dutch",
+    "heritage": {
+     "place": "Amsterdam",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.37,
+     "lng": 4.9,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "soft-laser-desorption-ionization",
+  "title": "Soft laser desorption ionisation for mass spectrometry",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "chemistry",
+  "summary": "Koichi Tanaka, an engineer at Shimadzu, showed that large proteins could be lifted intact into a mass spectrometer with a laser and a fine metal powder matrix, transforming protein analysis.",
+  "location": {
+   "place": "Kyoto",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.01,
+   "lng": 135.77
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Koichi Tanaka",
+    "born": 1959,
+    "died": null,
+    "birthplace": {
+     "place": "Toyama",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.7,
+     "lng": 137.21
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Toyama",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.7,
+     "lng": 137.21,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ribozymes",
+  "title": "Catalytic RNA (ribozymes)",
+  "year": 1982,
+  "yearLabel": "1982–83",
+  "category": "biology",
+  "summary": "Thomas Cech and Sidney Altman independently found that RNA molecules can act as enzymes, overturning the view that only proteins catalyse reactions and supporting an early 'RNA world'.",
+  "location": {
+   "place": "Boulder, Colorado",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.01,
+   "lng": -105.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Thomas Cech",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Chicago",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.88,
+     "lng": -87.63
+    },
+    "ethnicity": "American (Czech descent)",
+    "heritage": {
+     "place": "Czech Republic",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.82,
+     "lng": 15.47,
+     "precision": "country"
+    },
+    "heritageNote": "Family of Czech origin."
+   },
+   {
+    "name": "Sidney Altman",
+    "born": 1939,
+    "died": 2022,
+    "birthplace": {
+     "place": "Montreal",
+     "country": "Canada",
+     "iso2": "CA",
+     "lat": 45.5,
+     "lng": -73.57
+    },
+    "ethnicity": "Ashkenazi Jewish (Canadian)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Son of Jewish immigrants from Eastern Europe; exact homeland not documented, so the Pale of Settlement is used as an approximate region."
+   }
+  ]
+ },
+ {
+  "id": "molecular-machines",
+  "title": "Molecular machines",
+  "year": 1983,
+  "yearLabel": "1983–99",
+  "category": "chemistry",
+  "summary": "Mechanically interlocked molecules (Sauvage's catenanes, 1983; Stoddart's rotaxane shuttles, 1991) and Feringa's light-driven rotary motor (1999) showed that molecules can be built to move on command.",
+  "location": {
+   "place": "Strasbourg",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.58,
+   "lng": 7.75
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Jean-Pierre Sauvage",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "J. Fraser Stoddart",
+    "born": 1942,
+    "died": 2024,
+    "birthplace": {
+     "place": "Edinburgh",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.95,
+     "lng": -3.19
+    },
+    "ethnicity": "Scottish",
+    "heritage": {
+     "place": "Edinburgh",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.95,
+     "lng": -3.19,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Ben Feringa",
+    "born": 1951,
+    "died": null,
+    "birthplace": {
+     "place": "Barger-Compascuum",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.75,
+     "lng": 7.04
+    },
+    "ethnicity": "Dutch",
+    "heritage": {
+     "place": "Barger-Compascuum",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.75,
+     "lng": 7.04,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "click-chemistry",
+  "title": "Click and bioorthogonal chemistry",
+  "year": 2002,
+  "yearLabel": "2001–04",
+  "category": "chemistry",
+  "summary": "Simple, reliable reactions for snapping molecular building blocks together, notably the copper-catalysed azide–alkyne reaction; Bertozzi adapted such chemistry to work inside living organisms.",
+  "location": {
+   "place": "La Jolla, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 32.84,
+   "lng": -117.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "K. Barry Sharpless",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Philadelphia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.95,
+     "lng": -75.17
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Morten Meldal",
+    "born": 1954,
+    "died": null,
+    "birthplace": {
+     "place": "Denmark",
+     "country": "Denmark",
+     "iso2": "DK",
+     "lat": 56.26,
+     "lng": 9.5
+    },
+    "ethnicity": "Danish",
+    "heritage": {
+     "place": "Denmark",
+     "country": "Denmark",
+     "iso2": "DK",
+     "lat": 56.26,
+     "lng": 9.5,
+     "precision": "country"
+    },
+    "heritageNote": "Danish; exact birthplace not documented in sources checked."
+   },
+   {
+    "name": "Carolyn Bertozzi",
+    "born": 1966,
+    "died": null,
+    "birthplace": {
+     "place": "Boston, Massachusetts",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.36,
+     "lng": -71.06
+    },
+    "ethnicity": "American (Italian descent)",
+    "heritage": {
+     "place": "Italy",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.87,
+     "lng": 12.57,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal family of Italian origin."
+   }
+  ]
+ },
+ {
+  "id": "quasicrystals",
+  "title": "Quasicrystals",
+  "year": 1982,
+  "yearLabel": "1982",
+  "category": "chemistry",
+  "summary": "Dan Shechtman observed an aluminium–manganese alloy with tenfold diffraction symmetry, ordered but never repeating, forcing a redefinition of what a crystal is.",
+  "location": {
+   "place": "Gaithersburg, Maryland (National Bureau of Standards)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.14,
+   "lng": -77.22
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Dan Shechtman",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Tel Aviv",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 32.09,
+     "lng": 34.78
+    },
+    "ethnicity": "Israeli Jewish",
+    "heritage": {
+     "place": "Israel",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.05,
+     "lng": 34.85,
+     "precision": "country"
+    },
+    "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+   }
+  ]
+ },
+ {
+  "id": "neodymium-magnet",
+  "title": "Neodymium–iron–boron magnet",
+  "year": 1982,
+  "yearLabel": "1982–84",
+  "category": "engineering",
+  "summary": "The strongest type of permanent magnet, developed by Masato Sagawa at Sumitomo Special Metals (and independently at General Motors), used in electric motors, wind turbines and hard drives.",
+  "location": {
+   "place": "Osaka",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 34.69,
+   "lng": 135.5
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Masato Sagawa",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Tokushima",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.07,
+     "lng": 134.55
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Tokushima",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.07,
+     "lng": 134.55,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "artemisinin",
+  "title": "Artemisinin antimalarial",
+  "year": 1972,
+  "yearLabel": "1972",
+  "category": "medicine",
+  "summary": "Tu Youyou's team, guided by a 4th-century Chinese remedy, extracted artemisinin from sweet wormwood using low-temperature ether; artemisinin combination therapies have saved millions from malaria.",
+  "location": {
+   "place": "Beijing",
+   "country": "China",
+   "iso2": "CN",
+   "lat": 39.9,
+   "lng": 116.41
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Tu Youyou",
+    "born": 1930,
+    "died": null,
+    "birthplace": {
+     "place": "Ningbo",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 29.87,
+     "lng": 121.54
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Ningbo",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 29.87,
+     "lng": 121.54,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "statins",
+  "title": "Statins (compactin)",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "medicine",
+  "summary": "Akira Endo screened thousands of fungi at Sankyo and found compactin, the first inhibitor of the cholesterol-making enzyme HMG-CoA reductase; statins became among the most prescribed drugs.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Akira Endo",
+    "born": 1933,
+    "died": 2024,
+    "birthplace": {
+     "place": "Yurihonjo, Akita",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 39.39,
+     "lng": 140.05
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Yurihonjo, Akita",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 39.39,
+     "lng": 140.05,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "avermectin",
+  "title": "Avermectin and ivermectin",
+  "year": 1975,
+  "yearLabel": "1975–79",
+  "category": "medicine",
+  "summary": "Satoshi Ōmura isolated a soil bacterium from a Japanese golf course that William Campbell's Merck team found produced avermectins; ivermectin nearly eliminated river blindness in many regions.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Satoshi Ōmura",
+    "born": 1935,
+    "died": null,
+    "birthplace": {
+     "place": "Nirasaki, Yamanashi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.71,
+     "lng": 138.45
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Nirasaki, Yamanashi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.71,
+     "lng": 138.45,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "William C. Campbell",
+    "born": 1930,
+    "died": null,
+    "birthplace": {
+     "place": "Ramelton, County Donegal",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 55.04,
+     "lng": -7.65
+    },
+    "ethnicity": "Irish",
+    "heritage": {
+     "place": "Ramelton, County Donegal",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 55.04,
+     "lng": -7.65,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "taxol",
+  "title": "Paclitaxel (Taxol)",
+  "year": 1971,
+  "yearLabel": "1966–71",
+  "category": "medicine",
+  "summary": "Monroe Wall and Mansukh Wani isolated and determined the structure of paclitaxel from Pacific yew bark; it became a leading chemotherapy drug for ovarian, breast and lung cancers.",
+  "location": {
+   "place": "Research Triangle Park, North Carolina (Research Triangle Institute)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 35.9,
+   "lng": -78.86
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mansukh C. Wani",
+    "born": null,
+    "died": 2020,
+    "birthplace": {
+     "place": "Gujarat",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 22.26,
+     "lng": 71.19
+    },
+    "ethnicity": "Indian (Gujarati)",
+    "heritage": {
+     "place": "Gujarat",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 22.26,
+     "lng": 71.19,
+     "precision": "region"
+    },
+    "heritageNote": "Born in a village in Gujarat, India; emigrated to the US for graduate study."
+   }
+  ]
+ },
+ {
+  "id": "rapamycin",
+  "title": "Rapamycin (sirolimus)",
+  "year": 1972,
+  "yearLabel": "1972",
+  "category": "medicine",
+  "summary": "Suren Sehgal isolated rapamycin from bacteria in an Easter Island (Rapa Nui) soil sample and championed its development; it is used to prevent organ-transplant rejection and in drug-coated stents.",
+  "location": {
+   "place": "Montreal",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 45.5,
+   "lng": -73.57
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Suren Sehgal",
+    "born": 1932,
+    "died": 2003,
+    "birthplace": {
+     "place": "Khushab, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 32.3,
+     "lng": 72.35
+    },
+    "ethnicity": "Punjabi (Indian)",
+    "heritage": {
+     "place": "Khushab, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 32.3,
+     "lng": 72.35,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "genetic-code",
+  "title": "Deciphering the genetic code",
+  "year": 1961,
+  "yearLabel": "1961–66",
+  "category": "biology",
+  "summary": "Nirenberg and Matthaei showed in 1961 that the RNA triplet UUU codes for phenylalanine; by 1966 work by Nirenberg, Khorana and others had assigned all 64 codons.",
+  "location": {
+   "place": "Bethesda, Maryland (NIH)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 38.98,
+   "lng": -77.1
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Marshall Nirenberg",
+    "born": 1927,
+    "died": 2010,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "J. Heinrich Matthaei",
+    "born": 1929,
+    "died": null,
+    "birthplace": {
+     "place": "Bonn",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.74,
+     "lng": 7.1
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Bonn",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.74,
+     "lng": 7.1,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Har Gobind Khorana",
+    "born": 1922,
+    "died": 2011,
+    "birthplace": {
+     "place": "Raipur, near Multan, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 30.2,
+     "lng": 71.47
+    },
+    "ethnicity": "Punjabi (Indian)",
+    "heritage": {
+     "place": "Raipur, near Multan, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 30.2,
+     "lng": 71.47,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "lac-operon",
+  "title": "Operon model of gene regulation",
+  "year": 1961,
+  "yearLabel": "1961",
+  "category": "biology",
+  "summary": "Jacob and Monod showed how bacteria switch groups of genes on and off with repressor proteins acting on DNA, the first model of gene regulation.",
+  "location": {
+   "place": "Paris (Pasteur Institute)",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.84,
+   "lng": 2.31
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "François Jacob",
+    "born": 1920,
+    "died": 2013,
+    "birthplace": {
+     "place": "Nancy",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 6.18
+    },
+    "ethnicity": "French Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Nancy",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 6.18,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Jacques Monod",
+    "born": 1910,
+    "died": 1976,
+    "birthplace": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "messenger-rna",
+  "title": "Messenger RNA",
+  "year": 1961,
+  "yearLabel": "1961",
+  "category": "biology",
+  "summary": "Experiments by Brenner, Jacob and Meselson showed that short-lived RNA copies carry genetic instructions from DNA to ribosomes, completing the picture of how genes make proteins.",
+  "location": {
+   "place": "Pasadena, California (Caltech)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.14,
+   "lng": -118.13
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Sydney Brenner",
+    "born": 1927,
+    "died": 2019,
+    "birthplace": {
+     "place": "Germiston",
+     "country": "South Africa",
+     "iso2": "ZA",
+     "lat": -26.22,
+     "lng": 28.17
+    },
+    "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+    "heritage": {
+     "place": "Lithuania",
+     "country": "Lithuania",
+     "iso2": "LT",
+     "lat": 55.17,
+     "lng": 23.88,
+     "precision": "country"
+    },
+    "heritageNote": "Born in South Africa to a Jewish father from Lithuania and mother from Latvia."
+   },
+   {
+    "name": "François Jacob",
+    "born": 1920,
+    "died": 2013,
+    "birthplace": {
+     "place": "Nancy",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 6.18
+    },
+    "ethnicity": "French Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Nancy",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 6.18,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Matthew Meselson",
+    "born": 1930,
+    "died": null,
+    "birthplace": {
+     "place": "Denver, Colorado",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.74,
+     "lng": -104.99
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "reverse-transcriptase",
+  "title": "Reverse transcriptase",
+  "year": 1970,
+  "yearLabel": "1970",
+  "category": "biology",
+  "summary": "Howard Temin (with Satoshi Mizutani) and David Baltimore independently found the enzyme that copies RNA into DNA in retroviruses, key to understanding HIV and a basic tool of biotechnology.",
+  "location": {
+   "place": "Madison, Wisconsin",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 43.07,
+   "lng": -89.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Howard Temin",
+    "born": 1934,
+    "died": 1994,
+    "birthplace": {
+     "place": "Philadelphia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.95,
+     "lng": -75.17
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "David Baltimore",
+    "born": 1938,
+    "died": 2025,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "restriction-enzymes",
+  "title": "Restriction enzymes",
+  "year": 1970,
+  "yearLabel": "1962–71",
+  "category": "biology",
+  "summary": "Enzymes that cut DNA at specific sequences, predicted by Werner Arber, isolated by Hamilton Smith (1970) and used by Daniel Nathans to map DNA; they made genetic engineering possible.",
+  "location": {
+   "place": "Baltimore, Maryland",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.29,
+   "lng": -76.61
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Werner Arber",
+    "born": 1929,
+    "died": null,
+    "birthplace": {
+     "place": "Gränichen",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.36,
+     "lng": 8.1
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Gränichen",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.36,
+     "lng": 8.1,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Hamilton O. Smith",
+    "born": 1931,
+    "died": null,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Daniel Nathans",
+    "born": 1928,
+    "died": 1999,
+    "birthplace": {
+     "place": "Wilmington, Delaware",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.74,
+     "lng": -75.55
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Russia",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 57.0,
+     "lng": 40.0,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Russian Jewish immigrants."
+   }
+  ]
+ },
+ {
+  "id": "recombinant-dna",
+  "title": "Recombinant DNA technology",
+  "year": 1973,
+  "yearLabel": "1972–73",
+  "category": "biology",
+  "summary": "Paul Berg spliced DNA from different sources (1972), and Stanley Cohen and Herbert Boyer cloned recombinant genes in bacteria (1973), founding genetic engineering and the biotech industry.",
+  "location": {
+   "place": "Stanford, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.43,
+   "lng": -122.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Paul Berg",
+    "born": 1926,
+    "died": 2023,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Russia",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 57.0,
+     "lng": 40.0,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Jewish immigrants from the Russian Empire."
+   },
+   {
+    "name": "Stanley N. Cohen",
+    "born": 1935,
+    "died": null,
+    "birthplace": {
+     "place": "Perth Amboy, New Jersey",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.51,
+     "lng": -74.27
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "Herbert Boyer",
+    "born": 1936,
+    "died": null,
+    "birthplace": {
+     "place": "Derry, Pennsylvania",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.33,
+     "lng": -79.3
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "sanger-sequencing",
+  "title": "Sanger DNA sequencing",
+  "year": 1977,
+  "yearLabel": "1977",
+  "category": "biology",
+  "summary": "Frederick Sanger's chain-termination method read DNA letter by letter; with the Maxam–Gilbert method of the same year it made gene sequencing routine and powered the Human Genome Project.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Frederick Sanger",
+    "born": 1918,
+    "died": 2013,
+    "birthplace": {
+     "place": "Rendcomb, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.76,
+     "lng": -1.96
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Rendcomb, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.76,
+     "lng": -1.96,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pcr",
+  "title": "Polymerase chain reaction (PCR)",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "biology",
+  "summary": "A method of copying a DNA segment millions of times through repeated heating and cooling cycles with a polymerase enzyme; essential for diagnostics, forensics and research.",
+  "location": {
+   "place": "Emeryville, California (Cetus)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.83,
+   "lng": -122.29
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Kary Mullis",
+    "born": 1944,
+    "died": 2019,
+    "birthplace": {
+     "place": "Lenoir, North Carolina",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.91,
+     "lng": -81.54
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "dna-fingerprinting",
+  "title": "DNA fingerprinting",
+  "year": 1984,
+  "yearLabel": "1984",
+  "category": "biology",
+  "summary": "Alec Jeffreys discovered that repetitive DNA regions vary between individuals, producing unique barcode-like patterns used in forensics, paternity tests and immigration cases.",
+  "location": {
+   "place": "Leicester",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.62,
+   "lng": -1.12
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Alec Jeffreys",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "Oxford",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -1.26
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Oxford",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -1.26,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "human-genome-project",
+  "title": "Sequencing of the human genome",
+  "year": 2003,
+  "yearLabel": "2001–03",
+  "category": "biology",
+  "summary": "The international Human Genome Project and the private firm Celera published draft human genome sequences in 2001, with a near-complete public sequence in 2003.",
+  "location": {
+   "place": "Bethesda, Maryland (NIH)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 38.98,
+   "lng": -77.1
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Francis Collins",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "Staunton, Virginia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.15,
+     "lng": -79.07
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Ireland",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 53.41,
+     "lng": -8.24,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "John Sulston",
+    "born": 1942,
+    "died": 2018,
+    "birthplace": {
+     "place": "Fulmer, Buckinghamshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.56,
+     "lng": -0.56
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Fulmer, Buckinghamshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.56,
+     "lng": -0.56,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "J. Craig Venter",
+    "born": 1946,
+    "died": null,
+    "birthplace": {
+     "place": "Salt Lake City, Utah",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.76,
+     "lng": -111.89
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Netherlands",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.13,
+     "lng": 5.29,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "crispr-immune-system",
+  "title": "CRISPR as a bacterial immune system",
+  "year": 2005,
+  "yearLabel": "1993–2005",
+  "category": "biology",
+  "summary": "Francisco Mojica characterised the repeated CRISPR sequences in microbes and in 2005 proposed that they are an adaptive immune memory of past viral infections (repeats first noted by Yoshizumi Ishino in 1987).",
+  "location": {
+   "place": "Alicante",
+   "country": "Spain",
+   "iso2": "ES",
+   "lat": 38.35,
+   "lng": -0.48
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Francisco Mojica",
+    "born": 1963,
+    "died": null,
+    "birthplace": {
+     "place": "Elche",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 38.27,
+     "lng": -0.7
+    },
+    "ethnicity": "Spanish",
+    "heritage": {
+     "place": "Elche",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 38.27,
+     "lng": -0.7,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "crispr-cas9-genome-editing",
+  "title": "CRISPR–Cas9 genome editing",
+  "year": 2012,
+  "yearLabel": "2012",
+  "category": "biology",
+  "summary": "Doudna and Charpentier showed that the bacterial Cas9 enzyme, guided by a programmable RNA, can cut any chosen DNA sequence, creating a simple, cheap tool for editing genes.",
+  "location": {
+   "place": "Berkeley, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.87,
+   "lng": -122.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Jennifer Doudna",
+    "born": 1964,
+    "died": null,
+    "birthplace": {
+     "place": "Washington, D.C.",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.91,
+     "lng": -77.04
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Czech Republic",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.82,
+     "lng": 15.47,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Emmanuelle Charpentier",
+    "born": 1968,
+    "died": null,
+    "birthplace": {
+     "place": "Juvisy-sur-Orge",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 2.38
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Juvisy-sur-Orge",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.69,
+     "lng": 2.38,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "crispr-mammalian-cells",
+  "title": "CRISPR editing in human cells",
+  "year": 2013,
+  "yearLabel": "2013",
+  "category": "biology",
+  "summary": "Feng Zhang's and George Church's groups adapted CRISPR–Cas9 to edit genes in human and mouse cells, opening the way to research and therapeutic uses.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.37,
+   "lng": -71.11
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Feng Zhang",
+    "born": 1981,
+    "died": null,
+    "birthplace": {
+     "place": "Shijiazhuang",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 38.04,
+     "lng": 114.51
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Shijiazhuang",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 38.04,
+     "lng": 114.51,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Shijiazhuang; moved to the US at age 11."
+   },
+   {
+    "name": "George Church",
+    "born": 1954,
+    "died": null,
+    "birthplace": {
+     "place": "MacDill Air Force Base, Tampa, Florida",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 27.85,
+     "lng": -82.52
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "base-editing",
+  "title": "Base editing and prime editing",
+  "year": 2016,
+  "yearLabel": "2016–19",
+  "category": "biology",
+  "summary": "David Liu's lab fused modified CRISPR proteins with enzymes that chemically convert one DNA letter into another without cutting both strands, and later added 'search-and-replace' prime editing.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.37,
+   "lng": -71.11
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "David R. Liu",
+    "born": 1973,
+    "died": null,
+    "birthplace": {
+     "place": "Riverside, California",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 33.95,
+     "lng": -117.4
+    },
+    "ethnicity": "Taiwanese American",
+    "heritage": {
+     "place": "Taiwan",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 23.7,
+     "lng": 120.96,
+     "precision": "country"
+    },
+    "heritageNote": "Son of immigrants from Taiwan."
+   }
+  ]
+ },
+ {
+  "id": "induced-pluripotent-stem-cells",
+  "title": "Induced pluripotent stem cells",
+  "year": 2006,
+  "yearLabel": "2006–07",
+  "category": "biology",
+  "summary": "Shinya Yamanaka and Kazutoshi Takahashi reprogrammed adult mouse (2006) and human (2007) skin cells into embryonic-like stem cells using four genes.",
+  "location": {
+   "place": "Kyoto",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.01,
+   "lng": 135.77
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Shinya Yamanaka",
+    "born": 1962,
+    "died": null,
+    "birthplace": {
+     "place": "Higashiōsaka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.68,
+     "lng": 135.6
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Higashiōsaka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.68,
+     "lng": 135.6,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dolly-cloned-sheep",
+  "title": "Dolly the sheep",
+  "year": 1996,
+  "yearLabel": "1996",
+  "category": "biology",
+  "summary": "The first mammal cloned from an adult body cell by nuclear transfer, proving that specialised cells retain all the genetic information needed to make an entire animal.",
+  "location": {
+   "place": "Roslin Institute, Midlothian",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 55.86,
+   "lng": -3.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ian Wilmut",
+    "born": 1944,
+    "died": 2023,
+    "birthplace": {
+     "place": "Hampton Lucy, Warwickshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.21,
+     "lng": -1.62
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Hampton Lucy, Warwickshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.21,
+     "lng": -1.62,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Keith Campbell",
+    "born": 1954,
+    "died": 2012,
+    "birthplace": {
+     "place": "Birmingham",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.49,
+     "lng": -1.89
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Birmingham",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.49,
+     "lng": -1.89,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "frog-nuclear-transfer",
+  "title": "Nuclear transfer cloning in frogs",
+  "year": 1962,
+  "yearLabel": "1962",
+  "category": "biology",
+  "summary": "John Gurdon replaced the nucleus of a frog egg with one from an intestinal cell and grew tadpoles, showing that mature cells keep a complete genome.",
+  "location": {
+   "place": "Oxford",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.75,
+   "lng": -1.26
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "John Gurdon",
+    "born": 1933,
+    "died": null,
+    "birthplace": {
+     "place": "Dippenhall, Surrey",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.22,
+     "lng": -0.85
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Dippenhall, Surrey",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.22,
+     "lng": -0.85,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "embryonic-stem-cells",
+  "title": "Embryonic stem cells",
+  "year": 1981,
+  "yearLabel": "1981",
+  "category": "biology",
+  "summary": "Martin Evans with Matthew Kaufman in Cambridge, and Gail Martin in San Francisco, grew pluripotent stem cells from mouse embryos, enabling 'knockout' mice and later human stem-cell research.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Martin Evans",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Stroud, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -2.22
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Stroud, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -2.22,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "monoclonal-antibodies",
+  "title": "Monoclonal antibodies (hybridoma technique)",
+  "year": 1975,
+  "yearLabel": "1975",
+  "category": "biology",
+  "summary": "Fusing antibody-producing cells with tumour cells created hybridomas that make unlimited amounts of a single antibody, the basis of many diagnostics and modern drugs.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "César Milstein",
+    "born": 1927,
+    "died": 2002,
+    "birthplace": {
+     "place": "Bahía Blanca",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -38.72,
+     "lng": -62.27
+    },
+    "ethnicity": "Argentine Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Ukraine",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.38,
+     "lng": 31.17,
+     "precision": "country"
+    },
+    "heritageNote": "Son of a Jewish immigrant from Ukraine."
+   },
+   {
+    "name": "Georges Köhler",
+    "born": 1946,
+    "died": 1995,
+    "birthplace": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ramachandran-plot",
+  "title": "Ramachandran plot",
+  "year": 1963,
+  "yearLabel": "1963",
+  "category": "biology",
+  "summary": "G. N. Ramachandran, with C. Ramakrishnan and V. Sasisekharan, mapped the allowed backbone angles of protein chains, still a standard check on every protein structure.",
+  "location": {
+   "place": "Madras (Chennai)",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 13.08,
+   "lng": 80.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "G. N. Ramachandran",
+    "born": 1922,
+    "died": 2001,
+    "birthplace": {
+     "place": "Ernakulam, Kerala",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 9.98,
+     "lng": 76.28
+    },
+    "ethnicity": "Tamil (Indian)",
+    "heritage": {
+     "place": "Ernakulam, Kerala",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 9.98,
+     "lng": 76.28,
+     "precision": "city"
+    },
+    "heritageNote": "Tamil family; born in Ernakulam, Kerala, where his father taught."
+   }
+  ]
+ },
+ {
+  "id": "neutral-theory",
+  "title": "Neutral theory of molecular evolution",
+  "year": 1968,
+  "yearLabel": "1968",
+  "category": "biology",
+  "summary": "Motoo Kimura argued that most changes in DNA and proteins are selectively neutral and spread by random genetic drift, reshaping evolutionary biology and molecular clocks.",
+  "location": {
+   "place": "Mishima (National Institute of Genetics)",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.12,
+   "lng": 138.92
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Motoo Kimura",
+    "born": 1924,
+    "died": 1994,
+    "birthplace": {
+     "place": "Okazaki, Aichi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.95,
+     "lng": 137.17
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Okazaki, Aichi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.95,
+     "lng": 137.17,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "drosophila-development-genes",
+  "title": "Genes controlling embryo development",
+  "year": 1980,
+  "yearLabel": "1980",
+  "category": "biology",
+  "summary": "A systematic screen of fruit-fly mutants by Nüsslein-Volhard and Wieschaus identified the genes that lay out the body plan, many of which are shared with humans.",
+  "location": {
+   "place": "Heidelberg",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 49.4,
+   "lng": 8.67
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Christiane Nüsslein-Volhard",
+    "born": 1942,
+    "died": null,
+    "birthplace": {
+     "place": "Magdeburg",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.13,
+     "lng": 11.63
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Magdeburg",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.13,
+     "lng": 11.63,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Eric Wieschaus",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "South Bend, Indiana",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.68,
+     "lng": -86.25
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "place-cells",
+  "title": "Place cells in the hippocampus",
+  "year": 1971,
+  "yearLabel": "1971",
+  "category": "biology",
+  "summary": "John O'Keefe found neurons in the rat hippocampus that fire only when the animal is in a particular location, the first evidence of the brain's internal map.",
+  "location": {
+   "place": "London (University College London)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.52,
+   "lng": -0.13
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "John O'Keefe",
+    "born": 1939,
+    "died": null,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Irish American",
+    "heritage": {
+     "place": "Ireland",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 53.41,
+     "lng": -8.24,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Irish immigrants."
+   }
+  ]
+ },
+ {
+  "id": "grid-cells",
+  "title": "Grid cells",
+  "year": 2005,
+  "yearLabel": "2005",
+  "category": "biology",
+  "summary": "May-Britt and Edvard Moser discovered neurons in the entorhinal cortex that fire in a hexagonal grid pattern, providing a coordinate system for navigation.",
+  "location": {
+   "place": "Trondheim (NTNU)",
+   "country": "Norway",
+   "iso2": "NO",
+   "lat": 63.42,
+   "lng": 10.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "May-Britt Moser",
+    "born": 1963,
+    "died": null,
+    "birthplace": {
+     "place": "Fosnavåg",
+     "country": "Norway",
+     "iso2": "NO",
+     "lat": 62.34,
+     "lng": 5.63
+    },
+    "ethnicity": "Norwegian",
+    "heritage": {
+     "place": "Fosnavåg",
+     "country": "Norway",
+     "iso2": "NO",
+     "lat": 62.34,
+     "lng": 5.63,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Edvard Moser",
+    "born": 1962,
+    "died": null,
+    "birthplace": {
+     "place": "Ålesund",
+     "country": "Norway",
+     "iso2": "NO",
+     "lat": 62.47,
+     "lng": 6.15
+    },
+    "ethnicity": "Norwegian",
+    "heritage": {
+     "place": "Ålesund",
+     "country": "Norway",
+     "iso2": "NO",
+     "lat": 62.47,
+     "lng": 6.15,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ubiquitin-protein-degradation",
+  "title": "Ubiquitin-mediated protein degradation",
+  "year": 1980,
+  "yearLabel": "1978–80",
+  "category": "biology",
+  "summary": "Ciechanover and Hershko, with Irwin Rose, showed that cells tag unwanted proteins with the small protein ubiquitin for destruction, a process central to cell division and disease.",
+  "location": {
+   "place": "Haifa (Technion)",
+   "country": "Israel",
+   "iso2": "IL",
+   "lat": 32.78,
+   "lng": 35.02
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Aaron Ciechanover",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Haifa",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 32.79,
+     "lng": 34.99
+    },
+    "ethnicity": "Israeli Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Poland",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 51.92,
+     "lng": 19.15,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Haifa to Jewish immigrants from Poland."
+   },
+   {
+    "name": "Avram Hershko",
+    "born": 1937,
+    "died": null,
+    "birthplace": {
+     "place": "Karcag",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.31,
+     "lng": 20.93
+    },
+    "ethnicity": "Hungarian Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Karcag",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.31,
+     "lng": 20.93,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "autophagy-genes",
+  "title": "Genes and mechanism of autophagy",
+  "year": 1992,
+  "yearLabel": "1992–93",
+  "category": "biology",
+  "summary": "Yoshinori Ohsumi watched yeast cells digest their own components and identified the genes that drive this recycling process, autophagy.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Yoshinori Ohsumi",
+    "born": 1945,
+    "died": null,
+    "birthplace": {
+     "place": "Fukuoka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 33.59,
+     "lng": 130.4
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Fukuoka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 33.59,
+     "lng": 130.4,
+     "precision": "city"
+    }
+   }
+  ]
+ }
+]

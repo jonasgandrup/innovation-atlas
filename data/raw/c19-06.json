@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "takadiastase",
+    "title": "Takadiastase",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "chemistry",
+    "summary": "Takamine Jōkichi patented a starch-digesting enzyme extracted from the mould Aspergillus oryzae, one of the first enzymes patented in the US. He later isolated adrenaline (1900).",
+    "location": {
+      "place": "Peoria, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.69,
+      "lng": -89.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Takamine Jōkichi",
+        "born": 1854,
+        "died": 1922,
+        "birthplace": {
+          "place": "Takaoka, Etchū Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.75,
+          "lng": 137.02
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Takaoka, Etchū Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.75,
+          "lng": 137.02,
+          "precision": "city"
+        },
+        "heritageNote": "Japanese chemist who worked in the United States from 1890."
+      }
+    ]
+  },
+  {
+    "id": "omori-aftershock-law",
+    "title": "Omori's law of aftershocks",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "physics",
+    "summary": "Studying the 1891 Mino–Owari earthquake, Fusakichi Omori found that aftershock frequency decreases roughly in inverse proportion to time after the mainshock, a law still used in seismology.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fusakichi Omori",
+        "born": 1868,
+        "died": 1923,
+        "birthplace": {
+          "place": "Fukui",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.06,
+          "lng": 136.22
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Fukui",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.06,
+          "lng": 136.22,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "x-rays",
+    "title": "X-rays",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "physics",
+    "summary": "Wilhelm Röntgen discovered a penetrating radiation from a cathode-ray tube that passed through flesh but not bone. Within months X-rays were used in medicine; he won the first Nobel Prize in Physics.",
+    "location": {
+      "place": "Würzburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.79,
+      "lng": 9.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wilhelm Röntgen",
+        "born": 1845,
+        "died": 1923,
+        "birthplace": {
+          "place": "Lennep (now Remscheid)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.19,
+          "lng": 7.26
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lennep (now Remscheid)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.19,
+          "lng": 7.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marconi-wireless-telegraphy",
+    "title": "Wireless telegraphy",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "communication",
+    "summary": "Guglielmo Marconi sent radio signals over increasing distances from his family's estate near Bologna, patented his system in Britain in 1896 and built the first commercial wireless telegraph services.",
+    "location": {
+      "place": "Villa Griffone, Pontecchio, near Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.43,
+      "lng": 11.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guglielmo Marconi",
+        "born": 1874,
+        "died": 1937,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian (Irish mother)",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "popov-radio-receiver",
+    "title": "Coherer radio receiver (lightning detector)",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "communication",
+    "summary": "Alexander Popov demonstrated a coherer radio receiver in St Petersburg on 7 May 1895 and used it to record lightning discharges. He is credited in Russia as an inventor of radio.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Popov",
+        "born": 1859,
+        "died": 1906,
+        "birthplace": {
+          "place": "Turyinskiye Rudniki (now Krasnoturyinsk), Urals",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.76,
+          "lng": 60.19
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Turyinskiye Rudniki (now Krasnoturyinsk), Urals",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.76,
+          "lng": 60.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "millimetre-wave-radio",
+    "title": "Millimetre-wave radio",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "communication",
+    "summary": "In Calcutta, Jagadish Chandra Bose generated and detected radio waves only millimetres long, demonstrated publicly in 1895, and devised semiconductor crystal detectors, foreshadowing microwave technology.",
+    "location": {
+      "place": "Calcutta (now Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jagadish Chandra Bose",
+        "born": 1858,
+        "died": 1937,
+        "birthplace": {
+          "place": "Mymensingh, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.75,
+          "lng": 90.41
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Mymensingh, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 24.75,
+          "lng": 90.41,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cinematographe",
+    "title": "Cinématographe",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "communication",
+    "summary": "Auguste and Louis Lumière's Cinématographe was camera, printer and projector in one. Their public screening in Paris on 28 December 1895 is often counted as the birth of cinema.",
+    "location": {
+      "place": "Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Auguste Lumière",
+        "born": 1862,
+        "died": 1954,
+        "birthplace": {
+          "place": "Besançon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.24,
+          "lng": 6.02
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Besançon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.24,
+          "lng": 6.02,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Louis Lumière",
+        "born": 1864,
+        "died": 1948,
+        "birthplace": {
+          "place": "Besançon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.24,
+          "lng": 6.02
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Besançon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.24,
+          "lng": 6.02,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychoanalysis",
+    "title": "Psychoanalysis",
+    "year": 1895,
+    "yearLabel": "1895–1899",
+    "category": "medicine",
+    "summary": "Sigmund Freud developed psychoanalysis, a theory of the unconscious mind and a 'talking cure', from Studies on Hysteria (1895, with Josef Breuer) to The Interpretation of Dreams (published late 1899).",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sigmund Freud",
+        "born": 1856,
+        "died": 1939,
+        "birthplace": {
+          "place": "Freiberg, Moravia (now Příbor)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.64,
+          "lng": 18.15
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Freiberg, Moravia (now Příbor)",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.64,
+          "lng": 18.15,
+          "precision": "city"
+        },
+        "heritageNote": "Galician Jewish family; moved from Freiberg to Vienna in 1860."
+      }
+    ]
+  },
+  {
+    "id": "radioactivity",
+    "title": "Radioactivity",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "physics",
+    "summary": "Henri Becquerel found that uranium salts emitted penetrating rays that fogged photographic plates without any exposure to light, the first observation of radioactivity.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Becquerel",
+        "born": 1852,
+        "died": 1908,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "greenhouse-warming-calculation",
+    "title": "Calculation of CO2 greenhouse warming",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "physics",
+    "summary": "Svante Arrhenius calculated that halving or doubling atmospheric carbon dioxide would cool or warm Earth by several degrees, the first quantitative estimate of the greenhouse effect.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Svante Arrhenius",
+        "born": 1859,
+        "died": 1927,
+        "birthplace": {
+          "place": "Vik (Wik) estate, near Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.73,
+          "lng": 17.33
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Vik (Wik) estate, near Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.73,
+          "lng": 17.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "toyoda-power-loom",
+    "title": "Toyoda power loom",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "engineering",
+    "summary": "Sakichi Toyoda patented Japan's first steam-powered loom, raising textile output. His later automatic looms funded the company from which Toyota Motor grew.",
+    "location": {
+      "place": "Nagoya",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.18,
+      "lng": 136.91
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sakichi Toyoda",
+        "born": 1867,
+        "died": 1930,
+        "birthplace": {
+          "place": "Yamaguchi village, Tōtōmi Province (now Kosai, Shizuoka)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.72,
+          "lng": 137.53
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Yamaguchi village, Tōtōmi Province (now Kosai, Shizuoka)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.72,
+          "lng": 137.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bamum-script",
+    "title": "Bamum script",
+    "year": 1896,
+    "yearLabel": "c. 1896–1910",
+    "category": "communication",
+    "summary": "King Ibrahim Njoya of the Bamum, in present-day Cameroon, created a writing system for his people's language, refined it from pictographs into a syllabary, and used it for histories, laws and medicine.",
+    "location": {
+      "place": "Foumban, Bamum Kingdom",
+      "country": "Cameroon",
+      "iso2": "CM",
+      "lat": 5.73,
+      "lng": 10.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ibrahim Njoya",
+        "born": 1860,
+        "died": 1933,
+        "birthplace": null,
+        "ethnicity": "Bamum",
+        "heritage": {
+          "place": "Bamum Kingdom (Foumban)",
+          "country": "Cameroon",
+          "iso2": "CM",
+          "lat": 5.73,
+          "lng": 10.9,
+          "precision": "region"
+        },
+        "heritageNote": "Born c. 1860; seventeenth king of the Bamum, ruling from Foumban."
+      }
+    ]
+  },
+  {
+    "id": "hyperboloid-tower",
+    "title": "Hyperboloid lattice tower",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "engineering",
+    "summary": "Vladimir Shukhov built the first hyperboloid steel lattice tower for the 1896 Nizhny Novgorod exhibition, a light, strong structure made entirely of straight beams.",
+    "location": {
+      "place": "Nizhny Novgorod",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 56.33,
+      "lng": 44.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Shukhov",
+        "born": 1853,
+        "died": 1939,
+        "birthplace": {
+          "place": "Graivoron, Kursk Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 50.48,
+          "lng": 35.68
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Graivoron, Kursk Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 50.48,
+          "lng": 35.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electron-discovery",
+    "title": "Electron",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "physics",
+    "summary": "J. J. Thomson showed that cathode rays are streams of negatively charged particles far lighter than atoms. The electron was the first subatomic particle to be discovered.",
+    "location": {
+      "place": "Cavendish Laboratory, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "J. J. Thomson",
+        "born": 1856,
+        "died": 1940,
+        "birthplace": {
+          "place": "Cheetham Hill, Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.5,
+          "lng": -2.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cheetham Hill, Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.5,
+          "lng": -2.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "malaria-mosquito-transmission",
+    "title": "Mosquito transmission of malaria",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "Ronald Ross found malaria parasites in the gut of Anopheles mosquitoes that had fed on an infected patient at Secunderabad, showing that mosquitoes transmit malaria. He won the 1902 Nobel Prize.",
+    "location": {
+      "place": "Secunderabad, Hyderabad State",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 17.44,
+      "lng": 78.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ronald Ross",
+        "born": 1857,
+        "died": 1932,
+        "birthplace": {
+          "place": "Almora, Kumaon",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 29.6,
+          "lng": 79.66
+        },
+        "ethnicity": "British (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in India to a Scottish army officer father."
+      }
+    ]
+  },
+  {
+    "id": "aspirin",
+    "title": "Aspirin",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "At Bayer in Elberfeld, Felix Hoffmann synthesised pure acetylsalicylic acid, sold as Aspirin from 1899; Arthur Eichengrün later said he directed the work. It became one of the most widely used drugs.",
+    "location": {
+      "place": "Elberfeld (now Wuppertal)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.26,
+      "lng": 7.15
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Felix Hoffmann",
+        "born": 1868,
+        "died": 1946,
+        "birthplace": {
+          "place": "Ludwigsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.9,
+          "lng": 9.19
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Ludwigsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.9,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Arthur Eichengrün",
+        "born": 1867,
+        "died": 1949,
+        "birthplace": {
+          "place": "Aachen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.78,
+          "lng": 6.08
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Aachen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.78,
+          "lng": 6.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "beriberi-dietary-cause",
+    "title": "Dietary cause of beriberi",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "Christiaan Eijkman found that chickens fed polished white rice developed a beriberi-like disease that unpolished rice prevented. His work led to the discovery of vitamins.",
+    "location": {
+      "place": "Batavia (now Jakarta), Java",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "lat": -6.13,
+      "lng": 106.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christiaan Eijkman",
+        "born": 1858,
+        "died": 1930,
+        "birthplace": {
+          "place": "Nijkerk",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.22,
+          "lng": 5.49
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Nijkerk",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.22,
+          "lng": 5.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plague-vaccine",
+    "title": "Plague vaccine",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "During the Bombay plague epidemic, Waldemar Haffkine developed a killed-bacteria plague vaccine and tested it on himself in January 1897. It was given to millions of people in India.",
+    "location": {
+      "place": "Bombay (now Mumbai)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 19.0,
+      "lng": 72.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Waldemar Haffkine",
+        "born": 1860,
+        "died": 1930,
+        "birthplace": {
+          "place": "Odessa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Odessa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shigella-bacterium",
+    "title": "Dysentery bacterium (Shigella)",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "During a Japanese epidemic, Shiga Kiyoshi identified the bacterium causing bacillary dysentery, which was named Shigella after him.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shiga Kiyoshi",
+        "born": 1871,
+        "died": 1957,
+        "birthplace": {
+          "place": "Sendai",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 38.27,
+          "lng": 140.87
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sendai",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 38.27,
+          "lng": 140.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "henry-fingerprint-classification",
+    "title": "Henry fingerprint classification system",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "everyday",
+    "summary": "Azizul Haque devised the mathematical basis for sorting fingerprint records into 1,024 groups under Edward Henry in Bengal. Adopted by Scotland Yard in 1901, the Henry system spread worldwide.",
+    "location": {
+      "place": "Calcutta (now Kolkata)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Azizul Haque",
+        "born": 1872,
+        "died": 1935,
+        "birthplace": {
+          "place": "Paigram Kasba, Phultala, Khulna, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 22.97,
+          "lng": 89.46
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Paigram Kasba, Phultala, Khulna, Bengal",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 22.97,
+          "lng": 89.46,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Edward Henry",
+        "born": 1850,
+        "died": 1931,
+        "birthplace": {
+          "place": "Shadwell, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.06
+        },
+        "ethnicity": "British (Irish parents)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Born in London to Irish parents."
+      }
+    ]
+  },
+  {
+    "id": "jenny-coupler",
+    "title": "Automatic railway coupler",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "transport",
+    "summary": "Andrew Jackson Beard, born into slavery, patented the 'Jenny coupler', which joined railway cars automatically when they bumped together, sparing workers who were often maimed coupling cars by hand.",
+    "location": {
+      "place": "Birmingham, Alabama",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.52,
+      "lng": -86.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrew Jackson Beard",
+        "born": 1849,
+        "died": 1921,
+        "birthplace": {
+          "place": "Mount Pinson, Jefferson County, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.69,
+          "lng": -86.68
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Born into slavery near Mount Pinson, Alabama."
+      }
+    ]
+  },
+  {
+    "id": "holland-submarine",
+    "title": "Modern submarine (Holland VI)",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "transport",
+    "summary": "Irish-born John Philip Holland launched the Holland VI in 1897, combining a petrol engine for surface running with an electric motor underwater. Bought by the US Navy in 1900, it set the pattern for submarines.",
+    "location": {
+      "place": "Elizabeth, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.66,
+      "lng": -74.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Philip Holland",
+        "born": 1841,
+        "died": 1914,
+        "birthplace": {
+          "place": "Liscannor, County Clare",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.94,
+          "lng": -9.39
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Liscannor, County Clare",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.94,
+          "lng": -9.39,
+          "precision": "city"
+        },
+        "heritageNote": "Irish-born; emigrated to the United States in 1873."
+      }
+    ]
+  },
+  {
+    "id": "cell-free-fermentation",
+    "title": "Cell-free fermentation",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "chemistry",
+    "summary": "Eduard Buchner showed that juice pressed from yeast cells could ferment sugar without living cells, proving that fermentation is carried out by enzymes and helping to found biochemistry.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eduard Buchner",
+        "born": 1860,
+        "died": 1917,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "polonium-and-radium",
+    "title": "Polonium and radium",
+    "year": 1898,
+    "yearLabel": "1898",
+    "category": "chemistry",
+    "summary": "Marie and Pierre Curie discovered two new radioactive elements, polonium and radium, in pitchblende. Marie Curie coined the term 'radioactivity' and became the first person to win two Nobel Prizes.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marie Skłodowska-Curie",
+        "born": 1867,
+        "died": 1934,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Warsaw-born; moved to Paris in 1891."
+      },
+      {
+        "name": "Pierre Curie",
+        "born": 1859,
+        "died": 1906,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "telegraphone",
+    "title": "Magnetic recording (telegraphone)",
+    "year": 1898,
+    "yearLabel": "1898",
+    "category": "communication",
+    "summary": "Valdemar Poulsen recorded sound magnetically on steel wire with his telegraphone, patented in 1898. Magnetic recording later led to tape recorders and computer disks.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Valdemar Poulsen",
+        "born": 1869,
+        "died": 1942,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "oracle-bone-script-identification",
+    "title": "Identification of oracle bone script",
+    "year": 1899,
+    "yearLabel": "1899",
+    "category": "communication",
+    "summary": "Scholar Wang Yirong recognised that inscriptions on 'dragon bones' sold as medicine were ancient Chinese writing, revealing the earliest known Chinese script, from the Shang dynasty.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Yirong",
+        "born": 1845,
+        "died": 1900,
+        "birthplace": {
+          "place": "Fushan, Shandong (now part of Yantai)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.5,
+          "lng": 121.25
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Fushan, Shandong (now part of Yantai)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 37.5,
+          "lng": 121.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alpha-beta-radiation",
+    "title": "Alpha and beta radiation",
+    "year": 1899,
+    "yearLabel": "1899",
+    "category": "physics",
+    "summary": "Ernest Rutherford found that uranium gives off two kinds of radiation, which he named alpha (easily absorbed) and beta (more penetrating), opening the way to his later work on the structure of the atom.",
+    "location": {
+      "place": "Cavendish Laboratory, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ernest Rutherford",
+        "born": 1871,
+        "died": 1937,
+        "birthplace": {
+          "place": "Brightwater, Nelson",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -41.38,
+          "lng": 173.11
+        },
+        "ethnicity": "New Zealander (Scottish father)",
+        "heritage": {
+          "place": "Perth",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.4,
+          "lng": -3.43,
+          "precision": "city"
+        },
+        "heritageNote": "Father James Rutherford emigrated from Perth, Scotland, as a child; his mother was English."
+      }
+    ]
+  }
+]

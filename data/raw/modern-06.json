@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "anti-tnf-therapy",
+  "title": "Anti-TNF therapy for rheumatoid arthritis",
+  "year": 1992,
+  "yearLabel": "1992",
+  "category": "medicine",
+  "summary": "Marc Feldmann and Ravinder Maini showed that the cytokine TNF drives joint inflammation and, in 1992 trials of an anti-TNF antibody, that blocking it relieves rheumatoid arthritis; a new class of drugs followed.",
+  "location": {
+   "place": "London",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.51,
+   "lng": -0.13
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ravinder Maini",
+    "born": 1937,
+    "died": null,
+    "birthplace": {
+     "place": "Ludhiana, Punjab",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 30.9,
+     "lng": 75.85
+    },
+    "ethnicity": "Punjabi (Indian)",
+    "heritage": {
+     "place": "Ludhiana, Punjab",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 30.9,
+     "lng": 75.85,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Marc Feldmann",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Lwów (now Lviv)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 49.84,
+     "lng": 24.03
+    },
+    "ethnicity": "Polish-born Australian",
+    "heritage": {
+     "place": "Lwów (now Lviv)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 49.84,
+     "lng": 24.03,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "glp-1-hormone",
+  "title": "Active form of the hormone GLP-1",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "medicine",
+  "summary": "At Massachusetts General Hospital Svetlana Mojsov identified GLP-1(7-37) and showed with Joel Habener that it releases insulin, groundwork for GLP-1 drugs such as liraglutide and semaglutide.",
+  "location": {
+   "place": "Boston, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.36,
+   "lng": -71.06
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Svetlana Mojsov",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Skopje",
+     "country": "North Macedonia",
+     "iso2": "MK",
+     "lat": 42.0,
+     "lng": 21.43
+    },
+    "ethnicity": "Macedonian",
+    "heritage": {
+     "place": "Skopje",
+     "country": "North Macedonia",
+     "iso2": "MK",
+     "lat": 42.0,
+     "lng": 21.43,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "acyclic-nucleoside-phosphonates",
+  "title": "Acyclic nucleoside phosphonate antivirals",
+  "year": 1986,
+  "yearLabel": "1986",
+  "category": "medicine",
+  "summary": "Chemist Antonín Holý in Prague and virologist Erik De Clercq in Leuven discovered a family of antiviral compounds that led to cidofovir, adefovir and tenofovir, a backbone of HIV treatment and prevention.",
+  "location": {
+   "place": "Prague",
+   "country": "Czech Republic",
+   "iso2": "CZ",
+   "lat": 50.08,
+   "lng": 14.44
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Antonín Holý",
+    "born": 1936,
+    "died": 2012,
+    "birthplace": {
+     "place": "Prague",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 50.08,
+     "lng": 14.44
+    },
+    "ethnicity": "Czech",
+    "heritage": {
+     "place": "Prague",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 50.08,
+     "lng": 14.44,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Erik De Clercq",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Hamme",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.1,
+     "lng": 4.14
+    },
+    "ethnicity": "Flemish (Belgian)",
+    "heritage": {
+     "place": "Hamme",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.1,
+     "lng": 4.14,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "atra-leukaemia-therapy",
+  "title": "All-trans retinoic acid for promyelocytic leukaemia",
+  "year": 1988,
+  "yearLabel": "1988",
+  "category": "medicine",
+  "summary": "Wang Zhenyi's team in Shanghai cured acute promyelocytic leukaemia by differentiating cancer cells with all-trans retinoic acid; with Chen Zhu's later arsenic therapy, APL became largely curable.",
+  "location": {
+   "place": "Shanghai",
+   "country": "China",
+   "iso2": "CN",
+   "lat": 31.23,
+   "lng": 121.47
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Wang Zhenyi",
+    "born": 1924,
+    "died": null,
+    "birthplace": {
+     "place": "Shanghai",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 31.23,
+     "lng": 121.47
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Shanghai",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 31.23,
+     "lng": 121.47,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "jaipur-foot",
+  "title": "Jaipur Foot prosthesis",
+  "year": 1969,
+  "yearLabel": "1968–69",
+  "category": "medicine",
+  "summary": "Orthopaedic surgeon P. K. Sethi and craftsman Ram Chandra Sharma made a cheap rubber foot that allows squatting, sitting cross-legged and barefoot walking; it has fitted over a million amputees.",
+  "location": {
+   "place": "Jaipur",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 26.91,
+   "lng": 75.79
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "P. K. Sethi",
+    "born": 1927,
+    "died": 2008,
+    "birthplace": {
+     "place": "Varanasi",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 25.32,
+     "lng": 83.01
+    },
+    "ethnicity": "Indian",
+    "heritage": {
+     "place": "Varanasi",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 25.32,
+     "lng": 83.01,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "endod-molluscicide",
+  "title": "Endod snail control for schistosomiasis",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "medicine",
+  "summary": "In Adwa, Aklilu Lemma noticed dead snails where people washed clothes with soapberry (endod) and showed the berries kill the snails that spread schistosomiasis, a cheap local control method.",
+  "location": {
+   "place": "Adwa",
+   "country": "Ethiopia",
+   "iso2": "ET",
+   "lat": 14.16,
+   "lng": 38.9
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Aklilu Lemma",
+    "born": 1935,
+    "died": 1997,
+    "birthplace": {
+     "place": "Jijiga",
+     "country": "Ethiopia",
+     "iso2": "ET",
+     "lat": 9.35,
+     "lng": 42.8
+    },
+    "ethnicity": "Ethiopian",
+    "heritage": {
+     "place": "Jijiga",
+     "country": "Ethiopia",
+     "iso2": "ET",
+     "lat": 9.35,
+     "lng": 42.8,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "green-revolution-india",
+  "title": "Green Revolution wheat in India",
+  "year": 1966,
+  "yearLabel": "mid-1960s",
+  "category": "agriculture",
+  "summary": "M. S. Swaminathan brought Norman Borlaug's Mexican semi-dwarf wheat to India, adapted it with Indian breeders and scaled it from 1966; India's wheat harvest nearly doubled by the early 1970s.",
+  "location": {
+   "place": "New Delhi (Indian Agricultural Research Institute)",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 28.64,
+   "lng": 77.16
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "M. S. Swaminathan",
+    "born": 1925,
+    "died": 2023,
+    "birthplace": {
+     "place": "Kumbakonam, Tamil Nadu",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 10.96,
+     "lng": 79.38
+    },
+    "ethnicity": "Tamil (Indian)",
+    "heritage": {
+     "place": "Kumbakonam, Tamil Nadu",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 10.96,
+     "lng": 79.38,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Norman Borlaug",
+    "born": 1914,
+    "died": 2009,
+    "birthplace": {
+     "place": "Cresco, Iowa",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 43.38,
+     "lng": -92.11
+    },
+    "ethnicity": "American (Norwegian descent)",
+    "heritage": {
+     "place": "Norway",
+     "country": "Norway",
+     "iso2": "NO",
+     "lat": 60.47,
+     "lng": 8.47,
+     "precision": "country"
+    },
+    "heritageNote": "Descendant of 19th-century Norwegian immigrants to the US Midwest."
+   }
+  ]
+ },
+ {
+  "id": "ir36-rice",
+  "title": "IR36 high-yield rice",
+  "year": 1976,
+  "yearLabel": "1976",
+  "category": "agriculture",
+  "summary": "Gurdev Khush's team at the International Rice Research Institute bred IR36, an early-maturing, pest- and disease-resistant rice that became the most widely planted crop variety of the 1980s.",
+  "location": {
+   "place": "Los Baños (IRRI)",
+   "country": "Philippines",
+   "iso2": "PH",
+   "lat": 14.17,
+   "lng": 121.25
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Gurdev Khush",
+    "born": 1935,
+    "died": null,
+    "birthplace": {
+     "place": "Rurka Kalan, Punjab",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 31.08,
+     "lng": 75.73
+    },
+    "ethnicity": "Punjabi (Sikh)",
+    "heritage": {
+     "place": "Rurka Kalan, Punjab",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 31.08,
+     "lng": 75.73,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hybrid-rice",
+  "title": "Hybrid rice",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "agriculture",
+  "summary": "Yuan Longping built a three-line hybrid rice system from a male-sterile wild rice found on Hainan by his assistant Li Bihu in 1970; hybrid rice raised yields about 20% and spread across Asia and Africa.",
+  "location": {
+   "place": "Changsha, Hunan",
+   "country": "China",
+   "iso2": "CN",
+   "lat": 28.23,
+   "lng": 112.94
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Yuan Longping",
+    "born": 1930,
+    "died": 2021,
+    "birthplace": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Beijing",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 39.9,
+     "lng": 116.41,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "golden-rice",
+  "title": "Golden Rice",
+  "year": 2000,
+  "yearLabel": "2000",
+  "category": "agriculture",
+  "summary": "Ingo Potrykus at ETH Zurich and Peter Beyer in Freiburg engineered rice to make beta-carotene in its grain, aiming to fight vitamin A deficiency; the Philippines approved it for planting in 2021.",
+  "location": {
+   "place": "Zurich",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 47.38,
+   "lng": 8.54
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ingo Potrykus",
+    "born": 1933,
+    "died": null,
+    "birthplace": {
+     "place": "Hirschberg (now Jelenia Góra)",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 50.9,
+     "lng": 15.73
+    },
+    "ethnicity": "German (Silesian)",
+    "heritage": {
+     "place": "Hirschberg (now Jelenia Góra)",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 50.9,
+     "lng": 15.73,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "transgenic-plants",
+  "title": "Genetically engineered plants",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "agriculture",
+  "summary": "Marc Van Montagu and Jeff Schell in Ghent turned the tumour-causing Ti plasmid of Agrobacterium into a gene carrier; in 1983 they, Mary-Dell Chilton and a Monsanto team reported the first transgenic plants.",
+  "location": {
+   "place": "Ghent",
+   "country": "Belgium",
+   "iso2": "BE",
+   "lat": 51.05,
+   "lng": 3.72
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Marc Van Montagu",
+    "born": 1933,
+    "died": null,
+    "birthplace": {
+     "place": "Ghent",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.05,
+     "lng": 3.72
+    },
+    "ethnicity": "Flemish (Belgian)",
+    "heritage": {
+     "place": "Ghent",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.05,
+     "lng": 3.72,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Jeff Schell",
+    "born": 1935,
+    "died": 2003,
+    "birthplace": {
+     "place": "Antwerp",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.22,
+     "lng": 4.4
+    },
+    "ethnicity": "Flemish (Belgian)",
+    "heritage": {
+     "place": "Antwerp",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 51.22,
+     "lng": 4.4,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "drip-irrigation",
+  "title": "Modern drip irrigation",
+  "year": 1965,
+  "yearLabel": "1965",
+  "category": "agriculture",
+  "summary": "Water engineer Simcha Blass developed plastic drippers that release water slowly at the roots; in 1965 he and Kibbutz Hatzerim founded Netafim, spreading drip irrigation to arid farms worldwide.",
+  "location": {
+   "place": "Kibbutz Hatzerim",
+   "country": "Israel",
+   "iso2": "IL",
+   "lat": 31.24,
+   "lng": 34.72
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Simcha Blass",
+    "born": 1897,
+    "died": 1982,
+    "birthplace": {
+     "place": "Warsaw",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 52.23,
+     "lng": 21.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Warsaw",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 52.23,
+     "lng": 21.01,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "nerica-rice",
+  "title": "NERICA rice for Africa",
+  "year": 1994,
+  "yearLabel": "1990s",
+  "category": "agriculture",
+  "summary": "At the West Africa Rice Development Association, Monty Jones crossed hardy African rice with high-yield Asian rice, creating NERICA varieties suited to West African upland farms.",
+  "location": {
+   "place": "Bouaké (WARDA)",
+   "country": "Côte d'Ivoire",
+   "iso2": "CI",
+   "lat": 7.69,
+   "lng": -5.03
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Monty Jones",
+    "born": 1951,
+    "died": null,
+    "birthplace": {
+     "place": "Sierra Leone",
+     "country": "Sierra Leone",
+     "iso2": "SL",
+     "lat": 8.46,
+     "lng": -11.78
+    },
+    "ethnicity": "Sierra Leonean",
+    "heritage": {
+     "place": "Sierra Leone",
+     "country": "Sierra Leone",
+     "iso2": "SL",
+     "lat": 8.46,
+     "lng": -11.78,
+     "precision": "country"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hybrid-sorghum-africa",
+  "title": "First commercial hybrid sorghum in Africa",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "agriculture",
+  "summary": "Ethiopian plant breeder Gebisa Ejeta, working in Sudan, released Hageen Dura-1, a drought-tolerant hybrid sorghum; at Purdue he later bred sorghum resistant to the parasitic weed Striga.",
+  "location": {
+   "place": "Wad Medani",
+   "country": "Sudan",
+   "iso2": "SD",
+   "lat": 14.4,
+   "lng": 33.52
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Gebisa Ejeta",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "Wolonkomi",
+     "country": "Ethiopia",
+     "iso2": "ET",
+     "lat": 9.0,
+     "lng": 38.27
+    },
+    "ethnicity": "Ethiopian",
+    "heritage": {
+     "place": "Wolonkomi",
+     "country": "Ethiopia",
+     "iso2": "ET",
+     "lat": 9.0,
+     "lng": 38.27,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tropical-nitrogen-fixation",
+  "title": "Nitrogen-fixing bacteria for tropical crops",
+  "year": 1976,
+  "yearLabel": "1960s–1990s",
+  "category": "agriculture",
+  "summary": "Johanna Döbereiner's research in Brazil on nitrogen-fixing bacteria, including Azospirillum and soybean rhizobia, let Brazil grow soybeans with little nitrogen fertiliser, saving billions.",
+  "location": {
+   "place": "Seropédica, Rio de Janeiro",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -22.74,
+   "lng": -43.71
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Johanna Döbereiner",
+    "born": 1924,
+    "died": 2000,
+    "birthplace": {
+     "place": "Aussig (now Ústí nad Labem)",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 50.66,
+     "lng": 14.03
+    },
+    "ethnicity": "Sudeten German (Brazilian)",
+    "heritage": {
+     "place": "Aussig (now Ústí nad Labem)",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 50.66,
+     "lng": 14.03,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "shinkansen",
+  "title": "Shinkansen high-speed railway",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "transport",
+  "summary": "Japan's Tokaido Shinkansen opened between Tokyo and Osaka in October 1964, the first dedicated high-speed line; chief engineer Hideo Shima led the design under JNR president Shinji Sogo.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Hideo Shima",
+    "born": 1901,
+    "died": 1998,
+    "birthplace": {
+     "place": "Osaka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.69,
+     "lng": 135.5
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Osaka",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.69,
+     "lng": 135.5,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "boeing-747",
+  "title": "Boeing 747 jumbo jet",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "transport",
+  "summary": "Joe Sutter's team designed the first wide-body airliner, with twin aisles and a high-bypass turbofan; first flown in 1969, the 747 made long-haul flying cheap enough for mass travel.",
+  "location": {
+   "place": "Everett, Washington",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 47.92,
+   "lng": -122.28
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Joe Sutter",
+    "born": 1921,
+    "died": 2016,
+    "birthplace": {
+     "place": "Seattle, Washington",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 47.61,
+     "lng": -122.33
+    },
+    "ethnicity": "American (Slovene descent)",
+    "heritage": {
+     "place": "Slovenia",
+     "country": "Slovenia",
+     "iso2": "SI",
+     "lat": 46.15,
+     "lng": 14.99,
+     "precision": "country"
+    },
+    "heritageNote": "Son of a Slovenian immigrant father."
+   }
+  ]
+ },
+ {
+  "id": "concorde",
+  "title": "Concorde supersonic airliner",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "transport",
+  "summary": "An Anglo-French programme under technical directors Pierre Satre of Sud Aviation and Archibald Russell of BAC built Concorde; it first flew from Toulouse in 1969 and carried passengers at Mach 2 from 1976.",
+  "location": {
+   "place": "Toulouse",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 43.6,
+   "lng": 1.44
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Archibald Russell",
+    "born": 1904,
+    "died": 1995,
+    "birthplace": {
+     "place": "Cinderford, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.82,
+     "lng": -2.5
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Cinderford, Gloucestershire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.82,
+     "lng": -2.5,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Pierre Satre",
+    "born": 1909,
+    "died": 1980,
+    "birthplace": {
+     "place": "France",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 46.23,
+     "lng": 2.21
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "France",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 46.23,
+     "lng": 2.21,
+     "precision": "country"
+    }
+   }
+  ]
+ },
+ {
+  "id": "stanley-autonomous-car",
+  "title": "Stanley autonomous car",
+  "year": 2005,
+  "yearLabel": "2005",
+  "category": "transport",
+  "summary": "Sebastian Thrun's Stanford team built Stanley, a modified VW Touareg that won the 2005 DARPA Grand Challenge by driving 212 km of desert unaided; it led to Google's self-driving project.",
+  "location": {
+   "place": "Stanford, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.43,
+   "lng": -122.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Sebastian Thrun",
+    "born": 1967,
+    "died": null,
+    "birthplace": {
+     "place": "Solingen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 7.08
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Solingen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 7.08,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dye-sensitized-solar-cell",
+  "title": "Dye-sensitized solar cell",
+  "year": 1991,
+  "yearLabel": "1991",
+  "category": "energy",
+  "summary": "Michael Grätzel and Brian O'Regan at EPFL combined a light-absorbing dye with porous titanium dioxide, making a cheap solar cell that mimics photosynthesis; it inspired later perovskite cells.",
+  "location": {
+   "place": "Lausanne",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 46.52,
+   "lng": 6.63
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Michael Grätzel",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Dorfchemnitz, Saxony",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.67,
+     "lng": 13.31
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Dorfchemnitz, Saxony",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.67,
+     "lng": 13.31,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "shale-gas-fracking",
+  "title": "Slickwater fracturing of shale gas",
+  "year": 1998,
+  "yearLabel": "1998",
+  "category": "energy",
+  "summary": "George P. Mitchell's company spent nearly two decades on the Barnett Shale until engineer Nick Steinsberger's water-based 'slickwater' fracturing made shale gas pay, starting the US shale boom.",
+  "location": {
+   "place": "Barnett Shale, Fort Worth Basin, Texas",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 32.95,
+   "lng": -97.55
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "George P. Mitchell",
+    "born": 1919,
+    "died": 2013,
+    "birthplace": {
+     "place": "Galveston, Texas",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 29.3,
+     "lng": -94.8
+    },
+    "ethnicity": "American (Greek descent)",
+    "heritage": {
+     "place": "Nestani, Arcadia",
+     "country": "Greece",
+     "iso2": "GR",
+     "lat": 37.62,
+     "lng": 22.47,
+     "precision": "city"
+    },
+    "heritageNote": "Son of a Greek immigrant goatherd from Nestani, Arcadia."
+   }
+  ]
+ },
+ {
+  "id": "framed-tube-skyscraper",
+  "title": "Framed-tube skyscraper structure",
+  "year": 1963,
+  "yearLabel": "1963",
+  "category": "engineering",
+  "summary": "Fazlur Rahman Khan of Skidmore, Owings & Merrill designed the tube structure, making a building's outer wall carry wind loads; it enabled cheap supertall towers such as the John Hancock Center and Sears Tower.",
+  "location": {
+   "place": "Chicago",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 41.88,
+   "lng": -87.63
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Fazlur Rahman Khan",
+    "born": 1929,
+    "died": 1982,
+    "birthplace": {
+     "place": "Dhaka",
+     "country": "Bangladesh",
+     "iso2": "BD",
+     "lat": 23.81,
+     "lng": 90.41
+    },
+    "ethnicity": "Bengali",
+    "heritage": {
+     "place": "Dhaka",
+     "country": "Bangladesh",
+     "iso2": "BD",
+     "lat": 23.81,
+     "lng": 90.41,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rubiks-cube",
+  "title": "Rubik's Cube",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "everyday",
+  "summary": "Budapest design lecturer Ernő Rubik made a 3×3×3 rotating puzzle to teach spatial thinking; launched in 1980, it became one of the best-selling toys of all time.",
+  "location": {
+   "place": "Budapest",
+   "country": "Hungary",
+   "iso2": "HU",
+   "lat": 47.5,
+   "lng": 19.04
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Ernő Rubik",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Budapest",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.5,
+     "lng": 19.04
+    },
+    "ethnicity": "Hungarian",
+    "heritage": {
+     "place": "Budapest",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.5,
+     "lng": 19.04,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tetris",
+  "title": "Tetris",
+  "year": 1984,
+  "yearLabel": "1984",
+  "category": "everyday",
+  "summary": "Alexey Pajitnov wrote Tetris at the Soviet Academy of Sciences' computing centre in Moscow; its falling-block puzzle spread worldwide, especially on Nintendo's Game Boy from 1989.",
+  "location": {
+   "place": "Moscow",
+   "country": "Russia",
+   "iso2": "RU",
+   "lat": 55.76,
+   "lng": 37.62
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Alexey Pajitnov",
+    "born": 1955,
+    "died": null,
+    "birthplace": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62
+    },
+    "ethnicity": "Russian",
+    "heritage": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "super-mario-bros",
+  "title": "Super Mario Bros.",
+  "year": 1985,
+  "yearLabel": "1985",
+  "category": "everyday",
+  "summary": "Shigeru Miyamoto and Takashi Tezuka at Nintendo created a side-scrolling platform game that revived the home video-game market after the 1983 crash and defined the genre.",
+  "location": {
+   "place": "Kyoto",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.01,
+   "lng": 135.77
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Shigeru Miyamoto",
+    "born": 1952,
+    "died": null,
+    "birthplace": {
+     "place": "Sonobe, Kyoto Prefecture",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.1,
+     "lng": 135.47
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Sonobe, Kyoto Prefecture",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.1,
+     "lng": 135.47,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cup-noodles",
+  "title": "Cup Noodles",
+  "year": 1971,
+  "yearLabel": "1971",
+  "category": "everyday",
+  "summary": "Momofuku Ando, who invented instant ramen in 1958, launched Cup Noodles: fried noodles in a foam cup that served as package, cooking pot and bowl, making instant noodles a global food.",
+  "location": {
+   "place": "Ikeda, Osaka",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 34.82,
+   "lng": 135.43
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Momofuku Ando",
+    "born": 1910,
+    "died": 2007,
+    "birthplace": {
+     "place": "Puzi, Chiayi",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 23.46,
+     "lng": 120.25
+    },
+    "ethnicity": "Taiwanese (Han Chinese)",
+    "heritage": {
+     "place": "Puzi, Chiayi",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 23.46,
+     "lng": 120.25,
+     "precision": "city"
+    },
+    "heritageNote": "Born Wu Pai-fu in Japanese-ruled Taiwan; later a Japanese citizen."
+   }
+  ]
+ },
+ {
+  "id": "home-security-system",
+  "title": "Closed-circuit home security system",
+  "year": 1966,
+  "yearLabel": "1966",
+  "category": "everyday",
+  "summary": "Nurse Marie Van Brittan Brown and her husband Albert designed a system with a door camera, TV monitor, two-way intercom and remote door lock; patented in 1969, it anticipated modern video doorbells.",
+  "location": {
+   "place": "Jamaica, Queens, New York City",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.7,
+   "lng": -73.79
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Marie Van Brittan Brown",
+    "born": 1922,
+    "died": 1999,
+    "birthplace": {
+     "place": "Jamaica, Queens, New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.7,
+     "lng": -73.79
+    },
+    "ethnicity": "African American",
+    "heritage": {
+     "place": "West & Central Africa (ancestral)",
+     "country": "West Africa",
+     "iso2": "XA",
+     "lat": 8.0,
+     "lng": 0.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "scribner-shunt",
+  "title": "Scribner shunt for long-term dialysis",
+  "year": 1960,
+  "yearLabel": "1960",
+  "category": "medicine",
+  "summary": "Belding Scribner and engineer Wayne Quinton in Seattle made a Teflon shunt that kept a patient's artery and vein open for repeated dialysis, turning kidney failure into a treatable chronic condition.",
+  "location": {
+   "place": "Seattle, Washington",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 47.61,
+   "lng": -122.33
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Belding Scribner",
+    "born": 1921,
+    "died": 2003,
+    "birthplace": {
+     "place": "Chicago",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.88,
+     "lng": -87.63
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "mumps-vaccine",
+  "title": "Mumps vaccine (Jeryl Lynn strain)",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "medicine",
+  "summary": "Maurice Hilleman at Merck grew mumps virus taken from his daughter Jeryl Lynn into a vaccine licensed in 1967; he later combined it into the MMR vaccine (1971).",
+  "location": {
+   "place": "West Point, Pennsylvania (Merck)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.21,
+   "lng": -75.3
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Maurice Hilleman",
+    "born": 1919,
+    "died": 2005,
+    "birthplace": {
+     "place": "Miles City, Montana",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 46.41,
+     "lng": -105.84
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "laparoscopic-surgery",
+  "title": "Laparoscopic appendectomy",
+  "year": 1980,
+  "yearLabel": "1980",
+  "category": "medicine",
+  "summary": "Gynaecologist Kurt Semm in Kiel removed an appendix through small incisions using a camera scope, the first laparoscopic appendectomy, opening the way to keyhole surgery for many operations.",
+  "location": {
+   "place": "Kiel",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 54.32,
+   "lng": 10.14
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Kurt Semm",
+    "born": 1927,
+    "died": 2003,
+    "birthplace": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rinderpest-vaccine",
+  "title": "Tissue-culture rinderpest vaccine",
+  "year": 1962,
+  "yearLabel": "1962",
+  "category": "agriculture",
+  "summary": "Walter Plowright at Muguga in Kenya made a safe, cheap cell-culture vaccine against rinderpest, a deadly cattle plague; global vaccination with it eradicated the disease by 2011.",
+  "location": {
+   "place": "Muguga",
+   "country": "Kenya",
+   "iso2": "KE",
+   "lat": -1.23,
+   "lng": 36.64
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Walter Plowright",
+    "born": 1923,
+    "died": 2010,
+    "birthplace": {
+     "place": "Holton-le-Moor, Lincolnshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.46,
+     "lng": -0.37
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Holton-le-Moor, Lincolnshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.46,
+     "lng": -0.37,
+     "precision": "city"
+    }
+   }
+  ]
+ }
+]

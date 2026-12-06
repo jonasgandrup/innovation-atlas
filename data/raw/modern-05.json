@@ -1,0 +1,2056 @@
+[
+ {
+  "id": "ribosome-structure",
+  "title": "Atomic structure of the ribosome",
+  "year": 2000,
+  "yearLabel": "2000",
+  "category": "biology",
+  "summary": "Ada Yonath pioneered ribosome crystallography from 1980, and in 2000 her group, Venki Ramakrishnan's and Thomas Steitz's solved atomic structures of the cell's protein-making machine, aiding antibiotic design.",
+  "location": {
+   "place": "Rehovot (Weizmann Institute)",
+   "country": "Israel",
+   "iso2": "IL",
+   "lat": 31.91,
+   "lng": 34.81
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ada Yonath",
+    "born": 1939,
+    "died": null,
+    "birthplace": {
+     "place": "Jerusalem",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.77,
+     "lng": 35.21
+    },
+    "ethnicity": "Israeli Jewish (Ashkenazi)",
+    "heritage": {
+     "place": "Poland",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 51.92,
+     "lng": 19.15,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Jerusalem to Jewish immigrants from Poland."
+   },
+   {
+    "name": "Venkatraman Ramakrishnan",
+    "born": 1952,
+    "died": null,
+    "birthplace": {
+     "place": "Chidambaram, Tamil Nadu",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 11.4,
+     "lng": 79.69
+    },
+    "ethnicity": "Tamil (Indian)",
+    "heritage": {
+     "place": "Chidambaram, Tamil Nadu",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 11.4,
+     "lng": 79.69,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Thomas A. Steitz",
+    "born": 1940,
+    "died": 2018,
+    "birthplace": {
+     "place": "Milwaukee, Wisconsin",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 43.04,
+     "lng": -87.91
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "nucleotide-excision-repair",
+  "title": "Nucleotide excision repair of DNA",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "biology",
+  "summary": "Aziz Sancar reconstituted the bacterial enzymes that cut out UV-damaged stretches of DNA and replace them, revealing a repair system that protects all cells from mutation.",
+  "location": {
+   "place": "Chapel Hill, North Carolina",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 35.91,
+   "lng": -79.06
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Aziz Sancar",
+    "born": 1946,
+    "died": null,
+    "birthplace": {
+     "place": "Savur, Mardin",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 37.54,
+     "lng": 40.89
+    },
+    "ethnicity": "Turkish",
+    "heritage": {
+     "place": "Savur, Mardin",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 37.54,
+     "lng": 40.89,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "neanderthal-genome",
+  "title": "Neanderthal genome",
+  "year": 2010,
+  "yearLabel": "2010",
+  "category": "biology",
+  "summary": "Svante Pääbo's team sequenced the Neanderthal genome from ancient bones, showing that many living humans carry Neanderthal DNA, and identified the Denisovans the same year.",
+  "location": {
+   "place": "Leipzig (Max Planck Institute for Evolutionary Anthropology)",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 51.34,
+   "lng": 12.37
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Svante Pääbo",
+    "born": 1955,
+    "died": null,
+    "birthplace": {
+     "place": "Stockholm",
+     "country": "Sweden",
+     "iso2": "SE",
+     "lat": 59.33,
+     "lng": 18.07
+    },
+    "ethnicity": "Swedish",
+    "heritage": {
+     "place": "Stockholm",
+     "country": "Sweden",
+     "iso2": "SE",
+     "lat": 59.33,
+     "lng": 18.07,
+     "precision": "city"
+    },
+    "heritageNote": "Swedish father; mother an Estonian refugee."
+   }
+  ]
+ },
+ {
+  "id": "homo-habilis",
+  "title": "Homo habilis",
+  "year": 1964,
+  "yearLabel": "1960–64",
+  "category": "biology",
+  "summary": "Fossils from Olduvai Gorge described by Louis Leakey, Phillip Tobias and John Napier as an early tool-making human species, pushing the genus Homo back nearly 2 million years.",
+  "location": {
+   "place": "Olduvai Gorge",
+   "country": "Tanzania",
+   "iso2": "TZ",
+   "lat": -2.99,
+   "lng": 35.35
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Louis Leakey",
+    "born": 1903,
+    "died": 1972,
+    "birthplace": {
+     "place": "Kabete, near Nairobi",
+     "country": "Kenya",
+     "iso2": "KE",
+     "lat": -1.25,
+     "lng": 36.72
+    },
+    "ethnicity": "British (English)",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Kenya to English missionary parents."
+   },
+   {
+    "name": "Phillip Tobias",
+    "born": 1925,
+    "died": 2012,
+    "birthplace": {
+     "place": "Durban",
+     "country": "South Africa",
+     "iso2": "ZA",
+     "lat": -29.86,
+     "lng": 31.03
+    },
+    "ethnicity": "Ashkenazi Jewish (South African)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "lucy-australopithecus",
+  "title": "'Lucy' (Australopithecus afarensis)",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "biology",
+  "summary": "A 3.2-million-year-old partial skeleton found at Hadar, Ethiopia, showing that human ancestors walked upright long before brains enlarged.",
+  "location": {
+   "place": "Hadar, Afar Region",
+   "country": "Ethiopia",
+   "iso2": "ET",
+   "lat": 11.1,
+   "lng": 40.58
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Donald Johanson",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Chicago",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.88,
+     "lng": -87.63
+    },
+    "ethnicity": "Swedish American",
+    "heritage": {
+     "place": "Sweden",
+     "country": "Sweden",
+     "iso2": "SE",
+     "lat": 60.13,
+     "lng": 18.64,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Swedish immigrants."
+   },
+   {
+    "name": "Yves Coppens",
+    "born": 1934,
+    "died": 2022,
+    "birthplace": {
+     "place": "Vannes",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 47.66,
+     "lng": -2.76
+    },
+    "ethnicity": "French (Breton)",
+    "heritage": {
+     "place": "Vannes",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 47.66,
+     "lng": -2.76,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chimpanzee-tool-use",
+  "title": "Chimpanzee tool-making",
+  "year": 1960,
+  "yearLabel": "1960",
+  "category": "biology",
+  "summary": "At Gombe, Jane Goodall saw chimpanzees strip twigs to 'fish' for termites, overturning the idea that only humans make tools and transforming primatology.",
+  "location": {
+   "place": "Gombe Stream, Lake Tanganyika",
+   "country": "Tanzania",
+   "iso2": "TZ",
+   "lat": -4.67,
+   "lng": 29.63
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Jane Goodall",
+    "born": 1934,
+    "died": 2025,
+    "birthplace": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "illumina-sequencing",
+  "title": "Sequencing by synthesis (Solexa/Illumina)",
+  "year": 1998,
+  "yearLabel": "1997–2006",
+  "category": "biology",
+  "summary": "Shankar Balasubramanian and David Klenerman devised massively parallel sequencing of millions of DNA fragments with fluorescent reversible terminators, cutting genome costs from billions to hundreds of dollars.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Shankar Balasubramanian",
+    "born": 1966,
+    "died": null,
+    "birthplace": {
+     "place": "Madras (Chennai)",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 13.08,
+     "lng": 80.27
+    },
+    "ethnicity": "Tamil (Indian)",
+    "heritage": {
+     "place": "Madras (Chennai)",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 13.08,
+     "lng": 80.27,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rett-syndrome-mecp2",
+  "title": "MECP2 gene in Rett syndrome",
+  "year": 1999,
+  "yearLabel": "1999",
+  "category": "biology",
+  "summary": "Huda Zoghbi's team found that mutations in MECP2 cause Rett syndrome, a severe neurological disorder in girls, linking epigenetic gene regulation to brain disease.",
+  "location": {
+   "place": "Houston, Texas (Baylor College of Medicine)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 29.71,
+   "lng": -95.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Huda Zoghbi",
+    "born": 1954,
+    "died": null,
+    "birthplace": {
+     "place": "Beirut",
+     "country": "Lebanon",
+     "iso2": "LB",
+     "lat": 33.89,
+     "lng": 35.5
+    },
+    "ethnicity": "Lebanese",
+    "heritage": {
+     "place": "Beirut",
+     "country": "Lebanon",
+     "iso2": "LB",
+     "lat": 33.89,
+     "lng": 35.5,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "telomerase",
+  "title": "Telomerase",
+  "year": 1984,
+  "yearLabel": "1984",
+  "category": "biology",
+  "summary": "Elizabeth Blackburn and her student Carol Greider discovered the enzyme that rebuilds the protective ends of chromosomes, important for ageing and cancer.",
+  "location": {
+   "place": "Berkeley, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.87,
+   "lng": -122.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Elizabeth Blackburn",
+    "born": 1948,
+    "died": null,
+    "birthplace": {
+     "place": "Hobart, Tasmania",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -42.88,
+     "lng": 147.33
+    },
+    "ethnicity": "Australian",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Carol Greider",
+    "born": 1961,
+    "died": null,
+    "birthplace": {
+     "place": "San Diego, California",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 32.72,
+     "lng": -117.16
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "rna-interference",
+  "title": "RNA interference",
+  "year": 1998,
+  "yearLabel": "1998",
+  "category": "biology",
+  "summary": "Fire and Mello showed that double-stranded RNA silences matching genes in worms, revealing a natural gene-regulation system now used in research and in approved drugs.",
+  "location": {
+   "place": "Baltimore, Maryland (Carnegie Institution)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.33,
+   "lng": -76.62
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Craig Mello",
+    "born": 1960,
+    "died": null,
+    "birthplace": {
+     "place": "New Haven, Connecticut",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.31,
+     "lng": -72.92
+    },
+    "ethnicity": "American (Portuguese-Azorean descent)",
+    "heritage": {
+     "place": "São Miguel, Azores",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 37.78,
+     "lng": -25.5,
+     "precision": "region"
+    },
+    "heritageNote": "Paternal ancestors came from São Miguel in the Azores."
+   }
+  ]
+ },
+ {
+  "id": "helicobacter-pylori",
+  "title": "Helicobacter pylori causes stomach ulcers",
+  "year": 1982,
+  "yearLabel": "1982",
+  "category": "medicine",
+  "summary": "Robin Warren and Barry Marshall showed that a bacterium causes most stomach ulcers (Marshall even drank a culture), so ulcers could be cured with antibiotics.",
+  "location": {
+   "place": "Perth (Royal Perth Hospital)",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -31.95,
+   "lng": 115.86
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Barry Marshall",
+    "born": 1951,
+    "died": null,
+    "birthplace": {
+     "place": "Kalgoorlie, Western Australia",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -30.75,
+     "lng": 121.47
+    },
+    "ethnicity": "Australian",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Robin Warren",
+    "born": 1937,
+    "died": 2024,
+    "birthplace": {
+     "place": "Adelaide",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -34.93,
+     "lng": 138.6
+    },
+    "ethnicity": "Australian",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "hiv-discovery",
+  "title": "Discovery of HIV",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "medicine",
+  "summary": "Françoise Barré-Sinoussi and Luc Montagnier isolated a new retrovirus from a patient's lymph node, later named HIV and shown to cause AIDS.",
+  "location": {
+   "place": "Paris (Pasteur Institute)",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.84,
+   "lng": 2.31
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Françoise Barré-Sinoussi",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Paris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 48.86,
+     "lng": 2.35,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Luc Montagnier",
+    "born": 1932,
+    "died": 2022,
+    "birthplace": {
+     "place": "Chabris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 47.25,
+     "lng": 1.65
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Chabris",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 47.25,
+     "lng": 1.65,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hpv-cervical-cancer",
+  "title": "Human papillomavirus as a cause of cervical cancer",
+  "year": 1983,
+  "yearLabel": "1983–84",
+  "category": "medicine",
+  "summary": "Harald zur Hausen's group found HPV16 and HPV18 DNA in cervical tumours, proving a virus causes most cervical cancer and leading to HPV vaccines.",
+  "location": {
+   "place": "Freiburg im Breisgau",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 47.99,
+   "lng": 7.85
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Harald zur Hausen",
+    "born": 1936,
+    "died": 2023,
+    "birthplace": {
+     "place": "Gelsenkirchen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.51,
+     "lng": 7.1
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Gelsenkirchen",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.51,
+     "lng": 7.1,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "oral-contraceptive-pill",
+  "title": "Combined oral contraceptive pill",
+  "year": 1960,
+  "yearLabel": "1960",
+  "category": "medicine",
+  "summary": "A daily hormone pill that prevents ovulation, developed by Gregory Pincus and Min Chueh Chang with clinician John Rock; approved in the US in 1960, it transformed family planning.",
+  "location": {
+   "place": "Shrewsbury, Massachusetts (Worcester Foundation)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.3,
+   "lng": -71.71
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Gregory Pincus",
+    "born": 1903,
+    "died": 1967,
+    "birthplace": {
+     "place": "Woodbine, New Jersey",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.24,
+     "lng": -74.82
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Russia",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 57.0,
+     "lng": 40.0,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Russian Jewish immigrants in a Jewish farming colony."
+   },
+   {
+    "name": "Min Chueh Chang",
+    "born": 1908,
+    "died": 1991,
+    "birthplace": {
+     "place": "Taiyuan",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 37.87,
+     "lng": 112.55
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Taiyuan",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 37.87,
+     "lng": 112.55,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "heart-transplant",
+  "title": "First human-to-human heart transplant",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "medicine",
+  "summary": "On 3 December 1967 Christiaan Barnard's team at Groote Schuur Hospital transplanted a heart into Louis Washkansky, who lived 18 days; the operation opened the era of transplant surgery.",
+  "location": {
+   "place": "Cape Town (Groote Schuur Hospital)",
+   "country": "South Africa",
+   "iso2": "ZA",
+   "lat": -33.94,
+   "lng": 18.46
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Christiaan Barnard",
+    "born": 1922,
+    "died": 2001,
+    "birthplace": {
+     "place": "Beaufort West",
+     "country": "South Africa",
+     "iso2": "ZA",
+     "lat": -32.35,
+     "lng": 22.58
+    },
+    "ethnicity": "Afrikaner",
+    "heritage": {
+     "place": "Netherlands",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.13,
+     "lng": 5.29,
+     "precision": "country"
+    },
+    "heritageNote": "Afrikaner; paternal line not documented, so the Netherlands, the main origin of Afrikaners, is used."
+   }
+  ]
+ },
+ {
+  "id": "ct-scanner",
+  "title": "X-ray computed tomography (CT scanner)",
+  "year": 1971,
+  "yearLabel": "1963–71",
+  "category": "medicine",
+  "summary": "Allan Cormack worked out the mathematics of reconstructing cross-sections from X-ray projections (1963); Godfrey Hounsfield built the first clinical CT scanner at EMI (1971).",
+  "location": {
+   "place": "Hayes, Middlesex (EMI Central Research Laboratories)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.51,
+   "lng": -0.42
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Godfrey Hounsfield",
+    "born": 1919,
+    "died": 2004,
+    "birthplace": {
+     "place": "Sutton-on-Trent, Nottinghamshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.18,
+     "lng": -0.81
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Sutton-on-Trent, Nottinghamshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.18,
+     "lng": -0.81,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Allan Cormack",
+    "born": 1924,
+    "died": 1998,
+    "birthplace": {
+     "place": "Johannesburg",
+     "country": "South Africa",
+     "iso2": "ZA",
+     "lat": -26.2,
+     "lng": 28.05
+    },
+    "ethnicity": "South African (Scottish descent)",
+    "heritage": {
+     "place": "Wick, Caithness",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 58.44,
+     "lng": -3.09,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Johannesburg to Scottish parents from Wick, Caithness."
+   }
+  ]
+ },
+ {
+  "id": "mri",
+  "title": "Magnetic resonance imaging (MRI)",
+  "year": 1973,
+  "yearLabel": "1971–77",
+  "category": "medicine",
+  "summary": "Imaging the body with magnetic fields and radio waves: Damadian proposed using NMR to detect tumours (1971), Lauterbur produced the first images with field gradients (1973) and Mansfield made scans fast.",
+  "location": {
+   "place": "Stony Brook, New York",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.91,
+   "lng": -73.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Paul Lauterbur",
+    "born": 1929,
+    "died": 2007,
+    "birthplace": {
+     "place": "Sidney, Ohio",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.28,
+     "lng": -84.16
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Peter Mansfield",
+    "born": 1933,
+    "died": 2017,
+    "birthplace": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Raymond Damadian",
+    "born": 1936,
+    "died": 2022,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Armenian American",
+    "heritage": {
+     "place": "Armenia",
+     "country": "Armenia",
+     "iso2": "AM",
+     "lat": 40.07,
+     "lng": 45.04,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal family of Armenian origin."
+   }
+  ]
+ },
+ {
+  "id": "pet-scanner",
+  "title": "Positron emission tomography (PET)",
+  "year": 1975,
+  "yearLabel": "1973–75",
+  "category": "medicine",
+  "summary": "A scanner that maps radioactive tracers in the body to show metabolism and blood flow, developed at Washington University in St. Louis.",
+  "location": {
+   "place": "St. Louis, Missouri (Washington University)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 38.64,
+   "lng": -90.26
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Michel Ter-Pogossian",
+    "born": 1925,
+    "died": 1996,
+    "birthplace": {
+     "place": "Berlin",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.52,
+     "lng": 13.4
+    },
+    "ethnicity": "Armenian",
+    "heritage": {
+     "place": "Armenia",
+     "country": "Armenia",
+     "iso2": "AM",
+     "lat": 40.07,
+     "lng": 45.04,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Berlin to Armenian parents."
+   },
+   {
+    "name": "Michael E. Phelps",
+    "born": 1939,
+    "died": null,
+    "birthplace": {
+     "place": "Cleveland, Ohio",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.5,
+     "lng": -81.69
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "ivf",
+  "title": "In vitro fertilisation (IVF)",
+  "year": 1978,
+  "yearLabel": "1978",
+  "category": "medicine",
+  "summary": "Robert Edwards, Patrick Steptoe and embryologist Jean Purdy achieved the first birth from an egg fertilised outside the body, Louise Brown, on 25 July 1978.",
+  "location": {
+   "place": "Oldham, Greater Manchester",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 53.54,
+   "lng": -2.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Robert Edwards",
+    "born": 1925,
+    "died": 2013,
+    "birthplace": {
+     "place": "Batley, Yorkshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.71,
+     "lng": -1.63
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Batley, Yorkshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.71,
+     "lng": -1.63,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Patrick Steptoe",
+    "born": 1913,
+    "died": 1988,
+    "birthplace": {
+     "place": "Witney, Oxfordshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.78,
+     "lng": -1.49
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Witney, Oxfordshire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.78,
+     "lng": -1.49,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Jean Purdy",
+    "born": 1945,
+    "died": 1985,
+    "birthplace": {
+     "place": "Cambridge",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.21,
+     "lng": 0.12
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Cambridge",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.21,
+     "lng": 0.12,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "low-friction-hip-replacement",
+  "title": "Low-friction total hip replacement",
+  "year": 1962,
+  "yearLabel": "1962",
+  "category": "medicine",
+  "summary": "John Charnley combined a metal femoral head, a polyethylene socket and acrylic bone cement to create a durable artificial hip, the model for modern joint replacement.",
+  "location": {
+   "place": "Wrightington Hospital, near Wigan",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 53.6,
+   "lng": -2.7
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "John Charnley",
+    "born": 1911,
+    "died": 1982,
+    "birthplace": {
+     "place": "Bury, Lancashire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.59,
+     "lng": -2.3
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Bury, Lancashire",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 53.59,
+     "lng": -2.3,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "balloon-angioplasty",
+  "title": "Coronary balloon angioplasty",
+  "year": 1977,
+  "yearLabel": "1977",
+  "category": "medicine",
+  "summary": "Andreas Grüntzig opened a narrowed coronary artery with a balloon catheter in a conscious patient, starting minimally invasive interventional cardiology.",
+  "location": {
+   "place": "Zurich",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 47.38,
+   "lng": 8.54
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Andreas Grüntzig",
+    "born": 1939,
+    "died": 1985,
+    "birthplace": {
+     "place": "Dresden",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.05,
+     "lng": 13.74
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Dresden",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.05,
+     "lng": 13.74,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "coronary-bypass-surgery",
+  "title": "Coronary artery bypass grafting",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "medicine",
+  "summary": "René Favaloro used a vein from the patient's leg to route blood around a blocked coronary artery, standardising bypass surgery as a treatment for heart disease.",
+  "location": {
+   "place": "Cleveland, Ohio (Cleveland Clinic)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 41.5,
+   "lng": -81.62
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "René Favaloro",
+    "born": 1923,
+    "died": 2000,
+    "birthplace": {
+     "place": "La Plata",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -34.92,
+     "lng": -57.95
+    },
+    "ethnicity": "Argentine (Italian descent)",
+    "heritage": {
+     "place": "Salina, Aeolian Islands, Sicily",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 38.56,
+     "lng": 14.87,
+     "precision": "city"
+    },
+    "heritageNote": "Grandson of Sicilian immigrants from the island of Salina."
+   }
+  ]
+ },
+ {
+  "id": "ventricular-assist-device",
+  "title": "Left ventricular assist device",
+  "year": 1966,
+  "yearLabel": "1966",
+  "category": "medicine",
+  "summary": "Michael DeBakey implanted the first successful pump to support a failing heart's left ventricle; he also pioneered arterial grafts and the MASH field-hospital concept.",
+  "location": {
+   "place": "Houston, Texas",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 29.76,
+   "lng": -95.37
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Michael DeBakey",
+    "born": 1908,
+    "died": 2008,
+    "birthplace": {
+     "place": "Lake Charles, Louisiana",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 30.23,
+     "lng": -93.22
+    },
+    "ethnicity": "Lebanese American",
+    "heritage": {
+     "place": "Lebanon",
+     "country": "Lebanon",
+     "iso2": "LB",
+     "lat": 33.85,
+     "lng": 35.86,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Lebanese Christian immigrants."
+   }
+  ]
+ },
+ {
+  "id": "hakim-shunt-valve",
+  "title": "Hakim valve for hydrocephalus",
+  "year": 1966,
+  "yearLabel": "1964–66",
+  "category": "medicine",
+  "summary": "Salomón Hakim described normal-pressure hydrocephalus and designed a one-way valve shunt to drain excess brain fluid, still the basis of hydrocephalus treatment.",
+  "location": {
+   "place": "Bogotá",
+   "country": "Colombia",
+   "iso2": "CO",
+   "lat": 4.71,
+   "lng": -74.07
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Salomón Hakim",
+    "born": 1922,
+    "died": 2011,
+    "birthplace": {
+     "place": "Barranquilla",
+     "country": "Colombia",
+     "iso2": "CO",
+     "lat": 10.96,
+     "lng": -74.8
+    },
+    "ethnicity": "Colombian (Lebanese descent)",
+    "heritage": {
+     "place": "Lebanon",
+     "country": "Lebanon",
+     "iso2": "LB",
+     "lat": 33.85,
+     "lng": 35.86,
+     "precision": "country"
+    },
+    "heritageNote": "Born to a family of Lebanese immigrants."
+   }
+  ]
+ },
+ {
+  "id": "pulse-oximeter",
+  "title": "Pulse oximeter",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "medicine",
+  "summary": "Takuo Aoyagi at Nihon Kohden found that pulsing light absorption at two wavelengths reveals blood oxygen saturation, giving a painless sensor now used in every hospital.",
+  "location": {
+   "place": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lng": 139.69
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Takuo Aoyagi",
+    "born": 1936,
+    "died": 2020,
+    "birthplace": {
+     "place": "Niigata",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 37.92,
+     "lng": 139.04
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Niigata",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 37.92,
+     "lng": 139.04,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "multichannel-cochlear-implant",
+  "title": "Multichannel cochlear implant",
+  "year": 1978,
+  "yearLabel": "1977–78",
+  "category": "medicine",
+  "summary": "Electronic implants that stimulate the auditory nerve at several points, letting profoundly deaf people understand speech; developed by Graeme Clark in Melbourne and the Hochmairs in Vienna.",
+  "location": {
+   "place": "Melbourne",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -37.8,
+   "lng": 144.96
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Graeme Clark",
+    "born": 1935,
+    "died": null,
+    "birthplace": {
+     "place": "Camden, New South Wales",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -34.05,
+     "lng": 150.7
+    },
+    "ethnicity": "Australian",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Ingeborg Hochmair",
+    "born": 1953,
+    "died": null,
+    "birthplace": {
+     "place": "Vienna",
+     "country": "Austria",
+     "iso2": "AT",
+     "lat": 48.21,
+     "lng": 16.37
+    },
+    "ethnicity": "Austrian",
+    "heritage": {
+     "place": "Vienna",
+     "country": "Austria",
+     "iso2": "AT",
+     "lat": 48.21,
+     "lng": 16.37,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "laserphaco-cataract",
+  "title": "Laserphaco cataract removal",
+  "year": 1986,
+  "yearLabel": "1986–88",
+  "category": "medicine",
+  "summary": "Patricia Bath invented a laser probe to vaporise cataracts through a tiny incision, becoming the first African American woman doctor to receive a medical patent (1988).",
+  "location": {
+   "place": "Los Angeles",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.05,
+   "lng": -118.24
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Patricia Bath",
+    "born": 1942,
+    "died": 2019,
+    "birthplace": {
+     "place": "Harlem, New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.81,
+     "lng": -73.95
+    },
+    "ethnicity": "African American (Trinidadian father)",
+    "heritage": {
+     "place": "Trinidad and Tobago",
+     "country": "Trinidad and Tobago",
+     "iso2": "TT",
+     "lat": 10.69,
+     "lng": -61.22,
+     "precision": "country"
+    },
+    "heritageNote": "Father Rupert Bath was an immigrant from Trinidad."
+   }
+  ]
+ },
+ {
+  "id": "soft-contact-lens",
+  "title": "Soft hydrogel contact lens",
+  "year": 1961,
+  "yearLabel": "1961",
+  "category": "medicine",
+  "summary": "Otto Wichterle invented the HEMA hydrogel and, at home with a children's construction kit, spin-cast the first soft contact lenses.",
+  "location": {
+   "place": "Prague",
+   "country": "Czech Republic",
+   "iso2": "CZ",
+   "lat": 50.08,
+   "lng": 14.44
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Otto Wichterle",
+    "born": 1913,
+    "died": 1998,
+    "birthplace": {
+     "place": "Prostějov",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.47,
+     "lng": 17.11
+    },
+    "ethnicity": "Czech",
+    "heritage": {
+     "place": "Prostějov",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.47,
+     "lng": 17.11,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hepatitis-b-virus",
+  "title": "Hepatitis B virus and the first hepatitis B vaccine",
+  "year": 1965,
+  "yearLabel": "1965–69",
+  "category": "medicine",
+  "summary": "Baruch Blumberg found the 'Australia antigen' in blood, which proved to be part of the hepatitis B virus; with Irving Millman he devised a blood-screening test and an early vaccine.",
+  "location": {
+   "place": "Philadelphia",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.95,
+   "lng": -75.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Baruch Blumberg",
+    "born": 1925,
+    "died": 2011,
+    "birthplace": {
+     "place": "Brooklyn, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.68,
+     "lng": -73.94
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "recombinant-hepatitis-b-vaccine",
+  "title": "Recombinant hepatitis B vaccine",
+  "year": 1986,
+  "yearLabel": "1981–86",
+  "category": "medicine",
+  "summary": "Hepatitis B surface protein produced in yeast by Pablo Valenzuela and William Rutter's team became the first vaccine made by genetic engineering, licensed in 1986.",
+  "location": {
+   "place": "San Francisco",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.77,
+   "lng": -122.42
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Pablo Valenzuela",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Santiago",
+     "country": "Chile",
+     "iso2": "CL",
+     "lat": -33.45,
+     "lng": -70.67
+    },
+    "ethnicity": "Chilean",
+    "heritage": {
+     "place": "Santiago",
+     "country": "Chile",
+     "iso2": "CL",
+     "lat": -33.45,
+     "lng": -70.67,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "William J. Rutter",
+    "born": 1928,
+    "died": null,
+    "birthplace": {
+     "place": "Malad City, Idaho",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.19,
+     "lng": -112.25
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "hpv-vaccine",
+  "title": "HPV vaccine technology",
+  "year": 1991,
+  "yearLabel": "1991",
+  "category": "medicine",
+  "summary": "Ian Frazer and Jian Zhou made virus-like particles from HPV proteins that trigger immunity without infection, the basis of vaccines against cervical cancer.",
+  "location": {
+   "place": "Brisbane (University of Queensland)",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -27.5,
+   "lng": 153.01
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ian Frazer",
+    "born": 1953,
+    "died": null,
+    "birthplace": {
+     "place": "Glasgow",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.86,
+     "lng": -4.25
+    },
+    "ethnicity": "Scottish",
+    "heritage": {
+     "place": "Glasgow",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.86,
+     "lng": -4.25,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Jian Zhou",
+    "born": 1957,
+    "died": 1999,
+    "birthplace": {
+     "place": "Hangzhou",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 30.27,
+     "lng": 120.16
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Hangzhou",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 30.27,
+     "lng": 120.16,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "combination-antiretroviral-therapy",
+  "title": "Combination antiretroviral therapy for HIV",
+  "year": 1996,
+  "yearLabel": "1995–96",
+  "category": "medicine",
+  "summary": "David Ho showed HIV replicates furiously from the start of infection and championed hitting it early with several drugs at once, turning AIDS into a manageable disease.",
+  "location": {
+   "place": "New York City",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.71,
+   "lng": -74.01
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "David Ho",
+    "born": 1952,
+    "died": null,
+    "birthplace": {
+     "place": "Taichung",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 24.15,
+     "lng": 120.67
+    },
+    "ethnicity": "Taiwanese (Han Chinese)",
+    "heritage": {
+     "place": "Taichung",
+     "country": "Taiwan",
+     "iso2": "TW",
+     "lat": 24.15,
+     "lng": 120.67,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "modified-nucleoside-mrna",
+  "title": "Nucleoside-modified mRNA",
+  "year": 2005,
+  "yearLabel": "2005",
+  "category": "medicine",
+  "summary": "Katalin Karikó and Drew Weissman found that replacing uridine with pseudouridine stops synthetic mRNA from triggering inflammation, the key to mRNA vaccines.",
+  "location": {
+   "place": "Philadelphia",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.95,
+   "lng": -75.17
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Katalin Karikó",
+    "born": 1955,
+    "died": null,
+    "birthplace": {
+     "place": "Szolnok",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.17,
+     "lng": 20.18
+    },
+    "ethnicity": "Hungarian",
+    "heritage": {
+     "place": "Szolnok",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.17,
+     "lng": 20.18,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Drew Weissman",
+    "born": 1959,
+    "died": null,
+    "birthplace": {
+     "place": "Lexington, Massachusetts",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.45,
+     "lng": -71.23
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "mrna-covid-vaccine",
+  "title": "mRNA COVID-19 vaccine (BioNTech)",
+  "year": 2020,
+  "yearLabel": "2020",
+  "category": "medicine",
+  "summary": "BioNTech, founded by Uğur Şahin and Özlem Türeci, developed with Pfizer the first approved mRNA vaccine, against COVID-19, in under a year.",
+  "location": {
+   "place": "Mainz",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 49.99,
+   "lng": 8.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Uğur Şahin",
+    "born": 1965,
+    "died": null,
+    "birthplace": {
+     "place": "İskenderun",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 36.59,
+     "lng": 36.17
+    },
+    "ethnicity": "Turkish",
+    "heritage": {
+     "place": "İskenderun",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 36.59,
+     "lng": 36.17,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Özlem Türeci",
+    "born": 1967,
+    "died": null,
+    "birthplace": {
+     "place": "Lastrup, Lower Saxony",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.8,
+     "lng": 7.87
+    },
+    "ethnicity": "Turkish German",
+    "heritage": {
+     "place": "Turkey",
+     "country": "Turkey",
+     "iso2": "TR",
+     "lat": 38.96,
+     "lng": 35.24,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Germany to a Turkish physician who had emigrated from Turkey."
+   }
+  ]
+ },
+ {
+  "id": "captopril",
+  "title": "Captopril (ACE inhibitor)",
+  "year": 1975,
+  "yearLabel": "1965–75",
+  "category": "medicine",
+  "summary": "Sérgio Ferreira found blood-pressure-lowering peptides in Brazilian pit-viper venom; Miguel Ondetti and David Cushman at Squibb designed captopril, the first ACE inhibitor drug.",
+  "location": {
+   "place": "Princeton, New Jersey",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.35,
+   "lng": -74.66
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Miguel Ondetti",
+    "born": 1930,
+    "died": 2004,
+    "birthplace": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -34.6,
+     "lng": -58.38
+    },
+    "ethnicity": "Argentine",
+    "heritage": {
+     "place": "Italy",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.87,
+     "lng": 12.57,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Sérgio Ferreira",
+    "born": 1934,
+    "died": 2016,
+    "birthplace": {
+     "place": "Franca, São Paulo",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -20.54,
+     "lng": -47.4
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "title": "Beta blockers (propranolol)",
+  "year": 1964,
+  "yearLabel": "1962–64",
+  "category": "medicine",
+  "summary": "James Black designed drugs that block adrenaline's beta receptors in the heart; propranolol transformed treatment of angina and high blood pressure.",
+  "location": {
+   "place": "Alderley Park, Cheshire (ICI Pharmaceuticals)",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 53.28,
+   "lng": -2.24
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "James Black",
+    "born": 1924,
+    "died": 2010,
+    "birthplace": {
+     "place": "Uddingston",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.82,
+     "lng": -4.08
+    },
+    "ethnicity": "Scottish",
+    "heritage": {
+     "place": "Uddingston",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 55.82,
+     "lng": -4.08,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "oral-rehydration-therapy",
+  "title": "Oral rehydration therapy",
+  "year": 1971,
+  "yearLabel": "1968–71",
+  "category": "medicine",
+  "summary": "A simple salt-sugar solution that lets the gut absorb water. Tested in Dhaka in 1968; in 1971 Dilip Mahalanabis used it in refugee camps, cutting cholera deaths dramatically.",
+  "location": {
+   "place": "Bangaon, West Bengal",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 23.05,
+   "lng": 88.82
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Dilip Mahalanabis",
+    "born": 1934,
+    "died": 2022,
+    "birthplace": {
+     "place": "Kishoreganj",
+     "country": "Bangladesh",
+     "iso2": "BD",
+     "lat": 24.44,
+     "lng": 90.78
+    },
+    "ethnicity": "Bengali",
+    "heritage": {
+     "place": "Kishoreganj",
+     "country": "Bangladesh",
+     "iso2": "BD",
+     "lat": 24.44,
+     "lng": 90.78,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ebola-virus",
+  "title": "Discovery of Ebola virus",
+  "year": 1976,
+  "yearLabel": "1976",
+  "category": "medicine",
+  "summary": "During an outbreak at Yambuku, Zaire, Jean-Jacques Muyembe took the first samples and Peter Piot's team in Antwerp isolated a new virus, named after the nearby Ebola River.",
+  "location": {
+   "place": "Yambuku",
+   "country": "Democratic Republic of the Congo",
+   "iso2": "CD",
+   "lat": 2.82,
+   "lng": 22.22
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Jean-Jacques Muyembe-Tamfum",
+    "born": 1942,
+    "died": null,
+    "birthplace": {
+     "place": "Democratic Republic of the Congo",
+     "country": "Democratic Republic of the Congo",
+     "iso2": "CD",
+     "lat": -4.04,
+     "lng": 21.76
+    },
+    "ethnicity": "Congolese",
+    "heritage": {
+     "place": "Democratic Republic of the Congo",
+     "country": "Democratic Republic of the Congo",
+     "iso2": "CD",
+     "lat": -4.04,
+     "lng": 21.76,
+     "precision": "country"
+    },
+    "heritageNote": "Congolese; exact birthplace not documented in sources checked."
+   },
+   {
+    "name": "Peter Piot",
+    "born": 1949,
+    "died": null,
+    "birthplace": {
+     "place": "Leuven",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.88,
+     "lng": 4.7
+    },
+    "ethnicity": "Belgian (Flemish)",
+    "heritage": {
+     "place": "Leuven",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.88,
+     "lng": 4.7,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "immune-checkpoint-inhibitors",
+  "title": "Cancer immunotherapy by immune checkpoint blockade",
+  "year": 1996,
+  "yearLabel": "1992–96",
+  "category": "medicine",
+  "summary": "Tasuku Honjo discovered the PD-1 receptor (1992) and James Allison showed that blocking CTLA-4 lets the immune system attack tumours (1996), founding checkpoint-inhibitor drugs.",
+  "location": {
+   "place": "Berkeley, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.87,
+   "lng": -122.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "James P. Allison",
+    "born": 1948,
+    "died": null,
+    "birthplace": {
+     "place": "Alice, Texas",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 27.75,
+     "lng": -98.07
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Scotland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 56.49,
+     "lng": -4.2,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Tasuku Honjo",
+    "born": 1942,
+    "died": null,
+    "birthplace": {
+     "place": "Kyoto",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.01,
+     "lng": 135.77
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Kyoto",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.01,
+     "lng": 135.77,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "car-t-cells",
+  "title": "Chimeric antigen receptor (CAR) T cells",
+  "year": 1989,
+  "yearLabel": "1989",
+  "category": "medicine",
+  "summary": "Zelig Eshhar engineered T cells carrying antibody-based receptors that recognise chosen targets, the basis of CAR-T therapies for leukaemia and lymphoma.",
+  "location": {
+   "place": "Rehovot (Weizmann Institute)",
+   "country": "Israel",
+   "iso2": "IL",
+   "lat": 31.91,
+   "lng": 34.81
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Zelig Eshhar",
+    "born": 1941,
+    "died": 2020,
+    "birthplace": {
+     "place": "Rehovot",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.89,
+     "lng": 34.81
+    },
+    "ethnicity": "Israeli Jewish",
+    "heritage": {
+     "place": "Israel",
+     "country": "Israel",
+     "iso2": "IL",
+     "lat": 31.05,
+     "lng": 34.85,
+     "precision": "country"
+    },
+    "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+   }
+  ]
+ }
+]

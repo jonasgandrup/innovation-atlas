@@ -1,0 +1,931 @@
+[
+  {
+    "id": "perspectiva-witelo",
+    "title": "Witelo's Perspectiva",
+    "year": 1270,
+    "yearLabel": "c. 1270–1278",
+    "category": "physics",
+    "summary": "Witelo's ten-book Perspectiva, built on Ibn al-Haytham's optics, covered reflection, refraction, the rainbow and the psychology of vision, and remained Europe's standard optics text until Kepler.",
+    "location": {
+      "place": "Viterbo (papal court)",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 42.42,
+      "lng": 12.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Witelo",
+        "born": 1230,
+        "died": null,
+        "birthplace": {
+          "place": "Silesia, near Legnica",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.21,
+          "lng": 16.16
+        },
+        "ethnicity": "Silesian (Thuringian–Polish)",
+        "heritage": {
+          "place": "Silesia, near Legnica",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.21,
+          "lng": 16.16,
+          "precision": "region"
+        },
+        "heritageNote": "Called himself 'son of Thuringians and Poles': Thuringian German father, Polish mother; born and raised in Silesia."
+      }
+    ]
+  },
+  {
+    "id": "alfonsine-tables",
+    "title": "Alfonsine Tables",
+    "year": 1272,
+    "yearLabel": "c. 1272",
+    "category": "astronomy",
+    "summary": "Compiled in Toledo for Alfonso X of Castile by the Jewish astronomers Isaac ibn Sid and Judah ben Moses, these tables of planetary positions became Europe's standard astronomical tables until the 16th century.",
+    "location": {
+      "place": "Toledo",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 39.86,
+      "lng": -4.02
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alfonso X of Castile",
+        "born": 1221,
+        "died": 1284,
+        "birthplace": {
+          "place": "Toledo",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.86,
+          "lng": -4.02
+        },
+        "ethnicity": "Castilian",
+        "heritage": {
+          "place": "Toledo",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.86,
+          "lng": -4.02,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Isaac ibn Sid",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sephardi Jewish",
+        "heritage": {
+          "place": "Castile (Toledo)",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.86,
+          "lng": -4.02,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish astronomer of Toledo; birthplace and dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "ars-magna-llull",
+    "title": "Ars Magna combinatorial logic",
+    "year": 1274,
+    "yearLabel": "c. 1274",
+    "category": "computing",
+    "summary": "Ramon Llull devised rotating paper discs that mechanically combined basic concepts to generate propositions, a combinatorial 'logic machine' that later inspired Leibniz's ideas about calculation.",
+    "location": {
+      "place": "Palma, Majorca",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 39.57,
+      "lng": 2.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ramon Llull",
+        "born": 1232,
+        "died": 1316,
+        "birthplace": {
+          "place": "Palma, Majorca",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.57,
+          "lng": 2.65
+        },
+        "ethnicity": "Catalan (Majorcan)",
+        "heritage": {
+          "place": "Barcelona",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.39,
+          "lng": 2.17,
+          "precision": "city"
+        },
+        "heritageNote": "Born in newly conquered Majorca to a family from Barcelona."
+      }
+    ]
+  },
+  {
+    "id": "portolan-chart",
+    "title": "Portolan nautical charts",
+    "year": 1275,
+    "yearLabel": "c. 1275",
+    "category": "transport",
+    "summary": "The Carta Pisana, the oldest surviving portolan chart, maps Mediterranean coasts with striking accuracy from compass bearings along a web of rhumb lines, transforming practical navigation.",
+    "location": {
+      "place": "Genoa",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.41,
+      "lng": 8.93
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Genoese chartmakers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian (Genoese)",
+        "heritage": {
+          "place": "Liguria",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.41,
+          "lng": 8.93,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fabriano-papermaking",
+    "title": "Fabriano papermaking and watermarks",
+    "year": 1282,
+    "yearLabel": "c. 1282",
+    "category": "communication",
+    "summary": "Papermakers at Fabriano used water-powered stamping hammers, animal-gelatine sizing and wire watermarks (the earliest known dated 1282), producing strong, cheaper paper that fed Europe's book trade.",
+    "location": {
+      "place": "Fabriano",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.34,
+      "lng": 12.91
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Fabriano papermakers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Marche (Fabriano)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.34,
+          "lng": 12.91,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mechanical-clock-verge",
+    "title": "Mechanical clock with verge escapement",
+    "year": 1283,
+    "yearLabel": "c. 1283–1300",
+    "category": "engineering",
+    "summary": "Weight-driven clocks regulated by a verge-and-foliot escapement appeared in European churches and towns by about 1300; a 1283 clock at Dunstable Priory is a leading candidate for the first.",
+    "location": {
+      "place": "Dunstable Priory",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.89,
+      "lng": -0.52
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Medieval European clockmakers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Western European",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eyeglasses",
+    "title": "Eyeglasses",
+    "year": 1286,
+    "yearLabel": "c. 1286",
+    "category": "medicine",
+    "summary": "Convex lenses mounted in frames to correct presbyopia were invented in or near Pisa; a 1306 sermon by Giordano da Pisa says the art of making them was less than 20 years old.",
+    "location": {
+      "place": "Pisa",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.72,
+      "lng": 10.4
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pisan craftsmen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Tuscany",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "double-entry-bookkeeping",
+    "title": "Double-entry bookkeeping",
+    "year": 1299,
+    "yearLabel": "1299–1300",
+    "category": "everyday",
+    "summary": "Tuscan merchant houses began recording each transaction as matching debit and credit entries; the Farolfi company ledger of 1299–1300 is the earliest surviving complete example of the method.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tuscan merchants",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Tuscany",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anathomia-mondino",
+    "title": "Anathomia, a dissection manual",
+    "year": 1316,
+    "yearLabel": "1316",
+    "category": "biology",
+    "summary": "Mondino de Luzzi's handbook, based on his public dissections of human bodies at Bologna, was the first anatomy text organised around dissection and was used in universities for two centuries.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mondino de Luzzi",
+        "born": 1270,
+        "died": 1326,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "st-albans-clock-wallingford",
+    "title": "St Albans astronomical clock",
+    "year": 1327,
+    "yearLabel": "begun c. 1327",
+    "category": "engineering",
+    "summary": "Abbot Richard of Wallingford designed a large mechanical clock that displayed the motions of the Sun, Moon and stars, including the Moon's phase; he also invented the Albion, an equatorium for planetary positions.",
+    "location": {
+      "place": "St Albans Abbey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -0.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard of Wallingford",
+        "born": 1292,
+        "died": 1336,
+        "birthplace": {
+          "place": "Wallingford",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.6,
+          "lng": -1.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wallingford",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.6,
+          "lng": -1.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jacobs-staff-gersonides",
+    "title": "Jacob's staff (cross-staff)",
+    "year": 1330,
+    "yearLabel": "c. 1330",
+    "category": "astronomy",
+    "summary": "Levi ben Gershon described a graduated staff with a sliding crosspiece for measuring angles between stars; as the cross-staff it became a key navigational instrument for European sailors.",
+    "location": {
+      "place": "Orange, Provence",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.14,
+      "lng": 4.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Levi ben Gershon (Gersonides)",
+        "born": 1288,
+        "died": 1344,
+        "birthplace": {
+          "place": "Bagnols-sur-Cèze",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.16,
+          "lng": 4.62
+        },
+        "ethnicity": "Provençal Jewish",
+        "heritage": {
+          "place": "Bagnols-sur-Cèze",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.16,
+          "lng": 4.62,
+          "precision": "city"
+        },
+        "heritageNote": "From the long-established Jewish community of Provence."
+      }
+    ]
+  },
+  {
+    "id": "mean-speed-theorem",
+    "title": "Mean speed theorem",
+    "year": 1335,
+    "yearLabel": "c. 1335",
+    "category": "physics",
+    "summary": "William Heytesbury and fellow 'Oxford Calculators' at Merton College showed that a uniformly accelerating body covers the same distance as one moving at its mean speed, a rule Galileo later used for falling bodies.",
+    "location": {
+      "place": "Merton College, Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Heytesbury",
+        "born": null,
+        "died": 1372,
+        "birthplace": {
+          "place": "Wiltshire (probably)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.35,
+          "lng": -1.99
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wiltshire, England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.35,
+          "lng": -1.99,
+          "precision": "region"
+        },
+        "heritageNote": "Born before 1313, probably in Wiltshire (diocese of Salisbury)."
+      }
+    ]
+  },
+  {
+    "id": "hourglass",
+    "title": "Hourglass",
+    "year": 1338,
+    "yearLabel": "by 1338",
+    "category": "everyday",
+    "summary": "The sand-glass appears in Ambrogio Lorenzetti's 1338 fresco in Siena, its earliest clear evidence; unaffected by a ship's motion, it was used to time watches and speed measurements at sea.",
+    "location": {
+      "place": "Siena",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.32,
+      "lng": 11.33
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Medieval Italian glassworkers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Tuscany",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "impetus-buridan",
+    "title": "Quantified impetus",
+    "year": 1340,
+    "yearLabel": "c. 1340",
+    "category": "physics",
+    "summary": "Jean Buridan at Paris made impetus proportional to a body's quantity of matter and speed, persisting unless resisted, an idea close to momentum and inertia that he applied to falling bodies and the heavens.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean Buridan",
+        "born": 1301,
+        "died": 1360,
+        "birthplace": {
+          "place": "Béthune",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.53,
+          "lng": 2.64
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Béthune",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.53,
+          "lng": 2.64,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "graphs-oresme",
+    "title": "Graphing qualities and motion",
+    "year": 1350,
+    "yearLabel": "c. 1350",
+    "category": "mathematics",
+    "summary": "Nicole Oresme represented a changing quantity as a figure whose height ('latitude') varies along a base ('longitude'), a precursor of coordinate graphs, and used it to prove the mean speed theorem geometrically.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicole Oresme",
+        "born": 1325,
+        "died": 1382,
+        "birthplace": {
+          "place": "Allemagne (now Fleury-sur-Orne), near Caen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.15,
+          "lng": -0.37
+        },
+        "ethnicity": "French (Norman)",
+        "heritage": {
+          "place": "Allemagne (now Fleury-sur-Orne), near Caen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.15,
+          "lng": -0.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chirurgia-magna-guy-de-chauliac",
+    "title": "Chirurgia Magna",
+    "year": 1363,
+    "yearLabel": "1363",
+    "category": "medicine",
+    "summary": "Guy de Chauliac's 'Great Surgery', written at the papal court in Avignon, systematised surgical knowledge of anatomy, wounds and fractures, with his observations of the Black Death; it was a standard text for two centuries.",
+    "location": {
+      "place": "Avignon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.95,
+      "lng": 4.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guy de Chauliac",
+        "born": 1300,
+        "died": 1368,
+        "birthplace": {
+          "place": "Chaulhac, Lozère",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.93,
+          "lng": 3.27
+        },
+        "ethnicity": "French (Occitan)",
+        "heritage": {
+          "place": "Chaulhac, Lozère",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.93,
+          "lng": 3.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "astrarium-dondi",
+    "title": "Astrarium planetary clock",
+    "year": 1364,
+    "yearLabel": "1348–1364",
+    "category": "engineering",
+    "summary": "Giovanni de' Dondi spent 16 years building the Astrarium, a weight-driven clock with seven dials showing the Sun, Moon and five planets, using elliptical gears for the irregular motions of the Moon and Mercury.",
+    "location": {
+      "place": "Padua",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.41,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giovanni de' Dondi",
+        "born": 1330,
+        "died": 1388,
+        "birthplace": {
+          "place": "Chioggia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.22,
+          "lng": 12.28
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Chioggia",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.22,
+          "lng": 12.28,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "catalan-atlas",
+    "title": "Catalan Atlas",
+    "year": 1375,
+    "yearLabel": "1375",
+    "category": "communication",
+    "summary": "Abraham Cresques and his son Jehuda produced in Majorca a six-panel world map combining portolan-style coastlines with up-to-date information on Asia and Africa, including Mansa Musa of Mali.",
+    "location": {
+      "place": "Palma, Majorca",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 39.57,
+      "lng": 2.65
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Abraham Cresques",
+        "born": 1325,
+        "died": 1387,
+        "birthplace": {
+          "place": "Palma, Majorca",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.57,
+          "lng": 2.65
+        },
+        "ethnicity": "Sephardi Jewish (Majorcan)",
+        "heritage": {
+          "place": "Palma, Majorca",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.57,
+          "lng": 2.65,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jehuda Cresques",
+        "born": 1350,
+        "died": null,
+        "birthplace": {
+          "place": "Palma, Majorca",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.57,
+          "lng": 2.65
+        },
+        "ethnicity": "Sephardi Jewish (Majorcan)",
+        "heritage": {
+          "place": "Palma, Majorca",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.57,
+          "lng": 2.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quarantine-ragusa",
+    "title": "Quarantine",
+    "year": 1377,
+    "yearLabel": "1377",
+    "category": "medicine",
+    "summary": "The Republic of Ragusa decreed in 1377 that arrivals from plague areas must spend 30 days isolated before entering the city, the first known legal quarantine; Venice opened a permanent lazaretto in 1423.",
+    "location": {
+      "place": "Ragusa (now Dubrovnik)",
+      "country": "Croatia",
+      "iso2": "HR",
+      "lat": 42.65,
+      "lng": 18.09
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Republic of Ragusa (Ragusans)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ragusan (Croatian/Dalmatian)",
+        "heritage": {
+          "place": "Dubrovnik, Dalmatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 42.65,
+          "lng": 18.09,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "czech-diacritics-hus",
+    "title": "Czech diacritic orthography",
+    "year": 1406,
+    "yearLabel": "c. 1406–1412",
+    "category": "communication",
+    "summary": "The treatise De orthographia bohemica, attributed to Jan Hus, replaced letter clusters with diacritics (the háček and čárka) so each Czech sound had its own letter; the system spread to other Slavic and Baltic languages.",
+    "location": {
+      "place": "Prague",
+      "country": "Czechia",
+      "iso2": "CZ",
+      "lat": 50.08,
+      "lng": 14.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Hus",
+        "born": 1372,
+        "died": 1415,
+        "birthplace": {
+          "place": "Husinec, Bohemia",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 49.05,
+          "lng": 13.99
+        },
+        "ethnicity": "Czech",
+        "heritage": {
+          "place": "Husinec, Bohemia",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 49.05,
+          "lng": 13.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "linear-perspective-brunelleschi",
+    "title": "Linear perspective",
+    "year": 1415,
+    "yearLabel": "c. 1415",
+    "category": "mathematics",
+    "summary": "Filippo Brunelleschi demonstrated geometrically correct linear perspective with a painted panel of the Florence Baptistery viewed through a hole and mirror; Alberti codified the method in 1435.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Filippo Brunelleschi",
+        "born": 1377,
+        "died": 1446,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "florence-cathedral-dome",
+    "title": "Dome of Florence Cathedral",
+    "year": 1436,
+    "yearLabel": "1420–1436",
+    "category": "engineering",
+    "summary": "Brunelleschi raised the octagonal dome of Florence Cathedral, about 45 m across, without full centring, using a double shell, herringbone brickwork and new ox-powered hoists with reversible gearing.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Filippo Brunelleschi",
+        "born": 1377,
+        "died": 1446,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "caravel",
+    "title": "Exploration caravel",
+    "year": 1440,
+    "yearLabel": "c. 1440s",
+    "category": "transport",
+    "summary": "Portuguese shipwrights adapted light, lateen-rigged caravels that could sail close to the wind, letting expeditions sponsored by Prince Henry push down the West African coast and return against the trade winds.",
+    "location": {
+      "place": "Lagos, Algarve",
+      "country": "Portugal",
+      "iso2": "PT",
+      "lat": 37.1,
+      "lng": -8.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Portuguese shipwrights",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Portuguese",
+        "heritage": {
+          "place": "Algarve",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 37.1,
+          "lng": -8.67,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "printing-press",
+    "title": "Movable-type printing press",
+    "year": 1440,
+    "yearLabel": "c. 1440",
+    "category": "communication",
+    "summary": "A screw press with reusable cast-metal type and oil-based ink that made mass production of books possible, spreading literacy and ideas across Europe.",
+    "location": {
+      "place": "Mainz",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.99,
+      "lng": 8.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Gutenberg",
+        "born": 1400,
+        "died": 1468,
+        "birthplace": {
+          "place": "Mainz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.99,
+          "lng": 8.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mainz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.99,
+          "lng": 8.27,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "bordeaux-mixture",
+    "title": "Bordeaux mixture",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "agriculture",
+    "summary": "Pierre-Marie-Alexis Millardet found that a copper sulfate and lime spray protected grapevines from downy mildew. It was one of the first widely used fungicides and is still used in organic farming.",
+    "location": {
+      "place": "Bordeaux",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.84,
+      "lng": -0.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre-Marie-Alexis Millardet",
+        "born": 1838,
+        "died": 1902,
+        "birthplace": {
+          "place": "Montmirey-la-Ville, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.22,
+          "lng": 5.54
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montmirey-la-Ville, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.22,
+          "lng": 5.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hall-heroult-process",
+    "title": "Hall–Héroult process",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "chemistry",
+    "summary": "Charles Martin Hall and Paul Héroult independently found how to make aluminium by electrolysis of alumina dissolved in molten cryolite. It turned aluminium from a precious metal into a cheap one.",
+    "location": {
+      "place": "Oberlin, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.29,
+      "lng": -82.22
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Martin Hall",
+        "born": 1863,
+        "died": 1914,
+        "birthplace": {
+          "place": "Thompson, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.68,
+          "lng": -81.05
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Paul Héroult",
+        "born": 1863,
+        "died": 1914,
+        "birthplace": {
+          "place": "Thury-Harcourt, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.98,
+          "lng": -0.47
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Thury-Harcourt, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.98,
+          "lng": -0.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dishwasher",
+    "title": "Mechanical dishwasher",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "everyday",
+    "summary": "Josephine Cochrane patented a dishwasher in which a motor turned a wheel of wire racks while hot soapy water sprayed the dishes. Her company later became part of KitchenAid.",
+    "location": {
+      "place": "Shelbyville, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.41,
+      "lng": -88.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Josephine Cochrane",
+        "born": 1839,
+        "died": 1913,
+        "birthplace": {
+          "place": "Ashtabula County, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.87,
+          "lng": -80.79
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal (Garis) line not documented; heritage follows her mother's line, English colonial kin of steamboat pioneer John Fitch."
+      }
+    ]
+  },
+  {
+    "id": "dry-cell-battery",
+    "title": "Dry cell battery",
+    "year": 1886,
+    "yearLabel": "1886–1887",
+    "category": "energy",
+    "summary": "Carl Gassner patented a zinc–carbon cell with a paste electrolyte instead of a liquid, and Sakizō Yai developed one independently in Tokyo. Dry cells made portable batteries practical.",
+    "location": {
+      "place": "Mainz",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.99,
+      "lng": 8.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carl Gassner",
+        "born": 1855,
+        "died": 1942,
+        "birthplace": {
+          "place": "Mainz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.99,
+          "lng": 8.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mainz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.99,
+          "lng": 8.27,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sakizō Yai",
+        "born": 1864,
+        "died": 1927,
+        "birthplace": {
+          "place": "Nagaoka, Echigo Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 37.45,
+          "lng": 138.85
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nagaoka, Echigo Province",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 37.45,
+          "lng": 138.85,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "legume-nitrogen-fixation",
+    "title": "Nitrogen fixation by legumes",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "agriculture",
+    "summary": "Hermann Hellriegel and Hermann Wilfarth showed that peas and other legumes obtain nitrogen from the air through bacteria in their root nodules, explaining how legumes enrich soil.",
+    "location": {
+      "place": "Bernburg, Anhalt",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.79,
+      "lng": 11.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Hellriegel",
+        "born": 1831,
+        "died": 1895,
+        "birthplace": {
+          "place": "Mausitz, near Pegau, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.16,
+          "lng": 12.27
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mausitz, near Pegau, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.16,
+          "lng": 12.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "induction-railway-telegraph",
+    "title": "Induction railway telegraph",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "communication",
+    "summary": "Granville Woods patented a telegraph that let moving trains communicate with stations and each other by induction, improving safety. He received more than 50 patents, many for electric railways.",
+    "location": {
+      "place": "Cincinnati, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.1,
+      "lng": -84.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Granville Woods",
+        "born": 1856,
+        "died": 1910,
+        "birthplace": {
+          "place": "Columbus, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.96,
+          "lng": -83.0
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gramophone",
+    "title": "Gramophone (flat disc record)",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "communication",
+    "summary": "Emile Berliner patented the gramophone, which recorded sound as a lateral groove on a flat disc. Discs could be mass-produced from a master and eventually replaced Edison's cylinders.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emile Berliner",
+        "born": 1851,
+        "died": 1929,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish; emigrated to the United States in 1870."
+      }
+    ]
+  },
+  {
+    "id": "michelson-morley-experiment",
+    "title": "Michelson–Morley experiment",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "physics",
+    "summary": "Albert Michelson and Edward Morley used an interferometer to look for Earth's motion through the supposed luminiferous ether and found none, a result later explained by Einstein's special relativity.",
+    "location": {
+      "place": "Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Albert A. Michelson",
+        "born": 1852,
+        "died": 1931,
+        "birthplace": {
+          "place": "Strelno (now Strzelno)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.63,
+          "lng": 18.17
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Strelno (now Strzelno)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.63,
+          "lng": 18.17,
+          "precision": "city"
+        },
+        "heritageNote": "Jewish family of Prussian Poland; emigrated to the United States as a child."
+      },
+      {
+        "name": "Edward W. Morley",
+        "born": 1838,
+        "died": 1923,
+        "birthplace": {
+          "place": "Newark, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.74,
+          "lng": -74.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "radio-waves-hertz",
+    "title": "Electromagnetic (radio) waves",
+    "year": 1887,
+    "yearLabel": "1886–1888",
+    "category": "physics",
+    "summary": "Heinrich Hertz generated and detected electromagnetic waves with a spark-gap apparatus, confirming Maxwell's theory and showing they reflect and refract like light. They became the basis of radio.",
+    "location": {
+      "place": "Karlsruhe",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.01,
+      "lng": 8.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heinrich Hertz",
+        "born": 1857,
+        "died": 1894,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German (paternal Jewish ancestry)",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemosynthesis",
+    "title": "Chemosynthesis",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "biology",
+    "summary": "Sergei Winogradsky found that some bacteria get energy by oxidising inorganic compounds such as hydrogen sulfide rather than from light or organic food, a mode of life now called chemosynthesis.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.57,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sergei Winogradsky",
+        "born": 1856,
+        "died": 1953,
+        "birthplace": {
+          "place": "Kiev (now Kyiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52
+        },
+        "ethnicity": "Ukrainian-born Russian",
+        "heritage": {
+          "place": "Kiev (now Kyiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a wealthy family in Kiev, Russian Empire (now Kyiv, Ukraine)."
+      }
+    ]
+  },
+  {
+    "id": "ac-induction-motor",
+    "title": "AC induction motor",
+    "year": 1888,
+    "yearLabel": "1885–1888",
+    "category": "energy",
+    "summary": "Galileo Ferraris and Nikola Tesla independently invented motors driven by a rotating magnetic field from polyphase alternating current. Tesla's 1888 patents, licensed to Westinghouse, helped AC power prevail.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nikola Tesla",
+        "born": 1856,
+        "died": 1943,
+        "birthplace": {
+          "place": "Smiljan, Lika",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 44.56,
+          "lng": 15.31
+        },
+        "ethnicity": "Serbian",
+        "heritage": {
+          "place": "Serbia",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 44.02,
+          "lng": 21.01,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic Serb born in Smiljan in the Austrian Military Frontier (now Croatia); emigrated to the US in 1884."
+      },
+      {
+        "name": "Galileo Ferraris",
+        "born": 1847,
+        "died": 1897,
+        "birthplace": {
+          "place": "Livorno Vercellese (now Livorno Ferraris)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.28,
+          "lng": 8.08
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Livorno Vercellese (now Livorno Ferraris)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.28,
+          "lng": 8.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pneumatic-tyre",
+    "title": "Pneumatic tyre",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "transport",
+    "summary": "Belfast veterinarian John Boyd Dunlop made an air-filled tyre for his son's tricycle and patented it in 1888. Pneumatic tyres were rapidly adopted for bicycles and then cars.",
+    "location": {
+      "place": "Belfast",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.6,
+      "lng": -5.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Boyd Dunlop",
+        "born": 1840,
+        "died": 1921,
+        "birthplace": {
+          "place": "Dreghorn, Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.61,
+          "lng": -4.62
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Dreghorn, Ayrshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.61,
+          "lng": -4.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kodak-roll-film-camera",
+    "title": "Kodak roll-film camera",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "communication",
+    "summary": "George Eastman's Kodak camera came loaded with roll film for 100 pictures; owners sent it back for processing under the slogan 'You press the button, we do the rest', bringing photography to amateurs.",
+    "location": {
+      "place": "Rochester, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.16,
+      "lng": -77.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Eastman",
+        "born": 1854,
+        "died": 1932,
+        "birthplace": {
+          "place": "Waterville, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.93,
+          "lng": -75.38
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "first-long-distance-car-journey",
+    "title": "First long-distance car journey",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "transport",
+    "summary": "Bertha Benz drove her husband's Motorwagen about 106 km from Mannheim to Pforzheim with her two sons, the first long-distance car trip. It publicised the car and led to practical improvements.",
+    "location": {
+      "place": "Mannheim",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.49,
+      "lng": 8.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bertha Benz",
+        "born": 1849,
+        "died": 1944,
+        "birthplace": {
+          "place": "Pforzheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.89,
+          "lng": 8.7
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Pforzheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.89,
+          "lng": 8.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "roundhay-garden-scene",
+    "title": "Roundhay Garden Scene",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "communication",
+    "summary": "Louis Le Prince filmed a few seconds of people walking in a Leeds garden with his single-lens camera, the oldest surviving motion picture. He vanished in 1890 before showing his work publicly.",
+    "location": {
+      "place": "Leeds",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.8,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Le Prince",
+        "born": 1841,
+        "died": 1890,
+        "birthplace": {
+          "place": "Metz",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.12,
+          "lng": 6.18
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Metz",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.12,
+          "lng": 6.18,
+          "precision": "city"
+        },
+        "heritageNote": "Disappeared in 1890 and was later declared dead."
+      }
+    ]
+  },
+  {
+    "id": "horsehead-nebula",
+    "title": "Horsehead Nebula and star classification",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "astronomy",
+    "summary": "Williamina Fleming, a former maid hired as a Harvard 'computer', found the Horsehead Nebula on a photographic plate in 1888. She catalogued over 10,000 stars and helped devise a system of stellar classification.",
+    "location": {
+      "place": "Harvard College Observatory, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.38,
+      "lng": -71.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Williamina Fleming",
+        "born": 1857,
+        "died": 1911,
+        "birthplace": {
+          "place": "Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.46,
+          "lng": -2.97
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.46,
+          "lng": -2.97,
+          "precision": "city"
+        },
+        "heritageNote": "Scottish-born; emigrated to the United States in 1878."
+      }
+    ]
+  },
+  {
+    "id": "neuron-doctrine",
+    "title": "Neuron doctrine",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "biology",
+    "summary": "Using Golgi's silver stain, Santiago Ramón y Cajal showed that the nervous system is made of separate nerve cells rather than a continuous network, the foundation of modern neuroscience.",
+    "location": {
+      "place": "Barcelona",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 41.39,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Santiago Ramón y Cajal",
+        "born": 1852,
+        "died": 1934,
+        "birthplace": {
+          "place": "Petilla de Aragón, Navarre",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.47,
+          "lng": -1.11
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Petilla de Aragón, Navarre",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.47,
+          "lng": -1.11,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babesia",
+    "title": "Babesia blood parasites",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "medicine",
+    "summary": "Victor Babeș identified microorganisms inside the red blood cells of cattle with bloody urine; the genus Babesia was named after him. These tick-borne parasites also infect humans.",
+    "location": {
+      "place": "Bucharest",
+      "country": "Romania",
+      "iso2": "RO",
+      "lat": 44.43,
+      "lng": 26.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Victor Babeș",
+        "born": 1854,
+        "died": 1926,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Romanian",
+        "heritage": {
+          "place": "Banat region",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 45.75,
+          "lng": 21.23,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Vienna to a Romanian father from the Banat; worked in Bucharest."
+      }
+    ]
+  },
+  {
+    "id": "tabulating-machine",
+    "title": "Electric tabulating machine",
+    "year": 1889,
+    "yearLabel": "1889–1890",
+    "category": "computing",
+    "summary": "Herman Hollerith's machine read punched cards electrically to count data, and processed the 1890 US census far faster than hand counting. His company later became part of IBM.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Herman Hollerith",
+        "born": 1860,
+        "died": 1929,
+        "birthplace": {
+          "place": "Buffalo, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.89,
+          "lng": -78.88
+        },
+        "ethnicity": "American (German parents)",
+        "heritage": {
+          "place": "Großfischlingen, Palatinate",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.3,
+          "lng": 8.18,
+          "precision": "city"
+        },
+        "heritageNote": "Son of German immigrants from Großfischlingen in the Palatinate."
+      }
+    ]
+  },
+  {
+    "id": "eiffel-tower",
+    "title": "Eiffel Tower",
+    "year": 1889,
+    "yearLabel": "1889",
+    "category": "engineering",
+    "summary": "Gustave Eiffel's company built a 300-metre wrought-iron lattice tower for the 1889 Paris Exposition. It was the tallest structure in the world until 1930.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gustave Eiffel",
+        "born": 1832,
+        "died": 1923,
+        "birthplace": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal family (originally Bönickhausen) came from the German Eifel region in the early 1700s."
+      }
+    ]
+  },
+  {
+    "id": "serum-antitoxin-therapy",
+    "title": "Antitoxin serum therapy",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "medicine",
+    "summary": "Emil von Behring and Kitasato Shibasaburō showed that serum from animals immunised against diphtheria or tetanus toxin could protect others. Diphtheria antitoxin soon saved many children's lives.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Emil von Behring",
+        "born": 1854,
+        "died": 1917,
+        "birthplace": {
+          "place": "Hansdorf, West Prussia (now Ławice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.6,
+          "lng": 19.6
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hansdorf, West Prussia (now Ławice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.6,
+          "lng": 19.6,
+          "precision": "city"
+        },
+        "heritageNote": "Hansdorf was then in West Prussia; now Ławice, Poland."
+      },
+      {
+        "name": "Kitasato Shibasaburō",
+        "born": 1853,
+        "died": 1931,
+        "birthplace": {
+          "place": "Oguni, Higo Province (now Kumamoto)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.12,
+          "lng": 131.07
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Oguni, Higo Province (now Kumamoto)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.12,
+          "lng": 131.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chaos-three-body-problem",
+    "title": "Chaos in the three-body problem",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "mathematics",
+    "summary": "In a prize memoir on the three-body problem, Henri Poincaré found that tiny changes in starting conditions can produce very different orbits, the first glimpse of what is now called chaos theory.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Poincaré",
+        "born": 1854,
+        "died": 1912,
+        "birthplace": {
+          "place": "Nancy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 6.18
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Nancy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 6.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lilienthal-gliders",
+    "title": "Repeated controlled glider flights",
+    "year": 1891,
+    "yearLabel": "1891–1896",
+    "category": "transport",
+    "summary": "Otto Lilienthal made about 2,000 flights in hang gliders of his own design near Berlin, publishing his data and photographs. His work directly influenced the Wright brothers.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Lilienthal",
+        "born": 1848,
+        "died": 1896,
+        "birthplace": {
+          "place": "Anklam, Pomerania",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.86,
+          "lng": 13.69
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Anklam, Pomerania",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.86,
+          "lng": 13.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fingerprint-identification",
+    "title": "Fingerprint identification",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "everyday",
+    "summary": "Police official Juan Vucetich created a fingerprint filing system in La Plata, Argentina, and in 1892 a bloody fingerprint solved a murder, the first criminal case solved by fingerprints.",
+    "location": {
+      "place": "La Plata, Buenos Aires Province",
+      "country": "Argentina",
+      "iso2": "AR",
+      "lat": -34.92,
+      "lng": -57.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Juan Vucetich",
+        "born": 1858,
+        "died": 1925,
+        "birthplace": {
+          "place": "Lesina (now Hvar), Dalmatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.17,
+          "lng": 16.44
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Lesina (now Hvar), Dalmatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.17,
+          "lng": 16.44,
+          "precision": "city"
+        },
+        "heritageNote": "Born on Hvar (Lesina) in Dalmatia; emigrated to Argentina in 1884."
+      }
+    ]
+  },
+  {
+    "id": "basketball",
+    "title": "Basketball",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "everyday",
+    "summary": "Canadian-born physical education teacher James Naismith devised basketball at the YMCA training school in Springfield, Massachusetts, as an indoor winter game, using peach baskets as goals.",
+    "location": {
+      "place": "Springfield, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.1,
+      "lng": -72.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Naismith",
+        "born": 1861,
+        "died": 1939,
+        "birthplace": {
+          "place": "Ramsay Township, near Almonte, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.23,
+          "lng": -76.19
+        },
+        "ethnicity": "Canadian (Scottish parents)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Both parents were immigrants from Scotland."
+      }
+    ]
+  },
+  {
+    "id": "java-man",
+    "title": "Java Man (Homo erectus)",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "biology",
+    "summary": "Eugène Dubois found a skull cap and thigh bone at Trinil on Java, which he named Pithecanthropus erectus. Now classed as Homo erectus, it was the first early human fossil found outside Europe.",
+    "location": {
+      "place": "Trinil, Solo River, Java",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "lat": -7.38,
+      "lng": 111.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugène Dubois",
+        "born": 1858,
+        "died": 1940,
+        "birthplace": {
+          "place": "Eijsden, Limburg",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 50.77,
+          "lng": 5.72
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Eijsden, Limburg",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 50.77,
+          "lng": 5.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-viruses",
+    "title": "Discovery of viruses",
+    "year": 1892,
+    "yearLabel": "1892–1898",
+    "category": "biology",
+    "summary": "Dmitri Ivanovsky showed in 1892 that tobacco mosaic disease passes through filters that trap bacteria; Martinus Beijerinck concluded in 1898 that it was a new kind of agent, which he called a virus.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dmitri Ivanovsky",
+        "born": 1864,
+        "died": 1920,
+        "birthplace": {
+          "place": "Nizy, Gdov district",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.74,
+          "lng": 27.82
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Nizy, Gdov district",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.74,
+          "lng": 27.82,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Martinus Beijerinck",
+        "born": 1851,
+        "died": 1931,
+        "birthplace": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cholera-vaccine",
+    "title": "Cholera vaccine",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "medicine",
+    "summary": "At the Pasteur Institute in Paris, Waldemar Haffkine developed the first effective cholera vaccine and tested it on himself in 1892; he then vaccinated tens of thousands of people in India.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Waldemar Haffkine",
+        "born": 1860,
+        "died": 1930,
+        "birthplace": {
+          "place": "Odessa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Odessa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vacuum-flask",
+    "title": "Vacuum flask",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "physics",
+    "summary": "James Dewar made a double-walled glass vessel with a vacuum between the walls to store liquefied gases. Commercialised by others as the Thermos, it became an everyday way to keep drinks hot or cold.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Dewar",
+        "born": 1842,
+        "died": 1923,
+        "birthplace": {
+          "place": "Kincardine, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.07,
+          "lng": -3.72
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Kincardine, Fife",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.07,
+          "lng": -3.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "diesel-engine",
+    "title": "Diesel engine",
+    "year": 1893,
+    "yearLabel": "1893–1897",
+    "category": "energy",
+    "summary": "Rudolf Diesel patented an engine in which fuel ignites from the heat of highly compressed air. Developed at Augsburg, it first ran in 1893 and worked efficiently by 1897; diesels are more efficient than petrol engines.",
+    "location": {
+      "place": "Augsburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.37,
+      "lng": 10.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf Diesel",
+        "born": 1858,
+        "died": 1913,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Augsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.37,
+          "lng": 10.9,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Paris to Bavarian parents from Augsburg."
+      }
+    ]
+  },
+  {
+    "id": "spray-carburettor",
+    "title": "Spray carburettor",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "transport",
+    "summary": "János Csonka and Donát Bánki patented a spray-nozzle carburettor in Hungary in February 1893, months before Wilhelm Maybach's similar design. It mixed fuel and air reliably for internal combustion engines.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "János Csonka",
+        "born": 1852,
+        "died": 1939,
+        "birthplace": {
+          "place": "Szeged",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 46.25,
+          "lng": 20.15
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Szeged",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 46.25,
+          "lng": 20.15,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Donát Bánki",
+        "born": 1859,
+        "died": 1922,
+        "birthplace": {
+          "place": "Bakonybánk",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.48,
+          "lng": 17.91
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Bakonybánk",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.48,
+          "lng": 17.91,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "telefon-hirmondo",
+    "title": "Telefon Hírmondó",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "communication",
+    "summary": "Tivadar Puskás launched the Telefon Hírmondó in Budapest, a news and entertainment service delivered to subscribers' homes over telephone lines, a forerunner of radio broadcasting.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tivadar Puskás",
+        "born": 1844,
+        "died": 1893,
+        "birthplace": {
+          "place": "Pest (now Budapest)",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.05
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Pest (now Budapest)",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.05,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kinetoscope",
+    "title": "Kinetoscope",
+    "year": 1893,
+    "yearLabel": "1891–1893",
+    "category": "communication",
+    "summary": "W. K. L. Dickson developed the Kinetoscope and its film camera in Edison's laboratory. The peephole viewer showed short films on 35 mm celluloid strips, a width that remains a film standard.",
+    "location": {
+      "place": "West Orange, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.8,
+      "lng": -74.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Kennedy Laurie Dickson",
+        "born": 1860,
+        "died": 1935,
+        "birthplace": {
+          "place": "Le Minihic-sur-Rance, Brittany",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.58,
+          "lng": -2.02
+        },
+        "ethnicity": "British (Scottish father)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Brittany to Scottish artist James Waite Dickson; joined Edison in 1883."
+      },
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s."
+      }
+    ]
+  },
+  {
+    "id": "cultured-pearl",
+    "title": "Cultured pearl",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "agriculture",
+    "summary": "Mikimoto Kōkichi produced cultured semi-spherical pearls in 1893 by inserting irritants into pearl oysters at Toba, founding the cultured pearl industry.",
+    "location": {
+      "place": "Toba, Shima Province (now Mie)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.48,
+      "lng": 136.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikimoto Kōkichi",
+        "born": 1858,
+        "died": 1954,
+        "birthplace": {
+          "place": "Toba, Shima Province (now Mie)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.48,
+          "lng": 136.84
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Toba, Shima Province (now Mie)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.48,
+          "lng": 136.84,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "box-kite",
+    "title": "Box kite",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "transport",
+    "summary": "Lawrence Hargrave invented the cellular box kite, whose stable lifting structure influenced early aircraft. In 1894 at Stanwell Park he was lifted off the ground by a train of four kites.",
+    "location": {
+      "place": "Stanwell Park, New South Wales",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -34.23,
+      "lng": 150.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lawrence Hargrave",
+        "born": 1850,
+        "died": 1915,
+        "birthplace": {
+          "place": "Greenwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": 0.0
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Greenwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": 0.0,
+          "precision": "city"
+        },
+        "heritageNote": "English-born; emigrated to Australia in 1865."
+      }
+    ]
+  },
+  {
+    "id": "ac-circuit-phasor-analysis",
+    "title": "Complex-number AC circuit analysis",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "energy",
+    "summary": "Charles Proteus Steinmetz presented a method of calculating alternating-current circuits using complex numbers at the 1893 International Electrical Congress in Chicago, making AC system design practical.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Proteus Steinmetz",
+        "born": 1865,
+        "died": 1923,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.04
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.04,
+          "precision": "city"
+        },
+        "heritageNote": "Breslau was then in Prussian Silesia (now Wrocław, Poland); emigrated to the US in 1889."
+      }
+    ]
+  },
+  {
+    "id": "algebraic-machine",
+    "title": "Algebraic machine",
+    "year": 1893,
+    "yearLabel": "1893–1895",
+    "category": "computing",
+    "summary": "Leonardo Torres Quevedo designed analogue machines that solved polynomial equations mechanically, presented in Madrid and Paris from 1893. He later built an early chess-playing automaton.",
+    "location": {
+      "place": "Madrid",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 40.42,
+      "lng": -3.7
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonardo Torres Quevedo",
+        "born": 1852,
+        "died": 1936,
+        "birthplace": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.17,
+          "lng": -4.05
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Santa Cruz de Iguña, Cantabria",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.17,
+          "lng": -4.05,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pericardium-surgery",
+    "title": "Pericardium repair surgery",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "medicine",
+    "summary": "At Provident Hospital in Chicago, which he founded in 1891, Daniel Hale Williams repaired the pericardium of a stabbing victim in 1893, among the first successful operations on the heart's lining.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Hale Williams",
+        "born": 1856,
+        "died": 1931,
+        "birthplace": {
+          "place": "Hollidaysburg, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.43,
+          "lng": -78.39
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "Of mixed African, Scots-Irish and Native American ancestry."
+      }
+    ]
+  },
+  {
+    "id": "noble-gases",
+    "title": "Noble gases",
+    "year": 1894,
+    "yearLabel": "1894–1898",
+    "category": "chemistry",
+    "summary": "Lord Rayleigh and William Ramsay discovered argon in 1894; Ramsay then found helium on Earth and, with Morris Travers, neon, krypton and xenon, adding a new group to the periodic table.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John William Strutt, Lord Rayleigh",
+        "born": 1842,
+        "died": 1919,
+        "birthplace": {
+          "place": "Langford Grove, Maldon, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": 0.67
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Langford Grove, Maldon, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": 0.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "William Ramsay",
+        "born": 1852,
+        "died": 1916,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plague-bacterium",
+    "title": "Plague bacterium",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "medicine",
+    "summary": "During the 1894 Hong Kong epidemic, Alexandre Yersin identified the bacterium that causes plague, now Yersinia pestis; Kitasato Shibasaburō reported a bacterium there at the same time.",
+    "location": {
+      "place": "Hong Kong",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 22.28,
+      "lng": 114.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexandre Yersin",
+        "born": 1863,
+        "died": 1943,
+        "birthplace": {
+          "place": "Aubonne, Vaud",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.49,
+          "lng": 6.39
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Aubonne, Vaud",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.49,
+          "lng": 6.39,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Kitasato Shibasaburō",
+        "born": 1853,
+        "died": 1931,
+        "birthplace": {
+          "place": "Oguni, Higo Province (now Kumamoto)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.12,
+          "lng": 131.07
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Oguni, Higo Province (now Kumamoto)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.12,
+          "lng": 131.07,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

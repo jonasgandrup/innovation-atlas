@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# packaged static artifact and source archives (rebuild with `npm run artifact`)
+/artifact/
+/artifact-files.json
+*.tar.gz

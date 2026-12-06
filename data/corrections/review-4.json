@@ -1,0 +1,156 @@
+[
+  {
+    "id": "grid-cells",
+    "person": "Edvard Moser",
+    "set": {
+      "ethnicity": "Norwegian (German parents)",
+      "heritage": {
+        "place": "Germany",
+        "country": "Germany",
+        "iso2": "DE",
+        "lat": 51.17,
+        "lng": 10.45,
+        "precision": "country"
+      },
+      "heritageNote": "Born in Ålesund to German immigrant parents; his father was a pipe-organ builder."
+    },
+    "reason": "Moser's parents (Eduard Paul Moser and Ingeborg Herholz) were German immigrants to Norway (Nobel biography, Wikipedia); child of immigrants -> parents' homeland."
+  },
+  {
+    "id": "taxol",
+    "person": "Mansukh C. Wani",
+    "set": {
+      "born": 1925,
+      "ethnicity": "Indian",
+      "birthplace": {
+        "place": "Nandurbar",
+        "country": "India",
+        "iso2": "IN",
+        "lat": 21.37,
+        "lng": 74.24
+      },
+      "heritage": {
+        "place": "Nandurbar",
+        "country": "India",
+        "iso2": "IN",
+        "lat": 21.37,
+        "lng": 74.24,
+        "precision": "city"
+      },
+      "heritageNote": "Born in Nandurbar (now Maharashtra), India; emigrated to the US for graduate study."
+    },
+    "reason": "Wani was born 20 Feb 1925 in Nandurbar, Maharashtra (AACR and RTI obituaries), not in Gujarat; the Gujarati label was a guess."
+  },
+  {
+    "id": "accelerating-universe",
+    "person": "Adam Riess",
+    "set": {
+      "ethnicity": "Ashkenazi Jewish (German-Jewish descent)",
+      "heritage": {
+        "place": "Würzburg",
+        "country": "Germany",
+        "iso2": "DE",
+        "lat": 49.79,
+        "lng": 9.95,
+        "precision": "city"
+      },
+      "heritageNote": "Paternal grandfather, the journalist Curt Riess, was a German Jew from Würzburg who fled Nazi Germany; Riess's father emigrated as a child."
+    },
+    "reason": "Family origin is documented: paternal grandfather Curt Riess, a German-Jewish journalist born in Würzburg, emigrated from Germany with Riess's father; the Pale of Settlement placeholder is wrong."
+  },
+  {
+    "id": "homo-habilis",
+    "person": "Phillip Tobias",
+    "set": {
+      "heritage": {
+        "place": "Portsea, Portsmouth",
+        "country": "United Kingdom",
+        "iso2": "GB",
+        "lat": 50.8,
+        "lng": -1.09,
+        "precision": "city"
+      },
+      "heritageNote": "Jewish family; father Joseph Tobias came to South Africa from Portsea (Portsmouth), England; mother born in Edenburg, Orange Free State."
+    },
+    "reason": "Tobias's father emigrated from Portsea, England (Royal Society memoir / Wikipedia); the family's pre-migration homeland is documented, so the Pale of Settlement guess is wrong."
+  },
+  {
+    "id": "anti-tnf-therapy",
+    "person": "Marc Feldmann",
+    "set": {
+      "ethnicity": "Ashkenazi Jewish",
+      "heritageNote": "Born in Lwów (now Lviv) to a Jewish family that moved to France after the war and to Australia in the 1950s."
+    },
+    "reason": "'Polish-born Australian' is not an ethnicity and is misleading: Feldmann was born to a Jewish family in Lwów, which emigrated to France and then Australia."
+  },
+  {
+    "id": "transformer-architecture",
+    "person": "Jakob Uszkoreit",
+    "set": {
+      "birthplace": {
+        "place": "California",
+        "country": "United States",
+        "iso2": "US",
+        "lat": 37.45,
+        "lng": -122.18
+      },
+      "heritageNote": "Born in California while his German father, linguist Hans Uszkoreit, worked at SRI in Menlo Park; the family later returned to Germany."
+    },
+    "reason": "Profiles (incl. SRF) say he was born while his father Hans Uszkoreit worked at an AI lab (SRI) in California; heritage Germany stays (German parents). Exact town not documented."
+  },
+  {
+    "id": "exoplanet-51-pegasi-b",
+    "person": "Didier Queloz",
+    "set": {
+      "birthplace": {
+        "place": "Geneva",
+        "country": "Switzerland",
+        "iso2": "CH",
+        "lat": 46.2,
+        "lng": 6.14
+      },
+      "heritage": {
+        "place": "Geneva",
+        "country": "Switzerland",
+        "iso2": "CH",
+        "lat": 46.2,
+        "lng": 6.14,
+        "precision": "city"
+      },
+      "heritageNote": null
+    },
+    "reason": "Birthplace is documented: Nobel Prize facts page and University of Geneva give Geneva (23 Feb 1966)."
+  },
+  {
+    "id": "click-chemistry",
+    "person": "Morten Meldal",
+    "set": {
+      "birthplace": {
+        "place": "Copenhagen",
+        "country": "Denmark",
+        "iso2": "DK",
+        "lat": 55.68,
+        "lng": 12.57
+      },
+      "heritage": {
+        "place": "Copenhagen",
+        "country": "Denmark",
+        "iso2": "DK",
+        "lat": 55.68,
+        "lng": 12.57,
+        "precision": "city"
+      },
+      "heritageNote": null
+    },
+    "reason": "Birthplace is documented: Nobel Prize facts page gives born 16 January 1954, Copenhagen."
+  },
+  {
+    "id": "laser-cooling",
+    "person": "William D. Phillips",
+    "set": {
+      "ethnicity": "American (Welsh & Italian descent)",
+      "heritageNote": "Father a Welsh-American from Juniata, Pennsylvania; mother born in Ripacandida, Italy. Paternal Welsh line used."
+    },
+    "reason": "Ancestry is documented in his Nobel autobiography (Welsh-American father, Italian immigrant mother); heritage Wales is kept but the 'not documented' note was wrong."
+  }
+]

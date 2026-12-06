@@ -1,0 +1,2351 @@
+[
+ {
+  "id": "twisted-nematic-lcd",
+  "title": "Twisted nematic liquid-crystal display",
+  "year": 1970,
+  "yearLabel": "1970",
+  "category": "engineering",
+  "summary": "A display cell in which a twisted layer of liquid crystal rotates polarised light and untwists under a small voltage; low-power TN-LCDs made digital watches, calculators and flat screens practical.",
+  "location": {
+   "place": "Basel",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 47.56,
+   "lng": 7.59
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Martin Schadt",
+    "born": 1938,
+    "died": null,
+    "birthplace": {
+     "place": "Liestal",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.48,
+     "lng": 7.73
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Liestal",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.48,
+     "lng": 7.73,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Wolfgang Helfrich",
+    "born": 1932,
+    "died": null,
+    "birthplace": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "oled",
+  "title": "Organic light-emitting diode (OLED)",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "engineering",
+  "summary": "The first efficient thin-film OLED, a two-layer organic device that glows when current flows, developed at Eastman Kodak; OLEDs now form many phone and TV screens.",
+  "location": {
+   "place": "Rochester, New York",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 43.16,
+   "lng": -77.61
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ching W. Tang",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Yuen Long, Hong Kong",
+     "country": "Hong Kong",
+     "iso2": "HK",
+     "lat": 22.44,
+     "lng": 114.02
+    },
+    "ethnicity": "Han Chinese (Hong Kong)",
+    "heritage": {
+     "place": "Yuen Long, Hong Kong",
+     "country": "Hong Kong",
+     "iso2": "HK",
+     "lat": 22.44,
+     "lng": 114.02,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "visible-led",
+  "title": "Visible-light LED",
+  "year": 1962,
+  "yearLabel": "1962",
+  "category": "engineering",
+  "summary": "The first practical light-emitting diode emitting visible (red) light, made from gallium arsenide phosphide at General Electric; LEDs became indicators, displays and eventually lighting.",
+  "location": {
+   "place": "Syracuse, New York",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 43.05,
+   "lng": -76.15
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Nick Holonyak Jr.",
+    "born": 1928,
+    "died": 2022,
+    "birthplace": {
+     "place": "Zeigler, Illinois",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 37.9,
+     "lng": -89.05
+    },
+    "ethnicity": "Carpatho-Rusyn American",
+    "heritage": {
+     "place": "Transcarpathia (Zakarpattia)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.4,
+     "lng": 23.3,
+     "precision": "region"
+    },
+    "heritageNote": "Son of Carpatho-Rusyn immigrants from the Carpathian region now in Zakarpattia, Ukraine."
+   }
+  ]
+ },
+ {
+  "id": "gallium-nitride-blue-led",
+  "title": "p-type gallium nitride and the GaN blue LED",
+  "year": 1989,
+  "yearLabel": "1989",
+  "category": "engineering",
+  "summary": "Akasaki and Amano grew high-quality gallium nitride crystals and achieved p-type doping, producing the first GaN p-n junction blue LED, a key step toward white LED lighting.",
+  "location": {
+   "place": "Nagoya",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.18,
+   "lng": 136.91
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Isamu Akasaki",
+    "born": 1929,
+    "died": 2021,
+    "birthplace": {
+     "place": "Chiran, Kagoshima",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 31.38,
+     "lng": 130.44
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Chiran, Kagoshima",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 31.38,
+     "lng": 130.44,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Hiroshi Amano",
+    "born": 1960,
+    "died": null,
+    "birthplace": {
+     "place": "Hamamatsu",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.71,
+     "lng": 137.73
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Hamamatsu",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.71,
+     "lng": 137.73,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "high-brightness-blue-led",
+  "title": "High-brightness blue LED",
+  "year": 1993,
+  "yearLabel": "1993",
+  "category": "engineering",
+  "summary": "Shuji Nakamura at Nichia developed bright, efficient indium gallium nitride blue LEDs suitable for mass production, enabling white LED lamps and full-colour LED displays.",
+  "location": {
+   "place": "Anan, Tokushima (Nichia)",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 33.92,
+   "lng": 134.66
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Shuji Nakamura",
+    "born": 1954,
+    "died": null,
+    "birthplace": {
+     "place": "Seto (now Ikata), Ehime",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 33.42,
+     "lng": 132.25
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Seto (now Ikata), Ehime",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 33.42,
+     "lng": 132.25,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "double-heterostructure-laser",
+  "title": "Room-temperature semiconductor laser (double heterostructure)",
+  "year": 1970,
+  "yearLabel": "1970",
+  "category": "engineering",
+  "summary": "Layered semiconductor structures that confine electrons and light, proposed by Herbert Kroemer in 1963, gave continuous room-temperature laser diodes in 1970, later used in fibre optics and CD players.",
+  "location": {
+   "place": "Leningrad (now Saint Petersburg)",
+   "country": "Russia",
+   "iso2": "RU",
+   "lat": 59.93,
+   "lng": 30.34
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Zhores Alferov",
+    "born": 1930,
+    "died": 2019,
+    "birthplace": {
+     "place": "Vitebsk",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 55.19,
+     "lng": 30.2
+    },
+    "ethnicity": "Belarusian",
+    "heritage": {
+     "place": "Vitebsk",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 55.19,
+     "lng": 30.2,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Vitebsk to a Belarusian father and Jewish mother."
+   },
+   {
+    "name": "Herbert Kroemer",
+    "born": 1928,
+    "died": 2024,
+    "birthplace": {
+     "place": "Weimar",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.98,
+     "lng": 11.33
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Weimar",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.98,
+     "lng": 11.33,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "co2-laser",
+  "title": "Carbon dioxide laser",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "engineering",
+  "summary": "A powerful, efficient infrared gas laser invented at Bell Labs; CO2 lasers are widely used for cutting, welding and surgery.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "C. Kumar N. Patel",
+    "born": 1938,
+    "died": null,
+    "birthplace": {
+     "place": "Baramati",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 18.15,
+     "lng": 74.58
+    },
+    "ethnicity": "Indian",
+    "heritage": {
+     "place": "Baramati",
+     "country": "India",
+     "iso2": "IN",
+     "lat": 18.15,
+     "lng": 74.58,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ruby-laser",
+  "title": "Laser (first working ruby laser)",
+  "year": 1960,
+  "yearLabel": "1960",
+  "category": "physics",
+  "summary": "The first working laser, a flash-pumped ruby crystal producing coherent red light, demonstrated on 16 May 1960; lasers went on to transform communication, medicine and industry.",
+  "location": {
+   "place": "Malibu, California (Hughes Research Laboratories)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.04,
+   "lng": -118.69
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Theodore Maiman",
+    "born": 1927,
+    "died": 2007,
+    "birthplace": {
+     "place": "Los Angeles",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 34.05,
+     "lng": -118.24
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "helium-neon-laser",
+  "title": "Helium–neon gas laser",
+  "year": 1960,
+  "yearLabel": "1960",
+  "category": "physics",
+  "summary": "The first gas laser and the first to emit a continuous beam, built at Bell Labs by Ali Javan with William Bennett and Donald Herriott; He-Ne lasers became standard in labs and barcode scanners.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ali Javan",
+    "born": 1926,
+    "died": 2016,
+    "birthplace": {
+     "place": "Tehran",
+     "country": "Iran",
+     "iso2": "IR",
+     "lat": 35.69,
+     "lng": 51.39
+    },
+    "ethnicity": "Iranian Azerbaijani",
+    "heritage": {
+     "place": "Tabriz",
+     "country": "Iran",
+     "iso2": "IR",
+     "lat": 38.08,
+     "lng": 46.29,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Tehran to Azerbaijani parents from Tabriz."
+   }
+  ]
+ },
+ {
+  "id": "quark-model",
+  "title": "Quark model",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "physics",
+  "summary": "The proposal that protons, neutrons and other hadrons are built from smaller constituents (quarks, or 'aces'), explaining the patterns of the particle zoo.",
+  "location": {
+   "place": "Pasadena, California (Caltech)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.14,
+   "lng": -118.13
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Murray Gell-Mann",
+    "born": 1929,
+    "died": 2019,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Czernowitz (now Chernivtsi)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 48.29,
+     "lng": 25.94,
+     "precision": "city"
+    },
+    "heritageNote": "Son of Jewish immigrants from Czernowitz (Austria-Hungary, now Chernivtsi, Ukraine)."
+   },
+   {
+    "name": "George Zweig",
+    "born": 1937,
+    "died": null,
+    "birthplace": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Moscow to a Jewish family that emigrated to the US in his infancy."
+   }
+  ]
+ },
+ {
+  "id": "higgs-mechanism",
+  "title": "Higgs mechanism",
+  "year": 1964,
+  "yearLabel": "1964",
+  "category": "physics",
+  "summary": "A theory explaining how elementary particles acquire mass through a field filling space, predicting the Higgs boson; published independently in 1964 by Higgs, by Englert with Robert Brout, and by others.",
+  "location": {
+   "place": "Edinburgh",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 55.95,
+   "lng": -3.19
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Peter Higgs",
+    "born": 1929,
+    "died": 2024,
+    "birthplace": {
+     "place": "Newcastle upon Tyne",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.98,
+     "lng": -1.62
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Newcastle upon Tyne",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.98,
+     "lng": -1.62,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "François Englert",
+    "born": 1932,
+    "died": null,
+    "birthplace": {
+     "place": "Etterbeek, Brussels",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.83,
+     "lng": 4.39
+    },
+    "ethnicity": "Belgian Jewish",
+    "heritage": {
+     "place": "Etterbeek, Brussels",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.83,
+     "lng": 4.39,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "higgs-boson-discovery",
+  "title": "Discovery of the Higgs boson",
+  "year": 2012,
+  "yearLabel": "2012",
+  "category": "physics",
+  "summary": "The ATLAS (led by Fabiola Gianotti) and CMS experiments at CERN's Large Hadron Collider announced a new particle of about 125 GeV matching the predicted Higgs boson, completing the Standard Model.",
+  "location": {
+   "place": "CERN, Meyrin (Geneva)",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 46.23,
+   "lng": 6.05
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Fabiola Gianotti",
+    "born": 1960,
+    "died": null,
+    "birthplace": {
+     "place": "Rome",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.9,
+     "lng": 12.5
+    },
+    "ethnicity": "Italian",
+    "heritage": {
+     "place": "Rome",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.9,
+     "lng": 12.5,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "electroweak-unification",
+  "title": "Electroweak unification",
+  "year": 1967,
+  "yearLabel": "1961–68",
+  "category": "physics",
+  "summary": "A single gauge theory uniting electromagnetism and the weak nuclear force, predicting the W and Z bosons and neutral currents; a cornerstone of the Standard Model.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.37,
+   "lng": -71.11
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Sheldon Glashow",
+    "born": 1932,
+    "died": null,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Bobruisk (now Babruysk)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.15,
+     "lng": 29.23,
+     "precision": "city"
+    },
+    "heritageNote": "Son of Russian Jewish immigrants from Bobruisk (now Babruysk, Belarus)."
+   },
+   {
+    "name": "Abdus Salam",
+    "born": 1926,
+    "died": 1996,
+    "birthplace": {
+     "place": "Jhang Maghiana, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 31.27,
+     "lng": 72.32
+    },
+    "ethnicity": "Punjabi",
+    "heritage": {
+     "place": "Jhang Maghiana, Punjab",
+     "country": "Pakistan",
+     "iso2": "PK",
+     "lat": 31.27,
+     "lng": 72.32,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Steven Weinberg",
+    "born": 1933,
+    "died": 2021,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Jewish immigrants; mother Eva Israel came from Berlin, father's origin not documented."
+   }
+  ]
+ },
+ {
+  "id": "asymptotic-freedom",
+  "title": "Asymptotic freedom and quantum chromodynamics",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "physics",
+  "summary": "The discovery that the strong force between quarks weakens at short distances, which established quantum chromodynamics as the theory of the strong interaction.",
+  "location": {
+   "place": "Princeton, New Jersey",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.35,
+   "lng": -74.66
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "David Gross",
+    "born": 1941,
+    "died": null,
+    "birthplace": {
+     "place": "Washington, D.C.",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.91,
+     "lng": -77.04
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "Frank Wilczek",
+    "born": 1951,
+    "died": null,
+    "birthplace": {
+     "place": "Mineola, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.75,
+     "lng": -73.64
+    },
+    "ethnicity": "American (Polish & Italian descent)",
+    "heritage": {
+     "place": "Poland",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 51.92,
+     "lng": 19.15,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal family Polish, maternal family Italian."
+   },
+   {
+    "name": "H. David Politzer",
+    "born": 1949,
+    "died": null,
+    "birthplace": {
+     "place": "New York City",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.71,
+     "lng": -74.01
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Czech Republic",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.82,
+     "lng": 15.47,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Jewish émigrés from Czechoslovakia."
+   }
+  ]
+ },
+ {
+  "id": "j-psi-charm-quark",
+  "title": "J/ψ particle (charm quark)",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "physics",
+  "summary": "The simultaneous discovery at Brookhaven and SLAC of a heavy, long-lived meson made of a charm quark and antiquark, confirming the quark model ('November Revolution').",
+  "location": {
+   "place": "Upton, New York (Brookhaven National Laboratory)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.87,
+   "lng": -72.88
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Samuel C. C. Ting",
+    "born": 1936,
+    "died": null,
+    "birthplace": {
+     "place": "Ann Arbor, Michigan",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.28,
+     "lng": -83.74
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Rizhao, Shandong",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 35.42,
+     "lng": 119.53,
+     "precision": "city"
+    },
+    "heritageNote": "Born in the US to Chinese parents; family from Rizhao, Shandong, where he grew up."
+   },
+   {
+    "name": "Burton Richter",
+    "born": 1931,
+    "died": 2018,
+    "birthplace": {
+     "place": "Brooklyn, New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.68,
+     "lng": -73.94
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "kobayashi-maskawa-cp-violation",
+  "title": "Kobayashi–Maskawa theory of CP violation",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "physics",
+  "summary": "Showed that matter–antimatter (CP) asymmetry arises naturally if there are at least three generations of quarks, predicting the bottom and top quarks before their discovery.",
+  "location": {
+   "place": "Kyoto",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.01,
+   "lng": 135.77
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Makoto Kobayashi",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Toshihide Maskawa",
+    "born": 1940,
+    "died": 2021,
+    "birthplace": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Nagoya",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 35.18,
+     "lng": 136.91,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "w-z-bosons",
+  "title": "Discovery of the W and Z bosons",
+  "year": 1983,
+  "yearLabel": "1983",
+  "category": "physics",
+  "summary": "The UA1 and UA2 experiments at CERN's proton–antiproton collider, made possible by stochastic cooling, found the carriers of the weak force predicted by electroweak theory.",
+  "location": {
+   "place": "CERN, Meyrin (Geneva)",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 46.23,
+   "lng": 6.05
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Carlo Rubbia",
+    "born": 1934,
+    "died": null,
+    "birthplace": {
+     "place": "Gorizia",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.94,
+     "lng": 13.62
+    },
+    "ethnicity": "Italian",
+    "heritage": {
+     "place": "Gorizia",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.94,
+     "lng": 13.62,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Simon van der Meer",
+    "born": 1925,
+    "died": 2011,
+    "birthplace": {
+     "place": "The Hague",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.08,
+     "lng": 4.31
+    },
+    "ethnicity": "Dutch",
+    "heritage": {
+     "place": "The Hague",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 52.08,
+     "lng": 4.31,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "neutrino-oscillations",
+  "title": "Neutrino oscillations",
+  "year": 1998,
+  "yearLabel": "1998–2001",
+  "category": "physics",
+  "summary": "Super-Kamiokande (1998) and the Sudbury Neutrino Observatory (2001) showed that neutrinos change flavour as they travel, proving they have mass.",
+  "location": {
+   "place": "Kamioka, Hida, Gifu (Kamioka Observatory)",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 36.43,
+   "lng": 137.31
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Takaaki Kajita",
+    "born": 1959,
+    "died": null,
+    "birthplace": {
+     "place": "Higashimatsuyama, Saitama",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.04,
+     "lng": 139.4
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Higashimatsuyama, Saitama",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 36.04,
+     "lng": 139.4,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Arthur B. McDonald",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Sydney, Nova Scotia",
+     "country": "Canada",
+     "iso2": "CA",
+     "lat": 46.14,
+     "lng": -60.19
+    },
+    "ethnicity": "Canadian",
+    "heritage": {
+     "place": "Scotland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 56.49,
+     "lng": -4.2,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "supernova-1987a-neutrinos",
+  "title": "Detection of neutrinos from Supernova 1987A",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "astronomy",
+  "summary": "The Kamiokande detector recorded a burst of neutrinos from a supernova in the Large Magellanic Cloud, founding neutrino astronomy.",
+  "location": {
+   "place": "Kamioka, Hida, Gifu (Kamioka Observatory)",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 36.43,
+   "lng": 137.31
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Masatoshi Koshiba",
+    "born": 1926,
+    "died": 2020,
+    "birthplace": {
+     "place": "Toyohashi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.77,
+     "lng": 137.39
+    },
+    "ethnicity": "Japanese",
+    "heritage": {
+     "place": "Toyohashi",
+     "country": "Japan",
+     "iso2": "JP",
+     "lat": 34.77,
+     "lng": 137.39,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cosmic-inflation",
+  "title": "Cosmic inflation",
+  "year": 1980,
+  "yearLabel": "1979–82",
+  "category": "astronomy",
+  "summary": "The theory that the very early universe underwent a brief period of exponential expansion, explaining its flatness and uniformity and seeding cosmic structure.",
+  "location": {
+   "place": "Menlo Park, California (SLAC)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.42,
+   "lng": -122.2
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Alan Guth",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "New Brunswick, New Jersey",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.49,
+     "lng": -74.45
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "Alexei Starobinsky",
+    "born": 1948,
+    "died": 2023,
+    "birthplace": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62
+    },
+    "ethnicity": "Russian",
+    "heritage": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Andrei Linde",
+    "born": 1948,
+    "died": null,
+    "birthplace": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62
+    },
+    "ethnicity": "Russian",
+    "heritage": {
+     "place": "Moscow",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 55.76,
+     "lng": 37.62,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "accelerating-universe",
+  "title": "Accelerating expansion of the universe",
+  "year": 1998,
+  "yearLabel": "1998",
+  "category": "astronomy",
+  "summary": "Two teams measuring distant type Ia supernovae found that cosmic expansion is speeding up, implying a mysterious 'dark energy' making up most of the universe.",
+  "location": {
+   "place": "Berkeley, California",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 37.87,
+   "lng": -122.27
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Saul Perlmutter",
+    "born": 1959,
+    "died": null,
+    "birthplace": {
+     "place": "Champaign-Urbana, Illinois",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.11,
+     "lng": -88.24
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   },
+   {
+    "name": "Brian Schmidt",
+    "born": 1967,
+    "died": null,
+    "birthplace": {
+     "place": "Missoula, Montana",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 46.87,
+     "lng": -113.99
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Adam Riess",
+    "born": 1969,
+    "died": null,
+    "birthplace": {
+     "place": "Washington, D.C.",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.91,
+     "lng": -77.04
+    },
+    "ethnicity": "Ashkenazi Jewish (American)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+   }
+  ]
+ },
+ {
+  "id": "cosmic-microwave-background",
+  "title": "Cosmic microwave background radiation",
+  "year": 1965,
+  "yearLabel": "1964–65",
+  "category": "astronomy",
+  "summary": "Penzias and Wilson detected a faint, uniform microwave glow from every direction with a Bell Labs horn antenna: the afterglow of the Big Bang.",
+  "location": {
+   "place": "Holmdel, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.37,
+   "lng": -74.18
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Arno Penzias",
+    "born": 1933,
+    "died": 2024,
+    "birthplace": {
+     "place": "Munich",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 48.14,
+     "lng": 11.58
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Poland",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 51.92,
+     "lng": 19.15,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Munich to a Jewish family of Polish nationality; fled Nazi Germany in 1939."
+   },
+   {
+    "name": "Robert Woodrow Wilson",
+    "born": 1936,
+    "died": null,
+    "birthplace": {
+     "place": "Houston, Texas",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 29.76,
+     "lng": -95.37
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "pulsars",
+  "title": "Pulsars",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "astronomy",
+  "summary": "Jocelyn Bell Burnell, then a graduate student, noticed a regularly pulsing radio source, the first known pulsar: a rapidly spinning neutron star.",
+  "location": {
+   "place": "Mullard Radio Astronomy Observatory, near Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.17,
+   "lng": 0.04
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Jocelyn Bell Burnell",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Lurgan, Northern Ireland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.46,
+     "lng": -6.33
+    },
+    "ethnicity": "Northern Irish",
+    "heritage": {
+     "place": "Lurgan, Northern Ireland",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.46,
+     "lng": -6.33,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Antony Hewish",
+    "born": 1924,
+    "died": 2021,
+    "birthplace": {
+     "place": "Fowey, Cornwall",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 50.34,
+     "lng": -4.64
+    },
+    "ethnicity": "English (Cornish)",
+    "heritage": {
+     "place": "Fowey, Cornwall",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 50.34,
+     "lng": -4.64,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "quasars",
+  "title": "Quasars",
+  "year": 1963,
+  "yearLabel": "1963",
+  "category": "astronomy",
+  "summary": "Maarten Schmidt recognised that the star-like radio source 3C 273 had a huge redshift, revealing quasars as extremely luminous, distant galactic nuclei powered by black holes.",
+  "location": {
+   "place": "Pasadena, California (Caltech)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.14,
+   "lng": -118.13
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Maarten Schmidt",
+    "born": 1929,
+    "died": 2022,
+    "birthplace": {
+     "place": "Groningen",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 53.22,
+     "lng": 6.57
+    },
+    "ethnicity": "Dutch",
+    "heritage": {
+     "place": "Groningen",
+     "country": "Netherlands",
+     "iso2": "NL",
+     "lat": 53.22,
+     "lng": 6.57,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "x-ray-astronomy",
+  "title": "Cosmic X-ray sources (Scorpius X-1)",
+  "year": 1962,
+  "yearLabel": "1962",
+  "category": "astronomy",
+  "summary": "A rocket-borne detector built by a team led by Riccardo Giacconi, at Bruno Rossi's suggestion, found the first X-ray source beyond the Solar System, opening X-ray astronomy.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.37,
+   "lng": -71.11
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Riccardo Giacconi",
+    "born": 1931,
+    "died": 2018,
+    "birthplace": {
+     "place": "Genoa",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 44.41,
+     "lng": 8.93
+    },
+    "ethnicity": "Italian",
+    "heritage": {
+     "place": "Genoa",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 44.41,
+     "lng": 8.93,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Bruno Rossi",
+    "born": 1905,
+    "died": 1993,
+    "birthplace": {
+     "place": "Venice",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.44,
+     "lng": 12.32
+    },
+    "ethnicity": "Italian Jewish",
+    "heritage": {
+     "place": "Venice",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.44,
+     "lng": 12.32,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dark-matter-rotation-curves",
+  "title": "Galaxy rotation curves and dark matter",
+  "year": 1970,
+  "yearLabel": "1970s",
+  "category": "astronomy",
+  "summary": "Vera Rubin and Kent Ford measured that stars in the outer parts of spiral galaxies orbit as fast as inner ones, strong evidence for invisible dark matter.",
+  "location": {
+   "place": "Washington, D.C. (Carnegie Department of Terrestrial Magnetism)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 38.94,
+   "lng": -77.07
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Vera Rubin",
+    "born": 1928,
+    "died": 2016,
+    "birthplace": {
+     "place": "Philadelphia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 39.95,
+     "lng": -75.17
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Vilnius",
+     "country": "Lithuania",
+     "iso2": "LT",
+     "lat": 54.69,
+     "lng": 25.28,
+     "precision": "city"
+    },
+    "heritageNote": "Father Philip Cooper (born Pesach Kobchefski) emigrated from Vilnius, Lithuania."
+   }
+  ]
+ },
+ {
+  "id": "pulsar-planets",
+  "title": "First confirmed exoplanets (pulsar planets)",
+  "year": 1992,
+  "yearLabel": "1992",
+  "category": "astronomy",
+  "summary": "Aleksander Wolszczan and Dale Frail found planets orbiting the pulsar PSR B1257+12 using the Arecibo radio telescope, the first confirmed planets outside the Solar System.",
+  "location": {
+   "place": "Arecibo Observatory",
+   "country": "Puerto Rico",
+   "iso2": "PR",
+   "lat": 18.34,
+   "lng": -66.75
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Aleksander Wolszczan",
+    "born": 1946,
+    "died": null,
+    "birthplace": {
+     "place": "Szczecinek",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 53.71,
+     "lng": 16.7
+    },
+    "ethnicity": "Polish",
+    "heritage": {
+     "place": "Szczecinek",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 53.71,
+     "lng": 16.7,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "exoplanet-51-pegasi-b",
+  "title": "First exoplanet around a Sun-like star (51 Pegasi b)",
+  "year": 1995,
+  "yearLabel": "1995",
+  "category": "astronomy",
+  "summary": "Michel Mayor and Didier Queloz detected a giant planet orbiting the star 51 Pegasi every 4.2 days by measuring the star's wobble, launching the study of exoplanets.",
+  "location": {
+   "place": "Haute-Provence Observatory, Saint-Michel-l'Observatoire",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 43.93,
+   "lng": 5.71
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Michel Mayor",
+    "born": 1942,
+    "died": null,
+    "birthplace": {
+     "place": "Lausanne",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.52,
+     "lng": 6.63
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Lausanne",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.52,
+     "lng": 6.63,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Didier Queloz",
+    "born": 1966,
+    "died": null,
+    "birthplace": {
+     "place": "Switzerland",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.82,
+     "lng": 8.23
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Switzerland",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.82,
+     "lng": 8.23,
+     "precision": "country"
+    },
+    "heritageNote": "Swiss; exact birthplace not documented in sources checked."
+   }
+  ]
+ },
+ {
+  "id": "kuiper-belt",
+  "title": "Kuiper belt",
+  "year": 1992,
+  "yearLabel": "1992",
+  "category": "astronomy",
+  "summary": "David Jewitt and Jane Luu discovered 1992 QB1, the first object found beyond Neptune after Pluto, revealing a vast belt of icy bodies at the edge of the Solar System.",
+  "location": {
+   "place": "Mauna Kea, Hawaii",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 19.82,
+   "lng": -155.47
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "David Jewitt",
+    "born": 1958,
+    "died": null,
+    "birthplace": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "London",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.51,
+     "lng": -0.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Jane Luu",
+    "born": 1963,
+    "died": null,
+    "birthplace": {
+     "place": "Saigon (now Ho Chi Minh City)",
+     "country": "Vietnam",
+     "iso2": "VN",
+     "lat": 10.82,
+     "lng": 106.63
+    },
+    "ethnicity": "Vietnamese",
+    "heritage": {
+     "place": "Saigon (now Ho Chi Minh City)",
+     "country": "Vietnam",
+     "iso2": "VN",
+     "lat": 10.82,
+     "lng": 106.63,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hawking-radiation",
+  "title": "Hawking radiation",
+  "year": 1974,
+  "yearLabel": "1974",
+  "category": "physics",
+  "summary": "Stephen Hawking showed that quantum effects make black holes emit thermal radiation and slowly evaporate, linking gravity, quantum theory and thermodynamics.",
+  "location": {
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 52.21,
+   "lng": 0.12
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Stephen Hawking",
+    "born": 1942,
+    "died": 2018,
+    "birthplace": {
+     "place": "Oxford",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -1.26
+    },
+    "ethnicity": "English",
+    "heritage": {
+     "place": "Oxford",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 51.75,
+     "lng": -1.26,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bell-inequality-experiments",
+  "title": "Bell's theorem and its experimental tests",
+  "year": 1982,
+  "yearLabel": "1964–82",
+  "category": "physics",
+  "summary": "John Bell's 1964 theorem showed quantum entanglement makes predictions no local hidden-variable theory can match; experiments by Clauser (1972), Aspect (1982) and Zeilinger confirmed quantum mechanics.",
+  "location": {
+   "place": "Orsay (Paris-Saclay)",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.7,
+   "lng": 2.18
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "John Stewart Bell",
+    "born": 1928,
+    "died": 1990,
+    "birthplace": {
+     "place": "Belfast",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.6,
+     "lng": -5.93
+    },
+    "ethnicity": "Northern Irish",
+    "heritage": {
+     "place": "Belfast",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 54.6,
+     "lng": -5.93,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "John Clauser",
+    "born": 1942,
+    "died": null,
+    "birthplace": {
+     "place": "Pasadena, California",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 34.15,
+     "lng": -118.14
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Alain Aspect",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Agen",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 44.2,
+     "lng": 0.62
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Agen",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 44.2,
+     "lng": 0.62,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Anton Zeilinger",
+    "born": 1945,
+    "died": null,
+    "birthplace": {
+     "place": "Ried im Innkreis",
+     "country": "Austria",
+     "iso2": "AT",
+     "lat": 48.21,
+     "lng": 13.49
+    },
+    "ethnicity": "Austrian",
+    "heritage": {
+     "place": "Ried im Innkreis",
+     "country": "Austria",
+     "iso2": "AT",
+     "lat": 48.21,
+     "lng": 13.49,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "quantum-hall-effect",
+  "title": "Quantum Hall effect",
+  "year": 1980,
+  "yearLabel": "1980",
+  "category": "physics",
+  "summary": "In strong magnetic fields at low temperature, the Hall resistance of a two-dimensional electron gas takes exactly quantised values, now used to define the standard of electrical resistance.",
+  "location": {
+   "place": "Grenoble",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 45.19,
+   "lng": 5.72
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Klaus von Klitzing",
+    "born": 1943,
+    "died": null,
+    "birthplace": {
+     "place": "Schroda (now Środa Wielkopolska)",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 52.23,
+     "lng": 17.28
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "German family; born in occupied Poland during WWII."
+   }
+  ]
+ },
+ {
+  "id": "fractional-quantum-hall-effect",
+  "title": "Fractional quantum Hall effect",
+  "year": 1982,
+  "yearLabel": "1982",
+  "category": "physics",
+  "summary": "Electrons in extreme magnetic fields form a new quantum liquid with fractionally charged excitations, discovered by Tsui and Störmer and explained by Laughlin.",
+  "location": {
+   "place": "Murray Hill, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.68,
+   "lng": -74.4
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Daniel C. Tsui",
+    "born": 1939,
+    "died": null,
+    "birthplace": {
+     "place": "Baofeng County, Henan",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 33.87,
+     "lng": 113.05
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Baofeng County, Henan",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 33.87,
+     "lng": 113.05,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Horst Störmer",
+    "born": 1949,
+    "died": null,
+    "birthplace": {
+     "place": "Frankfurt am Main",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.11,
+     "lng": 8.68
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Frankfurt am Main",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.11,
+     "lng": 8.68,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Robert B. Laughlin",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "Visalia, California",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 36.33,
+     "lng": -119.29
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Ireland",
+     "country": "Ireland",
+     "iso2": "IE",
+     "lat": 53.41,
+     "lng": -8.24,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "high-temperature-superconductivity",
+  "title": "High-temperature superconductivity",
+  "year": 1986,
+  "yearLabel": "1986",
+  "category": "physics",
+  "summary": "Bednorz and Müller found that a ceramic copper oxide superconducts at about 35 K, far above previous limits, triggering a race that soon passed the boiling point of liquid nitrogen.",
+  "location": {
+   "place": "Rüschlikon (IBM Zurich Research Laboratory)",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 47.31,
+   "lng": 8.55
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "J. Georg Bednorz",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "Neuenkirchen, North Rhine-Westphalia",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.24,
+     "lng": 7.37
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Neuenkirchen, North Rhine-Westphalia",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.24,
+     "lng": 7.37,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "K. Alex Müller",
+    "born": 1927,
+    "died": 2023,
+    "birthplace": {
+     "place": "Basel",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.56,
+     "lng": 7.59
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Basel",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.56,
+     "lng": 7.59,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "giant-magnetoresistance",
+  "title": "Giant magnetoresistance",
+  "year": 1988,
+  "yearLabel": "1988",
+  "category": "physics",
+  "summary": "Independently discovered by Albert Fert and Peter Grünberg: electrical resistance in thin magnetic multilayers changes strongly with magnetic field, enabling dense hard-disk read heads and spintronics.",
+  "location": {
+   "place": "Orsay (Paris-Saclay)",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.7,
+   "lng": 2.18
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Albert Fert",
+    "born": 1938,
+    "died": null,
+    "birthplace": {
+     "place": "Carcassonne",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 43.21,
+     "lng": 2.35
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Carcassonne",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 43.21,
+     "lng": 2.35,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Peter Grünberg",
+    "born": 1939,
+    "died": 2018,
+    "birthplace": {
+     "place": "Pilsen (Plzeň)",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.74,
+     "lng": 13.38
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Pilsen (Plzeň)",
+     "country": "Czech Republic",
+     "iso2": "CZ",
+     "lat": 49.74,
+     "lng": 13.38,
+     "precision": "city"
+    },
+    "heritageNote": "Born to a German family in Pilsen; resettled in Germany after the Second World War."
+   }
+  ]
+ },
+ {
+  "id": "graphene",
+  "title": "Graphene isolation",
+  "year": 2004,
+  "yearLabel": "2004",
+  "category": "physics",
+  "summary": "Geim and Novoselov isolated single atomic layers of carbon using adhesive tape and showed their remarkable electronic properties, opening the field of two-dimensional materials.",
+  "location": {
+   "place": "Manchester",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 53.48,
+   "lng": -2.24
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Andre Geim",
+    "born": 1958,
+    "died": null,
+    "birthplace": {
+     "place": "Sochi",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 43.6,
+     "lng": 39.73
+    },
+    "ethnicity": "Russian-German",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Born in the USSR to ethnic German parents."
+   },
+   {
+    "name": "Konstantin Novoselov",
+    "born": 1974,
+    "died": null,
+    "birthplace": {
+     "place": "Nizhny Tagil",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 57.91,
+     "lng": 59.97
+    },
+    "ethnicity": "Russian",
+    "heritage": {
+     "place": "Nizhny Tagil",
+     "country": "Russia",
+     "iso2": "RU",
+     "lat": 57.91,
+     "lng": 59.97,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "scanning-tunneling-microscope",
+  "title": "Scanning tunnelling microscope",
+  "year": 1981,
+  "yearLabel": "1981",
+  "category": "engineering",
+  "summary": "A microscope that scans a sharp tip just above a surface and measures quantum tunnelling current, imaging individual atoms for the first time and launching nanotechnology.",
+  "location": {
+   "place": "Rüschlikon (IBM Zurich Research Laboratory)",
+   "country": "Switzerland",
+   "iso2": "CH",
+   "lat": 47.31,
+   "lng": 8.55
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Gerd Binnig",
+    "born": 1947,
+    "died": null,
+    "birthplace": {
+     "place": "Frankfurt am Main",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.11,
+     "lng": 8.68
+    },
+    "ethnicity": "German",
+    "heritage": {
+     "place": "Frankfurt am Main",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 50.11,
+     "lng": 8.68,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Heinrich Rohrer",
+    "born": 1933,
+    "died": 2013,
+    "birthplace": {
+     "place": "Buchs, St. Gallen",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.17,
+     "lng": 9.47
+    },
+    "ethnicity": "Swiss",
+    "heritage": {
+     "place": "Buchs, St. Gallen",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 47.17,
+     "lng": 9.47,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "gravitational-waves",
+  "title": "Direct detection of gravitational waves",
+  "year": 2015,
+  "yearLabel": "2015",
+  "category": "physics",
+  "summary": "The LIGO interferometers recorded ripples in spacetime from two merging black holes on 14 September 2015, confirming Einstein's prediction and opening gravitational-wave astronomy.",
+  "location": {
+   "place": "Livingston, Louisiana (LIGO)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 30.56,
+   "lng": -90.77
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Rainer Weiss",
+    "born": 1932,
+    "died": 2025,
+    "birthplace": {
+     "place": "Berlin",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.52,
+     "lng": 13.4
+    },
+    "ethnicity": "German Jewish (paternal)",
+    "heritage": {
+     "place": "Berlin",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 52.52,
+     "lng": 13.4,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Berlin to a Jewish father and non-Jewish mother; family fled to the US in 1938."
+   },
+   {
+    "name": "Kip Thorne",
+    "born": 1940,
+    "died": null,
+    "birthplace": {
+     "place": "Logan, Utah",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.74,
+     "lng": -111.83
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Barry Barish",
+    "born": 1936,
+    "died": null,
+    "birthplace": {
+     "place": "Omaha, Nebraska",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.26,
+     "lng": -95.93
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Belarus",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.71,
+     "lng": 27.95,
+     "precision": "country"
+    },
+    "heritageNote": "Grandson of Jewish immigrants from a part of Poland now in Belarus."
+   }
+  ]
+ },
+ {
+  "id": "laser-cooling",
+  "title": "Laser cooling and trapping of atoms",
+  "year": 1985,
+  "yearLabel": "1985",
+  "category": "physics",
+  "summary": "Using laser light to slow atoms to microkelvin temperatures ('optical molasses'), developed by Chu, Phillips and Cohen-Tannoudji; it led to atomic clocks and Bose–Einstein condensates.",
+  "location": {
+   "place": "Holmdel, New Jersey (Bell Labs)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.37,
+   "lng": -74.18
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Steven Chu",
+    "born": 1948,
+    "died": null,
+    "birthplace": {
+     "place": "St. Louis, Missouri",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.63,
+     "lng": -90.2
+    },
+    "ethnicity": "Han Chinese",
+    "heritage": {
+     "place": "Taicang, Jiangsu",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 31.46,
+     "lng": 121.13,
+     "precision": "city"
+    },
+    "heritageNote": "Son of Chinese immigrants; ancestral home Taicang, Jiangsu."
+   },
+   {
+    "name": "William D. Phillips",
+    "born": 1948,
+    "died": null,
+    "birthplace": {
+     "place": "Wilkes-Barre, Pennsylvania",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 41.25,
+     "lng": -75.88
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Wales",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.13,
+     "lng": -3.78,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Claude Cohen-Tannoudji",
+    "born": 1933,
+    "died": null,
+    "birthplace": {
+     "place": "Constantine",
+     "country": "Algeria",
+     "iso2": "DZ",
+     "lat": 36.37,
+     "lng": 6.61
+    },
+    "ethnicity": "Sephardi Jewish (Algerian Jewish)",
+    "heritage": {
+     "place": "Constantine",
+     "country": "Algeria",
+     "iso2": "DZ",
+     "lat": 36.37,
+     "lng": 6.61,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chirped-pulse-amplification",
+  "title": "Chirped pulse amplification",
+  "year": 1985,
+  "yearLabel": "1985",
+  "category": "physics",
+  "summary": "A technique that stretches, amplifies and recompresses laser pulses, producing ultrashort, ultra-intense pulses now used in eye surgery and high-field physics.",
+  "location": {
+   "place": "Rochester, New York (University of Rochester)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 43.13,
+   "lng": -77.63
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Gérard Mourou",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Albertville",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 45.68,
+     "lng": 6.39
+    },
+    "ethnicity": "French",
+    "heritage": {
+     "place": "Albertville",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 45.68,
+     "lng": 6.39,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Donna Strickland",
+    "born": 1959,
+    "died": null,
+    "birthplace": {
+     "place": "Guelph, Ontario",
+     "country": "Canada",
+     "iso2": "CA",
+     "lat": 43.55,
+     "lng": -80.25
+    },
+    "ethnicity": "Canadian",
+    "heritage": {
+     "place": "England",
+     "country": "United Kingdom",
+     "iso2": "GB",
+     "lat": 52.36,
+     "lng": -1.17,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ }
+]

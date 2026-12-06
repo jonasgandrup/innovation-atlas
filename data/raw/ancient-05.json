@@ -1,0 +1,454 @@
+[
+  {
+    "id": "han-wheelbarrow",
+    "title": "Wheelbarrow",
+    "year": 100,
+    "yearLabel": "c. 1st–2nd century CE",
+    "category": "transport",
+    "summary": "Han dynasty Chinese used single-wheeled barrows to move loads along narrow paths and fields; Sichuan tomb reliefs of the 1st–2nd centuries CE are among the earliest depictions (Greek texts may hint at earlier one-wheeled carts).",
+    "location": {
+      "place": "Chengdu, Sichuan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.66,
+      "lng": 104.07
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Sichuan Basin (Shu)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.66,
+          "lng": 104.07,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aksumite-coinage",
+    "title": "Aksumite coinage",
+    "year": 270,
+    "yearLabel": "c. 270–295 CE",
+    "category": "everyday",
+    "summary": "Under King Endubis the Kingdom of Aksum began striking gold, silver and bronze coins, the first coinage minted in sub-Saharan Africa, used in Red Sea and Indian Ocean trade.",
+    "location": {
+      "place": "Aksum",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 14.13,
+      "lng": 38.72
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aksumites",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aksumite (Habesha)",
+        "heritage": {
+          "place": "Aksum, Tigray highlands",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.13,
+          "lng": 38.72,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "paired-stirrups",
+    "title": "Paired stirrups",
+    "year": 322,
+    "yearLabel": "c. 322 CE",
+    "category": "transport",
+    "summary": "A pottery horse from a Jin dynasty tomb near Nanjing (c. 322 CE) shows a pair of stirrups, the earliest clear evidence of paired stirrups; a figurine from Changsha (302 CE) shows a single mounting stirrup.",
+    "location": {
+      "place": "Jiankang (now Nanjing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Jin dynasty Chinese",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jiangnan (lower Yangtze)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.06,
+          "lng": 118.8,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ge-hong-qinghao-fever",
+    "title": "Sweet wormwood (qinghao) remedy for fevers",
+    "year": 340,
+    "yearLabel": "c. 340 CE",
+    "category": "medicine",
+    "summary": "Ge Hong's Handbook of Prescriptions for Emergencies advised soaking sweet wormwood in water and drinking the juice for intermittent fevers; this passage led Tu Youyou to discover the antimalarial artemisinin in the 1970s.",
+    "location": {
+      "place": "Eastern Jin China (Jiangnan)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.95,
+      "lng": 119.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ge Hong",
+        "born": 283,
+        "died": 343,
+        "birthplace": {
+          "place": "Jurong, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.95,
+          "lng": 119.17
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jurong, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.95,
+          "lng": 119.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geez-vocalised-script",
+    "title": "Vocalised Ge'ez script (abugida)",
+    "year": 340,
+    "yearLabel": "mid-4th century CE",
+    "category": "communication",
+    "summary": "Aksumite scribes added systematic vowel markings to the consonantal Ge'ez script, creating an abugida in which each character is a consonant–vowel syllable; it is still used for Amharic, Tigrinya and Ge'ez.",
+    "location": {
+      "place": "Aksum",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 14.13,
+      "lng": 38.72
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aksumites",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aksumite (Habesha)",
+        "heritage": {
+          "place": "Aksum, Tigray highlands",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.13,
+          "lng": 38.72,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "crystallised-sugar",
+    "title": "Crystallised (granulated) sugar",
+    "year": 350,
+    "yearLabel": "c. 350 CE",
+    "category": "agriculture",
+    "summary": "Indians of the Gupta era learned to boil and clarify sugarcane juice into storable crystals called khanda, the origin of the word 'candy'; earlier texts suggest refined sugar may be older still.",
+    "location": {
+      "place": "Ganges plain (Gupta heartland)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.59,
+      "lng": 85.14
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gupta-era Indians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Ganges plain, northern India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 25.59,
+          "lng": 85.14,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "delhi-iron-pillar",
+    "title": "Rust-resistant iron pillar",
+    "year": 400,
+    "yearLabel": "c. 400 CE",
+    "category": "engineering",
+    "summary": "A 7-metre, six-tonne wrought-iron pillar forge-welded under Chandragupta II; its phosphorus-rich iron forms a protective film that has kept it largely rust-free. Now in Delhi, it was probably first erected at Udayagiri.",
+    "location": {
+      "place": "Udayagiri, near Vidisha (probable original site)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 23.54,
+      "lng": 77.77
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gupta-era Indian ironsmiths",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Central India (Gupta realm)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.54,
+          "lng": 77.77,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chinese-remainder-theorem",
+    "title": "Chinese remainder theorem",
+    "year": 400,
+    "yearLabel": "c. 3rd–5th century CE",
+    "category": "mathematics",
+    "summary": "The Sunzi Suanjing asks for a number leaving remainders 2, 3 and 2 when divided by 3, 5 and 7, and gives a general method of solution, the origin of the Chinese remainder theorem.",
+    "location": {
+      "place": "China",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 35.86,
+      "lng": 104.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sunzi (author of the Sunzi Suanjing)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Author known only by name; dates and birthplace unknown."
+      }
+    ]
+  },
+  {
+    "id": "armenian-alphabet",
+    "title": "Armenian alphabet",
+    "year": 405,
+    "yearLabel": "405 CE",
+    "category": "communication",
+    "summary": "Mesrop Mashtots devised a 36-letter alphabet that captured the sounds of Armenian, enabling translation of the Bible and the birth of Armenian literature; the script is still in use.",
+    "location": {
+      "place": "Edessa (now Şanlıurfa) and Samosata",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.16,
+      "lng": 38.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mesrop Mashtots",
+        "born": 362,
+        "died": 440,
+        "birthplace": {
+          "place": "Hatsekats, Taron (now Muş Province)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.74,
+          "lng": 41.78
+        },
+        "ethnicity": "Armenian",
+        "heritage": {
+          "place": "Hatsekats, Taron (now Muş Province)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.74,
+          "lng": 41.78,
+          "precision": "city"
+        },
+        "heritageNote": "Village in Taron, historic Armenia (now Muş Province, Turkey)."
+      }
+    ]
+  },
+  {
+    "id": "decimal-place-value-zero",
+    "title": "Decimal place-value notation with zero",
+    "year": 458,
+    "yearLabel": "in use by 458 CE",
+    "category": "mathematics",
+    "summary": "Indian scholars wrote numbers in a base-10 place-value system with zero; the Jain cosmological text Lokavibhāga (458 CE) is the earliest securely dated text using it. The system became today's Hindu–Arabic numerals.",
+    "location": {
+      "place": "India",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 20.59,
+      "lng": 78.96
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Classical Indian mathematicians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Indian subcontinent",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-chongzhi-pi",
+    "title": "π to seven decimal places",
+    "year": 480,
+    "yearLabel": "c. 480 CE",
+    "category": "mathematics",
+    "summary": "Zu Chongzhi showed that π lies between 3.1415926 and 3.1415927 and gave the close fraction 355/113, a level of precision not surpassed for about 900 years.",
+    "location": {
+      "place": "Jiankang (now Nanjing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zu Chongzhi",
+        "born": 429,
+        "died": 500,
+        "birthplace": {
+          "place": "Jiankang (now Nanjing)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.06,
+          "lng": 118.8
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Fanyang, Qiu County (now Laishui, Hebei)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.39,
+          "lng": 115.71,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Jiankang; the family's ancestral home was Fanyang (Laishui, Hebei) before it moved south."
+      }
+    ]
+  },
+  {
+    "id": "aryabhata-earth-rotation",
+    "title": "Earth's daily rotation and eclipse theory (Aryabhata)",
+    "year": 499,
+    "yearLabel": "499 CE",
+    "category": "astronomy",
+    "summary": "In the Āryabhaṭīya, Aryabhata taught that the Earth spins daily on its axis and explained solar and lunar eclipses by the shadows of the Moon and Earth rather than by a demon devouring the Sun.",
+    "location": {
+      "place": "Kusumapura (Pataliputra, now Patna)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.59,
+      "lng": 85.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aryabhata",
+        "born": 476,
+        "died": 550,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace disputed (Ashmaka or Kusumapura); he worked at Kusumapura (Patna)."
+      }
+    ]
+  },
+  {
+    "id": "aryabhata-sine-table-pi",
+    "title": "Sine table and π ≈ 3.1416 (Aryabhata)",
+    "year": 499,
+    "yearLabel": "499 CE",
+    "category": "mathematics",
+    "summary": "The Āryabhaṭīya gave a table of sine differences at 3.75° steps and the value π ≈ 62,832/20,000 = 3.1416, which Aryabhata noted was approximate; it shaped later Indian and Islamic mathematics.",
+    "location": {
+      "place": "Kusumapura (Pataliputra, now Patna)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 25.59,
+      "lng": 85.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aryabhata",
+        "born": 476,
+        "died": 550,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "India",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 20.59,
+          "lng": 78.96,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace disputed (Ashmaka or Kusumapura); he worked at Kusumapura (Patna)."
+      }
+    ]
+  }
+]

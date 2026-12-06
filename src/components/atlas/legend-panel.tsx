@@ -1,0 +1,152 @@
+"use client";
+import { Check, ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
+import { CATEGORIES, GROUPS, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import { cn, fmtInt } from "@/lib/utils";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import { Button } from "@/components/ui/button";
+import type { Stats } from "./atlas";
+
+type Common = {
+  groups: Set<GroupId>;
+  stats: Stats;
+  onToggle: (g: GroupId, solo: boolean) => void;
+  cats: Set<CategoryId>;
+  onCats: (c: Set<CategoryId>) => void;
+  filtersActive: boolean;
+  onReset: () => void;
+};
+
+export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>; onCats: (c: Set<CategoryId>) => void; compact?: boolean }) {
+  const all = cats.size === CATEGORIES.length;
+  const label = all ? "All fields" : cats.size === 1 ? CATEGORIES.find((c) => cats.has(c.id as CategoryId))?.label : `${cats.size} fields`;
+  return (
+    <Popover>
+      <PopoverTrigger asChild>
+        <Button variant={compact ? "glass" : "subtle"} size="sm" className={cn("justify-between gap-1.5", compact ? "h-9" : "w-full")}>
+          <span className="flex items-center gap-2">
+            <SlidersHorizontal className="size-3.5 text-muted-foreground" />
+            {label}
+          </span>
+          <ChevronDown className="size-3.5 text-muted-foreground" />
+        </Button>
+      </PopoverTrigger>
+      <PopoverContent className="w-64" align="start" side={compact ? "bottom" : "right"}>
+        <button
+          className="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-[14px] font-medium hover:bg-[var(--fill)]"
+          onClick={() => onCats(new Set(CATEGORIES.map((c) => c.id as CategoryId)))}
+        >
+          All fields
+          {all && <Check className="size-4" />}
+        </button>
+        <div className="my-1 h-px bg-[var(--hairline)]" />
+        {CATEGORIES.map((c) => {
+          const on = cats.has(c.id as CategoryId);
+          const Icon = c.icon;
+          return (
+            <button
+              key={c.id}
+              role="menuitemcheckbox"
+              aria-checked={on}
+              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[14px] hover:bg-[var(--fill)]"
+              onClick={(e) => {
+                const id = c.id as CategoryId;
+                if (e.altKey || all) { onCats(new Set([id])); return; }
+                const n = new Set(cats);
+                if (n.has(id)) n.delete(id); else n.add(id);
+                onCats(n.size ? n : new Set(CATEGORIES.map((x) => x.id as CategoryId)));
+              }}
+            >
+              <Icon className="size-4 text-muted-foreground" />
+              <span className="flex-1">{c.label}</span>
+              {on && !all && <Check className="size-4" />}
+            </button>
+          );
+        })}
+        <p className="px-3 pt-2 pb-1 text-[12px] text-muted-foreground">Pick one to focus; pick more to combine.</p>
+      </PopoverContent>
+    </Popover>
+  );
+}
+
+export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId | null; onEmphasis: (g: GroupId | null) => void }) {
+  const max = Math.max(1, ...Object.values(p.stats.perGroup));
+  return (
+    <aside className="glass absolute top-[88px] left-4 z-10 w-[292px] rounded-3xl p-2 pt-3" aria-label="Heritage legend and filters">
+      <div className="flex items-baseline justify-between px-3 pb-1.5">
+        <h2 className="text-[13px] font-semibold">Heritage</h2>
+        <span className="text-[12px] text-muted-foreground">people</span>
+      </div>
+      <ul onMouseLeave={() => onEmphasis(null)}>
+        {GROUPS.map((g) => {
+          const on = p.groups.has(g.id);
+          const n = p.stats.perGroup[g.id];
+          return (
+            <li key={g.id}>
+              <button
+                className={cn(
+                  "group flex w-full items-center gap-2.5 rounded-xl px-3 py-[7px] text-left transition-colors hover:bg-[var(--fill)]",
+                  !on && "opacity-40",
+                )}
+                aria-pressed={on}
+                title={`${g.examples}\nClick to show or hide · ⌥-click to show only this group`}
+                onMouseEnter={() => on && onEmphasis(g.id)}
+                onFocus={() => on && onEmphasis(g.id)}
+                onBlur={() => onEmphasis(null)}
+                onClick={(e) => p.onToggle(g.id, e.altKey || e.metaKey)}
+              >
+                <span className="size-2.5 shrink-0 rounded-full shadow-[0_0_0_2px_var(--glass)]" style={{ background: `var(--g-${g.id})` }} />
+                <span className="flex min-w-0 flex-1 flex-col">
+                  <span className="flex items-baseline justify-between gap-2">
+                    <span className="truncate text-[13px] leading-5">{g.label}</span>
+                    <span className="text-[12px] text-muted-foreground tabular">{fmtInt(n)}</span>
+                  </span>
+                  <span className="mt-0.5 h-[3px] overflow-hidden rounded-full">
+                    <span className="block h-full rounded-full bg-foreground/25 transition-[width] duration-500" style={{ width: `${(n / max) * 100}%` }} />
+                  </span>
+                </span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="mt-1.5 flex items-center gap-1.5 border-t border-[var(--hairline)] px-1 pt-2">
+        <div className="flex-1">
+          <FieldsFilter cats={p.cats} onCats={p.onCats} />
+        </div>
+        {p.filtersActive && (
+          <Button variant="ghost" size="icon-sm" onClick={p.onReset} aria-label="Reset filters" title="Reset filters">
+            <RotateCcw className="size-3.5" />
+          </Button>
+        )}
+      </div>
+    </aside>
+  );
+}
+
+export function LegendChips(p: Common) {
+  return (
+    <div className="absolute inset-x-0 top-[max(136px,calc(env(safe-area-inset-top)+124px))] z-10 flex gap-1.5 overflow-x-auto px-3 pb-2 scrollbar-none" aria-label="Heritage filters">
+      <FieldsFilter cats={p.cats} onCats={p.onCats} compact />
+      {GROUPS.map((g) => {
+        const on = p.groups.has(g.id);
+        return (
+          <button
+            key={g.id}
+            aria-pressed={on}
+            onClick={() => p.onToggle(g.id, false)}
+            className={cn("glass flex h-9 shrink-0 items-center gap-2 rounded-full px-3 text-[13px] whitespace-nowrap", !on && "opacity-45")}
+          >
+            <span className="size-2.5 rounded-full" style={{ background: `var(--g-${g.id})` }} />
+            {g.short}
+            <span className="text-muted-foreground tabular">{fmtInt(p.stats.perGroup[g.id])}</span>
+          </button>
+        );
+      })}
+      {p.filtersActive && (
+        <button onClick={p.onReset} className="glass flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-[13px]">
+          <RotateCcw className="size-3.5" /> Reset
+        </button>
+      )}
+    </div>
+  );
+}

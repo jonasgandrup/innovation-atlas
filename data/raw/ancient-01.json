@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "gobekli-tepe-monumental-enclosures",
+    "title": "Monumental megalithic enclosures (Göbekli Tepe)",
+    "year": -9500,
+    "yearLabel": "c. 9500 BCE",
+    "category": "engineering",
+    "summary": "Circular enclosures of carved T-shaped limestone pillars, some over 5 m tall, raised by hunter-gatherers; the oldest known monumental architecture, predating farming, pottery and writing.",
+    "location": {
+      "place": "Göbekli Tepe, Şanlıurfa",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.22,
+      "lng": 38.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic peoples of Upper Mesopotamia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Upper Mesopotamian)",
+        "heritage": {
+          "place": "Upper Mesopotamia (Şanlıurfa region)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.22,
+          "lng": 38.92,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ounjougou-early-african-pottery",
+    "title": "Early African pottery",
+    "year": -9400,
+    "yearLabel": "before c. 9400 BCE",
+    "category": "engineering",
+    "summary": "Pottery sherds from Ounjougou on Mali's Bandiagara Plateau, probably used to boil wild grasses; among the oldest ceramics in Africa and likely an independent invention of pottery.",
+    "location": {
+      "place": "Ounjougou, Bandiagara Plateau",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 14.35,
+      "lng": -3.48
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Holocene hunter-gatherers of the Bandiagara Plateau",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Early Holocene West African",
+        "heritage": {
+          "place": "Bandiagara Plateau, central Mali",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 14.35,
+          "lng": -3.48,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wheat-domestication",
+    "title": "Domestication of wheat (einkorn and emmer)",
+    "year": -9000,
+    "yearLabel": "c. 9500–8500 BCE",
+    "category": "agriculture",
+    "summary": "Early farmers of the Fertile Crescent selected wild einkorn and emmer with non-shattering ears, creating domestic wheat, a founder crop of agriculture; genetic studies trace einkorn to the Karacadağ hills.",
+    "location": {
+      "place": "Karacadağ hills, south-eastern Anatolia",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.67,
+      "lng": 39.83
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic farmers of the Fertile Crescent",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Near Eastern)",
+        "heritage": {
+          "place": "Fertile Crescent (south-eastern Anatolia)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.67,
+          "lng": 39.83,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jericho-wall-and-tower",
+    "title": "Town wall and stone tower of Jericho",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "engineering",
+    "summary": "A massive stone wall and an 8.5-metre stone tower with an internal staircase at Jericho, among the earliest known large communal structures built by a permanent settlement.",
+    "location": {
+      "place": "Jericho",
+      "country": "Palestine",
+      "iso2": "PS",
+      "lat": 31.87,
+      "lng": 35.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic A people of Jericho",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Levantine)",
+        "heritage": {
+          "place": "Jordan Valley (Jericho)",
+          "country": "Palestine",
+          "iso2": "PS",
+          "lat": 31.87,
+          "lng": 35.44,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pesse-dugout-canoe",
+    "title": "Dugout canoe (Pesse canoe)",
+    "year": -8000,
+    "yearLabel": "c. 8040–7510 BCE",
+    "category": "transport",
+    "summary": "A canoe hollowed out of a single Scots pine trunk, preserved in a peat bog at Pesse; radiocarbon-dated to the early Mesolithic, it is generally regarded as the oldest known surviving boat.",
+    "location": {
+      "place": "Pesse, Drenthe",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.78,
+      "lng": 6.46
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mesolithic hunter-gatherers of the North European Plain",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesolithic northern European",
+        "heritage": {
+          "place": "North European Plain (Drenthe)",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.78,
+          "lng": 6.46,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "millet-domestication",
+    "title": "Domestication of millet",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "agriculture",
+    "summary": "Farmers in northern China domesticated broomcorn and foxtail millet; storage pits at Cishan held large quantities of grain, and millet became the staple of early Chinese agriculture.",
+    "location": {
+      "place": "Cishan, Wu'an, Hebei",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 36.57,
+      "lng": 114.11
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Cishan culture farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic North Chinese",
+        "heritage": {
+          "place": "North China Plain (Cishan culture)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36.57,
+          "lng": 114.11,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "squash-domestication",
+    "title": "Domestication of squash",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "agriculture",
+    "summary": "Seeds and rinds of Cucurbita pepo from Guilá Naquitz cave in Oaxaca show squash was domesticated about 10,000 years ago, millennia before maize became a staple in Mesoamerica.",
+    "location": {
+      "place": "Guilá Naquitz cave, near Mitla, Oaxaca",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 16.94,
+      "lng": -96.36
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Archaic foragers of the Oaxaca Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican",
+        "heritage": {
+          "place": "Valley of Oaxaca",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 16.94,
+          "lng": -96.36,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "goat-domestication",
+    "title": "Domestication of the goat",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "agriculture",
+    "summary": "Herders in the Zagros Mountains managed wild goats until they became domestic, as shown by the age and sex profiles of goat bones at Ganj Dareh; goats supplied milk, meat, hair and hides.",
+    "location": {
+      "place": "Ganj Dareh, Kermanshah Province",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 34.4,
+      "lng": 47.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic herders of the Zagros",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Zagros (Iranian plateau)",
+        "heritage": {
+          "place": "Central Zagros Mountains",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.4,
+          "lng": 47.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rice-domestication",
+    "title": "Domestication of rice",
+    "year": -7000,
+    "yearLabel": "c. 7000 BCE",
+    "category": "agriculture",
+    "summary": "Communities of the lower Yangtze cultivated wild rice and gradually selected it into domesticated Oryza sativa japonica, a crop that now feeds roughly half of humanity.",
+    "location": {
+      "place": "Shangshan site, Pujiang, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.47,
+      "lng": 119.89
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shangshan and Kuahuqiao cultures",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Lower Yangtze",
+        "heritage": {
+          "place": "Lower Yangtze valley (Zhejiang)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.47,
+          "lng": 119.89,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "maize-domestication",
+    "title": "Domestication of maize",
+    "year": -7000,
+    "yearLabel": "c. 7000 BCE",
+    "category": "agriculture",
+    "summary": "Farmers in the Balsas River valley of southern Mexico transformed the wild grass teosinte into maize, which became the staple grain of the Americas and later one of the world's main crops.",
+    "location": {
+      "place": "Central Balsas River valley, Guerrero",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 18.35,
+      "lng": -99.54
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Archaic peoples of the Balsas valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Mesoamerican",
+        "heritage": {
+          "place": "Balsas River valley, south-western Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 18.35,
+          "lng": -99.54,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "potato-domestication",
+    "title": "Domestication of the potato",
+    "year": -7000,
+    "yearLabel": "c. 8000–5000 BCE",
+    "category": "agriculture",
+    "summary": "Andean peoples in the Lake Titicaca region domesticated the potato from wild Solanum species; after 1500 CE it spread worldwide and became one of the most important food crops.",
+    "location": {
+      "place": "Lake Titicaca region (Puno)",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -15.84,
+      "lng": -70.02
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Andean highland peoples",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Andean",
+        "heritage": {
+          "place": "Lake Titicaca basin, southern Andes",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -15.84,
+          "lng": -70.02,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jiahu-fermented-beverage",
+    "title": "Fermented alcoholic beverage",
+    "year": -7000,
+    "yearLabel": "c. 7000 BCE",
+    "category": "everyday",
+    "summary": "Chemical residues in pottery jars from Jiahu show a fermented drink of rice, honey and fruit, the earliest chemically confirmed alcoholic beverage in the world.",
+    "location": {
+      "place": "Jiahu, Wuyang County, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 33.61,
+      "lng": 113.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Peiligang-culture people of Jiahu",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Central Chinese",
+        "heritage": {
+          "place": "Huai River basin, Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.61,
+          "lng": 113.67,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jomon-lacquerware",
+    "title": "Lacquerware",
+    "year": -7000,
+    "yearLabel": "c. 7000 BCE",
+    "category": "engineering",
+    "summary": "Red lacquer-coated burial ornaments from the Kakinoshima site in Hokkaido, about 9,000 years old, are the oldest known lacquerware; tree sap was refined into a hard, waterproof coating.",
+    "location": {
+      "place": "Kakinoshima site, Hakodate, Hokkaido",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 41.92,
+      "lng": 140.93
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Jōmon people",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Jōmon",
+        "heritage": {
+          "place": "Japanese archipelago (Jōmon culture)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.2,
+          "lng": 138.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mehrgarh-dental-drilling",
+    "title": "Dental drilling",
+    "year": -7000,
+    "yearLabel": "c. 7000–5500 BCE",
+    "category": "medicine",
+    "summary": "Molars from Neolithic Mehrgarh show neat holes drilled in living people, probably with flint-tipped bow drills, the earliest known evidence of dentistry.",
+    "location": {
+      "place": "Mehrgarh, Balochistan",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 29.39,
+      "lng": 67.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic people of Mehrgarh",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic South Asian (Mehrgarh)",
+        "heritage": {
+          "place": "Kachi Plain, Balochistan",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 29.39,
+          "lng": 67.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "winemaking-south-caucasus",
+    "title": "Grape winemaking",
+    "year": -6000,
+    "yearLabel": "c. 6000 BCE",
+    "category": "agriculture",
+    "summary": "Tartaric-acid residues in pottery jars from Neolithic villages in the South Caucasus give the earliest chemical evidence of wine made from the Eurasian grapevine.",
+    "location": {
+      "place": "Gadachrili Gora, near Marneuli",
+      "country": "Georgia",
+      "iso2": "GE",
+      "lat": 41.45,
+      "lng": 44.8
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Shulaveri-Shomu culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic South Caucasian",
+        "heritage": {
+          "place": "Kvemo Kartli, South Caucasus",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.45,
+          "lng": 44.8,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "catalhoyuk-obsidian-mirrors",
+    "title": "Polished obsidian mirrors",
+    "year": -6000,
+    "yearLabel": "c. 6000 BCE",
+    "category": "everyday",
+    "summary": "Ground and highly polished volcanic-glass mirrors from Neolithic Çatalhöyük in central Anatolia are the oldest known manufactured mirrors.",
+    "location": {
+      "place": "Çatalhöyük, Konya Province",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.67,
+      "lng": 32.83
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic people of Çatalhöyük",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Anatolian",
+        "heritage": {
+          "place": "Konya Plain, central Anatolia",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.67,
+          "lng": 32.83,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mesopotamian-canal-irrigation",
+    "title": "Canal irrigation",
+    "year": -5900,
+    "yearLabel": "c. 6000 BCE",
+    "category": "agriculture",
+    "summary": "Samarran farmers at Choga Mami dug canals to lead river water onto their fields, among the earliest known irrigation canals, allowing farming beyond the reach of rainfall.",
+    "location": {
+      "place": "Choga Mami, near Mandali, Diyala",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.75,
+      "lng": 45.55
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Samarra culture farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Samarran (Neolithic Mesopotamian)",
+        "heritage": {
+          "place": "Central Mesopotamia (Samarra culture)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 34.2,
+          "lng": 43.87,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cotton-fibre-mehrgarh",
+    "title": "Earliest use of cotton",
+    "year": -5500,
+    "yearLabel": "c. 6th millennium BCE",
+    "category": "agriculture",
+    "summary": "Mineralised cotton fibres preserved in a copper bead from a Neolithic grave at Mehrgarh are the earliest evidence of cotton use; the Indus region later became a major cotton-textile centre.",
+    "location": {
+      "place": "Mehrgarh, Balochistan",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 29.39,
+      "lng": 67.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic people of Mehrgarh",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic South Asian (Mehrgarh)",
+        "heritage": {
+          "place": "Kachi Plain, Balochistan",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 29.39,
+          "lng": 67.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "copper-smelting-belovode",
+    "title": "Copper smelting",
+    "year": -5000,
+    "yearLabel": "c. 5000 BCE",
+    "category": "engineering",
+    "summary": "Slag and ore at Belovode show that Vinča-culture metalworkers smelted copper from malachite about 7,000 years ago, the oldest securely dated evidence of extracting metal from ore.",
+    "location": {
+      "place": "Belovode, near Petrovac na Mlavi",
+      "country": "Serbia",
+      "iso2": "RS",
+      "lat": 44.32,
+      "lng": 21.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Vinča culture metalworkers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Balkan (Vinča)",
+        "heritage": {
+          "place": "Central Balkans (Vinča culture)",
+          "country": "Serbia",
+          "iso2": "RS",
+          "lat": 44.32,
+          "lng": 21.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trepanation-neolithic",
+    "title": "Trepanation (skull surgery)",
+    "year": -5000,
+    "yearLabel": "c. 5000 BCE",
+    "category": "medicine",
+    "summary": "A Neolithic skull from Ensisheim in Alsace has two large surgical openings with healed edges, showing that early farmers performed skull surgery that patients survived.",
+    "location": {
+      "place": "Ensisheim, Alsace",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.87,
+      "lng": 7.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Linear Pottery culture farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic central European",
+        "heritage": {
+          "place": "Upper Rhine valley (Alsace)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.87,
+          "lng": 7.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kuk-swamp-banana-cultivation",
+    "title": "Wetland agriculture and banana cultivation",
+    "year": -5000,
+    "yearLabel": "c. 5000 BCE",
+    "category": "agriculture",
+    "summary": "Mounds, ditches and banana remains at Kuk Swamp show that Papuan farmers in the New Guinea Highlands independently developed agriculture, cultivating bananas, taro and yams.",
+    "location": {
+      "place": "Kuk Swamp, Western Highlands",
+      "country": "Papua New Guinea",
+      "iso2": "PG",
+      "lat": -5.78,
+      "lng": 144.33
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Papuan highland farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Papuan",
+        "heritage": {
+          "place": "New Guinea Highlands (Wahgi valley)",
+          "country": "Papua New Guinea",
+          "iso2": "PG",
+          "lat": -5.78,
+          "lng": 144.33,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "llama-alpaca-domestication",
+    "title": "Domestication of the llama and alpaca",
+    "year": -4500,
+    "yearLabel": "c. 5000–4000 BCE",
+    "category": "agriculture",
+    "summary": "Hunters of the high Andean puna turned wild guanaco and vicuña into domestic llamas and alpacas, which supplied wool and meat and were the only large pack animals of the Americas.",
+    "location": {
+      "place": "Telarmachay rock shelter, Junín",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -11.25,
+      "lng": -75.88
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Andean puna herders",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Andean",
+        "heritage": {
+          "place": "Puna of Junín, central Andes",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -11.25,
+          "lng": -75.88,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "budj-bim-eel-aquaculture",
+    "title": "Eel aquaculture system (Budj Bim)",
+    "year": -4600,
+    "yearLabel": "at least c. 4600 BCE",
+    "category": "agriculture",
+    "summary": "The Gunditjmara built stone weirs, channels and holding ponds across the Budj Bim lava flows to trap and keep short-finned eels, one of the world's oldest and most extensive aquaculture systems.",
+    "location": {
+      "place": "Budj Bim, south-west Victoria",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -38.06,
+      "lng": 141.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gunditjmara people",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Gunditjmara (Aboriginal Australian)",
+        "heritage": {
+          "place": "Gunditjmara Country, south-west Victoria",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -38.06,
+          "lng": 141.92,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lost-wax-casting",
+    "title": "Lost-wax metal casting",
+    "year": -4000,
+    "yearLabel": "c. 4000 BCE",
+    "category": "engineering",
+    "summary": "A wheel-shaped copper amulet from Chalcolithic Mehrgarh, made about 6,000 years ago, is the oldest known object cast by the lost-wax method, later used for intricate bronzes worldwide.",
+    "location": {
+      "place": "Mehrgarh, Balochistan",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 29.39,
+      "lng": 67.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Chalcolithic people of Mehrgarh",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chalcolithic South Asian (Mehrgarh)",
+        "heritage": {
+          "place": "Kachi Plain, Balochistan",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 29.39,
+          "lng": 67.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wheeled-vehicle",
+    "title": "Wheeled vehicles",
+    "year": -3500,
+    "yearLabel": "c. 3500 BCE",
+    "category": "transport",
+    "summary": "Wheel-and-axle carts appeared almost simultaneously in Mesopotamia, the Pontic steppe and central Europe; pictographs from Uruk are among the earliest depictions, so the original inventors are uncertain.",
+    "location": {
+      "place": "Uruk",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.32,
+      "lng": 45.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "watson-brake-earthworks",
+    "title": "Earthen mound complex (Watson Brake)",
+    "year": -3500,
+    "yearLabel": "c. 3500 BCE",
+    "category": "engineering",
+    "summary": "Hunter-gatherers in present-day Louisiana built a ring of eleven earthen mounds joined by ridges at Watson Brake, the oldest known monumental earthworks in North America.",
+    "location": {
+      "place": "Watson Brake, Ouachita Parish, Louisiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.37,
+      "lng": -92.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Archaic Native Americans of the lower Mississippi valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous North American",
+        "heritage": {
+          "place": "Lower Mississippi valley (Ouachita River)",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.37,
+          "lng": -92.13,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "silk-sericulture",
+    "title": "Silk production (sericulture)",
+    "year": -3400,
+    "yearLabel": "c. 3500–3300 BCE",
+    "category": "everyday",
+    "summary": "Carbonised silk fabric from Yangshao-culture burials at Wanggou and Qingtai in Henan shows Neolithic Chinese were raising silkworms and weaving silk, a craft China later traded across Eurasia.",
+    "location": {
+      "place": "Xingyang (Wanggou and Qingtai sites), Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.79,
+      "lng": 113.38
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Yangshao culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Central Chinese (Yangshao)",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cacao-use-ecuador",
+    "title": "Cacao cultivation and use",
+    "year": -3300,
+    "yearLabel": "c. 3300 BCE",
+    "category": "agriculture",
+    "summary": "Starch grains, theobromine residues and cacao DNA in pottery from Santa Ana–La Florida in Ecuador's upper Amazon show the Mayo-Chinchipe people used cacao about 5,300 years ago, long before Mesoamerica.",
+    "location": {
+      "place": "Santa Ana–La Florida, Zamora-Chinchipe",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "lat": -4.65,
+      "lng": -79.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mayo-Chinchipe culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous Amazonian (Mayo-Chinchipe)",
+        "heritage": {
+          "place": "Upper Amazon (Zamora-Chinchipe)",
+          "country": "Ecuador",
+          "iso2": "EC",
+          "lat": -4.65,
+          "lng": -79.13,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "egyptian-blue-pigment",
+    "title": "Egyptian blue, the first synthetic pigment",
+    "year": -3250,
+    "yearLabel": "c. 3250 BCE",
+    "category": "chemistry",
+    "summary": "Egyptian blue, a calcium copper silicate made by heating sand, lime, a copper source and an alkali, is the oldest known synthetic pigment; it appears on a late Predynastic bowl from Hierakonpolis.",
+    "location": {
+      "place": "Hierakonpolis (Nekhen)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 25.1,
+      "lng": 32.78
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cuneiform-writing",
+    "title": "Cuneiform writing",
+    "year": -3200,
+    "yearLabel": "c. 3200 BCE",
+    "category": "communication",
+    "summary": "One of the world's first writing systems: wedge-shaped marks pressed into clay tablets, first for accounting and later for law, literature and science.",
+    "location": {
+      "place": "Uruk",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.32,
+      "lng": 45.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Uruk, Sumer",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "egyptian-hieroglyphs",
+    "title": "Egyptian hieroglyphic writing",
+    "year": -3200,
+    "yearLabel": "c. 3200 BCE",
+    "category": "communication",
+    "summary": "Bone and ivory labels from tomb U-j at Abydos carry some of the earliest Egyptian hieroglyphs, a script combining sound signs and word signs that was used for more than 3,000 years.",
+    "location": {
+      "place": "Abydos",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 26.18,
+      "lng": 31.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "newgrange-solstice-alignment",
+    "title": "Winter-solstice-aligned passage tomb (Newgrange)",
+    "year": -3200,
+    "yearLabel": "c. 3200 BCE",
+    "category": "astronomy",
+    "summary": "A roof-box above Newgrange's entrance lets the rising Sun shine down the 19-metre passage into the inner chamber only around the winter solstice, a deliberate astronomical alignment.",
+    "location": {
+      "place": "Newgrange, County Meath",
+      "country": "Ireland",
+      "iso2": "IE",
+      "lat": 53.69,
+      "lng": -6.48
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic farmers of Ireland",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Irish",
+        "heritage": {
+          "place": "Boyne Valley, eastern Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.69,
+          "lng": -6.48,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sorghum-domestication",
+    "title": "Domestication of sorghum",
+    "year": -3000,
+    "yearLabel": "c. 3000 BCE",
+    "category": "agriculture",
+    "summary": "Impressions of domesticated sorghum in pottery of the Butana Group near Kassala, eastern Sudan, are the earliest evidence for domestication of this drought-tolerant African cereal.",
+    "location": {
+      "place": "Near Kassala, eastern Sudan",
+      "country": "Sudan",
+      "iso2": "SD",
+      "lat": 15.45,
+      "lng": 36.4
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Butana Group people of eastern Sudan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Sudanese (Butana Group)",
+        "heritage": {
+          "place": "Eastern Sudan (Butana and Gash delta)",
+          "country": "Sudan",
+          "iso2": "SD",
+          "lat": 15.45,
+          "lng": 36.4,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "papyrus-writing-material",
+    "title": "Papyrus writing material",
+    "year": -2900,
+    "yearLabel": "c. 2900 BCE",
+    "category": "communication",
+    "summary": "Egyptians made a flexible writing sheet by laminating strips of papyrus pith; a blank roll from Hemaka's tomb at Saqqara is the oldest known, and papyrus served the Mediterranean world for millennia.",
+    "location": {
+      "place": "Saqqara",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.87,
+      "lng": 31.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shahr-e-sukhteh-artificial-eye",
+    "title": "Artificial eye",
+    "year": -2800,
+    "yearLabel": "c. 2900–2800 BCE",
+    "category": "medicine",
+    "summary": "A woman buried at Shahr-e Sukhteh in eastern Iran wore a hemispherical artificial eyeball made of a bitumen-based paste with finely engraved details, the oldest known ocular prosthesis.",
+    "location": {
+      "place": "Shahr-e Sukhteh, Sistan",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 30.6,
+      "lng": 61.33
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "People of Shahr-e Sukhteh (Helmand culture)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Bronze Age Iranian (Helmand culture)",
+        "heritage": {
+          "place": "Sistan basin, eastern Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 30.6,
+          "lng": 61.33,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "caral-shicra-construction",
+    "title": "Monumental platforms with shicra fill (Caral)",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "engineering",
+    "summary": "Builders at Caral, one of the oldest cities in the Americas, filled stepped platform mounds with shicras (reed-mesh bags of stones), a technique thought to help the structures withstand earthquakes.",
+    "location": {
+      "place": "Caral, Supe Valley",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -10.89,
+      "lng": -77.52
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Caral-Supe (Norte Chico) civilisation",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Andean (Caral-Supe)",
+        "heritage": {
+          "place": "Supe Valley, north-central coast of Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -10.89,
+          "lng": -77.52,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "royal-game-of-ur",
+    "title": "Royal Game of Ur",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "everyday",
+    "summary": "A two-player race game on a 20-square board, found in the Royal Cemetery at Ur; a cuneiform tablet of 177 BCE preserves its rules, making it one of the oldest board games that can still be played.",
+    "location": {
+      "place": "Ur",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 30.96,
+      "lng": 46.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "indus-urban-drainage",
+    "title": "Urban drainage and sanitation",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "engineering",
+    "summary": "Harappan cities such as Mohenjo-daro had houses with bathing areas and toilets linked to covered brick drains running along planned streets, the most advanced urban sanitation of the Bronze Age.",
+    "location": {
+      "place": "Mohenjo-daro, Sindh",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 27.33,
+      "lng": 68.14
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "harappan-standard-weights",
+    "title": "Standardised weights",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "mathematics",
+    "summary": "Harappans used cubical chert weights in a fixed series, doubling from 1 to 64 units and then rising in decimal multiples, standardised across a vast region to regulate trade and taxation.",
+    "location": {
+      "place": "Harappa, Punjab",
+      "country": "Pakistan",
+      "iso2": "PK",
+      "lat": 30.63,
+      "lng": 72.86
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": {
+          "place": "Indus Valley (Harappan civilisation)",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 27.33,
+          "lng": 68.14,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "step-pyramid-imhotep",
+    "title": "Step Pyramid, first monumental cut-stone building",
+    "year": -2650,
+    "yearLabel": "c. 2650 BCE",
+    "category": "engineering",
+    "summary": "The Step Pyramid at Saqqara, designed by Imhotep for King Djoser, was the first large building made entirely of dressed stone and the prototype for later Egyptian pyramids.",
+    "location": {
+      "place": "Saqqara",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.87,
+      "lng": 31.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Imhotep",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Memphis region, Lower Egypt",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        },
+        "heritageNote": "Birthplace undocumented; later Egyptian tradition places his origins near Memphis."
+      }
+    ]
+  }
+]

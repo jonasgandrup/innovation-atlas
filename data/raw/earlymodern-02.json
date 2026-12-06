@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "first-newspaper-relation",
+    "title": "First printed newspaper (Relation)",
+    "year": 1605,
+    "yearLabel": "1605",
+    "category": "communication",
+    "summary": "Strasbourg printer Johann Carolus began publishing his weekly Relation of news, recognised by the World Association of Newspapers as the world's first newspaper.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.57,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johann Carolus",
+        "born": 1575,
+        "died": 1634,
+        "birthplace": {
+          "place": "Mühlbach (now Muhlbach-sur-Munster), Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.03,
+          "lng": 7.07
+        },
+        "ethnicity": "Alsatian (German-speaking)",
+        "heritage": {
+          "place": "Mühlbach (now Muhlbach-sur-Munster), Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.03,
+          "lng": 7.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "euclid-elements-chinese-translation",
+    "title": "Chinese translation of Euclid's Elements",
+    "year": 1607,
+    "yearLabel": "1607",
+    "category": "mathematics",
+    "summary": "Xu Guangqi and Matteo Ricci translated the first six books of Euclid as Jihe yuanben, introducing deductive geometry to China and coining mathematical terms still used in Chinese today.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Xu Guangqi",
+        "born": 1562,
+        "died": 1633,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Matteo Ricci",
+        "born": 1552,
+        "died": 1610,
+        "birthplace": {
+          "place": "Macerata",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.3,
+          "lng": 13.45
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Macerata",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.3,
+          "lng": 13.45,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "refracting-telescope-lipperhey",
+    "title": "Refracting telescope",
+    "year": 1608,
+    "yearLabel": "1608",
+    "category": "physics",
+    "summary": "Spectacle-maker Hans Lipperhey sought the first patent for a two-lens 'instrument for seeing far' in 1608; within a year Galileo and others had improved it and turned it to the sky.",
+    "location": {
+      "place": "Middelburg",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 51.5,
+      "lng": 3.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Lipperhey",
+        "born": 1570,
+        "died": 1619,
+        "birthplace": {
+          "place": "Wesel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.66,
+          "lng": 6.62
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wesel",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.66,
+          "lng": 6.62,
+          "precision": "city"
+        },
+        "heritageNote": "German-born spectacle-maker who settled in Middelburg in the Dutch Republic."
+      }
+    ]
+  },
+  {
+    "id": "keplers-laws",
+    "title": "Kepler's laws of planetary motion",
+    "year": 1609,
+    "yearLabel": "1609–1619",
+    "category": "astronomy",
+    "summary": "Analysing Tycho Brahe's data, Johannes Kepler found that planets move in ellipses and sweep equal areas in equal times (1609) and obey a period–distance law (1619), the basis of Newton's gravity.",
+    "location": {
+      "place": "Prague",
+      "country": "Czechia",
+      "iso2": "CZ",
+      "lat": 50.09,
+      "lng": 14.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Kepler",
+        "born": 1571,
+        "died": 1630,
+        "birthplace": {
+          "place": "Weil der Stadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.75,
+          "lng": 8.87
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Weil der Stadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.75,
+          "lng": 8.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "midwifery-treatise-bourgeois",
+    "title": "First midwifery treatise by a midwife",
+    "year": 1609,
+    "yearLabel": "1609",
+    "category": "medicine",
+    "summary": "Louise Bourgeois, midwife to Queen Marie de' Medici, published Observations diverses, the first book on childbirth written by a woman, covering difficult births and care of mother and child.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louise Bourgeois Boursier",
+        "born": 1563,
+        "died": 1636,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jupiter-moons-galileo",
+    "title": "Telescopic discoveries and Jupiter's moons",
+    "year": 1610,
+    "yearLabel": "1610",
+    "category": "astronomy",
+    "summary": "With an improved telescope Galileo found four moons orbiting Jupiter, mountains on the Moon and countless faint stars, reported in Sidereus Nuncius; the moons undercut the Earth-centred cosmos.",
+    "location": {
+      "place": "Padua",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.41,
+      "lng": 11.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Galileo Galilei",
+        "born": 1564,
+        "died": 1642,
+        "birthplace": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dongui-bogam",
+    "title": "Dongui Bogam (Principles and Practice of Eastern Medicine)",
+    "year": 1613,
+    "yearLabel": "1610 (printed 1613)",
+    "category": "medicine",
+    "summary": "Royal physician Heo Jun compiled a medical encyclopedia adapting Chinese medicine to Korean conditions and herbs; still a classic of Korean medicine, it is on UNESCO's Memory of the World register.",
+    "location": {
+      "place": "Hanseong (Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heo Jun",
+        "born": 1539,
+        "died": 1615,
+        "birthplace": {
+          "place": "Gayang-dong, Yangcheon (now Gangseo, Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.56,
+          "lng": 126.85
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Gayang-dong, Yangcheon (now Gangseo, Seoul)",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.56,
+          "lng": 126.85,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "logarithms",
+    "title": "Logarithms",
+    "year": 1614,
+    "yearLabel": "1614",
+    "category": "mathematics",
+    "summary": "John Napier's tables of logarithms turned multiplication into addition, greatly speeding astronomical and navigational calculation; Jost Bürgi devised similar tables independently, published in 1620.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Napier",
+        "born": 1550,
+        "died": 1617,
+        "birthplace": {
+          "place": "Merchiston Castle, Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.93,
+          "lng": -3.21
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Merchiston Castle, Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.93,
+          "lng": -3.21,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jost Bürgi",
+        "born": 1552,
+        "died": 1632,
+        "birthplace": {
+          "place": "Lichtensteig, Toggenburg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.32,
+          "lng": 9.09
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Lichtensteig, Toggenburg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.32,
+          "lng": 9.09,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "law-of-refraction-snell",
+    "title": "Law of refraction (Snell's law)",
+    "year": 1621,
+    "yearLabel": "1621",
+    "category": "physics",
+    "summary": "Willebrord Snellius found the sine law relating the angles of incident and refracted light (unpublished, 1621); Descartes published it in 1637, and Ibn Sahl had described it in 984.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willebrord Snellius",
+        "born": 1580,
+        "died": 1626,
+        "birthplace": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "slide-rule",
+    "title": "Slide rule",
+    "year": 1622,
+    "yearLabel": "c. 1622",
+    "category": "computing",
+    "summary": "William Oughtred set two logarithmic scales side by side so that sliding one along the other multiplied and divided numbers; slide rules remained engineers' main calculators until the 1970s.",
+    "location": {
+      "place": "Albury, Surrey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.22,
+      "lng": -0.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Oughtred",
+        "born": 1574,
+        "died": 1660,
+        "birthplace": {
+          "place": "Eton, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eton, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.61,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "calculating-clock-schickard",
+    "title": "Calculating clock",
+    "year": 1623,
+    "yearLabel": "1623",
+    "category": "computing",
+    "summary": "Wilhelm Schickard designed a geared machine that added and subtracted six-digit numbers with automatic carrying and aided multiplication, described in letters to Kepler; the earliest known calculator design.",
+    "location": {
+      "place": "Tübingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.52,
+      "lng": 9.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wilhelm Schickard",
+        "born": 1592,
+        "died": 1635,
+        "birthplace": {
+          "place": "Herrenberg, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.6,
+          "lng": 8.87
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Herrenberg, Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.6,
+          "lng": 8.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "circulation-of-the-blood-harvey",
+    "title": "Circulation of the blood",
+    "year": 1628,
+    "yearLabel": "1628",
+    "category": "medicine",
+    "summary": "William Harvey showed by measurement and experiment that the heart pumps blood continuously around the body through arteries and veins, overturning Galen's model.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Harvey",
+        "born": 1578,
+        "died": 1657,
+        "birthplace": {
+          "place": "Folkestone",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.08,
+          "lng": 1.17
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Folkestone",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.08,
+          "lng": 1.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cinchona-bark-malaria",
+    "title": "Cinchona bark against malaria",
+    "year": 1633,
+    "yearLabel": "c. 1630s",
+    "category": "medicine",
+    "summary": "Bark of the Andean cinchona tree, used by Indigenous healers against fevers, was recorded by Jesuits in Peru by 1633 and became Europe's first effective malaria remedy; quinine was later extracted from it.",
+    "location": {
+      "place": "Loja, Andes (then Viceroyalty of Peru)",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "lat": -4.0,
+      "lng": -79.2
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Indigenous Andean healers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Quechua and other Andean peoples",
+        "heritage": {
+          "place": "Andes of southern Ecuador and northern Peru",
+          "country": "Ecuador",
+          "iso2": "EC",
+          "lat": -4.0,
+          "lng": -79.2,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ten-bamboo-studio-colour-printing",
+    "title": "Ten Bamboo Studio colour woodblock printing",
+    "year": 1633,
+    "yearLabel": "1633",
+    "category": "communication",
+    "summary": "Hu Zhengyan's Ten Bamboo Studio Manual used multiple carved blocks (douban) and blind embossing to print subtle full-colour images, a high point of Chinese colour printing.",
+    "location": {
+      "place": "Nanjing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hu Zhengyan",
+        "born": 1584,
+        "died": 1674,
+        "birthplace": {
+          "place": "Xiuning, Huizhou (Anhui)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.79,
+          "lng": 118.19
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Xiuning, Huizhou (Anhui)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.79,
+          "lng": 118.19,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate."
+      }
+    ]
+  },
+  {
+    "id": "analytic-geometry",
+    "title": "Analytic (coordinate) geometry",
+    "year": 1637,
+    "yearLabel": "1637",
+    "category": "mathematics",
+    "summary": "René Descartes's La Géométrie and Pierre de Fermat's independent work described curves by algebraic equations in coordinates, uniting algebra and geometry and preparing the ground for calculus.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "René Descartes",
+        "born": 1596,
+        "died": 1650,
+        "birthplace": {
+          "place": "La Haye en Touraine (now Descartes)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.97,
+          "lng": 0.7
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "La Haye en Touraine (now Descartes)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.97,
+          "lng": 0.7,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Pierre de Fermat",
+        "born": 1601,
+        "died": 1665,
+        "birthplace": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tiangong-kaiwu",
+    "title": "Tiangong Kaiwu technical encyclopedia",
+    "year": 1637,
+    "yearLabel": "1637",
+    "category": "engineering",
+    "summary": "Song Yingxing's illustrated encyclopedia documented Ming China's technologies, from rice farming and silk weaving to salt making, papermaking, metallurgy and zinc smelting.",
+    "location": {
+      "place": "Fenyi, Jiangxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 27.81,
+      "lng": 114.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Song Yingxing",
+        "born": 1587,
+        "died": 1666,
+        "birthplace": {
+          "place": "Fengxin, Jiangxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 28.69,
+          "lng": 115.38
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Fengxin, Jiangxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 28.69,
+          "lng": 115.38,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "falling-bodies-galileo",
+    "title": "Laws of falling bodies and projectile motion",
+    "year": 1638,
+    "yearLabel": "1638",
+    "category": "physics",
+    "summary": "From inclined-plane experiments, Galileo showed that falling bodies accelerate uniformly and projectiles follow parabolas, published in Two New Sciences and laying groundwork for Newtonian mechanics.",
+    "location": {
+      "place": "Arcetri, Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.75,
+      "lng": 11.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Galileo Galilei",
+        "born": 1564,
+        "died": 1642,
+        "birthplace": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Pisa",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.72,
+          "lng": 10.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nongzheng-quanshu",
+    "title": "Nongzheng Quanshu agricultural treatise",
+    "year": 1639,
+    "yearLabel": "1639",
+    "category": "agriculture",
+    "summary": "Xu Guangqi's Complete Treatise on Agricultural Administration covered irrigation, famine crops such as the sweet potato, sericulture and Western water-lifting devices; it was published posthumously.",
+    "location": {
+      "place": "Shanghai",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.23,
+      "lng": 121.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Xu Guangqi",
+        "born": 1562,
+        "died": 1633,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "transit-of-venus-horrocks",
+    "title": "First observed transit of Venus",
+    "year": 1639,
+    "yearLabel": "1639",
+    "category": "astronomy",
+    "summary": "Jeremiah Horrocks predicted and observed the 1639 transit of Venus by projecting the Sun's image, using it to refine Venus's size and estimate the Earth–Sun distance.",
+    "location": {
+      "place": "Much Hoole, Lancashire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.7,
+      "lng": -2.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jeremiah Horrocks",
+        "born": 1618,
+        "died": 1641,
+        "birthplace": {
+          "place": "Toxteth Park, Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.39,
+          "lng": -2.96
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Toxteth Park, Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.39,
+          "lng": -2.96,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pascaline",
+    "title": "Pascaline mechanical calculator",
+    "year": 1642,
+    "yearLabel": "1642",
+    "category": "computing",
+    "summary": "Built by the teenage Blaise Pascal to help with his father's tax accounts, the Pascaline added and subtracted with toothed wheels and an automatic carry mechanism; about twenty were made.",
+    "location": {
+      "place": "Rouen",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 49.44,
+      "lng": 1.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Blaise Pascal",
+        "born": 1623,
+        "died": 1662,
+        "birthplace": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wenyi-lun-epidemic-theory",
+    "title": "Wenyi Lun (Treatise on Pestilence)",
+    "year": 1642,
+    "yearLabel": "1642",
+    "category": "medicine",
+    "summary": "Amid late-Ming epidemics, Wu Youxing argued that pestilences are caused by specific external 'deviant qi' entering through the mouth and nose rather than by weather, a notable precursor of contagion theory.",
+    "location": {
+      "place": "Wu County (Suzhou), Jiangsu",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.3,
+      "lng": 120.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wu Youxing",
+        "born": 1582,
+        "died": 1652,
+        "birthplace": {
+          "place": "Wu County (Suzhou), Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.3,
+          "lng": 120.62
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Wu County (Suzhou), Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.3,
+          "lng": 120.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mercury-barometer",
+    "title": "Mercury barometer",
+    "year": 1643,
+    "yearLabel": "1643",
+    "category": "physics",
+    "summary": "Evangelista Torricelli's mercury-filled tube produced a sustained vacuum and showed that air pressure holds up the column; Pascal's 1648 Puy de Dôme test showed pressure falls with altitude.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Evangelista Torricelli",
+        "born": 1608,
+        "died": 1647,
+        "birthplace": {
+          "place": "Rome (traditionally given as Faenza)",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace disputed: Rome (Italian national biography) or Faenza (older sources)."
+      }
+    ]
+  },
+  {
+    "id": "concept-of-gas-van-helmont",
+    "title": "Concept of gas",
+    "year": 1648,
+    "yearLabel": "1648",
+    "category": "chemistry",
+    "summary": "Jan Baptist van Helmont recognised that 'airs' given off in reactions are distinct substances, coined the word 'gas' and identified gas sylvestre (carbon dioxide); his work appeared posthumously in 1648.",
+    "location": {
+      "place": "Vilvoorde",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.93,
+      "lng": 4.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Baptist van Helmont",
+        "born": 1580,
+        "died": 1644,
+        "birthplace": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35
+        },
+        "ethnicity": "Flemish",
+        "heritage": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "multistage-rocket-siemienowicz",
+    "title": "Multistage rocket design",
+    "year": 1650,
+    "yearLabel": "1650",
+    "category": "engineering",
+    "summary": "Kazimierz Siemienowicz's Artis magnae artilleriae described multistage rockets, rocket batteries and delta-shaped stabilising fins; it was a standard artillery text for two centuries.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kazimierz Siemienowicz",
+        "born": 1600,
+        "died": 1651,
+        "birthplace": {
+          "place": "near Raseiniai, Grand Duchy of Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.38,
+          "lng": 23.12
+        },
+        "ethnicity": "Polish-Lithuanian",
+        "heritage": {
+          "place": "Samogitia (Raseiniai region), Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.38,
+          "lng": 23.12,
+          "precision": "country"
+        },
+        "heritageNote": "Noble of the Grand Duchy of Lithuania (Polish–Lithuanian Commonwealth); dates approximate."
+      }
+    ]
+  },
+  {
+    "id": "vacuum-pump-guericke",
+    "title": "Vacuum pump and Magdeburg hemispheres",
+    "year": 1650,
+    "yearLabel": "c. 1650",
+    "category": "physics",
+    "summary": "Otto von Guericke built the first air pump and, in his Magdeburg hemispheres demonstration, showed that teams of horses could not pull apart two evacuated half-spheres held by air pressure.",
+    "location": {
+      "place": "Magdeburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.13,
+      "lng": 11.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto von Guericke",
+        "born": 1602,
+        "died": 1686,
+        "birthplace": {
+          "place": "Magdeburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.13,
+          "lng": 11.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Magdeburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.13,
+          "lng": 11.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "probability-theory-pascal-fermat",
+    "title": "Mathematical theory of probability",
+    "year": 1654,
+    "yearLabel": "1654",
+    "category": "mathematics",
+    "summary": "In letters about fairly dividing the stakes of an unfinished game, Blaise Pascal and Pierre de Fermat worked out the first systematic mathematics of chance and expected value.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Blaise Pascal",
+        "born": 1623,
+        "died": 1662,
+        "birthplace": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.08,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Pierre de Fermat",
+        "born": 1601,
+        "died": 1665,
+        "birthplace": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "titan-and-saturns-rings",
+    "title": "Titan and the rings of Saturn",
+    "year": 1655,
+    "yearLabel": "1655–1659",
+    "category": "astronomy",
+    "summary": "With telescopes he ground himself, Christiaan Huygens discovered Saturn's largest moon, Titan, in 1655 and explained the planet's puzzling appearance as a thin, flat ring.",
+    "location": {
+      "place": "The Hague",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.08,
+      "lng": 4.3
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christiaan Huygens",
+        "born": 1629,
+        "died": 1695,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pendulum-clock",
+    "title": "Pendulum clock",
+    "year": 1656,
+    "yearLabel": "1656",
+    "category": "engineering",
+    "summary": "Christiaan Huygens patented a clock regulated by a swinging pendulum, improving accuracy from minutes to seconds a day; he later devised the balance spring for watches (1675).",
+    "location": {
+      "place": "The Hague",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.08,
+      "lng": 4.3
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christiaan Huygens",
+        "born": 1629,
+        "died": 1695,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "orbis-pictus",
+    "title": "Orbis Pictus illustrated textbook",
+    "year": 1658,
+    "yearLabel": "1658",
+    "category": "communication",
+    "summary": "John Amos Comenius's Orbis Sensualium Pictus taught Latin and vernacular words through pictures of everyday things, the first widely used picture book for children.",
+    "location": {
+      "place": "Sárospatak",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 48.32,
+      "lng": 21.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Amos Comenius",
+        "born": 1592,
+        "died": 1670,
+        "birthplace": {
+          "place": "Nivnice, Moravia (probably)",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 49.01,
+          "lng": 17.65
+        },
+        "ethnicity": "Czech (Moravian)",
+        "heritage": {
+          "place": "Nivnice, Moravia (probably)",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 49.01,
+          "lng": 17.65,
+          "precision": "city"
+        },
+        "heritageNote": "Birthplace given as Nivnice, Uherský Brod or Komňa, all in south-east Moravia."
+      }
+    ]
+  },
+  {
+    "id": "banknotes-stockholms-banco",
+    "title": "First European banknotes",
+    "year": 1661,
+    "yearLabel": "1661",
+    "category": "everyday",
+    "summary": "Johan Palmstruch's Stockholms Banco issued printed credit notes exchangeable for heavy copper plate money, Europe's first banknotes; over-issue led to the bank's collapse in 1664.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johan Palmstruch",
+        "born": 1611,
+        "died": 1671,
+        "birthplace": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11
+        },
+        "ethnicity": "Swedish (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Riga, the son of a Dutch merchant; worked in Sweden."
+      }
+    ]
+  },
+  {
+    "id": "capillaries-malpighi",
+    "title": "Discovery of capillaries",
+    "year": 1661,
+    "yearLabel": "1661",
+    "category": "biology",
+    "summary": "Examining frog lungs under a microscope, Marcello Malpighi saw the tiny capillaries connecting arteries to veins, completing Harvey's account of the circulation.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marcello Malpighi",
+        "born": 1628,
+        "died": 1694,
+        "birthplace": {
+          "place": "Crevalcore",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.72,
+          "lng": 11.15
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Crevalcore",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.72,
+          "lng": 11.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bills-of-mortality-statistics",
+    "title": "Statistical analysis of mortality (life table)",
+    "year": 1662,
+    "yearLabel": "1662",
+    "category": "mathematics",
+    "summary": "John Graunt's Natural and Political Observations on the London Bills of Mortality analysed death records to estimate population and survival by age, founding demography and statistics.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Graunt",
+        "born": 1620,
+        "died": 1674,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "boyles-law",
+    "title": "Boyle's law",
+    "year": 1662,
+    "yearLabel": "1662",
+    "category": "physics",
+    "summary": "Using an air pump built with Robert Hooke, Robert Boyle showed that the pressure and volume of a gas are inversely proportional at constant temperature; Edme Mariotte found it independently in 1676.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Boyle",
+        "born": 1627,
+        "died": 1691,
+        "birthplace": {
+          "place": "Lismore Castle, County Waterford",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.14,
+          "lng": -7.93
+        },
+        "ethnicity": "Anglo-Irish",
+        "heritage": {
+          "place": "Canterbury",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.28,
+          "lng": 1.08,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ireland; his father, the 1st Earl of Cork, was born in Canterbury and settled in Ireland."
+      }
+    ]
+  },
+  {
+    "id": "blood-transfusion",
+    "title": "Blood transfusion",
+    "year": 1665,
+    "yearLabel": "1665–1667",
+    "category": "medicine",
+    "summary": "Richard Lower carried out the first successful direct blood transfusion between dogs in 1665; in 1667 Jean-Baptiste Denys transfused lamb's blood into a human patient in Paris.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Richard Lower",
+        "born": 1631,
+        "died": 1691,
+        "birthplace": {
+          "place": "Tremeer, St Tudy, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.55,
+          "lng": -4.74
+        },
+        "ethnicity": "English (Cornish)",
+        "heritage": {
+          "place": "Tremeer, St Tudy, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.55,
+          "lng": -4.74,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jean-Baptiste Denys",
+        "born": 1643,
+        "died": 1704,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "micrographia-cells-hooke",
+    "title": "Micrographia and the biological cell",
+    "year": 1665,
+    "yearLabel": "1665",
+    "category": "biology",
+    "summary": "Robert Hooke's Micrographia illustrated the microscopic world in detail and called the tiny compartments he saw in cork 'cells', the name still used in biology.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Hooke",
+        "born": 1635,
+        "died": 1703,
+        "birthplace": {
+          "place": "Freshwater, Isle of Wight",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.68,
+          "lng": -1.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Freshwater, Isle of Wight",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.68,
+          "lng": -1.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "calculus",
+    "title": "Calculus",
+    "year": 1666,
+    "yearLabel": "1665–1684",
+    "category": "mathematics",
+    "summary": "Isaac Newton (from 1665–66) and Gottfried Wilhelm Leibniz (published 1684) independently developed differential and integral calculus; Leibniz's notation prevailed after a bitter priority dispute.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Isaac Newton",
+        "born": 1643,
+        "died": 1727,
+        "birthplace": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Gottfried Wilhelm Leibniz",
+        "born": 1646,
+        "died": 1716,
+        "birthplace": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reflecting-telescope-newton",
+    "title": "Reflecting telescope",
+    "year": 1668,
+    "yearLabel": "1668",
+    "category": "astronomy",
+    "summary": "Isaac Newton built a practical telescope using a curved mirror instead of an objective lens, avoiding colour fringes; nearly all large research telescopes today are reflectors.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Isaac Newton",
+        "born": 1643,
+        "died": 1727,
+        "birthplace": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolsthorpe-by-Colsterworth, Lincolnshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.81,
+          "lng": -0.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spontaneous-generation-redi",
+    "title": "Controlled experiment against spontaneous generation",
+    "year": 1668,
+    "yearLabel": "1668",
+    "category": "biology",
+    "summary": "Francesco Redi showed with covered and uncovered jars that maggots appear in meat only when flies can lay eggs on it, one of the first controlled experiments in biology.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francesco Redi",
+        "born": 1626,
+        "died": 1697,
+        "birthplace": {
+          "place": "Arezzo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.46,
+          "lng": 11.88
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Arezzo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.46,
+          "lng": 11.88,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-phosphorus",
+    "title": "Discovery of phosphorus",
+    "year": 1669,
+    "yearLabel": "1669",
+    "category": "chemistry",
+    "summary": "Hamburg alchemist Hennig Brand isolated glowing white phosphorus by boiling down large quantities of urine, the first chemical element discovered by a known individual.",
+    "location": {
+      "place": "Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.55,
+      "lng": 9.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hennig Brand",
+        "born": 1630,
+        "died": null,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "Birth year approximate; date of death unknown."
+      }
+    ]
+  },
+  {
+    "id": "fossils-and-stratigraphy-steno",
+    "title": "Organic origin of fossils and stratigraphy",
+    "year": 1669,
+    "yearLabel": "1667–1669",
+    "category": "biology",
+    "summary": "Nicolas Steno recognised 'tongue stones' as fossil shark teeth and set out the principles of superposition of rock layers, founding paleontology and stratigraphy.",
+    "location": {
+      "place": "Florence",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.77,
+      "lng": 11.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas Steno",
+        "born": 1638,
+        "died": 1686,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

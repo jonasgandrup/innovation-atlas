@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "infrared-radiation",
+    "title": "Infrared radiation",
+    "year": 1800,
+    "yearLabel": "1800",
+    "category": "physics",
+    "summary": "William Herschel found that a thermometer placed beyond the red end of a sunlight spectrum still warmed up, revealing invisible 'calorific rays' now called infrared radiation.",
+    "location": {
+      "place": "Slough",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Herschel",
+        "born": 1738,
+        "died": 1822,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        },
+        "heritageNote": "Hanover-born musician and astronomer who settled in England in 1757."
+      }
+    ]
+  },
+  {
+    "id": "hypsometer-boiling-point-altimetry",
+    "title": "Boiling-point altimetry (hypsometer)",
+    "year": 1801,
+    "yearLabel": "c. 1801–1802",
+    "category": "physics",
+    "summary": "Francisco José de Caldas showed that the boiling point of water falls predictably with altitude and used it to build a hypsometer for measuring elevation, a method later widely used by surveyors.",
+    "location": {
+      "place": "Popayán, New Granada",
+      "country": "Colombia",
+      "iso2": "CO",
+      "lat": 2.44,
+      "lng": -76.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francisco José de Caldas",
+        "born": 1768,
+        "died": 1816,
+        "birthplace": {
+          "place": "Popayán, New Granada",
+          "country": "Colombia",
+          "iso2": "CO",
+          "lat": 2.44,
+          "lng": -76.61
+        },
+        "ethnicity": "Colombian (Criollo, Spanish descent)",
+        "heritage": {
+          "place": "Spain",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.46,
+          "lng": -3.75,
+          "precision": "country"
+        },
+        "heritageNote": "Criollo family of Spanish descent in New Granada; the specific Spanish origin is not documented."
+      }
+    ]
+  },
+  {
+    "id": "ceres-discovery",
+    "title": "Discovery of Ceres",
+    "year": 1801,
+    "yearLabel": "1801",
+    "category": "astronomy",
+    "summary": "On 1 January 1801 Giuseppe Piazzi found Ceres from the Palermo Observatory, the first asteroid (now a dwarf planet) ever discovered and the first known object in the asteroid belt.",
+    "location": {
+      "place": "Palermo",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 38.12,
+      "lng": 13.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giuseppe Piazzi",
+        "born": 1746,
+        "died": 1826,
+        "birthplace": {
+          "place": "Ponte in Valtellina, Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.18,
+          "lng": 9.98
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Ponte in Valtellina, Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.18,
+          "lng": 9.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vanadium-discovery",
+    "title": "Discovery of vanadium",
+    "year": 1801,
+    "yearLabel": "1801",
+    "category": "chemistry",
+    "summary": "Andrés Manuel del Río identified a new metallic element in a Mexican lead ore in 1801. He later withdrew the claim; it was rediscovered in 1830 and named vanadium, and del Río is now credited as its first discoverer.",
+    "location": {
+      "place": "Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrés Manuel del Río",
+        "born": 1764,
+        "died": 1849,
+        "birthplace": {
+          "place": "Madrid",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.42,
+          "lng": -3.7
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Madrid",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.42,
+          "lng": -3.7,
+          "precision": "city"
+        },
+        "heritageNote": "Spanish-born mineralogist who spent his career in Mexico."
+      }
+    ]
+  },
+  {
+    "id": "disquisitiones-arithmeticae",
+    "title": "Disquisitiones Arithmeticae",
+    "year": 1801,
+    "yearLabel": "1801",
+    "category": "mathematics",
+    "summary": "Carl Friedrich Gauss's treatise set out modular arithmetic, quadratic reciprocity and the theory of quadratic forms, founding modern number theory.",
+    "location": {
+      "place": "Braunschweig",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.27,
+      "lng": 10.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Friedrich Gauss",
+        "born": 1777,
+        "died": 1855,
+        "birthplace": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "light-interference-young",
+    "title": "Wave theory of light (interference)",
+    "year": 1801,
+    "yearLabel": "1801–1803",
+    "category": "physics",
+    "summary": "Thomas Young's experiments showing interference fringes when light passes through two openings supported the wave theory of light against Newton's particle view.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Young",
+        "born": 1773,
+        "died": 1829,
+        "birthplace": {
+          "place": "Milverton, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.03,
+          "lng": -3.26
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Milverton, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.03,
+          "lng": -3.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jacquard-loom",
+    "title": "Jacquard loom",
+    "year": 1804,
+    "yearLabel": "1804",
+    "category": "engineering",
+    "summary": "A loom attachment controlled by chains of punched cards that selected which warp threads to lift, so complex woven patterns could be produced automatically. Its punched cards later inspired Babbage and Hollerith.",
+    "location": {
+      "place": "Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Marie Jacquard",
+        "born": 1752,
+        "died": 1834,
+        "birthplace": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "steam-locomotive-penydarren",
+    "title": "Steam railway locomotive",
+    "year": 1804,
+    "yearLabel": "1804",
+    "category": "transport",
+    "summary": "Richard Trevithick's high-pressure steam locomotive hauled iron and passengers along the Penydarren tramway in Wales in February 1804, the first locomotive to run on rails.",
+    "location": {
+      "place": "Penydarren, Merthyr Tydfil",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -3.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Trevithick",
+        "born": 1771,
+        "died": 1833,
+        "birthplace": {
+          "place": "Tregajorran, Illogan, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.23,
+          "lng": -5.27
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Tregajorran, Illogan, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.23,
+          "lng": -5.27,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "general-anaesthesia-tsusensan",
+    "title": "General anaesthesia (tsūsensan)",
+    "year": 1804,
+    "yearLabel": "1804",
+    "category": "medicine",
+    "summary": "Hanaoka Seishū used tsūsensan, an oral herbal anaesthetic, to perform a mastectomy under general anaesthesia in 1804, about four decades before ether was used in the West.",
+    "location": {
+      "place": "Hirayama, Kii Province (now Kinokawa, Wakayama)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.27,
+      "lng": 135.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hanaoka Seishū",
+        "born": 1760,
+        "died": 1835,
+        "birthplace": {
+          "place": "Hirayama, Kii Province (now Kinokawa, Wakayama)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.27,
+          "lng": 135.4
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Hirayama, Kii Province (now Kinokawa, Wakayama)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.27,
+          "lng": 135.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "morphine-isolation",
+    "title": "Isolation of morphine",
+    "year": 1804,
+    "yearLabel": "1804–1817",
+    "category": "medicine",
+    "summary": "Friedrich Sertürner isolated morphine from opium, the first alkaloid extracted from a plant. It gave doctors measurable doses of a powerful painkiller and opened the field of alkaloid chemistry.",
+    "location": {
+      "place": "Paderborn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.72,
+      "lng": 8.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Sertürner",
+        "born": 1783,
+        "died": 1841,
+        "birthplace": {
+          "place": "Neuhaus, near Paderborn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.75,
+          "lng": 8.7
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Neuhaus, near Paderborn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.75,
+          "lng": 8.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sodium-potassium-electrolysis",
+    "title": "Isolation of sodium and potassium",
+    "year": 1807,
+    "yearLabel": "1807",
+    "category": "chemistry",
+    "summary": "Humphry Davy passed current from a large voltaic battery through molten potash and soda, isolating potassium and sodium. Electrolysis became a key method for discovering new elements.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Humphry Davy",
+        "born": 1778,
+        "died": 1829,
+        "birthplace": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "clermont-steamboat",
+    "title": "Commercial steamboat (Clermont)",
+    "year": 1807,
+    "yearLabel": "1807",
+    "category": "transport",
+    "summary": "Robert Fulton's North River Steamboat, later called the Clermont, ran between New York City and Albany on the Hudson in 1807, the first commercially successful steamboat service.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Fulton",
+        "born": 1765,
+        "died": 1815,
+        "birthplace": {
+          "place": "Little Britain, Lancaster County, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.8,
+          "lng": -76.13
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Son of an Irish immigrant father; a County Kilkenny origin is family tradition, not documented."
+      }
+    ]
+  },
+  {
+    "id": "fourier-analysis",
+    "title": "Fourier series",
+    "year": 1807,
+    "yearLabel": "1807–1822",
+    "category": "mathematics",
+    "summary": "Studying heat flow, Joseph Fourier showed that functions can be written as sums of sine and cosine waves. His 1822 book on heat made Fourier analysis a basic tool of physics and engineering.",
+    "location": {
+      "place": "Grenoble",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.19,
+      "lng": 5.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Fourier",
+        "born": 1768,
+        "died": 1830,
+        "birthplace": {
+          "place": "Auxerre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.8,
+          "lng": 3.57
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Auxerre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.8,
+          "lng": 3.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dalton-atomic-theory",
+    "title": "Atomic theory",
+    "year": 1808,
+    "yearLabel": "1803–1808",
+    "category": "chemistry",
+    "summary": "John Dalton proposed that each element consists of identical atoms with a characteristic weight that combine in fixed ratios, giving chemistry its first quantitative atomic model.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Dalton",
+        "born": 1766,
+        "died": 1844,
+        "birthplace": {
+          "place": "Eaglesfield, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.64,
+          "lng": -3.4
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eaglesfield, Cumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.64,
+          "lng": -3.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "canning-food-preservation",
+    "title": "Canning",
+    "year": 1810,
+    "yearLabel": "1810",
+    "category": "everyday",
+    "summary": "Nicolas Appert preserved food by sealing it in glass jars and heating them, publishing his method in 1810. It became the basis of the canning industry long before the role of microbes was understood.",
+    "location": {
+      "place": "Massy, near Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.73,
+      "lng": 2.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolas Appert",
+        "born": 1749,
+        "died": 1841,
+        "birthplace": {
+          "place": "Châlons-en-Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.96,
+          "lng": 4.36
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Châlons-en-Champagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.96,
+          "lng": 4.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "avogadro-law",
+    "title": "Avogadro's law",
+    "year": 1811,
+    "yearLabel": "1811",
+    "category": "chemistry",
+    "summary": "Amedeo Avogadro proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, which later let chemists work out consistent atomic and molecular weights.",
+    "location": {
+      "place": "Vercelli",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.32,
+      "lng": 8.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Amedeo Avogadro",
+        "born": 1776,
+        "died": 1856,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fraunhofer-lines",
+    "title": "Fraunhofer lines",
+    "year": 1814,
+    "yearLabel": "1814",
+    "category": "physics",
+    "summary": "Joseph von Fraunhofer mapped hundreds of dark lines in the solar spectrum with his precise spectroscope. The lines later became the key to identifying the chemical elements in the Sun and stars.",
+    "location": {
+      "place": "Benediktbeuern, Bavaria",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 47.71,
+      "lng": 11.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph von Fraunhofer",
+        "born": 1787,
+        "died": 1826,
+        "birthplace": {
+          "place": "Straubing, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.88,
+          "lng": 12.57
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Straubing, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.88,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stethoscope",
+    "title": "Stethoscope",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "medicine",
+    "summary": "René Laennec rolled paper into a tube to listen to a patient's chest at the Necker Hospital in Paris, then developed a wooden stethoscope. It made listening to the heart and lungs central to diagnosis.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "René Laennec",
+        "born": 1781,
+        "died": 1826,
+        "birthplace": {
+          "place": "Quimper, Brittany",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.0,
+          "lng": -4.1
+        },
+        "ethnicity": "Breton",
+        "heritage": {
+          "place": "Quimper, Brittany",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.0,
+          "lng": -4.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "draisine-running-machine",
+    "title": "Running machine (draisine)",
+    "year": 1817,
+    "yearLabel": "1817",
+    "category": "transport",
+    "summary": "Karl Drais rode his two-wheeled, steerable Laufmaschine from Mannheim in 1817. Pushed along by the rider's feet, it was the first practical two-wheeled vehicle and the ancestor of the bicycle.",
+    "location": {
+      "place": "Mannheim",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.49,
+      "lng": 8.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Drais",
+        "born": 1785,
+        "died": 1851,
+        "birthplace": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "human-blood-transfusion",
+    "title": "Human-to-human blood transfusion",
+    "year": 1818,
+    "yearLabel": "1818",
+    "category": "medicine",
+    "summary": "James Blundell performed the first recorded transfusions of human blood, mainly to treat women bleeding after childbirth. He devised instruments for the procedure and argued that only human blood should be used.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Blundell",
+        "born": 1790,
+        "died": 1878,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electromagnetism-oersted",
+    "title": "Electromagnetism",
+    "year": 1820,
+    "yearLabel": "1820",
+    "category": "physics",
+    "summary": "Hans Christian Ørsted observed that an electric current deflects a nearby compass needle, the first proof that electricity and magnetism are linked. It sparked rapid work on electromagnets and motors.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Christian Ørsted",
+        "born": 1777,
+        "died": 1851,
+        "birthplace": {
+          "place": "Rudkøbing, Langeland",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 54.94,
+          "lng": 10.71
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Rudkøbing, Langeland",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 54.94,
+          "lng": 10.71,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quinine-isolation",
+    "title": "Isolation of quinine",
+    "year": 1820,
+    "yearLabel": "1820",
+    "category": "medicine",
+    "summary": "Pierre Joseph Pelletier and Joseph Caventou extracted quinine from cinchona bark, allowing standardised doses of the main malaria treatment and an industry to produce it.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pierre Joseph Pelletier",
+        "born": 1788,
+        "died": 1842,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Joseph Bienaimé Caventou",
+        "born": 1795,
+        "died": 1877,
+        "birthplace": {
+          "place": "Saint-Omer",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.75,
+          "lng": 2.25
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Omer",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.75,
+          "lng": 2.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "arithmometer",
+    "title": "Arithmometer",
+    "year": 1820,
+    "yearLabel": "1820",
+    "category": "computing",
+    "summary": "Thomas de Colmar patented the arithmometer, a stepped-drum mechanical calculator. Manufactured from 1851, it became the first commercially successful calculating machine and was used in offices for decades.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Xavier Thomas de Colmar",
+        "born": 1785,
+        "died": 1870,
+        "birthplace": {
+          "place": "Colmar, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.08,
+          "lng": 7.36
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Colmar, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.08,
+          "lng": 7.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electric-motor-faraday",
+    "title": "Electromagnetic rotation (first electric motor)",
+    "year": 1821,
+    "yearLabel": "1821",
+    "category": "energy",
+    "summary": "Michael Faraday made a current-carrying wire rotate continuously around a magnet in a bath of mercury, the first conversion of electrical energy into continuous motion.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michael Faraday",
+        "born": 1791,
+        "died": 1867,
+        "birthplace": {
+          "place": "Newington Butts, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newington Butts, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cherokee-syllabary",
+    "title": "Cherokee syllabary",
+    "year": 1821,
+    "yearLabel": "1821",
+    "category": "communication",
+    "summary": "Sequoyah, who could not read any language, created an 85-character writing system for the Cherokee language. Adopted by the Cherokee Nation in 1825, it spread so quickly that most Cherokee were literate within a few years.",
+    "location": {
+      "place": "Cherokee Nation, southern Appalachians",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.0,
+      "lng": -84.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sequoyah",
+        "born": 1770,
+        "died": 1843,
+        "birthplace": {
+          "place": "Tuskegee (Cherokee town), present-day Monroe County, Tennessee",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.59,
+          "lng": -84.24
+        },
+        "ethnicity": "Cherokee",
+        "heritage": {
+          "place": "Cherokee homeland, southern Appalachians",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.3,
+          "lng": -84.2,
+          "precision": "region"
+        },
+        "heritageNote": "Born c. 1770 to a Cherokee mother; his father was probably a European-American trader."
+      }
+    ]
+  },
+  {
+    "id": "ino-map-of-japan",
+    "title": "Inō survey map of Japan",
+    "year": 1821,
+    "yearLabel": "1800–1821",
+    "category": "communication",
+    "summary": "Inō Tadataka spent 17 years surveying Japan's coasts on foot. His team completed the maps in 1821, after his death, producing the first accurate measured map of the whole country.",
+    "location": {
+      "place": "Edo (now Tokyo)",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Inō Tadataka",
+        "born": 1745,
+        "died": 1818,
+        "birthplace": {
+          "place": "Ozeki, Kazusa Province (now Kujūkuri, Chiba)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.53,
+          "lng": 140.44
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Ozeki, Kazusa Province (now Kujūkuri, Chiba)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.53,
+          "lng": 140.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plesiosaurus-anning",
+    "title": "First complete plesiosaur",
+    "year": 1823,
+    "yearLabel": "1823",
+    "category": "biology",
+    "summary": "Mary Anning found the first complete plesiosaur skeleton at Lyme Regis in 1823. Her finds of marine reptiles helped establish that species had gone extinct and shaped early palaeontology.",
+    "location": {
+      "place": "Lyme Regis, Dorset",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.73,
+      "lng": -2.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mary Anning",
+        "born": 1799,
+        "died": 1847,
+        "birthplace": {
+          "place": "Lyme Regis, Dorset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.73,
+          "lng": -2.94
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lyme Regis, Dorset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.73,
+          "lng": -2.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "waterproof-fabric-macintosh",
+    "title": "Waterproof rubberised fabric",
+    "year": 1823,
+    "yearLabel": "1823",
+    "category": "everyday",
+    "summary": "Charles Macintosh patented cloth made waterproof by a layer of rubber dissolved in coal-tar naphtha sandwiched between two fabrics. Raincoats made from it took his name.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Macintosh",
+        "born": 1766,
+        "died": 1843,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "portland-cement",
+    "title": "Portland cement",
+    "year": 1824,
+    "yearLabel": "1824",
+    "category": "engineering",
+    "summary": "Joseph Aspdin patented Portland cement, made by burning finely ground limestone and clay. Improved later in the century, it became the standard binder for concrete construction worldwide.",
+    "location": {
+      "place": "Leeds",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.8,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Aspdin",
+        "born": 1778,
+        "died": 1855,
+        "birthplace": {
+          "place": "Hunslet, Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.78,
+          "lng": -1.53
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hunslet, Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.78,
+          "lng": -1.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carnot-cycle",
+    "title": "Carnot cycle",
+    "year": 1824,
+    "yearLabel": "1824",
+    "category": "physics",
+    "summary": "In Reflections on the Motive Power of Fire, Sadi Carnot analysed an ideal heat engine and showed that its efficiency depends only on the temperatures between which it works, laying the groundwork for thermodynamics.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sadi Carnot",
+        "born": 1796,
+        "died": 1832,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stockton-darlington-railway",
+    "title": "Public steam railway",
+    "year": 1825,
+    "yearLabel": "1825",
+    "category": "transport",
+    "summary": "The Stockton and Darlington Railway opened in 1825 with George Stephenson's Locomotion No. 1, the first public railway to use steam locomotives.",
+    "location": {
+      "place": "Darlington",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.52,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Stephenson",
+        "born": 1781,
+        "died": 1848,
+        "birthplace": {
+          "place": "Wylam, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.82
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wylam, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "friction-match",
+    "title": "Friction match",
+    "year": 1826,
+    "yearLabel": "1826–1827",
+    "category": "everyday",
+    "summary": "Stockton chemist John Walker found that a stick coated with potassium chlorate and antimony sulfide ignited when scraped on a rough surface, and began selling the first friction matches in 1827.",
+    "location": {
+      "place": "Stockton-on-Tees",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.57,
+      "lng": -1.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Walker",
+        "born": 1781,
+        "died": 1859,
+        "birthplace": {
+          "place": "Stockton-on-Tees",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.57,
+          "lng": -1.32
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Stockton-on-Tees",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.57,
+          "lng": -1.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-photograph-niepce",
+    "title": "First permanent camera photograph",
+    "year": 1826,
+    "yearLabel": "c. 1826–1827",
+    "category": "communication",
+    "summary": "Nicéphore Niépce captured the view from his window at Le Gras on a pewter plate coated with bitumen, the oldest surviving camera photograph. The exposure took hours or even days.",
+    "location": {
+      "place": "Le Gras, Saint-Loup-de-Varennes",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 46.72,
+      "lng": 4.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicéphore Niépce",
+        "born": 1765,
+        "died": 1833,
+        "birthplace": {
+          "place": "Chalon-sur-Saône",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.78,
+          "lng": 4.85
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Chalon-sur-Saône",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.78,
+          "lng": 4.85,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ohms-law",
+    "title": "Ohm's law",
+    "year": 1827,
+    "yearLabel": "1827",
+    "category": "physics",
+    "summary": "Georg Simon Ohm showed that the current in a conductor is proportional to the voltage across it, defining electrical resistance and giving circuit analysis its basic law.",
+    "location": {
+      "place": "Cologne",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.94,
+      "lng": 6.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georg Simon Ohm",
+        "born": 1789,
+        "died": 1854,
+        "birthplace": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11.0
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11.0,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "urea-synthesis",
+    "title": "Synthesis of urea",
+    "year": 1828,
+    "yearLabel": "1828",
+    "category": "chemistry",
+    "summary": "Friedrich Wöhler made urea, a compound found in urine, from inorganic ammonium cyanate. The result undermined the belief that organic compounds could only be made by living things.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Wöhler",
+        "born": 1800,
+        "died": 1882,
+        "birthplace": {
+          "place": "Eschersheim, Frankfurt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.16,
+          "lng": 8.66
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Eschersheim, Frankfurt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.16,
+          "lng": 8.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "non-euclidean-geometry",
+    "title": "Non-Euclidean geometry",
+    "year": 1829,
+    "yearLabel": "1829–1832",
+    "category": "mathematics",
+    "summary": "Nikolai Lobachevsky (1829) and János Bolyai (1832) independently published consistent geometries in which Euclid's parallel postulate fails, showing that more than one geometry of space is possible.",
+    "location": {
+      "place": "Kazan",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.79,
+      "lng": 49.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nikolai Lobachevsky",
+        "born": 1792,
+        "died": 1856,
+        "birthplace": {
+          "place": "Nizhny Novgorod",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44.0
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Nizhny Novgorod",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44.0,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "János Bolyai",
+        "born": 1802,
+        "died": 1860,
+        "birthplace": {
+          "place": "Kolozsvár (now Cluj-Napoca), Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 46.77,
+          "lng": 23.59
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Kolozsvár (now Cluj-Napoca), Transylvania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 46.77,
+          "lng": 23.59,
+          "precision": "city"
+        },
+        "heritageNote": "Transylvanian Hungarian; Kolozsvár was then in Hungary, now Cluj-Napoca, Romania."
+      }
+    ]
+  },
+  {
+    "id": "braille",
+    "title": "Braille",
+    "year": 1829,
+    "yearLabel": "1824–1829",
+    "category": "communication",
+    "summary": "Louis Braille, blind from childhood, developed a code of raised dots in six-dot cells at the Paris institute for the blind and published it in 1829. Braille remains the standard tactile writing system.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Braille",
+        "born": 1809,
+        "died": 1852,
+        "birthplace": {
+          "place": "Coupvray",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.89,
+          "lng": 2.8
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Coupvray",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.89,
+          "lng": 2.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mechanical-reaper",
+    "title": "Mechanical reaper",
+    "year": 1831,
+    "yearLabel": "1831",
+    "category": "agriculture",
+    "summary": "Cyrus McCormick demonstrated a horse-drawn reaper at Walnut Grove, Virginia, in 1831, building on his father's attempts and helped by Jo Anderson, an enslaved worker on the farm. It greatly cut the labour of harvesting grain.",
+    "location": {
+      "place": "Walnut Grove, Rockbridge County, Virginia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.93,
+      "lng": -79.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cyrus McCormick",
+        "born": 1809,
+        "died": 1884,
+        "birthplace": {
+          "place": "Walnut Grove, Rockbridge County, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.93,
+          "lng": -79.22
+        },
+        "ethnicity": "American (Ulster-Scots descent)",
+        "heritage": {
+          "place": "County Tyrone, Ulster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -7.3,
+          "precision": "region"
+        },
+        "heritageNote": "Ulster-Scots ancestors emigrated from County Tyrone to Pennsylvania in the 1730s."
+      }
+    ]
+  },
+  {
+    "id": "electromagnetic-induction",
+    "title": "Electromagnetic induction",
+    "year": 1831,
+    "yearLabel": "1831",
+    "category": "physics",
+    "summary": "Michael Faraday showed in 1831 that a changing magnetic field induces an electric current; Joseph Henry found the effect independently. Induction is the principle behind generators and transformers.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael Faraday",
+        "born": 1791,
+        "died": 1867,
+        "birthplace": {
+          "place": "Newington Butts, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newington Butts, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": -0.1,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Joseph Henry",
+        "born": 1797,
+        "died": 1878,
+        "birthplace": {
+          "place": "Albany, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.65,
+          "lng": -73.75
+        },
+        "ethnicity": "American (Scottish parents)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Scottish immigrants who arrived in New York in 1775."
+      }
+    ]
+  },
+  {
+    "id": "galois-theory",
+    "title": "Galois theory",
+    "year": 1832,
+    "yearLabel": "1830–1832",
+    "category": "mathematics",
+    "summary": "Évariste Galois linked the solvability of polynomial equations to groups of permutations of their roots, founding group theory. He wrote up his ideas the night before he died in a duel aged 20.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Évariste Galois",
+        "born": 1811,
+        "died": 1832,
+        "birthplace": {
+          "place": "Bourg-la-Reine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.78,
+          "lng": 2.32
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bourg-la-Reine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.78,
+          "lng": 2.32,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

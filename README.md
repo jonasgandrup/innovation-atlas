@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Innovation Atlas
 
-## Getting Started
+An interactive world map of human inventions and scientific discoveries, from early agriculture to today's AI.
+Each dot is one person (or culture) credited with an innovation. It is coloured by heritage and placed by one of three views:
 
-First, run the development server:
+- **Heritage**: their ancestral homeland. A US-born physicist whose parents emigrated from Germany is placed in Germany.
+- **Birthplace**: where they were born.
+- **Where it happened**: the city, lab or workshop where the work was done.
+
+Switching views animates every dot to its new position. Click a dot to see the innovation, the people behind it,
+their ethnicity, and an arc that traces heritage → birthplace → work.
+
+Built with Next.js 16 (App Router, static export), React 19, Tailwind CSS 4, shadcn-style components (Radix UI and cmdk),
+Motion and d3-geo / d3-zoom, with the map rendered on a canvas.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Data pipeline
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Step | Command | Output |
+| --- | --- | --- |
+| Base map: Equal Earth projection, dotted land grid, borders | `npm run geo` | `public/data/geo.json` |
+| Merge research files, assign heritage colour groups, drop duplicates | `npm run data` | `public/data/innovations.json` |
+| Static build plus a self-contained folder that works from any sub-path | `npm run artifact` | `out/`, `artifact/` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Research records live in `data/raw/*.json`, one array per file. The schema and the heritage rules are documented in
+`data/BRIEF.md`, and `npm run check` validates every record. `npm run data` also re-validates records after applying corrections.
 
-## Learn More
+`npm run data` prints a review report, covering
+- duplicates it dropped
+- people whose colour group came from their ethnicity label rather than their heritage country (for example an
+  Andalusian Arab whose heritage point is in Spain).
 
-To learn more about Next.js, take a look at the following resources:
+### Heritage colour groups
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Eight groups use a categorical palette validated for colour-vision deficiency (protan/deutan ΔE checks). Hues are assigned so
+that groups whose dots sit side by side on the map stay distinct:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Group | Light | Dark |
+| --- | --- | --- |
+| Northern & Western Europe | `#257de0` | `#338ced` |
+| Southern Europe | `#00b894` | `#00a888` |
+| Eastern Europe | `#f47230` | `#e76624` |
+| Middle East & North Africa (incl. Caucasus, Central Asia) | `#6a4ce2` | `#9887ef` |
+| Sub-Saharan Africa (incl. the African diaspora) | `#ec4647` | `#eb6263` |
+| South Asia | `#f2a600` | `#d28e05` |
+| East & Southeast Asia | `#ee7fac` | `#e24d8b` |
+| Americas & Oceania (Indigenous peoples, mestizo Latin Americans, Pacific peoples) | `#008a17` | `#0aac23` |
 
-## Deploy on Vercel
+Colour is never the only cue: every hover card, list row and detail card names the specific ethnicity.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Caveats
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ethnicity and ancestry are simplifications. The map shows who was *documented and credited*. That record leans towards
+Europe and towards named individuals over the many collaborators and anonymous makers.
+
+The data was compiled by AI research agents, one per era, mostly from encyclopedic knowledge. Web searches were used for spot
+checks until the search budget ran out. A second set of agents then fact-checked every person line. Their fixes are kept
+separately, with a reason for each, in `data/corrections/*.json` and applied by `npm run data`. The data certainly still contains errors:
+fix a record in `data/raw`, or add a correction entry.
+
+## Keyboard
+
+`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `←` `→` previous or next · `Esc` close · ⌥-click a legend row to show only that group.
