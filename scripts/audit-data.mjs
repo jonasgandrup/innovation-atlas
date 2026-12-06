@@ -29,6 +29,7 @@ const REVIEWED = new Set([
   "autojektor-brukhonenko|heart-lung-machine",
   "ibm-system-360|famicom",
   "nickel-cadmium-battery|nickel-iron-battery",
+  "ozone-layer-discovery|chapman-ozone-cycle",
 ]);
 const dupes = [];
 for (let i = 0; i < data.length; i++) {

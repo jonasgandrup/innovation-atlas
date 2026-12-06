@@ -1,0 +1,719 @@
+[
+  {
+    "id": "ciclosporin",
+    "title": "Ciclosporin immunosuppressant",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "medicine",
+    "summary": "On 31 January 1972 a screening test designed by Hartmann Stähelin at Sandoz in Basel revealed that ciclosporin, from a soil fungus, suppresses the immune system; Jean-François Borel led its study. In use from 1983, it made organ transplants far more successful.",
+    "location": {
+      "place": "Sandoz, Basel",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.56,
+      "lng": 7.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jean-François Borel",
+        "born": 1933,
+        "died": 2025,
+        "birthplace": {
+          "place": "Antwerp",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 4.4
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Antwerp",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 4.4,
+          "precision": "city"
+        },
+        "wiki": "Jean-François Borel"
+      },
+      {
+        "name": "Hartmann F. Stähelin",
+        "born": 1925,
+        "died": 2011,
+        "birthplace": {
+          "place": "Walenstadtberg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.14,
+          "lng": 9.29
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Walenstadtberg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.14,
+          "lng": 9.29,
+          "precision": "city"
+        },
+        "wiki": "Hartmann F. Stähelin"
+      }
+    ],
+    "wiki": "Ciclosporin"
+  },
+  {
+    "id": "fluoxetine",
+    "title": "Fluoxetine (Prozac)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "medicine",
+    "summary": "At Eli Lilly in Indianapolis, Bryan Molloy's chemists made a series of compounds and David T. Wong proposed retesting them for serotonin reuptake, finding fluoxetine, a selective serotonin reuptake inhibitor. As Prozac it became one of the best-known antidepressants.",
+    "location": {
+      "place": "Eli Lilly and Company, Indianapolis",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.76,
+      "lng": -86.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Bryan Molloy",
+        "born": 1939,
+        "died": 2004,
+        "birthplace": {
+          "place": "Broughty Ferry, Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.47,
+          "lng": -2.87
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Broughty Ferry, Dundee",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.47,
+          "lng": -2.87,
+          "precision": "city"
+        },
+        "wiki": "Bryan Molloy"
+      },
+      {
+        "name": "David T. Wong",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.28,
+          "lng": 114.16
+        },
+        "ethnicity": "Chinese (Hong Kong)",
+        "heritage": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.28,
+          "lng": 114.16,
+          "precision": "city"
+        },
+        "wiki": "David T. Wong"
+      }
+    ],
+    "wiki": "Fluoxetine"
+  },
+  {
+    "id": "arsenic-trioxide-leukaemia",
+    "title": "Arsenic trioxide for leukaemia",
+    "year": 1973,
+    "yearLabel": "1970s",
+    "category": "medicine",
+    "summary": "At Harbin Medical University, Zhang Tingdong tested a folk formula used by colleague Han Taiyun and found that its arsenic, not its mercury or toad venom, fought leukaemia. Arsenic trioxide is now a standard cure for acute promyelocytic leukaemia.",
+    "location": {
+      "place": "Harbin Medical University, Harbin",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 45.76,
+      "lng": 126.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhang Tingdong",
+        "born": 1932,
+        "died": 2025,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Chinese; birthplace not documented.",
+        "wiki": "Zhang Tingdong"
+      }
+    ],
+    "wiki": "Arsenic trioxide"
+  },
+  {
+    "id": "rotavirus-discovery",
+    "title": "Discovery of human rotavirus",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "medicine",
+    "summary": "Ruth Bishop's team at the Royal Children's Hospital in Melbourne found, by electron microscopy of intestinal biopsies, the virus behind much severe childhood diarrhoea. Rotavirus is a leading cause of child deaths in developing countries, now preventable by vaccines.",
+    "location": {
+      "place": "Royal Children's Hospital, Melbourne",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -37.79,
+      "lng": 144.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ruth Bishop",
+        "born": 1933,
+        "died": 2022,
+        "birthplace": {
+          "place": "Dandenong, Victoria",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -37.98,
+          "lng": 145.22
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Ruth Bishop"
+      }
+    ],
+    "wiki": "Rotavirus"
+  },
+  {
+    "id": "radial-keratotomy",
+    "title": "Radial keratotomy",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "medicine",
+    "summary": "After removing glass from the eyes of a short-sighted boy hurt in a bicycle accident, Moscow ophthalmologist Svyatoslav Fyodorov developed radial keratotomy: spoke-like cuts in the cornea that flatten it and correct myopia, an early refractive surgery.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Svyatoslav Fyodorov",
+        "born": 1927,
+        "died": 2000,
+        "birthplace": {
+          "place": "Proskurov (now Khmelnytskyi)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.42,
+          "lng": 27.0
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Proskurov (now Khmelnytskyi)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.42,
+          "lng": 27.0,
+          "precision": "city"
+        },
+        "wiki": "Svyatoslav Fyodorov"
+      }
+    ],
+    "wiki": "Radial keratotomy"
+  },
+  {
+    "id": "heimlich-manoeuvre",
+    "title": "Heimlich manoeuvre (abdominal thrusts)",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "medicine",
+    "summary": "Thoracic surgeon Henry Heimlich described abdominal thrusts to dislodge food blocking a choking person's airway in June 1974; within weeks a reader used it to save a life. Its claimed superiority over back blows has since been disputed.",
+    "location": {
+      "place": "Cincinnati, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.1,
+      "lng": -84.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Heimlich",
+        "born": 1920,
+        "died": 2016,
+        "birthplace": {
+          "place": "Wilmington, Delaware",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.75,
+          "lng": -75.55
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Hungary",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.16,
+          "lng": 19.5,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandparents were Hungarian Jewish immigrants; maternal grandparents were Russian Jews.",
+        "wiki": "Henry Heimlich"
+      }
+    ],
+    "wiki": "Heimlich maneuver"
+  },
+  {
+    "id": "aravind-eye-care-model",
+    "title": "Aravind high-volume eye care model",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "medicine",
+    "summary": "Retiring at 58, Govindappa Venkataswamy founded Aravind Eye Hospital in Madurai, running cataract surgery with assembly-line efficiency so that paying patients fund free care for the poor. Aravind has treated tens of millions and is studied worldwide.",
+    "location": {
+      "place": "Madurai, Tamil Nadu",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 9.93,
+      "lng": 78.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Govindappa Venkataswamy",
+        "born": 1918,
+        "died": 2006,
+        "birthplace": {
+          "place": "Vadamalapuram, Thoothukudi district",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 9.49,
+          "lng": 77.85
+        },
+        "ethnicity": "Telugu (Kamma)",
+        "heritage": {
+          "place": "Vadamalapuram, Thoothukudi district",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 9.49,
+          "lng": 77.85,
+          "precision": "city"
+        },
+        "heritageNote": "Born into a Telugu-speaking Kamma family in a Tamil Nadu farming village.",
+        "wiki": "Govindappa Venkataswamy"
+      }
+    ],
+    "wiki": "Aravind Eye Hospitals"
+  },
+  {
+    "id": "durga-ivf-kolkata",
+    "title": "India's first IVF baby (Durga)",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "medicine",
+    "summary": "Working independently in Kolkata, physiologist Subhash Mukhopadhyay achieved the birth of Durga (Kanupriya Agarwal), the world's second and India's first child conceived by in-vitro fertilisation, just 67 days after Louise Brown. His work was long dismissed.",
+    "location": {
+      "place": "Kolkata",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 22.57,
+      "lng": 88.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Subhash Mukhopadhyay",
+        "born": 1931,
+        "died": 1981,
+        "birthplace": {
+          "place": "Hazaribagh, Jharkhand",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.98,
+          "lng": 85.35
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Hazaribagh, Jharkhand",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 23.98,
+          "lng": 85.35,
+          "precision": "city"
+        },
+        "wiki": "Subhash Mukhopadhyay (physician)"
+      }
+    ],
+    "wiki": "Subhash Mukhopadhyay (physician)"
+  },
+  {
+    "id": "laryngeal-mask-airway",
+    "title": "Laryngeal mask airway",
+    "year": 1981,
+    "yearLabel": "1981",
+    "category": "medicine",
+    "summary": "Lecturer Archie Brain at the London Hospital began developing the laryngeal mask in 1981, a cuffed tube that seals over the larynx and keeps the airway open hands-free without intubation. Sold from 1987, it changed everyday anaesthesia and airway rescue.",
+    "location": {
+      "place": "London Hospital, Whitechapel, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Archie Brain",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Kobe",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.2
+        },
+        "ethnicity": "British",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Japan to British diplomatic parents. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Archie Brain"
+      }
+    ],
+    "wiki": "Laryngeal mask airway"
+  },
+  {
+    "id": "zidovudine-hiv",
+    "title": "Zidovudine (AZT), first HIV drug",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "medicine",
+    "summary": "At the US National Cancer Institute, Hiroaki Mitsuya, with Samuel Broder and Robert Yarchoan, showed that zidovudine, a compound first made by Jerome Horwitz in 1964, blocks HIV. Approved in 1987, it was the first treatment for HIV.",
+    "location": {
+      "place": "National Cancer Institute, Bethesda",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.0,
+      "lng": -77.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hiroaki Mitsuya",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Sasebo, Nagasaki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.18,
+          "lng": 129.72
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sasebo, Nagasaki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.18,
+          "lng": 129.72,
+          "precision": "city"
+        },
+        "wiki": "Hiroaki Mitsuya"
+      }
+    ],
+    "wiki": "Zidovudine"
+  },
+  {
+    "id": "zhou-coartem",
+    "title": "Artemether–lumefantrine combination",
+    "year": 1985,
+    "yearLabel": "1985–1992",
+    "category": "medicine",
+    "summary": "Zhou Yiqing of Project 523 at the Academy of Military Medical Sciences combined artemether with lumefantrine in one tablet. In use from 1992 and sold as Coartem, it was the first artemisinin-based combination therapy available worldwide.",
+    "location": {
+      "place": "Academy of Military Medical Sciences, Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhou Yiqing",
+        "born": 1929,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Chinese; birthplace not documented.",
+        "wiki": "Zhou Yiqing"
+      }
+    ],
+    "wiki": "Artemether/lumefantrine"
+  },
+  {
+    "id": "deep-brain-stimulation",
+    "title": "Deep brain stimulation",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "medicine",
+    "summary": "In Grenoble, neurosurgeon Alim Louis Benabid and neurologist Pierre Pollak treated Parkinson's tremor with a battery-powered implant that stimulates the brain through electrodes, opening the modern era of deep brain stimulation.",
+    "location": {
+      "place": "Grenoble",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.19,
+      "lng": 5.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alim Louis Benabid",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Grenoble",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.19,
+          "lng": 5.72
+        },
+        "ethnicity": "French-Algerian",
+        "heritage": {
+          "place": "Algeria",
+          "country": "Algeria",
+          "iso2": "DZ",
+          "lat": 28.03,
+          "lng": 1.66,
+          "precision": "country"
+        },
+        "heritageNote": "Son of a doctor from Algeria and a French nurse.",
+        "wiki": "Alim Louis Benabid"
+      }
+    ],
+    "wiki": "Deep brain stimulation"
+  },
+  {
+    "id": "lasik",
+    "title": "LASIK eye surgery",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "medicine",
+    "summary": "At the University of Crete, Ioannis Pallikaris performed the first LASIK operation on a human eye, combining a corneal flap with excimer laser reshaping. Over 40 million procedures were done worldwide from 1991 to 2016.",
+    "location": {
+      "place": "University of Crete, Heraklion",
+      "country": "Greece",
+      "iso2": "GR",
+      "lat": 35.31,
+      "lng": 25.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ioannis Pallikaris",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Chania, Crete",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 35.51,
+          "lng": 24.02
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Chania, Crete",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 35.51,
+          "lng": 24.02,
+          "precision": "city"
+        },
+        "wiki": "Ioannis Pallikaris"
+      }
+    ],
+    "wiki": "LASIK"
+  },
+  {
+    "id": "lindbergh-telesurgery",
+    "title": "Transatlantic telesurgery (Lindbergh operation)",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "medicine",
+    "summary": "On 7 September 2001, Jacques Marescaux and his IRCAD team in New York removed the gallbladder of a 68-year-old woman in Strasbourg by remote-controlled robot arms, the first complete transatlantic telesurgery operation.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacques Marescaux",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.09
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Clermont-Ferrand",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.78,
+          "lng": 3.09,
+          "precision": "city"
+        },
+        "wiki": "Jacques Marescaux"
+      }
+    ],
+    "wiki": "Lindbergh operation"
+  },
+  {
+    "id": "face-transplant",
+    "title": "Face transplant",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "medicine",
+    "summary": "On 27 November 2005 in Amiens, maxillofacial surgeon Bernard Devauchelle, with Benoît Lengelé and Jean-Michel Dubernard, carried out the world's first partial face transplant on a living person.",
+    "location": {
+      "place": "Amiens",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 49.89,
+      "lng": 2.3
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Bernard Devauchelle",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Amiens",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.89,
+          "lng": 2.3,
+          "precision": "city"
+        },
+        "wiki": "Bernard Devauchelle"
+      },
+      {
+        "name": "Jean-Michel Dubernard",
+        "born": 1941,
+        "died": 2021,
+        "birthplace": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.86
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.86,
+          "precision": "city"
+        },
+        "wiki": "Jean-Michel Dubernard"
+      }
+    ],
+    "wiki": "Face transplant"
+  },
+  {
+    "id": "r21-malaria-vaccine",
+    "title": "R21/Matrix-M malaria vaccine",
+    "year": 2021,
+    "yearLabel": "2021",
+    "category": "medicine",
+    "summary": "Adrian Hill's group at Oxford's Jenner Institute reported high efficacy of the R21/Matrix-M malaria vaccine in children in Burkina Faso in 2021. Approved first in Ghana in 2023 and licensed in 2024, it is the most effective malaria vaccine so far.",
+    "location": {
+      "place": "Jenner Institute, Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adrian V. S. Hill",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "Dublin",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.35,
+          "lng": -6.26
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Dublin",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.35,
+          "lng": -6.26,
+          "precision": "city"
+        },
+        "wiki": "Adrian V. S. Hill"
+      }
+    ],
+    "wiki": "Malaria vaccine"
+  }
+]

@@ -22,11 +22,11 @@
         "birthplace": null,
         "ethnicity": "Ancient Egyptian",
         "heritage": {
-          "place": "Faiyum, Middle Kingdom Egypt",
+          "place": "Nile Valley (Ancient Egypt)",
           "country": "Egypt",
           "iso2": "EG",
-          "lat": 29.23,
-          "lng": 30.97,
+          "lat": 29.84,
+          "lng": 31.25,
           "precision": "region"
         }
       }

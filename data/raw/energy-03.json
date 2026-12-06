@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "fourier-greenhouse-effect",
+    "title": "Atmospheric greenhouse effect (Fourier)",
+    "year": 1824,
+    "yearLabel": "1824",
+    "category": "physics",
+    "summary": "Joseph Fourier calculated that Earth would be far colder if it lost heat only by radiation, and proposed that the atmosphere traps outgoing heat, the first statement of what became known as the greenhouse effect.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Fourier",
+        "born": 1768,
+        "died": 1830,
+        "birthplace": {
+          "place": "Auxerre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.8,
+          "lng": 3.57
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Auxerre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.8,
+          "lng": 3.57,
+          "precision": "city"
+        },
+        "wiki": "Joseph Fourier"
+      }
+    ],
+    "wiki": "Greenhouse effect"
+  },
+  {
+    "id": "callendar-effect",
+    "title": "Measured global warming from fossil CO2 (Callendar effect)",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "physics",
+    "summary": "Guy Callendar compiled weather records to show that land temperatures had risen over the previous 50 years and linked the rise to carbon dioxide from burning fossil fuels.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guy Stewart Callendar",
+        "born": 1898,
+        "died": 1964,
+        "birthplace": {
+          "place": "Montreal",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.59
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Montreal to an English family (his father, the physicist Hugh Callendar, was working there); raised in England.",
+        "wiki": "Guy Stewart Callendar"
+      }
+    ],
+    "wiki": "Guy Stewart Callendar"
+  },
+  {
+    "id": "keeling-curve",
+    "title": "Keeling Curve of atmospheric CO2",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "chemistry",
+    "summary": "Charles David Keeling's continuous measurements at Mauna Loa from 1958 showed carbon dioxide rising year after year with a seasonal cycle, the definitive record of the human-driven CO2 increase.",
+    "location": {
+      "place": "Mauna Loa Observatory, Hawaii",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 19.54,
+      "lng": -155.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles David Keeling",
+        "born": 1928,
+        "died": 2005,
+        "birthplace": {
+          "place": "Scranton, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.41,
+          "lng": -75.66
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles David Keeling"
+      }
+    ],
+    "wiki": "Keeling Curve"
+  },
+  {
+    "id": "dansgaard-isotope-paleothermometry",
+    "title": "Isotope thermometry of precipitation and ice",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "physics",
+    "summary": "Willi Dansgaard showed that the heavy-oxygen content of rain and snow tracks the temperature at which it fell, letting the layers of Greenland and Antarctic ice cores be read as records of past climate.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willi Dansgaard",
+        "born": 1922,
+        "died": 2011,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        },
+        "wiki": "Willi Dansgaard"
+      }
+    ],
+    "wiki": "Willi Dansgaard"
+  },
+  {
+    "id": "emiliani-marine-isotope-stages",
+    "title": "Paleoceanography and marine isotope stages",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "physics",
+    "summary": "Cesare Emiliani measured oxygen isotopes in fossil plankton shells from deep-sea cores and found a long sequence of ice-age cycles; his marine isotope stages remain the timescale of Pleistocene climate.",
+    "location": {
+      "place": "University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cesare Emiliani",
+        "born": 1922,
+        "died": 1995,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        },
+        "heritageNote": "Moved to the United States after the Second World War.",
+        "wiki": "Cesare Emiliani"
+      }
+    ],
+    "wiki": "Cesare Emiliani"
+  },
+  {
+    "id": "ozone-layer-discovery",
+    "title": "Ozone layer",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "physics",
+    "summary": "Charles Fabry and Henri Buisson used ultraviolet spectra of sunlight to show that ozone high in the atmosphere absorbs the Sun's short-wave ultraviolet, discovering the ozone layer.",
+    "location": {
+      "place": "Marseille",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.3,
+      "lng": 5.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Fabry",
+        "born": 1867,
+        "died": 1945,
+        "birthplace": {
+          "place": "Marseille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.38
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Marseille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.38,
+          "precision": "city"
+        },
+        "wiki": "Charles Fabry"
+      },
+      {
+        "name": "Henri Buisson",
+        "born": 1873,
+        "died": 1944,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Henri Buisson"
+      }
+    ],
+    "wiki": "Ozone layer"
+  },
+  {
+    "id": "chapman-ozone-cycle",
+    "title": "Photochemical theory of the ozone layer (Chapman cycle)",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "chemistry",
+    "summary": "Sydney Chapman explained how sunlight splits oxygen molecules and the atoms recombine to make and destroy ozone, the first theory of how the stratospheric ozone layer forms and persists.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sydney Chapman",
+        "born": 1888,
+        "died": 1970,
+        "birthplace": {
+          "place": "Eccles, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.34
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eccles, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.34,
+          "precision": "city"
+        },
+        "wiki": "Sydney Chapman (mathematician)"
+      }
+    ],
+    "wiki": "Ozone–oxygen cycle"
+  },
+  {
+    "id": "antarctic-ozone-hole",
+    "title": "Antarctic ozone hole",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "physics",
+    "summary": "Joe Farman, Brian Gardiner and Jonathan Shanklin of the British Antarctic Survey reported a deep springtime loss of ozone over Antarctica, evidence that led quickly to the 1987 Montreal Protocol banning CFCs.",
+    "location": {
+      "place": "British Antarctic Survey, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joe Farman",
+        "born": 1930,
+        "died": 2013,
+        "birthplace": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.29
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.29,
+          "precision": "city"
+        },
+        "wiki": "Joe Farman"
+      },
+      {
+        "name": "Jonathan Shanklin",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Wrexham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.05,
+          "lng": -2.99
+        },
+        "ethnicity": "British",
+        "heritage": {
+          "place": "Wrexham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.05,
+          "lng": -2.99,
+          "precision": "city"
+        },
+        "wiki": "Jon Shanklin"
+      }
+    ],
+    "wiki": "Ozone depletion"
+  },
+  {
+    "id": "acid-rain-angus-smith",
+    "title": "Acid rain",
+    "year": 1852,
+    "yearLabel": "1852",
+    "category": "chemistry",
+    "summary": "Robert Angus Smith linked acidic rain around Manchester to coal-smoke pollution and later coined the term 'acid rain' in his 1872 book, founding the study of air pollution chemistry.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Angus Smith",
+        "born": 1817,
+        "died": 1884,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        },
+        "wiki": "Robert Angus Smith"
+      }
+    ],
+    "wiki": "Acid rain"
+  },
+  {
+    "id": "photochemical-smog",
+    "title": "Photochemical smog chemistry",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "chemistry",
+    "summary": "Arie Haagen-Smit showed that Los Angeles smog forms when sunlight drives reactions between vehicle hydrocarbons and nitrogen oxides, producing ozone; his work led to vehicle emission controls.",
+    "location": {
+      "place": "Caltech, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arie Jan Haagen-Smit",
+        "born": 1900,
+        "died": 1977,
+        "birthplace": {
+          "place": "Utrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.12
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Utrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.09,
+          "lng": 5.12,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated to the United States in 1937.",
+        "wiki": "Arie Jan Haagen-Smit"
+      }
+    ],
+    "wiki": "Smog"
+  },
+  {
+    "id": "gaia-hypothesis",
+    "title": "Gaia hypothesis",
+    "year": 1974,
+    "yearLabel": "1972–74",
+    "category": "biology",
+    "summary": "James Lovelock, later with Lynn Margulis, proposed that living things interact with the air, oceans and rocks as a self-regulating system that keeps Earth habitable; contested, it helped shape Earth-system science.",
+    "location": {
+      "place": "England",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.36,
+      "lng": -1.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Lovelock",
+        "born": 1919,
+        "died": 2022,
+        "birthplace": {
+          "place": "Letchworth Garden City",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.98,
+          "lng": -0.23
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Letchworth Garden City",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.98,
+          "lng": -0.23,
+          "precision": "city"
+        },
+        "wiki": "James Lovelock"
+      },
+      {
+        "name": "Lynn Margulis",
+        "born": 1938,
+        "died": 2011,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region.",
+        "wiki": "Lynn Margulis"
+      }
+    ],
+    "wiki": "Gaia hypothesis"
+  },
+  {
+    "id": "beaufort-wind-scale",
+    "title": "Beaufort wind force scale",
+    "year": 1805,
+    "yearLabel": "1805",
+    "category": "physics",
+    "summary": "Francis Beaufort, a Royal Navy officer, devised a 0–12 scale relating wind strength to its observed effects on a ship's sails and later on the sea, giving sailors and forecasters a common measure of wind.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francis Beaufort",
+        "born": 1774,
+        "died": 1857,
+        "birthplace": {
+          "place": "Navan, County Meath",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.65,
+          "lng": -6.68
+        },
+        "ethnicity": "Irish (Huguenot descent)",
+        "heritage": {
+          "place": "Navan, County Meath",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.65,
+          "lng": -6.68,
+          "precision": "city"
+        },
+        "heritageNote": "Anglo-Irish family of French Huguenot descent, settled in Ireland.",
+        "wiki": "Francis Beaufort"
+      }
+    ],
+    "wiki": "Beaufort scale"
+  },
+  {
+    "id": "cloud-classification-howard",
+    "title": "Cloud classification",
+    "year": 1802,
+    "yearLabel": "1802",
+    "category": "physics",
+    "summary": "Luke Howard, a London chemist, named the basic cloud forms cirrus, cumulus and stratus and their combinations in Latin, the system on which modern cloud classification is still built.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Luke Howard",
+        "born": 1772,
+        "died": 1864,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Luke Howard (meteorologist)"
+      }
+    ],
+    "wiki": "Luke Howard (meteorologist)"
+  },
+  {
+    "id": "hadley-cell",
+    "title": "Hadley circulation and the trade winds",
+    "year": 1735,
+    "yearLabel": "1735",
+    "category": "physics",
+    "summary": "George Hadley explained the trade winds by air rising near the equator and sinking further poleward, deflected by Earth's rotation; the tropical overturning cell now bears his name.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Hadley",
+        "born": 1685,
+        "died": 1768,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "George Hadley"
+      }
+    ],
+    "wiki": "Hadley cell"
+  },
+  {
+    "id": "coriolis-effect",
+    "title": "Coriolis effect",
+    "year": 1835,
+    "yearLabel": "1835",
+    "category": "physics",
+    "summary": "Gaspard-Gustave de Coriolis worked out the apparent force that deflects moving bodies in a rotating frame; it explains the turning of winds and ocean currents on the spinning Earth.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gaspard-Gustave de Coriolis",
+        "born": 1792,
+        "died": 1843,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Gaspard-Gustave de Coriolis"
+      }
+    ],
+    "wiki": "Coriolis force"
+  },
+  {
+    "id": "buys-ballot-law",
+    "title": "Buys Ballot's law",
+    "year": 1857,
+    "yearLabel": "1857",
+    "category": "physics",
+    "summary": "C. H. D. Buys Ballot stated that with your back to the wind in the Northern Hemisphere, low pressure lies to your left, a rule linking wind and pressure that underpinned early storm warnings.",
+    "location": {
+      "place": "Utrecht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.09,
+      "lng": 5.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "C. H. D. Buys Ballot",
+        "born": 1817,
+        "died": 1890,
+        "birthplace": {
+          "place": "Goes, Zeeland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.5,
+          "lng": 3.88
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Goes, Zeeland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.5,
+          "lng": 3.88,
+          "precision": "city"
+        },
+        "wiki": "C. H. D. Buys Ballot"
+      }
+    ],
+    "wiki": "Buys Ballot's law"
+  },
+  {
+    "id": "polar-front-theory",
+    "title": "Polar front theory of cyclones (Bergen school)",
+    "year": 1919,
+    "yearLabel": "1919–22",
+    "category": "physics",
+    "summary": "Vilhelm and Jacob Bjerknes, Halvor Solberg and Tor Bergeron in Bergen described weather fronts and the life cycle of mid-latitude cyclones along a polar front, the basis of the modern weather map.",
+    "location": {
+      "place": "Bergen",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 60.39,
+      "lng": 5.32
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vilhelm Bjerknes",
+        "born": 1862,
+        "died": 1951,
+        "birthplace": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        },
+        "wiki": "Vilhelm Bjerknes"
+      },
+      {
+        "name": "Jacob Bjerknes",
+        "born": 1897,
+        "died": 1975,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Stockholm while his Norwegian father, Vilhelm Bjerknes, taught there; later moved to the United States.",
+        "wiki": "Jacob Bjerknes"
+      },
+      {
+        "name": "Halvor Solberg",
+        "born": 1895,
+        "died": 1974,
+        "birthplace": {
+          "place": "Ringsaker",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 61.02,
+          "lng": 10.8
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Ringsaker",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 61.02,
+          "lng": 10.8,
+          "precision": "city"
+        },
+        "wiki": "Halvor Solberg"
+      },
+      {
+        "name": "Tor Bergeron",
+        "born": 1891,
+        "died": 1977,
+        "birthplace": {
+          "place": "Godstone, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.25,
+          "lng": -0.06
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Born in England to a Swedish family; worked in Norway and Sweden.",
+        "wiki": "Tor Bergeron"
+      }
+    ],
+    "wiki": "Bergen school (meteorology)"
+  },
+  {
+    "id": "rossby-waves",
+    "title": "Rossby waves",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "physics",
+    "summary": "Carl-Gustaf Rossby identified the giant planetary waves in the upper westerlies that arise from the variation of the Coriolis effect with latitude; they steer weather systems and underlie long-range forecasting.",
+    "location": {
+      "place": "MIT, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl-Gustaf Rossby",
+        "born": 1898,
+        "died": 1957,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated to the United States in 1926.",
+        "wiki": "Carl-Gustaf Rossby"
+      }
+    ],
+    "wiki": "Rossby wave"
+  },
+  {
+    "id": "jet-stream-oishi",
+    "title": "Jet stream",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "physics",
+    "summary": "Wasaburo Oishi tracked weather balloons from Tateno near Mount Tsukuba and found persistent strong winds high above Japan; published in Esperanto, his discovery of the jet stream was little noticed abroad.",
+    "location": {
+      "place": "Tateno Aerological Observatory, Tsukuba",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 36.06,
+      "lng": 140.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wasaburo Oishi",
+        "born": 1874,
+        "died": 1950,
+        "birthplace": {
+          "place": "Tosu, Saga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.36,
+          "lng": 130.51
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tosu, Saga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.36,
+          "lng": 130.51,
+          "precision": "city"
+        },
+        "wiki": "Wasaburo Oishi"
+      }
+    ],
+    "wiki": "Jet stream"
+  },
+  {
+    "id": "numerical-weather-prediction-richardson",
+    "title": "Numerical weather prediction",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "physics",
+    "summary": "Lewis Fry Richardson solved the equations of the atmosphere by hand to forecast weather, publishing the method in 1922; his trial forecast failed, but the approach became the basis of computer forecasting.",
+    "location": {
+      "place": "Eskdalemuir Observatory, Dumfriesshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.31,
+      "lng": -3.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lewis Fry Richardson",
+        "born": 1881,
+        "died": 1953,
+        "birthplace": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.61,
+          "precision": "city"
+        },
+        "wiki": "Lewis Fry Richardson"
+      }
+    ],
+    "wiki": "Numerical weather prediction"
+  },
+  {
+    "id": "radiosonde",
+    "title": "Radiosonde",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "physics",
+    "summary": "Pavel Molchanov launched a balloon-borne instrument that radioed temperature and pressure back to the ground during its ascent, an early radiosonde; such soundings are the backbone of upper-air weather observation.",
+    "location": {
+      "place": "Pavlovsk, near Leningrad",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.68,
+      "lng": 30.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pavel Molchanov",
+        "born": 1893,
+        "died": 1941,
+        "birthplace": {
+          "place": "Volosovo",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.45,
+          "lng": 29.48
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Volosovo",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.45,
+          "lng": 29.48,
+          "precision": "city"
+        },
+        "wiki": "Pavel Molchanov"
+      }
+    ],
+    "wiki": "Radiosonde"
+  },
+  {
+    "id": "stratosphere-discovery",
+    "title": "Stratosphere",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "physics",
+    "summary": "Using unmanned balloons, Léon Teisserenc de Bort and Richard Assmann independently found that above about 11 km temperature stops falling with height, revealing a separate upper layer of the atmosphere.",
+    "location": {
+      "place": "Trappes",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.78,
+      "lng": 2.0
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Léon Teisserenc de Bort",
+        "born": 1855,
+        "died": 1913,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.85,
+          "lng": 2.33
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.85,
+          "lng": 2.33,
+          "precision": "city"
+        },
+        "wiki": "Léon Teisserenc de Bort"
+      },
+      {
+        "name": "Richard Assmann",
+        "born": 1845,
+        "died": 1918,
+        "birthplace": {
+          "place": "Magdeburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.13,
+          "lng": 11.64
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Magdeburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.13,
+          "lng": 11.64,
+          "precision": "city"
+        },
+        "wiki": "Richard Assmann"
+      }
+    ],
+    "wiki": "Stratosphere"
+  },
+  {
+    "id": "koppen-climate-classification",
+    "title": "Köppen climate classification",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "physics",
+    "summary": "Wladimir Köppen classified world climates by temperature and rainfall using vegetation as a guide, creating zones such as tropical rainforest, desert and tundra; it is still the most widely used system.",
+    "location": {
+      "place": "Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.55,
+      "lng": 9.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wladimir Köppen",
+        "born": 1846,
+        "died": 1940,
+        "birthplace": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.95,
+          "lng": 30.32
+        },
+        "ethnicity": "Russian German",
+        "heritage": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.95,
+          "lng": 30.32,
+          "precision": "city"
+        },
+        "heritageNote": "German family settled in Saint Petersburg; moved to Germany in 1875.",
+        "wiki": "Wladimir Köppen"
+      }
+    ],
+    "wiki": "Köppen climate classification"
+  },
+  {
+    "id": "southern-oscillation-walker",
+    "title": "Southern Oscillation",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "physics",
+    "summary": "Searching for ways to predict Indian monsoon failures, Gilbert Walker found a see-saw of air pressure between the Indian and Pacific Oceans, which he named the Southern Oscillation.",
+    "location": {
+      "place": "Shimla",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 31.1,
+      "lng": 77.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gilbert Walker",
+        "born": 1868,
+        "died": 1958,
+        "birthplace": {
+          "place": "Rochdale",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.61,
+          "lng": -2.16
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rochdale",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.61,
+          "lng": -2.16,
+          "precision": "city"
+        },
+        "wiki": "Gilbert Walker (physicist)"
+      }
+    ],
+    "wiki": "Walker circulation"
+  },
+  {
+    "id": "enso-bjerknes",
+    "title": "El Niño–Southern Oscillation (Bjerknes feedback)",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "physics",
+    "summary": "Jacob Bjerknes showed that El Niño warming of the eastern Pacific and Walker's Southern Oscillation are one coupled ocean–atmosphere cycle, sustained by a feedback between sea temperature and trade winds.",
+    "location": {
+      "place": "UCLA, Los Angeles",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacob Bjerknes",
+        "born": 1897,
+        "died": 1975,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Christiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Stockholm while his Norwegian father, Vilhelm Bjerknes, taught there; later moved to the United States.",
+        "wiki": "Jacob Bjerknes"
+      }
+    ],
+    "wiki": "El Niño–Southern Oscillation"
+  },
+  {
+    "id": "fujita-scale",
+    "title": "Fujita tornado scale",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "physics",
+    "summary": "Ted Fujita rated tornadoes by the damage they cause and linked it to estimated wind speeds; his scale and its enhanced version are used to classify tornadoes worldwide.",
+    "location": {
+      "place": "University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ted Fujita",
+        "born": 1920,
+        "died": 1998,
+        "birthplace": {
+          "place": "Sone, Kitakyushu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.83,
+          "lng": 130.94
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sone, Kitakyushu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.83,
+          "lng": 130.94,
+          "precision": "city"
+        },
+        "heritageNote": "Moved to the United States in 1953.",
+        "wiki": "Ted Fujita"
+      }
+    ],
+    "wiki": "Fujita scale"
+  },
+  {
+    "id": "william-smith-geological-map",
+    "title": "National geological map",
+    "year": 1815,
+    "yearLabel": "1815",
+    "category": "physics",
+    "summary": "William Smith, a surveyor, used fossils to trace rock strata across country and published the first geological map of a whole nation, England and Wales, founding stratigraphic mapping.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Smith",
+        "born": 1769,
+        "died": 1839,
+        "birthplace": {
+          "place": "Churchill, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.92,
+          "lng": -1.59
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Churchill, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.92,
+          "lng": -1.59,
+          "precision": "city"
+        },
+        "wiki": "William Smith (geologist)"
+      }
+    ],
+    "wiki": "William Smith (geologist)"
+  },
+  {
+    "id": "richter-magnitude-scale",
+    "title": "Richter magnitude scale",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "physics",
+    "summary": "Charles Richter, working with Beno Gutenberg, measured earthquake size on a logarithmic scale from seismograph amplitudes, the first widely used way to compare earthquakes by the energy they release.",
+    "location": {
+      "place": "Caltech, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Richter",
+        "born": 1900,
+        "died": 1985,
+        "birthplace": {
+          "place": "Overpeck, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.45,
+          "lng": -84.52
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Richter"
+      },
+      {
+        "name": "Beno Gutenberg",
+        "born": 1889,
+        "died": 1960,
+        "birthplace": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Darmstadt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.87,
+          "lng": 8.65,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated to the United States in 1930.",
+        "wiki": "Beno Gutenberg"
+      }
+    ],
+    "wiki": "Richter scale"
+  },
+  {
+    "id": "moment-magnitude-scale",
+    "title": "Moment magnitude scale",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "physics",
+    "summary": "Thomas Hanks and Hiroo Kanamori based earthquake magnitude on the seismic moment, the fault area times slip, so very large quakes are no longer underestimated; it replaced the Richter scale for big earthquakes.",
+    "location": {
+      "place": "Caltech, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hiroo Kanamori",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        },
+        "wiki": "Hiroo Kanamori"
+      },
+      {
+        "name": "Thomas C. Hanks",
+        "born": 1944,
+        "died": 2024,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Thomas C. Hanks"
+      }
+    ],
+    "wiki": "Moment magnitude scale"
+  },
+  {
+    "id": "geomagnetic-reversal",
+    "title": "Geomagnetic reversals",
+    "year": 1929,
+    "yearLabel": "1906–29",
+    "category": "physics",
+    "summary": "Bernard Brunhes found rocks magnetised opposite to today's field in 1906, and Motonori Matuyama showed from lavas in Japan and Manchuria that Earth's magnetic field had reversed in the past.",
+    "location": {
+      "place": "Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Bernard Brunhes",
+        "born": 1867,
+        "died": 1910,
+        "birthplace": {
+          "place": "Toulouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.6,
+          "lng": 1.44
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Toulouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.6,
+          "lng": 1.44,
+          "precision": "city"
+        },
+        "wiki": "Bernard Brunhes"
+      },
+      {
+        "name": "Motonori Matuyama",
+        "born": 1884,
+        "died": 1958,
+        "birthplace": {
+          "place": "Ōita Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.24,
+          "lng": 131.61
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Ōita Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.24,
+          "lng": 131.61,
+          "precision": "region"
+        },
+        "wiki": "Motonori Matuyama"
+      }
+    ],
+    "wiki": "Geomagnetic reversal"
+  },
+  {
+    "id": "age-of-earth-patterson",
+    "title": "Age of the Earth (4.55 billion years)",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "physics",
+    "summary": "Clair Patterson measured lead isotopes in meteorites to date Earth at about 4.55 billion years, a figure still accepted; his fight against lead contamination later helped end leaded petrol.",
+    "location": {
+      "place": "Caltech, Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Clair Patterson",
+        "born": 1922,
+        "died": 1995,
+        "birthplace": {
+          "place": "Mitchellville, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.67,
+          "lng": -93.36
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Clair Patterson"
+      }
+    ],
+    "wiki": "Age of Earth"
+  },
+  {
+    "id": "seafloor-spreading",
+    "title": "Seafloor spreading",
+    "year": 1962,
+    "yearLabel": "1961–62",
+    "category": "physics",
+    "summary": "Harry Hess proposed that new ocean floor forms at mid-ocean ridges and moves away to sink at trenches, and Robert Dietz independently named the process seafloor spreading; it supplied the mechanism for continental drift.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harry Hammond Hess",
+        "born": 1906,
+        "died": 1969,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harry Hammond Hess"
+      },
+      {
+        "name": "Robert S. Dietz",
+        "born": 1914,
+        "died": 1995,
+        "birthplace": {
+          "place": "Westfield, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -74.34
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Robert S. Dietz"
+      }
+    ],
+    "wiki": "Seafloor spreading"
+  },
+  {
+    "id": "plate-tectonics",
+    "title": "Plate tectonics",
+    "year": 1967,
+    "yearLabel": "1967–68",
+    "category": "physics",
+    "summary": "Dan McKenzie (with Robert Parker), W. Jason Morgan and Xavier Le Pichon described Earth's surface as a few rigid plates moving on a sphere, uniting continental drift, seafloor spreading and earthquake zones in one theory.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dan McKenzie",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Cheltenham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.9,
+          "lng": -2.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cheltenham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.9,
+          "lng": -2.08,
+          "precision": "city"
+        },
+        "wiki": "Dan McKenzie (geophysicist)"
+      },
+      {
+        "name": "W. Jason Morgan",
+        "born": 1935,
+        "died": 2023,
+        "birthplace": {
+          "place": "Savannah, Georgia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.05,
+          "lng": -81.1
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "W. Jason Morgan"
+      },
+      {
+        "name": "Xavier Le Pichon",
+        "born": 1937,
+        "died": 2025,
+        "birthplace": {
+          "place": "French Indochina (now Vietnam)",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 16.0,
+          "lng": 108.0
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Born in French Indochina to a French family.",
+        "wiki": "Xavier Le Pichon"
+      }
+    ],
+    "wiki": "Plate tectonics"
+  },
+  {
+    "id": "challenger-expedition",
+    "title": "Challenger oceanographic expedition",
+    "year": 1872,
+    "yearLabel": "1872–76",
+    "category": "physics",
+    "summary": "HMS Challenger, with scientists led by Charles Wyville Thomson and John Murray, sounded, dredged and sampled the oceans worldwide, found over 4,000 new species and laid the foundation of oceanography.",
+    "location": {
+      "place": "Portsmouth",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.8,
+      "lng": -1.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Wyville Thomson",
+        "born": 1830,
+        "died": 1882,
+        "birthplace": {
+          "place": "Linlithgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.98,
+          "lng": -3.61
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Linlithgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.98,
+          "lng": -3.61,
+          "precision": "city"
+        },
+        "wiki": "Charles Wyville Thomson"
+      },
+      {
+        "name": "John Murray",
+        "born": 1841,
+        "died": 1914,
+        "birthplace": {
+          "place": "Cobourg, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 43.97,
+          "lng": -78.17
+        },
+        "ethnicity": "Scottish Canadian",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Canada to Scottish parents; settled in Scotland as a youth.",
+        "wiki": "John Murray (oceanographer)"
+      }
+    ],
+    "wiki": "Challenger expedition"
+  },
+  {
+    "id": "ekman-transport",
+    "title": "Ekman spiral and Ekman transport",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "physics",
+    "summary": "Vagn Walfrid Ekman explained Fridtjof Nansen's observation that Arctic ice drifts at an angle to the wind: Earth's rotation turns wind-driven water with depth, so net flow runs at right angles to the wind.",
+    "location": {
+      "place": "Kristiania (now Oslo)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vagn Walfrid Ekman",
+        "born": 1874,
+        "died": 1954,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        },
+        "wiki": "Vagn Walfrid Ekman"
+      }
+    ],
+    "wiki": "Ekman transport"
+  },
+  {
+    "id": "humboldt-plant-geography",
+    "title": "Plant geography and vegetation zones",
+    "year": 1807,
+    "yearLabel": "1807",
+    "category": "biology",
+    "summary": "Alexander von Humboldt and Aimé Bonpland mapped how vegetation changes with altitude and climate on Chimborazo, publishing the Essay on the Geography of Plants, a founding work of biogeography and ecology.",
+    "location": {
+      "place": "Chimborazo",
+      "country": "Ecuador",
+      "iso2": "EC",
+      "lat": -1.47,
+      "lng": -78.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexander von Humboldt",
+        "born": 1769,
+        "died": 1859,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38,
+          "precision": "city"
+        },
+        "wiki": "Alexander von Humboldt"
+      },
+      {
+        "name": "Aimé Bonpland",
+        "born": 1773,
+        "died": 1858,
+        "birthplace": {
+          "place": "La Rochelle",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.16,
+          "lng": -1.15
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "La Rochelle",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.16,
+          "lng": -1.15,
+          "precision": "city"
+        },
+        "wiki": "Aimé Bonpland"
+      }
+    ],
+    "wiki": "Alexander von Humboldt"
+  },
+  {
+    "id": "food-chain-elton",
+    "title": "Food chains and the ecological niche (Elton)",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "biology",
+    "summary": "In Animal Ecology Charles Elton described food chains, the pyramid of numbers and the niche as an animal's role in its community, ideas that gave ecology its basic vocabulary.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Sutherland Elton",
+        "born": 1900,
+        "died": 1991,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.99
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.99,
+          "precision": "city"
+        },
+        "wiki": "Charles Sutherland Elton"
+      }
+    ],
+    "wiki": "Food chain"
+  },
+  {
+    "id": "ecosystem-tansley",
+    "title": "Ecosystem concept",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "biology",
+    "summary": "Arthur Tansley coined 'ecosystem' for a community of organisms together with its physical environment, treated as one interacting system; the idea became central to ecology.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur Tansley",
+        "born": 1871,
+        "died": 1955,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Arthur Tansley"
+      }
+    ],
+    "wiki": "Ecosystem"
+  },
+  {
+    "id": "competitive-exclusion-gause",
+    "title": "Competitive exclusion principle",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "biology",
+    "summary": "Georgy Gause showed with Paramecium cultures that two species competing for the same limited resource cannot coexist indefinitely; one drives the other out, a cornerstone of community ecology.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georgy Gause",
+        "born": 1910,
+        "died": 1986,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.75,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "wiki": "Georgy Gause"
+      }
+    ],
+    "wiki": "Competitive exclusion principle"
+  },
+  {
+    "id": "gulf-stream-chart",
+    "title": "Gulf Stream chart",
+    "year": 1770,
+    "yearLabel": "1770",
+    "category": "physics",
+    "summary": "Benjamin Franklin, using whaling captain Timothy Folger's knowledge, published a chart of the Gulf Stream so that mail ships could avoid sailing against it; it was the first widely printed map of an ocean current.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benjamin Franklin",
+        "born": 1706,
+        "died": 1790,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "Ecton, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.27,
+          "lng": -0.79,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Josiah Franklin, who emigrated from Ecton, Northamptonshire, to Boston c. 1683.",
+        "wiki": "Benjamin Franklin"
+      }
+    ],
+    "wiki": "Gulf Stream"
+  }
+]
