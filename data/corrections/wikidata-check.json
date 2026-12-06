@@ -1,0 +1,219 @@
+[
+  {
+    "id": "dry-scouring-jennings",
+    "person": "Thomas L. Jennings",
+    "set": {
+      "died": 1859
+    },
+    "reason": "Wikipedia: 'Thomas L. Jennings (c. 1791 – February 12, 1859)'; atlas had 1856."
+  },
+  {
+    "id": "aqualung",
+    "person": "Émile Gagnan",
+    "set": {
+      "died": 1984
+    },
+    "reason": "Wikipedia: 'Émile Gagnan (1900 – 1984)'; atlas had 1979."
+  },
+  {
+    "id": "zoned-gas-furnace",
+    "person": "Alice H. Parker",
+    "set": {
+      "died": 1920
+    },
+    "reason": "Wikipedia: 'Alice H. Parker (1895 – 1920)'; atlas had no death year."
+  },
+  {
+    "id": "seafloor-magnetic-stripes",
+    "person": "Frederick Vine",
+    "set": {
+      "died": 2024
+    },
+    "reason": "Wikipedia: 'Frederick John Vine FRS (17 June 1939 – 21 June 2024)'."
+  },
+  {
+    "id": "model-checking",
+    "person": "E. Allen Emerson",
+    "set": {
+      "died": 2024
+    },
+    "reason": "Wikipedia: 'Ernest Allen Emerson II (June 2, 1954 – October 15, 2024)'."
+  },
+  {
+    "id": "nerica-rice",
+    "person": "Monty Jones",
+    "set": {
+      "died": 2024
+    },
+    "reason": "Wikipedia: 'Monty Jones (5 February 1951 – 28 April 2024)'."
+  },
+  {
+    "id": "genetic-code",
+    "person": "J. Heinrich Matthaei",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Johannes (Johann) Heinrich Matthaei (4 May 1929 – 7 July 2025)'; NIH Record obituary (Aug 2025): died July 7 in Göttingen, aged 96."
+  },
+  {
+    "id": "frog-nuclear-transfer",
+    "person": "John Gurdon",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Sir John Bertrand Gurdon (2 October 1933 – 7 October 2025)'; University of Cambridge announcement (7 Oct 2025): Nobel laureate Sir John Gurdon dies aged 92."
+  },
+  {
+    "id": "cmos-logic",
+    "person": "Chih-Tang Sah",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Chih-Tang \"Tom\" Sah (10 November 1932 – 5 July 2025)'; University of Illinois Grainger Engineering obituary and SCMP: died July 5, 2025."
+  },
+  {
+    "id": "ccd-image-sensor",
+    "person": "George E. Smith",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'George Elwood Smith (May 10, 1930 – May 28, 2025)'; nobelprize.org laureate page and PetaPixel obituary (2 Jun 2025): died 28 May 2025, aged 95."
+  },
+  {
+    "id": "restriction-enzymes",
+    "person": "Hamilton O. Smith",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Hamilton Othanel Smith (August 31, 1931 – October 25, 2025)'; Johns Hopkins Medicine release (Nov 2025): died Oct. 25, aged 94."
+  },
+  {
+    "id": "twisted-nematic-lcd",
+    "person": "Wolfgang Helfrich",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Wolfgang Helfrich (26 March 1932 – 28 September 2025)'; Freie Universität Berlin physics obituary: died 28 September 2025 in Berlin."
+  },
+  {
+    "id": "recombinant-hepatitis-b-vaccine",
+    "person": "William J. Rutter",
+    "set": {
+      "born": 1927,
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'William J. Rutter (August 28, 1927 – July 11, 2025)' (atlas had born 1928); UCSF 'Mourns the Loss of William J. Rutter (1927 – 2025)', died July 11, 2025."
+  },
+  {
+    "id": "spf66-malaria-vaccine",
+    "person": "Manuel Elkin Patarroyo",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Manuel Elkin Patarroyo Murillo (November 3, 1946 – January 9, 2025)'; El Tiempo / El Espectador: died 9 January 2025 in Bogotá, aged 78."
+  },
+  {
+    "id": "cobe-cmb-spectrum-anisotropy",
+    "person": "George F. Smoot",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'George Fitzgerald Smoot III (February 20, 1945 – September 18, 2025)'; Berkeley News obituary (29 Sep 2025): died in Paris on Sept. 18, 2025, aged 80."
+  },
+  {
+    "id": "car-t-cells",
+    "person": "Zelig Eshhar",
+    "set": {
+      "died": 2025
+    },
+    "reason": "Wikipedia: 'Zelig Eshhar (February 25, 1941 – July 3, 2025)' (atlas had 2020); Times of Israel obituary: died at 84, July 2025."
+  },
+  {
+    "id": "nondeterministic-finite-automata",
+    "person": "Michael O. Rabin",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Michael Oser Rabin (September 1, 1931 – April 14, 2026)'; Royal Society and Institute for Advanced Study: died 14 April 2026, aged 94."
+  },
+  {
+    "id": "higgs-mechanism",
+    "person": "François Englert",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'François, Baron Englert (6 November 1932 – 18 June 2026)'; CERN tribute and nobelprize.org: died 18 June 2026 in Uccle, Belgium, aged 93."
+  },
+  {
+    "id": "resolution-of-singularities",
+    "person": "Heisuke Hironaka",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Heisuke Hironaka (April 9, 1931 – March 18, 2026)'; New York Times obituary (25 Mar 2026) and Jiji Press via nippon.com: died March 18 at his home in Tokyo, aged 94."
+  },
+  {
+    "id": "computational-complexity-theory",
+    "person": "Richard E. Stearns",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Richard Edwin Stearns (July 5, 1936 – August 29, 2026)'; University at Albany and Carleton College tributes; Legacy.com obituary: died August 29, 2026, in Ann Arbor, aged 90."
+  },
+  {
+    "id": "gps",
+    "person": "Gladys West",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Gladys Mae West (née Brown; October 27, 1930 – January 17, 2026)'; NPR and Military Times (Jan 2026): died January 17, 2026, at home in Virginia, aged 95."
+  },
+  {
+    "id": "cellular-oncogenes",
+    "person": "J. Michael Bishop",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'John Michael Bishop (February 22, 1936 – March 20, 2026)'; UCSF News (23 Mar 2026) and The Cancer Letter: died March 20, aged 90."
+  },
+  {
+    "id": "antibody-gene-rearrangement",
+    "person": "Susumu Tonegawa",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Susumu Tonegawa (September 5, 1939 – July 11, 2026)'; MIT News (15 Jul 2026), Kyoto University and RIKEN announcements: died July 11, 2026, aged 86."
+  },
+  {
+    "id": "conductive-polymers",
+    "person": "Hideki Shirakawa",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Hideki Shirakawa (August 20, 1936 – August 24, 2026)'; AP/Kyodo via ABC News and Chemistry World (Sep 2026): died August 24, 2026, in Yokohama, aged 90."
+  },
+  {
+    "id": "laser-cooling",
+    "person": "Claude Cohen-Tannoudji",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Claude Cohen-Tannoudji (1 April 1933 – 22 October 2026)'; Collège de France and Physics World: died 22 October (2026) aged 93, announced by the Laboratoire Kastler Brossel."
+  },
+  {
+    "id": "ribosome-structure",
+    "person": "Ada Yonath",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'Ada Esther Yonath (22 June 1939 – 31 August 2026)'; Weizmann Institute announcement and nobelprize.org: died August 31, 2026, aged 87."
+  },
+  {
+    "id": "human-genome-project",
+    "person": "J. Craig Venter",
+    "set": {
+      "died": 2026
+    },
+    "reason": "Wikipedia: 'John Craig Venter (October 14, 1946 – April 29, 2026)'; J. Craig Venter Institute release (29 Apr 2026) and NPR: died in San Diego, aged 79."
+  }
+]

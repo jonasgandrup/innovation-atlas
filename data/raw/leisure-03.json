@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "etching-printmaking-hopfer",
+    "title": "Etching for printmaking",
+    "year": 1500,
+    "yearLabel": "c. 1500",
+    "category": "communication",
+    "summary": "Augsburg armour decorator Daniel Hopfer is widely believed to have been the first to print from plates bitten with acid, transferring an armourer's technique to paper; etching became a main medium of old master prints.",
+    "location": {
+      "place": "Augsburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.37,
+      "lng": 10.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Hopfer",
+        "born": 1470,
+        "died": 1536,
+        "birthplace": {
+          "place": "Kaufbeuren",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.88,
+          "lng": 10.62
+        },
+        "ethnicity": "German (Swabian)",
+        "heritage": {
+          "place": "Kaufbeuren",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.88,
+          "lng": 10.62,
+          "precision": "city"
+        },
+        "wiki": "Daniel Hopfer"
+      }
+    ],
+    "wiki": "Etching"
+  },
+  {
+    "id": "mezzotint",
+    "title": "Mezzotint",
+    "year": 1642,
+    "yearLabel": "1642",
+    "category": "communication",
+    "summary": "German officer and amateur engraver Ludwig von Siegen roughened a copper plate with tiny pits that hold ink, printing smooth tones instead of hatched lines; his portrait of Landgravine Amalie Elisabeth is the first mezzotint.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ludwig von Siegen",
+        "born": 1609,
+        "died": 1680,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        },
+        "wiki": "Ludwig von Siegen"
+      }
+    ],
+    "wiki": "Mezzotint",
+    "sources": [
+      {
+        "title": "Amelia Elizabeth, Landgravine of Hesse (The Met)",
+        "url": "https://www.metmuseum.org/toah/works-of-art/18.47"
+      }
+    ]
+  },
+  {
+    "id": "magic-lantern",
+    "title": "Magic lantern",
+    "year": 1659,
+    "yearLabel": "c. 1659",
+    "category": "communication",
+    "summary": "An image projector that throws pictures painted on glass slides onto a wall through a lens, lit by a lamp. Christiaan Huygens' sketches of 1659 are its oldest record and he is considered one of its possible inventors.",
+    "location": {
+      "place": "The Hague",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.08,
+      "lng": 4.3
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christiaan Huygens",
+        "born": 1629,
+        "died": 1695,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        },
+        "wiki": "Christiaan Huygens"
+      }
+    ],
+    "wiki": "Magic lantern"
+  },
+  {
+    "id": "camera-lucida",
+    "title": "Camera lucida",
+    "year": 1806,
+    "yearLabel": "1806",
+    "category": "everyday",
+    "summary": "William Hyde Wollaston patented a prism on a stand that superimposes the view of a scene on the drawing paper, so an artist can trace it; it was widely used by artists, travellers and microscopists.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Hyde Wollaston",
+        "born": 1766,
+        "died": 1828,
+        "birthplace": {
+          "place": "East Dereham, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.68,
+          "lng": 0.94
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "East Dereham, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.68,
+          "lng": 0.94,
+          "precision": "city"
+        },
+        "wiki": "William Hyde Wollaston"
+      }
+    ],
+    "wiki": "Camera lucida"
+  },
+  {
+    "id": "phenakistoscope",
+    "title": "Phenakistiscope (stroboscopic disc)",
+    "year": 1833,
+    "yearLabel": "1832–1833",
+    "category": "communication",
+    "summary": "Joseph Plateau in Brussels and Simon Stampfer in Vienna independently made spinning discs of sequential drawings viewed through slits, the first devices to give a fluid illusion of motion and forerunners of cinema.",
+    "location": {
+      "place": "Brussels",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.85,
+      "lng": 4.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joseph Plateau",
+        "born": 1801,
+        "died": 1883,
+        "birthplace": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.85,
+          "lng": 4.35,
+          "precision": "city"
+        },
+        "wiki": "Joseph Plateau"
+      },
+      {
+        "name": "Simon von Stampfer",
+        "born": 1790,
+        "died": 1864,
+        "birthplace": {
+          "place": "Matrei in Osttirol",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47,
+          "lng": 12.54
+        },
+        "ethnicity": "Austrian (Tyrolean)",
+        "heritage": {
+          "place": "Matrei in Osttirol",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47,
+          "lng": 12.54,
+          "precision": "city"
+        },
+        "wiki": "Simon von Stampfer"
+      }
+    ],
+    "wiki": "Phenakistoscope"
+  },
+  {
+    "id": "comic-strip-topffer",
+    "title": "Comics (sequential picture stories)",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "communication",
+    "summary": "Genevan schoolteacher Rodolphe Töpffer drew humorous stories in captioned panels to entertain his pupils and published them as books, including Histoire de Mr. Vieux Bois (1837); he is called the father of the comic strip.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rodolphe Töpffer",
+        "born": 1799,
+        "died": 1846,
+        "birthplace": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15
+        },
+        "ethnicity": "Swiss (Genevan)",
+        "heritage": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15,
+          "precision": "city"
+        },
+        "wiki": "Rodolphe Töpffer"
+      }
+    ],
+    "wiki": "Rodolphe Töpffer"
+  },
+  {
+    "id": "mirror-stereoscope",
+    "title": "Stereoscope",
+    "year": 1838,
+    "yearLabel": "1838",
+    "category": "communication",
+    "summary": "Charles Wheatstone showed that two slightly different drawings, one for each eye, combine into a single image with depth, and built a mirror stereoscope to view them; stereo photography and 3D viewers followed.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Wheatstone",
+        "born": 1802,
+        "died": 1875,
+        "birthplace": {
+          "place": "Barnwood, Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.2
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Barnwood, Gloucester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.86,
+          "lng": -2.2,
+          "precision": "city"
+        },
+        "wiki": "Charles Wheatstone"
+      }
+    ],
+    "wiki": "Stereoscope"
+  },
+  {
+    "id": "collapsible-paint-tube",
+    "title": "Collapsible paint tube",
+    "year": 1841,
+    "yearLabel": "1841",
+    "category": "everyday",
+    "summary": "American portrait painter John Goffe Rand patented a squeezable tin tube that kept oil paint fresh; ready-made paint let artists work outdoors, and Renoir reportedly said there would have been no Impressionism without it.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Goffe Rand",
+        "born": 1801,
+        "died": 1873,
+        "birthplace": {
+          "place": "Bedford, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.95,
+          "lng": -71.52
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John G. Rand"
+      }
+    ],
+    "wiki": "John G. Rand"
+  },
+  {
+    "id": "theatre-optique",
+    "title": "Théâtre Optique (projected animation)",
+    "year": 1892,
+    "yearLabel": "1888–1892",
+    "category": "communication",
+    "summary": "Émile Reynaud patented a system that projected long painted picture bands on to a screen, and from 1892 showed his Pantomimes Lumineuses at the Musée Grévin in Paris, the first public animated film shows.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Émile Reynaud",
+        "born": 1844,
+        "died": 1918,
+        "birthplace": {
+          "place": "Montreuil",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.44
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montreuil",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.44,
+          "precision": "city"
+        },
+        "wiki": "Émile Reynaud"
+      }
+    ],
+    "wiki": "Théâtre Optique"
+  },
+  {
+    "id": "fantasmagorie-cohl",
+    "title": "Hand-drawn animated cartoon (Fantasmagorie)",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "communication",
+    "summary": "Caricaturist Émile Cohl made about 700 drawings, filmed in negative so they looked like chalk on a blackboard, for a short film of transforming stick figures; film historians regard it as the first animated cartoon.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Émile Cohl",
+        "born": 1857,
+        "died": 1938,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Émile Cohl"
+      }
+    ],
+    "wiki": "Fantasmagorie (film)"
+  },
+  {
+    "id": "rotoscope",
+    "title": "Rotoscope",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "communication",
+    "summary": "Animator Max Fleischer projected live-action film frame by frame on to glass so it could be traced, giving cartoons realistic movement; rotoscoping is still used in animation and visual effects.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Max Fleischer",
+        "born": 1883,
+        "died": 1972,
+        "birthplace": {
+          "place": "Kraków",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.06,
+          "lng": 19.94
+        },
+        "ethnicity": "Polish Jewish",
+        "heritage": {
+          "place": "Kraków",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.06,
+          "lng": 19.94,
+          "precision": "city"
+        },
+        "wiki": "Max Fleischer",
+        "heritageNote": "Born in Kraków; his Jewish family emigrated to New York when he was a child."
+      }
+    ],
+    "wiki": "Rotoscoping"
+  },
+  {
+    "id": "technicolor",
+    "title": "Technicolor",
+    "year": 1916,
+    "yearLabel": "1916–1932",
+    "category": "communication",
+    "summary": "Herbert Kalmus and Daniel Comstock's company introduced a two-colour film process in 1916; its three-strip camera of 1932 recorded red, green and blue on separate films and dominated colour cinema for two decades.",
+    "location": {
+      "place": "Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Herbert Kalmus",
+        "born": 1881,
+        "died": 1963,
+        "birthplace": {
+          "place": "Chelsea, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.39,
+          "lng": -71.03
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Herbert Kalmus"
+      },
+      {
+        "name": "Daniel Frost Comstock",
+        "born": 1883,
+        "died": 1970,
+        "birthplace": {
+          "place": "Newport, Rhode Island",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.49,
+          "lng": -71.31
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Daniel Frost Comstock"
+      }
+    ],
+    "wiki": "Technicolor"
+  },
+  {
+    "id": "silhouette-animation-reiniger",
+    "title": "Silhouette animation (The Adventures of Prince Achmed)",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "communication",
+    "summary": "Lotte Reiniger animated cardboard and lead cut-outs under a camera, using an early multiplane set-up, to make The Adventures of Prince Achmed, the oldest surviving animated feature film.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lotte Reiniger",
+        "born": 1899,
+        "died": 1981,
+        "birthplace": {
+          "place": "Charlottenburg, Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.3
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Charlottenburg, Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.3,
+          "precision": "city"
+        },
+        "wiki": "Lotte Reiniger"
+      }
+    ],
+    "wiki": "The Adventures of Prince Achmed"
+  },
+  {
+    "id": "anamorphic-widescreen",
+    "title": "Anamorphic widescreen lens (Hypergonar)",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "communication",
+    "summary": "Astronomer Henri Chrétien designed a lens that squeezes a wide view on to standard film and unsqueezes it in projection; adopted by 20th Century Fox, it became CinemaScope in 1953.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Chrétien",
+        "born": 1879,
+        "died": 1956,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Henri Chrétien"
+      }
+    ],
+    "wiki": "Anamorphic format"
+  },
+  {
+    "id": "imax",
+    "title": "IMAX",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "communication",
+    "summary": "Canadian filmmakers Graeme Ferguson, Roman Kroitor and Robert Kerr developed a giant-screen system running 70 mm film horizontally for a frame many times larger than standard 35 mm; it premiered at Expo '70 in Osaka.",
+    "location": {
+      "place": "Toronto",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Graeme Ferguson",
+        "born": 1929,
+        "died": 2021,
+        "birthplace": {
+          "place": "Toronto",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 43.67,
+          "lng": -79.39
+        },
+        "ethnicity": "Canadian (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Graeme Ferguson (filmmaker)"
+      },
+      {
+        "name": "Roman Kroitor",
+        "born": 1926,
+        "died": 2012,
+        "birthplace": {
+          "place": "Yorkton, Saskatchewan",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 51.21,
+          "lng": -102.46
+        },
+        "ethnicity": "Ukrainian Canadian",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Ukrainian immigrants Peter and Tatiana Kroitor.",
+        "wiki": "Roman Kroitor"
+      }
+    ],
+    "wiki": "IMAX"
+  },
+  {
+    "id": "flying-cash",
+    "title": "Flying cash (feiqian)",
+    "year": 804,
+    "yearLabel": "c. 804",
+    "category": "everyday",
+    "summary": "Tang merchants deposited copper cash in the capital and received paper certificates redeemable in the provinces, moving money without carrying coins; adopted by the state, flying cash was a precursor of banknotes.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.26,
+      "lng": 108.94
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty merchants",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Chang'an (now Xi'an), Tang China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.26,
+          "lng": 108.94,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Flying cash"
+  },
+  {
+    "id": "fire-insurance-barbon",
+    "title": "Fire insurance",
+    "year": 1680,
+    "yearLabel": "c. 1680",
+    "category": "everyday",
+    "summary": "After the Great Fire of London, physician-turned-builder Nicholas Barbon founded England's first fire insurance office, insuring houses for premiums and running a private fire brigade.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicholas Barbon",
+        "born": 1640,
+        "died": 1698,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "Nicholas Barbon"
+      }
+    ],
+    "wiki": "Nicholas Barbon"
+  },
+  {
+    "id": "lloyds-of-london",
+    "title": "Lloyd's insurance market",
+    "year": 1688,
+    "yearLabel": "c. 1688",
+    "category": "everyday",
+    "summary": "Ship owners, merchants and underwriters met at Edward Lloyd's coffee house in London to share shipping news and insure voyages; it grew into Lloyd's, a market where syndicates of backers pool and spread risk.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward Lloyd",
+        "born": 1648,
+        "died": 1713,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "London coffee-house keeper; birthplace not documented.",
+        "wiki": "Edward Lloyd (coffee house owner)"
+      }
+    ],
+    "wiki": "Lloyd's of London"
+  },
+  {
+    "id": "bank-of-england",
+    "title": "Bank of England",
+    "year": 1694,
+    "yearLabel": "1694",
+    "category": "everyday",
+    "summary": "Founded on a plan by Scottish trader William Paterson to lend to the English government and manage its debt, the Bank of England became the model for most modern central banks; Sweden's Riksbank (1668) is older.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Paterson",
+        "born": 1658,
+        "died": 1719,
+        "birthplace": {
+          "place": "Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.07,
+          "lng": -3.6
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.07,
+          "lng": -3.6,
+          "precision": "city"
+        },
+        "wiki": "William Paterson (banker)"
+      }
+    ],
+    "wiki": "Bank of England"
+  },
+  {
+    "id": "dojima-rice-exchange",
+    "title": "Dōjima Rice Exchange",
+    "year": 1697,
+    "yearLabel": "1697",
+    "category": "everyday",
+    "summary": "Osaka rice brokers traded receipts for rice stored in warehouses, and later contracts for future delivery, at Dōjima; sanctioned by the shogunate, it is seen as one of the first organised futures markets.",
+    "location": {
+      "place": "Osaka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.69,
+      "lng": 135.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Edo-period Osaka rice merchants",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dōjima Rice Exchange"
+  },
+  {
+    "id": "dodson-level-premium-life-insurance",
+    "title": "Actuarial life insurance premiums",
+    "year": 1756,
+    "yearLabel": "1756",
+    "category": "mathematics",
+    "summary": "Mathematician James Dodson used mortality tables to calculate level premiums that rise with age at entry, making long-term life assurance sound; his plan led to the Equitable Society of 1762.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Dodson",
+        "born": 1705,
+        "died": 1757,
+        "birthplace": null,
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not documented.",
+        "wiki": "James Dodson (mathematician)"
+      }
+    ],
+    "wiki": "James Dodson (mathematician)"
+  },
+  {
+    "id": "savings-bank-duncan",
+    "title": "Savings bank",
+    "year": 1810,
+    "yearLabel": "1810",
+    "category": "everyday",
+    "summary": "Henry Duncan, minister of Ruthwell in Dumfriesshire, opened a bank that paid interest on the small deposits of poor parishioners; it was the first mutual savings bank and the origin of the Trustee Savings Bank movement.",
+    "location": {
+      "place": "Ruthwell, Dumfriesshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55,
+      "lng": -3.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Duncan",
+        "born": 1774,
+        "died": 1846,
+        "birthplace": {
+          "place": "Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.07,
+          "lng": -3.6
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.07,
+          "lng": -3.6,
+          "precision": "city"
+        },
+        "wiki": "Henry Duncan (minister)"
+      }
+    ],
+    "wiki": "Savings bank"
+  },
+  {
+    "id": "bon-marche-department-store",
+    "title": "Modern department store (Le Bon Marché)",
+    "year": 1852,
+    "yearLabel": "1852",
+    "category": "everyday",
+    "summary": "Aristide and Marguerite Boucicaut rebuilt a Paris draper's into a store with fixed marked prices, many departments, free entry, returns and mail order; Le Bon Marché set the pattern of the department store.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.32
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Aristide Boucicaut",
+        "born": 1810,
+        "died": 1877,
+        "birthplace": {
+          "place": "Bellême",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.38,
+          "lng": 0.56
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bellême",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.38,
+          "lng": 0.56,
+          "precision": "city"
+        },
+        "wiki": "Aristide Boucicaut"
+      },
+      {
+        "name": "Marguerite Boucicaut",
+        "born": 1816,
+        "died": 1887,
+        "birthplace": {
+          "place": "Verjux",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.88,
+          "lng": 4.96
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Verjux",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.88,
+          "lng": 4.96,
+          "precision": "city"
+        },
+        "wiki": "Marguerite Boucicaut"
+      }
+    ],
+    "wiki": "Le Bon Marché"
+  },
+  {
+    "id": "raiffeisen-credit-cooperative",
+    "title": "Rural credit cooperative",
+    "year": 1864,
+    "yearLabel": "1864",
+    "category": "everyday",
+    "summary": "Mayor Friedrich Wilhelm Raiffeisen founded a credit association in Heddesdorf in which villagers pooled savings and lent to one another, with unlimited joint liability; Raiffeisen banks and credit unions spread worldwide.",
+    "location": {
+      "place": "Heddesdorf, Neuwied",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.44,
+      "lng": 7.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Wilhelm Raiffeisen",
+        "born": 1818,
+        "died": 1888,
+        "birthplace": {
+          "place": "Hamm (Sieg)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.77,
+          "lng": 7.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamm (Sieg)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.77,
+          "lng": 7.68,
+          "precision": "city"
+        },
+        "wiki": "Friedrich Wilhelm Raiffeisen"
+      }
+    ],
+    "wiki": "Friedrich Wilhelm Raiffeisen"
+  },
+  {
+    "id": "stock-ticker",
+    "title": "Stock ticker",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "communication",
+    "summary": "Western Union telegrapher Edward Calahan built a telegraph printer that typed stock prices on to paper tape in brokers' offices, replacing runners; ticker tape carried market prices for nearly a century.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward A. Calahan",
+        "born": 1838,
+        "died": 1912,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Edward A. Calahan"
+      }
+    ],
+    "wiki": "Ticker tape"
+  },
+  {
+    "id": "mail-order-catalogue",
+    "title": "Mail-order catalogue",
+    "year": 1872,
+    "yearLabel": "1872",
+    "category": "everyday",
+    "summary": "Travelling salesman Aaron Montgomery Ward began selling general goods by post from a single-sheet price list, shipping by rail to rural customers; his catalogue grew into a mass-retail model.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aaron Montgomery Ward",
+        "born": 1843,
+        "died": 1913,
+        "birthplace": {
+          "place": "Chatham, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.74,
+          "lng": -74.39
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Aaron Montgomery Ward"
+      }
+    ],
+    "wiki": "Aaron Montgomery Ward"
+  },
+  {
+    "id": "cash-register-ritty",
+    "title": "Cash register",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "everyday",
+    "summary": "Saloon keeper James Ritty, inspired by a ship's propeller counter, built 'Ritty's Incorruptible Cashier' to record every sale and stop staff theft; the business became the National Cash Register Company.",
+    "location": {
+      "place": "Dayton, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.76,
+      "lng": -84.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Ritty",
+        "born": 1836,
+        "died": 1918,
+        "birthplace": {
+          "place": "Dayton, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.76,
+          "lng": -84.19
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "James Ritty"
+      }
+    ],
+    "wiki": "James Ritty"
+  },
+  {
+    "id": "dow-jones-industrial-average",
+    "title": "Stock market index (Dow Jones Industrial Average)",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "everyday",
+    "summary": "Journalist Charles Dow, with statistician Edward Jones, averaged the share prices of leading industrial companies into one number to track the market; the Dow became the best-known stock index.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Dow",
+        "born": 1851,
+        "died": 1902,
+        "birthplace": {
+          "place": "Sterling, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.7,
+          "lng": -71.82
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Dow"
+      }
+    ],
+    "wiki": "Dow Jones Industrial Average"
+  },
+  {
+    "id": "bachelier-theory-of-speculation",
+    "title": "Theory of speculation",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "mathematics",
+    "summary": "In his doctoral thesis Louis Bachelier modelled stock prices as a random walk, giving the first mathematical model of Brownian motion and using it to value options; it founded mathematical finance.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Bachelier",
+        "born": 1870,
+        "died": 1946,
+        "birthplace": {
+          "place": "Le Havre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.49,
+          "lng": 0.11
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Le Havre",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.49,
+          "lng": 0.11,
+          "precision": "city"
+        },
+        "wiki": "Louis Bachelier"
+      }
+    ],
+    "wiki": "Louis Bachelier"
+  },
+  {
+    "id": "diners-club-credit-card",
+    "title": "General-purpose charge card (Diners Club)",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "everyday",
+    "summary": "Frank McNamara and partners founded Diners Club, a card accepted by many independent restaurants and settled monthly; the first independent payment card company, it led to modern credit cards.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank X. McNamara",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American (Irish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line. Birth details not documented."
+      }
+    ],
+    "wiki": "Diners Club International"
+  },
+  {
+    "id": "barcode",
+    "title": "Barcode",
+    "year": 1952,
+    "yearLabel": "1949–1952",
+    "category": "everyday",
+    "summary": "Norman Joseph Woodland and Bernard Silver patented machine-readable codes of lines and rings, inspired by Morse code drawn in sand; Woodland later helped develop the UPC barcode used at checkouts from 1974.",
+    "location": {
+      "place": "Philadelphia (Drexel Institute)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.96,
+      "lng": -75.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Norman Joseph Woodland",
+        "born": 1921,
+        "died": 2012,
+        "birthplace": {
+          "place": "Atlantic City, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.36,
+          "lng": -74.43
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family of Eastern European origin; ancestral town not documented.",
+        "wiki": "Norman Joseph Woodland"
+      },
+      {
+        "name": "Bernard Silver",
+        "born": 1924,
+        "died": 1963,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Bernard Silver"
+      }
+    ],
+    "wiki": "Barcode"
+  },
+  {
+    "id": "modern-portfolio-theory",
+    "title": "Modern portfolio theory",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "mathematics",
+    "summary": "Harry Markowitz showed how to choose investments by their expected return, risk and correlations, so that diversification lowers risk for a given return; mean–variance analysis founded modern finance.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harry Markowitz",
+        "born": 1927,
+        "died": 2023,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family of Eastern European origin; ancestral town not documented.",
+        "wiki": "Harry Markowitz"
+      }
+    ],
+    "wiki": "Modern portfolio theory"
+  },
+  {
+    "id": "black-scholes-model",
+    "title": "Black–Scholes option pricing",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "mathematics",
+    "summary": "Fischer Black and Myron Scholes, with Robert C. Merton, derived a formula for the fair price of an option from a riskless hedging argument; it transformed derivatives trading.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Fischer Black",
+        "born": 1938,
+        "died": 1995,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Fischer Black"
+      },
+      {
+        "name": "Myron Scholes",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Timmins, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 48.47,
+          "lng": -81.33
+        },
+        "ethnicity": "Canadian (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Myron Scholes"
+      },
+      {
+        "name": "Robert C. Merton",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of sociologist Robert K. Merton, born to Jewish immigrants from Eastern Europe.",
+        "wiki": "Robert C. Merton"
+      }
+    ],
+    "wiki": "Black–Scholes model"
+  },
+  {
+    "id": "index-fund-bogle",
+    "title": "Retail index fund",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "everyday",
+    "summary": "John C. Bogle's Vanguard launched a mutual fund that simply held the stocks of the S&P 500 at very low cost, opening passive investing to ordinary savers; index funds now hold a large share of US stocks.",
+    "location": {
+      "place": "Valley Forge, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.1,
+      "lng": -75.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John C. Bogle",
+        "born": 1929,
+        "died": 2019,
+        "birthplace": {
+          "place": "Montclair, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.82,
+          "lng": -74.21
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John C. Bogle"
+      }
+    ],
+    "wiki": "Index fund"
+  },
+  {
+    "id": "grameen-microcredit",
+    "title": "Microcredit (Grameen Bank)",
+    "year": 1976,
+    "yearLabel": "1976–1983",
+    "category": "everyday",
+    "summary": "Economist Muhammad Yunus began lending small sums without collateral to poor villagers, mostly women, near Chittagong; the Grameen Bank became an independent bank in 1983 and microcredit spread worldwide.",
+    "location": {
+      "place": "Jobra, Chittagong",
+      "country": "Bangladesh",
+      "iso2": "BD",
+      "lat": 22.47,
+      "lng": 91.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Muhammad Yunus",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Bathua, Chittagong",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 22.42,
+          "lng": 91.85
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Bathua, Chittagong",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 22.42,
+          "lng": 91.85,
+          "precision": "city"
+        },
+        "wiki": "Muhammad Yunus"
+      }
+    ],
+    "wiki": "Grameen Bank"
+  }
+]

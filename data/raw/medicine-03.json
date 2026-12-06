@@ -1,0 +1,1751 @@
+[
+  {
+    "id": "holter-monitor",
+    "title": "Holter monitor (ambulatory ECG)",
+    "year": 1949,
+    "yearLabel": "1949–1962",
+    "category": "medicine",
+    "summary": "Biophysicist Norman Holter and Bill Glasscock began work in 1949 at the Holter Research Laboratory in Helena, Montana, on recording the heart by radio. The result was the Holter monitor, a portable ECG worn for a day or more to catch irregular heartbeats.",
+    "location": {
+      "place": "Helena, Montana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 46.59,
+      "lng": -112.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Norman Holter",
+        "born": 1914,
+        "died": 1983,
+        "birthplace": {
+          "place": "Helena, Montana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 46.59,
+          "lng": -112.04
+        },
+        "ethnicity": "American (Norwegian descent)",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Of the Norwegian Holter family of Helena, Montana.",
+        "wiki": "Norman Holter"
+      }
+    ],
+    "wiki": "Holter monitor"
+  },
+  {
+    "id": "hela-cell-line",
+    "title": "HeLa cell line",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "biology",
+    "summary": "Cells taken without consent from the cervical tumour of Henrietta Lacks, a 31-year-old African American woman, were grown in George Gey's laboratory at Johns Hopkins. Unlike earlier human cells, which died within days, they kept multiplying, and HeLa became a staple of medical research.",
+    "location": {
+      "place": "Johns Hopkins Hospital, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George Otto Gey",
+        "born": 1899,
+        "died": 1970,
+        "birthplace": {
+          "place": "Pittsburgh, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -80.0
+        },
+        "ethnicity": "German-American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Son of German immigrants Frank and Emma Gey; hometown not documented.",
+        "wiki": "George Otto Gey"
+      },
+      {
+        "name": "Henrietta Lacks",
+        "born": 1920,
+        "died": 1951,
+        "birthplace": {
+          "place": "Roanoke, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.27,
+          "lng": -79.94
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "Henrietta Lacks"
+      }
+    ],
+    "wiki": "HeLa"
+  },
+  {
+    "id": "cobalt-60-radiotherapy",
+    "title": "Cobalt-60 radiotherapy",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "medicine",
+    "summary": "Harold Johns at the University of Saskatchewan built one of the first cobalt-60 cancer therapy units, using isotopes from Canada's Chalk River reactor. Canada's two prototypes began treating patients in late 1951, and Johns's depth-dose data became the world standard.",
+    "location": {
+      "place": "University of Saskatchewan, Saskatoon",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 52.13,
+      "lng": -106.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harold E. Johns",
+        "born": 1915,
+        "died": 1998,
+        "birthplace": {
+          "place": "Sichuan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.0,
+          "lng": 103.0
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Born in China to missionary parents. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Harold E. Johns"
+      }
+    ],
+    "wiki": "Cobalt therapy"
+  },
+  {
+    "id": "ilizarov-apparatus",
+    "title": "Ilizarov apparatus",
+    "year": 1951,
+    "yearLabel": "1950s",
+    "category": "medicine",
+    "summary": "Working as a surgeon in Kurgan, Siberia, Gavriil Ilizarov developed an external ring fixator, held to the bone by tensioned wires, that heals non-united fractures and lengthens limbs by slowly pulling bone apart. The Ilizarov method is used worldwide.",
+    "location": {
+      "place": "Kurgan",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.44,
+      "lng": 65.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gavriil Ilizarov",
+        "born": 1921,
+        "died": 1992,
+        "birthplace": {
+          "place": "Białowieża",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.7,
+          "lng": 23.85
+        },
+        "ethnicity": "Mountain Jewish and Ashkenazi Jewish",
+        "heritage": {
+          "place": "Qusar",
+          "country": "Azerbaijan",
+          "iso2": "AZ",
+          "lat": 41.43,
+          "lng": 48.43,
+          "precision": "city"
+        },
+        "heritageNote": "Father was a Mountain Jew from Qusar, Azerbaijan; mother was of Ashkenazi Jewish ancestry.",
+        "wiki": "Gavriil Ilizarov"
+      }
+    ],
+    "wiki": "Ilizarov apparatus"
+  },
+  {
+    "id": "erythromycin",
+    "title": "Erythromycin",
+    "year": 1952,
+    "yearLabel": "1949–1952",
+    "category": "medicine",
+    "summary": "Filipino doctor Abelardo Aguilar, working for Eli Lilly, found a soil bacterium in his backyard in Iloilo that made an antibiotic and sent samples to the company. Erythromycin was isolated in 1952 and sold as Ilosone, after Iloilo, but Aguilar received no credit or payment.",
+    "location": {
+      "place": "Iloilo City",
+      "country": "Philippines",
+      "iso2": "PH",
+      "lat": 10.72,
+      "lng": 122.56
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abelardo Aguilar",
+        "born": 1917,
+        "died": 1993,
+        "birthplace": null,
+        "ethnicity": "Filipino",
+        "heritage": {
+          "place": "Philippines",
+          "country": "Philippines",
+          "iso2": "PH",
+          "lat": 12.88,
+          "lng": 121.77,
+          "precision": "country"
+        },
+        "heritageNote": "Filipino doctor from Iloilo; exact birthplace not documented.",
+        "wiki": "Abelardo Aguilar"
+      }
+    ],
+    "wiki": "Erythromycin"
+  },
+  {
+    "id": "artificial-heart-valve",
+    "title": "Artificial heart valve",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "medicine",
+    "summary": "In September 1952 at Georgetown University, Charles Hufnagel implanted the first artificial heart valve, a plastic tube holding a free-moving ball, in a 30-year-old woman. He placed it in ten patients that year, six of whom survived the operation.",
+    "location": {
+      "place": "Georgetown University, Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles A. Hufnagel",
+        "born": 1916,
+        "died": 1989,
+        "birthplace": {
+          "place": "Louisville, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.26,
+          "lng": -85.75
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles A. Hufnagel"
+      }
+    ],
+    "wiki": "Artificial heart valve"
+  },
+  {
+    "id": "external-pacing-zoll",
+    "title": "External cardiac pacing and defibrillation",
+    "year": 1952,
+    "yearLabel": "1952–1956",
+    "category": "medicine",
+    "summary": "At Beth Israel Hospital in Boston, Paul Zoll restarted an arrested heart by pacing it with shocks through the chest wall in 1952, and in 1956 stopped ventricular fibrillation with shocks to the closed chest, the basis of today's emergency defibrillators.",
+    "location": {
+      "place": "Beth Israel Hospital, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.34,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Zoll",
+        "born": 1911,
+        "died": 1999,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.0,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; ancestral town not documented.",
+        "wiki": "Paul Zoll"
+      }
+    ],
+    "wiki": "Paul Zoll"
+  },
+  {
+    "id": "intensive-care-unit",
+    "title": "Intensive care unit",
+    "year": 1953,
+    "yearLabel": "1952–1953",
+    "category": "medicine",
+    "summary": "During the 1952 polio epidemic in Copenhagen, anaesthetist Bjørn Ibsen saved patients whose breathing was paralysed by giving them positive-pressure ventilation. In 1953 he set up the world's first medical-surgical intensive care unit at the city's Kommunehospitalet.",
+    "location": {
+      "place": "Kommunehospitalet, Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bjørn Aage Ibsen",
+        "born": 1915,
+        "died": 2007,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        },
+        "wiki": "Bjørn Aage Ibsen"
+      }
+    ],
+    "wiki": "Bjørn Aage Ibsen"
+  },
+  {
+    "id": "echocardiography",
+    "title": "Echocardiography",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "medicine",
+    "summary": "Cardiologist Inge Edler and physicist Carl Hellmuth Hertz in Lund used an industrial ultrasonic flaw detector to record the first echocardiograms, tracing the beating heart with ultrasound echoes. They shared a 1977 Lasker Award for the work.",
+    "location": {
+      "place": "Lund",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 55.7,
+      "lng": 13.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Inge Edler",
+        "born": 1911,
+        "died": 2001,
+        "birthplace": {
+          "place": "Burlöv",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.63,
+          "lng": 13.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Burlöv",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.63,
+          "lng": 13.07,
+          "precision": "city"
+        },
+        "wiki": "Inge Edler"
+      },
+      {
+        "name": "Carl Hellmuth Hertz",
+        "born": 1920,
+        "died": 1990,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.38,
+          "precision": "city"
+        },
+        "wiki": "Carl Hellmuth Hertz"
+      }
+    ],
+    "wiki": "Echocardiography"
+  },
+  {
+    "id": "cross-circulation-surgery",
+    "title": "Open-heart surgery by cross-circulation",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "medicine",
+    "summary": "On 26 March 1954 at the University of Minnesota, C. Walton Lillehei's team repaired a child's ventricular septal defect while a donor, connected to the patient, pumped and oxygenated the blood. They used cross-circulation in 44 open-heart operations the next year.",
+    "location": {
+      "place": "University of Minnesota, Minneapolis",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.97,
+      "lng": -93.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "C. Walton Lillehei",
+        "born": 1918,
+        "died": 1999,
+        "birthplace": {
+          "place": "Minneapolis, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.98,
+          "lng": -93.27
+        },
+        "ethnicity": "American (Norwegian descent)",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Clarence Ingvald Lillehei. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "C. Walton Lillehei"
+      }
+    ],
+    "wiki": "C. Walton Lillehei"
+  },
+  {
+    "id": "doppler-ultrasound",
+    "title": "Doppler ultrasound of blood flow",
+    "year": 1955,
+    "yearLabel": "1950s",
+    "category": "medicine",
+    "summary": "At Osaka University, physicist Shigeo Satomura turned ultrasound used to test industrial materials onto the heart and blood vessels, working with cardiologists to detect motion by the Doppler shift. It made non-invasive monitoring of blood flow possible.",
+    "location": {
+      "place": "Osaka University, Osaka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 34.82,
+      "lng": 135.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shigeo Satomura",
+        "born": 1919,
+        "died": 1960,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        },
+        "wiki": "Shigeo Satomura"
+      }
+    ],
+    "wiki": "Shigeo Satomura"
+  },
+  {
+    "id": "imipramine",
+    "title": "Imipramine, first tricyclic antidepressant",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Swiss psychiatrist Roland Kuhn, testing the compound on patients at the Münsterlingen psychiatric hospital, found that imipramine lifted depression and published in 1957. It became the first tricyclic antidepressant, although his trials lacked informed consent.",
+    "location": {
+      "place": "Münsterlingen",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.63,
+      "lng": 9.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roland Kuhn",
+        "born": 1912,
+        "died": 2005,
+        "birthplace": {
+          "place": "Biel/Bienne",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.14,
+          "lng": 7.25
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Biel/Bienne",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.14,
+          "lng": 7.25,
+          "precision": "city"
+        },
+        "wiki": "Roland Kuhn"
+      }
+    ],
+    "wiki": "Roland Kuhn"
+  },
+  {
+    "id": "gamma-camera",
+    "title": "Gamma (Anger) camera",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Hal Anger at the Donner Laboratory of the University of California, Berkeley, invented the scintillation camera, which images gamma rays from radioactive tracers inside the body. The Anger camera became the workhorse of nuclear medicine.",
+    "location": {
+      "place": "Donner Laboratory, Berkeley",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hal Anger",
+        "born": 1920,
+        "died": 2005,
+        "birthplace": {
+          "place": "Denver, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.74,
+          "lng": -104.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Hal Anger"
+      }
+    ],
+    "wiki": "Hal Anger"
+  },
+  {
+    "id": "fluorouracil",
+    "title": "Fluorouracil (5-FU)",
+    "year": 1957,
+    "yearLabel": "1956–1957",
+    "category": "medicine",
+    "summary": "Knowing that tumours take up uracil readily, Charles Heidelberger at the University of Wisconsin had Hoffmann-La Roche chemists Robert Duschinsky and Robert Schnitzer make fluorouracil, which inhibited tumours in mice. It is still widely used against colon, stomach and breast cancer.",
+    "location": {
+      "place": "University of Wisconsin, Madison",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.08,
+      "lng": -89.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Heidelberger",
+        "born": 1920,
+        "died": 1983,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Son of immunologist Michael Heidelberger. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Charles Heidelberger"
+      }
+    ],
+    "wiki": "Fluorouracil"
+  },
+  {
+    "id": "benzodiazepines",
+    "title": "Benzodiazepines (Librium and Valium)",
+    "year": 1957,
+    "yearLabel": "1957–1963",
+    "category": "medicine",
+    "summary": "Chemist Leo Sternbach at Hoffmann-La Roche in Nutley, New Jersey, found the tranquillising compound that became chlordiazepoxide (Librium), approved in 1960 as the first benzodiazepine; his diazepam (Valium) followed in 1963.",
+    "location": {
+      "place": "Hoffmann-La Roche, Nutley, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.82,
+      "lng": -74.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leo Sternbach",
+        "born": 1908,
+        "died": 2005,
+        "birthplace": {
+          "place": "Abbazia (now Opatija)",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.34,
+          "lng": 14.31
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Przemyśl",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 49.78,
+          "lng": 22.77,
+          "precision": "city"
+        },
+        "heritageNote": "Father came from Przemyśl in Galicia, mother from Orosháza, Hungary; they met in Opatija.",
+        "wiki": "Leo Sternbach"
+      }
+    ],
+    "wiki": "Leo Sternbach"
+  },
+  {
+    "id": "fibreoptic-endoscope",
+    "title": "Flexible fibre-optic endoscope",
+    "year": 1957,
+    "yearLabel": "1950s",
+    "category": "medicine",
+    "summary": "At the University of Michigan, gastroenterologist Basil Hirschowitz developed an improved glass optical fibre that made the first useful flexible endoscope possible. It transformed gastroenterology and was a key step toward optical-fibre communication.",
+    "location": {
+      "place": "University of Michigan, Ann Arbor",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Basil Hirschowitz",
+        "born": 1925,
+        "died": 2013,
+        "birthplace": {
+          "place": "Bethal",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -26.45,
+          "lng": 29.45
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Lithuanian-Jewish immigrant farmers in South Africa.",
+        "wiki": "Basil Hirschowitz"
+      }
+    ],
+    "wiki": "Basil Hirschowitz"
+  },
+  {
+    "id": "haloperidol",
+    "title": "Haloperidol",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "On 11 February 1958, Paul Janssen's small company in Beerse, Belgium, developed haloperidol, a powerful antipsychotic that became a major advance in treating schizophrenia and is on the WHO list of essential medicines.",
+    "location": {
+      "place": "Beerse",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 51.32,
+      "lng": 4.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Janssen",
+        "born": 1926,
+        "died": 2003,
+        "birthplace": {
+          "place": "Turnhout",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.32,
+          "lng": 4.93
+        },
+        "ethnicity": "Belgian (Flemish)",
+        "heritage": {
+          "place": "Turnhout",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.32,
+          "lng": 4.93,
+          "precision": "city"
+        },
+        "wiki": "Paul Janssen"
+      }
+    ],
+    "wiki": "Haloperidol"
+  },
+  {
+    "id": "coronary-angiography",
+    "title": "Selective coronary angiography",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "On 30 October 1958 at the Cleveland Clinic, F. Mason Sones's catheter slipped into a patient's right coronary artery just before a dye injection. The heart survived, and Sones developed imaging of the coronary arteries, the basis of bypass surgery and angioplasty.",
+    "location": {
+      "place": "Cleveland Clinic, Cleveland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "F. Mason Sones",
+        "born": 1918,
+        "died": 1985,
+        "birthplace": {
+          "place": "Noxapater, Mississippi",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.99,
+          "lng": -89.06
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "F. Mason Sones"
+      }
+    ],
+    "wiki": "F. Mason Sones"
+  },
+  {
+    "id": "arthroscope-watanabe",
+    "title": "Practical arthroscope",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "At Tokyo Teishin Hospital, orthopaedic surgeon Masaki Watanabe developed arthroscopes through the 1950s and in 1958 introduced the No. 21 arthroscope with a superior handmade lens, the first practical instrument for looking inside joints.",
+    "location": {
+      "place": "Tokyo Teishin Hospital, Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.69,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Masaki Watanabe",
+        "born": 1911,
+        "died": 1995,
+        "birthplace": {
+          "place": "Nagano",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.65,
+          "lng": 138.2
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nagano",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.65,
+          "lng": 138.2,
+          "precision": "city"
+        },
+        "wiki": "Masaki Watanabe"
+      }
+    ],
+    "wiki": "Masaki Watanabe"
+  },
+  {
+    "id": "burkitt-lymphoma",
+    "title": "Burkitt's lymphoma described",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "Surgeon Denis Burkitt in Kampala described a childhood cancer that often began in the jaw and mapped where it occurred across Africa. The pattern pointed to an infectious cause, and the lymphoma that bears his name became the first human cancer linked to a virus.",
+    "location": {
+      "place": "Kampala",
+      "country": "Uganda",
+      "iso2": "UG",
+      "lat": 0.35,
+      "lng": 32.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Denis Parsons Burkitt",
+        "born": 1911,
+        "died": 1993,
+        "birthplace": {
+          "place": "Enniskillen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.35,
+          "lng": -7.64
+        },
+        "ethnicity": "Irish (Ulster)",
+        "heritage": {
+          "place": "Enniskillen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.35,
+          "lng": -7.64,
+          "precision": "city"
+        },
+        "wiki": "Denis Parsons Burkitt"
+      }
+    ],
+    "wiki": "Burkitt lymphoma"
+  },
+  {
+    "id": "cardiopulmonary-resuscitation",
+    "title": "Cardiopulmonary resuscitation (CPR)",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "medicine",
+    "summary": "At Johns Hopkins, William Kouwenhoven's team showed that rhythmic pressure on the chest keeps blood flowing, while Peter Safar in Baltimore proved mouth-to-mouth rescue breathing. Presented together in September 1960, the methods became CPR.",
+    "location": {
+      "place": "Baltimore, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William B. Kouwenhoven",
+        "born": 1886,
+        "died": 1975,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William B. Kouwenhoven"
+      },
+      {
+        "name": "Peter Safar",
+        "born": 1924,
+        "died": 2003,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "wiki": "Peter Safar"
+      }
+    ],
+    "wiki": "Cardiopulmonary resuscitation"
+  },
+  {
+    "id": "ketamine",
+    "title": "Ketamine anaesthetic",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "medicine",
+    "summary": "Calvin Stevens, a Wayne State University chemist consulting for Parke-Davis, synthesised ketamine in 1962 while seeking a safer relative of phencyclidine. After trials in 1964 it was approved in the United States in 1970 and became a widely used anaesthetic.",
+    "location": {
+      "place": "Wayne State University, Detroit",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -83.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Calvin L. Stevens",
+        "born": 1923,
+        "died": 2014,
+        "birthplace": {
+          "place": "Edwardsville, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.79,
+          "lng": -89.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Calvin L. Stevens"
+      }
+    ],
+    "wiki": "Ketamine"
+  },
+  {
+    "id": "tamoxifen",
+    "title": "Tamoxifen",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "medicine",
+    "summary": "Working in Arthur Walpole's team at Imperial Chemical Industries on a contraceptive pill, chemist Dora Richardson synthesised ICI-46,474, later named tamoxifen. The first selective oestrogen receptor modulator, it became a standard treatment for breast cancer.",
+    "location": {
+      "place": "ICI Pharmaceuticals, Alderley Park, Cheshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.28,
+      "lng": -2.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dora Richardson",
+        "born": 1919,
+        "died": 1998,
+        "birthplace": {
+          "place": "Wimbledon, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.22
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wimbledon, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.22,
+          "precision": "city"
+        },
+        "wiki": "Dora Richardson"
+      }
+    ],
+    "wiki": "Tamoxifen"
+  },
+  {
+    "id": "guthrie-newborn-screening",
+    "title": "Newborn screening (Guthrie test)",
+    "year": 1962,
+    "yearLabel": "1961–1962",
+    "category": "medicine",
+    "summary": "Robert Guthrie devised a cheap bacterial test that detects high phenylalanine in a drop of a baby's blood dried on filter paper, so phenylketonuria can be treated before brain damage. Screening began in 1961; Guthrie cards are still used worldwide.",
+    "location": {
+      "place": "Buffalo, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.89,
+      "lng": -78.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Guthrie",
+        "born": 1916,
+        "died": 1995,
+        "birthplace": {
+          "place": "Marionville, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.0,
+          "lng": -93.64
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Robert Guthrie (microbiologist)"
+      }
+    ],
+    "wiki": "Neonatal heel prick"
+  },
+  {
+    "id": "measles-vaccine",
+    "title": "Measles vaccine",
+    "year": 1963,
+    "yearLabel": "1954–1963",
+    "category": "medicine",
+    "summary": "Thomas Peebles, sent by John Enders to a measles outbreak at a Massachusetts school in 1954, isolated the virus. Enders's group turned this Edmonston strain into a vaccine licensed in 1963; in 20 years it prevented an estimated 52 million US cases alone.",
+    "location": {
+      "place": "Boston Children's Hospital, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.34,
+      "lng": -71.11
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Enders",
+        "born": 1897,
+        "died": 1985,
+        "birthplace": {
+          "place": "West Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Franklin Enders"
+      },
+      {
+        "name": "Thomas C. Peebles",
+        "born": 1921,
+        "died": 2010,
+        "birthplace": {
+          "place": "Newton, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.34,
+          "lng": -71.21
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Thomas C. Peebles"
+      }
+    ],
+    "wiki": "Measles vaccine"
+  },
+  {
+    "id": "hand-replantation",
+    "title": "Replantation of a severed hand",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "medicine",
+    "summary": "At Shanghai's Sixth People's Hospital, surgeon Chen Zhongwei reattached the severed right hand of factory worker Wang Cunbo, the first successful replantation of its kind. Chen went on to use microsurgery to raise the success rate of reattaching limbs.",
+    "location": {
+      "place": "Sixth People's Hospital, Shanghai",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.2,
+      "lng": 121.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chen Zhongwei",
+        "born": 1929,
+        "died": 2004,
+        "birthplace": {
+          "place": "Ningbo, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.88,
+          "lng": 121.55
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Ningbo, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.88,
+          "lng": 121.55,
+          "precision": "city"
+        },
+        "wiki": "Chen Zhongwei"
+      }
+    ],
+    "wiki": "Chen Zhongwei"
+  },
+  {
+    "id": "cognitive-therapy",
+    "title": "Cognitive therapy",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "medicine",
+    "summary": "Psychiatrist Aaron Beck at the University of Pennsylvania argued that depression is driven by distorted, automatic negative thoughts that patients can learn to test and change. His 1963–64 papers founded cognitive therapy, the core of cognitive behavioural therapy.",
+    "location": {
+      "place": "University of Pennsylvania, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aaron Beck",
+        "born": 1921,
+        "died": 2021,
+        "birthplace": {
+          "place": "Providence, Rhode Island",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.82,
+          "lng": -71.41
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from Ukraine.",
+        "wiki": "Aaron Beck"
+      }
+    ],
+    "wiki": "Aaron Beck"
+  },
+  {
+    "id": "methadone-maintenance",
+    "title": "Methadone maintenance treatment",
+    "year": 1964,
+    "yearLabel": "1964–1965",
+    "category": "medicine",
+    "summary": "Vincent Dole and Marie Nyswander in New York found that a daily oral dose of methadone stilled the cravings of heroin addiction and let patients live normally. Their maintenance treatment overturned the view that addiction was an incurable moral defect.",
+    "location": {
+      "place": "Rockefeller University, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vincent Dole",
+        "born": 1913,
+        "died": 2006,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Vincent Dole"
+      },
+      {
+        "name": "Marie Nyswander",
+        "born": 1919,
+        "died": 1986,
+        "birthplace": {
+          "place": "Reno, Nevada",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.53,
+          "lng": -119.81
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Daughter of mathematician James Nyswander and health educator Dorothy Bird Nyswander. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Marie Nyswander"
+      }
+    ],
+    "wiki": "Vincent Dole"
+  },
+  {
+    "id": "keratomileusis",
+    "title": "Keratomileusis (refractive corneal surgery)",
+    "year": 1964,
+    "yearLabel": "1950s–1960s",
+    "category": "medicine",
+    "summary": "In Bogotá, Spanish-born ophthalmologist José Ignacio Barraquer developed keratomileusis, reshaping a frozen slice of cornea on a lathe to correct short- or long-sightedness. It was the first usable refractive technique and the ancestor of LASIK.",
+    "location": {
+      "place": "Bogotá",
+      "country": "Colombia",
+      "iso2": "CO",
+      "lat": 4.71,
+      "lng": -74.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "José Ignacio Barraquer",
+        "born": 1916,
+        "died": 1998,
+        "birthplace": {
+          "place": "Barcelona",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.38,
+          "lng": 2.18
+        },
+        "ethnicity": "Catalan",
+        "heritage": {
+          "place": "Barcelona",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 41.38,
+          "lng": 2.18,
+          "precision": "city"
+        },
+        "heritageNote": "Spanish-born; worked mainly in Bogotá, Colombia, from 1953.",
+        "wiki": "Jose Barraquer"
+      }
+    ],
+    "wiki": "Keratomileusis"
+  },
+  {
+    "id": "osseointegrated-dental-implant",
+    "title": "Osseointegrated titanium dental implant",
+    "year": 1965,
+    "yearLabel": "1952–1965",
+    "category": "medicine",
+    "summary": "Per-Ingvar Brånemark noticed in 1952 that bone fuses tightly to titanium. In 1965 in Gothenburg he placed the first titanium dental implant in a volunteer, Gösta Larsson, founding modern implant dentistry.",
+    "location": {
+      "place": "University of Gothenburg, Gothenburg",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 57.71,
+      "lng": 11.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Per-Ingvar Brånemark",
+        "born": 1929,
+        "died": 2014,
+        "birthplace": null,
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Swedish; exact birthplace not documented.",
+        "wiki": "Per-Ingvar Brånemark"
+      }
+    ],
+    "wiki": "Dental implant"
+  },
+  {
+    "id": "ring-vaccination-smallpox",
+    "title": "Surveillance and ring vaccination against smallpox",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "medicine",
+    "summary": "Working as a medical missionary in Nigeria with too little vaccine for mass campaigns, William Foege traced smallpox cases and vaccinated only the people around them. This surveillance-and-containment strategy became the key to eradicating smallpox.",
+    "location": {
+      "place": "Nigeria",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 6.5,
+      "lng": 8.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Foege",
+        "born": 1936,
+        "died": 2026,
+        "birthplace": {
+          "place": "Decorah, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.3,
+          "lng": -91.79
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Lutheran minister William A. Foege. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "William Foege"
+      }
+    ],
+    "wiki": "Ring vaccination"
+  },
+  {
+    "id": "smallpox-eradication",
+    "title": "Global eradication of smallpox",
+    "year": 1967,
+    "yearLabel": "1967–1977",
+    "category": "medicine",
+    "summary": "Directed from Geneva by Donald Henderson, the World Health Organization's Intensified Smallpox Eradication Programme ended the disease in ten years: the last natural case was in Somalia in October 1977. It is the only human disease ever eradicated.",
+    "location": {
+      "place": "World Health Organization, Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.23,
+      "lng": 6.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Donald Henderson",
+        "born": 1928,
+        "died": 2016,
+        "birthplace": {
+          "place": "Lakewood, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.48,
+          "lng": -81.8
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Son of engineer David Henderson and nurse Eleanor McMillan. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Donald Henderson"
+      }
+    ],
+    "wiki": "Donald Henderson"
+  },
+  {
+    "id": "liver-transplant",
+    "title": "Liver transplantation",
+    "year": 1967,
+    "yearLabel": "1963–1967",
+    "category": "medicine",
+    "summary": "Thomas Starzl at the University of Colorado attempted the first human liver transplant in 1963, and in 1967 succeeded with a 19-month-old girl who lived more than a year. He became known as the father of modern transplantation.",
+    "location": {
+      "place": "University of Colorado, Denver",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.74,
+      "lng": -104.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Starzl",
+        "born": 1926,
+        "died": 2017,
+        "birthplace": {
+          "place": "Le Mars, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.79,
+          "lng": -96.17
+        },
+        "ethnicity": "American (German and Irish descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Of German and Irish descent; German paternal line (father Roman Frederick Starzl).",
+        "wiki": "Thomas Starzl"
+      }
+    ],
+    "wiki": "Liver transplantation"
+  },
+  {
+    "id": "phacoemulsification",
+    "title": "Phacoemulsification cataract surgery",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "medicine",
+    "summary": "Inspired by an ultrasonic tool at his dentist, New York ophthalmologist Charles Kelman developed phacoemulsification, which breaks up a cataract with ultrasound and removes it through a tiny incision. By 1978 it had become the modern standard.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Kelman",
+        "born": 1930,
+        "died": 2004,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.65,
+          "lng": -73.95
+        },
+        "ethnicity": "Greek Jewish (American)",
+        "heritage": {
+          "place": "Greece",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 39.07,
+          "lng": 21.82,
+          "precision": "country"
+        },
+        "heritageNote": "Father David Kelman was a Jewish immigrant from Greece.",
+        "wiki": "Charles Kelman"
+      }
+    ],
+    "wiki": "Charles Kelman"
+  },
+  {
+    "id": "rh-immune-globulin",
+    "title": "Rh immune globulin against Rh disease",
+    "year": 1968,
+    "yearLabel": "1960s–1968",
+    "category": "medicine",
+    "summary": "Vincent Freda and John Gorman in New York, and Cyril Clarke's group in Liverpool, showed that injecting anti-Rh antibodies stops Rh-negative mothers becoming sensitised. First given as RhoGAM on 29 May 1968, it nearly eliminated Rh disease of newborns in rich countries.",
+    "location": {
+      "place": "Columbia-Presbyterian Medical Center, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.84,
+      "lng": -73.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vincent Freda",
+        "born": 1927,
+        "died": 2003,
+        "birthplace": {
+          "place": "New Haven, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.31,
+          "lng": -72.93
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Vincent Freda"
+      },
+      {
+        "name": "John Gorman",
+        "born": 1931,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Australian; birthplace not documented. Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "John Gorman (physician)"
+      },
+      {
+        "name": "Cyril Clarke",
+        "born": 1907,
+        "died": 2000,
+        "birthplace": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13,
+          "precision": "city"
+        },
+        "wiki": "Cyril Clarke"
+      }
+    ],
+    "wiki": "Rho(D) immune globulin"
+  },
+  {
+    "id": "gamma-knife",
+    "title": "Gamma Knife radiosurgery",
+    "year": 1968,
+    "yearLabel": "1949–1968",
+    "category": "medicine",
+    "summary": "Swedish neurosurgeon Lars Leksell devised stereotactic radiosurgery in 1949 to treat brain targets without opening the skull. In 1968 his Gamma Knife, a helmet of cobalt-60 sources focusing gamma rays on one point, was installed at the Karolinska Institute.",
+    "location": {
+      "place": "Karolinska Institute, Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lars Leksell",
+        "born": 1907,
+        "died": 1986,
+        "birthplace": {
+          "place": "Fässberg, Mölndal",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.66,
+          "lng": 12.01
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Fässberg, Mölndal",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.66,
+          "lng": 12.01,
+          "precision": "city"
+        },
+        "wiki": "Lars Leksell"
+      }
+    ],
+    "wiki": "Radiosurgery"
+  },
+  {
+    "id": "copper-iud",
+    "title": "Copper T intrauterine device",
+    "year": 1969,
+    "yearLabel": "late 1960s",
+    "category": "medicine",
+    "summary": "Chilean doctor Jaime Zipper found that copper itself prevents pregnancy and added a copper sleeve to Howard Tatum's plastic T-shaped IUD, cutting its failure rate from about 18% to about 1%. Copper IUDs are among the most effective forms of contraception.",
+    "location": {
+      "place": "Santiago",
+      "country": "Chile",
+      "iso2": "CL",
+      "lat": -33.45,
+      "lng": -70.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jaime Zipper",
+        "born": 1926,
+        "died": 2011,
+        "birthplace": {
+          "place": "Lwów (now Lviv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.84,
+          "lng": 24.03
+        },
+        "ethnicity": "Ashkenazi Jewish (Chilean)",
+        "heritage": {
+          "place": "Lwów (now Lviv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.84,
+          "lng": 24.03,
+          "precision": "city"
+        },
+        "heritageNote": "Child of Polish Jews Gustavo Zipper and Juana Antonia Abragan; the family moved to Chile.",
+        "wiki": "Jaime Zipper"
+      },
+      {
+        "name": "Howard Tatum",
+        "born": 1915,
+        "died": 2002,
+        "birthplace": {
+          "place": "Philadelphia, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.16
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Howard Tatum"
+      }
+    ],
+    "wiki": "Copper IUD"
+  },
+  {
+    "id": "rubella-vaccine-ra27-3",
+    "title": "Rubella vaccine (RA 27/3 strain)",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "medicine",
+    "summary": "At the Wistar Institute in Philadelphia, Stanley Plotkin developed the RA 27/3 rubella strain, attenuated in Leonard Hayflick's WI-38 human cell strain. Released in 1969, it is in most rubella and MMR vaccines, protecting babies from congenital rubella.",
+    "location": {
+      "place": "Wistar Institute, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stanley Plotkin",
+        "born": 1932,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish parents, Lee and Joseph Plotkin, who emigrated from England.",
+        "wiki": "Stanley Plotkin"
+      }
+    ],
+    "wiki": "Rubella vaccine"
+  }
+]

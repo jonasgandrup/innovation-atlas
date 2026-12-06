@@ -1,0 +1,1031 @@
+[
+  {
+    "id": "fourneyron-water-turbine",
+    "title": "Fourneyron water turbine",
+    "year": 1827,
+    "yearLabel": "1827",
+    "category": "energy",
+    "summary": "Benoît Fourneyron's horizontal outward-flow wheel, with two sets of oppositely curved blades, was the first practical water turbine; by 1837 his machines reached about 80% efficiency and spread through industry.",
+    "location": {
+      "place": "Pont-sur-l'Ognon, Haute-Saône",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.52,
+      "lng": 6.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Benoît Fourneyron",
+        "born": 1802,
+        "died": 1867,
+        "birthplace": {
+          "place": "Saint-Étienne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.43,
+          "lng": 4.39
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Saint-Étienne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.43,
+          "lng": 4.39,
+          "precision": "city"
+        },
+        "wiki": "Benoît Fourneyron"
+      }
+    ],
+    "wiki": "Benoît Fourneyron",
+    "sources": [
+      {
+        "title": "Centenary of the Water Turbine (1927), Grace's Guide",
+        "url": "https://www.gracesguide.co.uk/Centenary_of_the_Water_Turbine_(1927)"
+      }
+    ]
+  },
+  {
+    "id": "pelton-wheel",
+    "title": "Pelton wheel",
+    "year": 1878,
+    "yearLabel": "late 1870s",
+    "category": "energy",
+    "summary": "Lester Pelton's impulse turbine has split cups that turn a water jet almost completely around, so the water leaves with little speed left; it became the standard turbine for high-head hydroelectric plants.",
+    "location": {
+      "place": "Camptonville, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.45,
+      "lng": -121.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lester Allan Pelton",
+        "born": 1829,
+        "died": 1908,
+        "birthplace": {
+          "place": "Vermillion, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.42,
+          "lng": -82.36
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Lester Allan Pelton"
+      }
+    ],
+    "wiki": "Pelton wheel"
+  },
+  {
+    "id": "corliss-steam-engine",
+    "title": "Corliss steam engine",
+    "year": 1849,
+    "yearLabel": "1849",
+    "category": "energy",
+    "summary": "George Corliss's engine used rotary valves with variable cut-off, making it about 30% more fuel-efficient than fixed cut-off engines and letting factories run on steam away from water power.",
+    "location": {
+      "place": "Providence, Rhode Island",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.82,
+      "lng": -71.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Henry Corliss",
+        "born": 1817,
+        "died": 1888,
+        "birthplace": {
+          "place": "Easton, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.03,
+          "lng": -73.54
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "George Henry Corliss"
+      }
+    ],
+    "wiki": "Corliss steam engine"
+  },
+  {
+    "id": "evans-high-pressure-steam-engine",
+    "title": "High-pressure stationary steam engine (Evans)",
+    "year": 1801,
+    "yearLabel": "1801–06",
+    "category": "energy",
+    "summary": "Oliver Evans in Philadelphia built compact, high-pressure non-condensing steam engines, the first in the United States, at about the same time as Richard Trevithick in Britain; they powered mills and early steamboats.",
+    "location": {
+      "place": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Oliver Evans",
+        "born": 1755,
+        "died": 1819,
+        "birthplace": {
+          "place": "Newport, Delaware",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.71,
+          "lng": -75.61
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Oliver Evans"
+      }
+    ],
+    "wiki": "Oliver Evans"
+  },
+  {
+    "id": "compound-steam-engine",
+    "title": "Compound steam engine",
+    "year": 1804,
+    "yearLabel": "1804",
+    "category": "energy",
+    "summary": "Steam expands first in a high-pressure cylinder and then in a larger low-pressure one, wasting less heat. Jonathan Hornblower patented a two-cylinder engine in 1781; Arthur Woolf's high-pressure compound of 1804 made the idea work.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arthur Woolf",
+        "born": 1766,
+        "died": 1837,
+        "birthplace": {
+          "place": "Camborne, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.21,
+          "lng": -5.3
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Camborne, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.21,
+          "lng": -5.3,
+          "precision": "city"
+        },
+        "wiki": "Arthur Woolf"
+      },
+      {
+        "name": "Jonathan Hornblower",
+        "born": 1753,
+        "died": 1815,
+        "birthplace": {
+          "place": "Chacewater, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.26,
+          "lng": -5.16
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Chacewater, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.26,
+          "lng": -5.16,
+          "precision": "city"
+        },
+        "wiki": "Jonathan Hornblower"
+      }
+    ],
+    "wiki": "Compound steam engine"
+  },
+  {
+    "id": "gesner-kerosene",
+    "title": "Kerosene (coal oil)",
+    "year": 1846,
+    "yearLabel": "1846",
+    "category": "energy",
+    "summary": "Abraham Gesner distilled a clean-burning lamp fuel he named kerosene from coal and albertite asphalt, demonstrating it in Charlottetown in 1846 and patenting it in 1854; it soon replaced whale oil in lamps.",
+    "location": {
+      "place": "Charlottetown, Prince Edward Island",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 46.24,
+      "lng": -63.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abraham Pineo Gesner",
+        "born": 1797,
+        "died": 1864,
+        "birthplace": {
+          "place": "Cornwallis (now Chipmans Corner), Nova Scotia",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.65,
+          "lng": -65.63
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Abraham Pineo Gesner"
+      }
+    ],
+    "wiki": "Kerosene"
+  },
+  {
+    "id": "liquefied-petroleum-gas",
+    "title": "Liquefied petroleum gas (bottled propane)",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "energy",
+    "summary": "At the US Bureau of Mines, Walter Snelling separated propane and other light 'wild' gases from gasoline and found ways to liquefy them in steel bottles, the start of the LPG industry for cooking and heating.",
+    "location": {
+      "place": "Pittsburgh, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -80.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter O. Snelling",
+        "born": 1880,
+        "died": 1965,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Walter O. Snelling"
+      }
+    ],
+    "wiki": "Liquefied petroleum gas"
+  },
+  {
+    "id": "tetraethyllead-antiknock",
+    "title": "Tetraethyllead anti-knock petrol additive",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "chemistry",
+    "summary": "Thomas Midgley found that tetraethyllead stops engine knock, allowing higher-compression engines; 'leaded' petrol was used worldwide for decades before lead poisoning led to its phase-out.",
+    "location": {
+      "place": "Dayton, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.76,
+      "lng": -84.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Midgley Jr.",
+        "born": 1889,
+        "died": 1944,
+        "birthplace": {
+          "place": "Beaver Falls, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.76,
+          "lng": -80.32
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Thomas Midgley Jr."
+      }
+    ],
+    "wiki": "Tetraethyllead"
+  },
+  {
+    "id": "reflection-seismograph",
+    "title": "Reflection seismograph for oil exploration",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "energy",
+    "summary": "J. Clarence Karcher and his team recorded the first exploration reflection seismograph near Oklahoma City, timing sound echoes from buried rock layers; reflection seismology has since found most of the world's oil.",
+    "location": {
+      "place": "Oklahoma City, Oklahoma",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.47,
+      "lng": -97.52
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "J. Clarence Karcher",
+        "born": 1894,
+        "died": 1978,
+        "birthplace": {
+          "place": "Dale, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.17,
+          "lng": -86.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "J. Clarence Karcher"
+      }
+    ],
+    "wiki": "Reflection seismology"
+  },
+  {
+    "id": "electrical-well-logging",
+    "title": "Electrical well logging",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "energy",
+    "summary": "The Schlumberger brothers' method of lowering electrodes down a borehole to record rock resistivity produced the first wireline log at Pechelbronn in 1927, founding the well-logging industry.",
+    "location": {
+      "place": "Merkwiller-Pechelbronn, Bas-Rhin",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.93,
+      "lng": 7.83
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Conrad Schlumberger",
+        "born": 1878,
+        "died": 1936,
+        "birthplace": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21
+        },
+        "ethnicity": "Alsatian (French)",
+        "heritage": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21,
+          "precision": "city"
+        },
+        "heritageNote": "Alsatian family; Alsace was then part of the German Empire.",
+        "wiki": "Schlumberger brothers"
+      },
+      {
+        "name": "Marcel Schlumberger",
+        "born": 1884,
+        "died": 1953,
+        "birthplace": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21
+        },
+        "ethnicity": "Alsatian (French)",
+        "heritage": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21,
+          "precision": "city"
+        },
+        "heritageNote": "Alsatian family; Alsace was then part of the German Empire.",
+        "wiki": "Schlumberger brothers"
+      }
+    ],
+    "wiki": "Well logging"
+  },
+  {
+    "id": "two-cone-rotary-drill-bit",
+    "title": "Two-cone rotary drill bit",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "energy",
+    "summary": "Howard Hughes Sr.'s Sharp–Hughes bit used two rolling, toothed cones to grind through hard rock that stopped fishtail bits, opening deep oil fields during the Texas oil boom.",
+    "location": {
+      "place": "Houston, Texas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.76,
+      "lng": -95.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Howard R. Hughes Sr.",
+        "born": 1869,
+        "died": 1924,
+        "birthplace": {
+          "place": "Lancaster, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.52,
+          "lng": -92.53
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Howard R. Hughes Sr."
+      }
+    ],
+    "wiki": "Howard R. Hughes Sr."
+  },
+  {
+    "id": "spindletop-salt-dome-oil",
+    "title": "Spindletop gusher and salt-dome oil",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "energy",
+    "summary": "Drilling on Pattillo Higgins's theory that oil lay beneath a salt dome, Anthony Lucas struck the Spindletop gusher near Beaumont, Texas, in 1901, starting the Texas oil boom and the mass use of petroleum fuel.",
+    "location": {
+      "place": "Spindletop, Beaumont, Texas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 30.02,
+      "lng": -94.07
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anthony Francis Lucas",
+        "born": 1855,
+        "died": 1921,
+        "birthplace": {
+          "place": "Split",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.51,
+          "lng": 16.44
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Split",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.51,
+          "lng": 16.44,
+          "precision": "city"
+        },
+        "heritageNote": "Born Antun Lučić in Split, Dalmatia; later emigrated to the United States.",
+        "wiki": "Anthony Francis Lucas"
+      },
+      {
+        "name": "Pattillo Higgins",
+        "born": 1863,
+        "died": 1955,
+        "birthplace": {
+          "place": "Sabine Pass, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.73,
+          "lng": -93.9
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Pattillo Higgins"
+      }
+    ],
+    "wiki": "Spindletop"
+  },
+  {
+    "id": "nickel-cadmium-battery",
+    "title": "Nickel–cadmium battery",
+    "year": 1899,
+    "yearLabel": "1899",
+    "category": "energy",
+    "summary": "Waldemar Jungner's rechargeable cell with nickel and cadmium electrodes in alkaline electrolyte was robust and long-lived; NiCd batteries later powered portable tools, electronics and aircraft.",
+    "location": {
+      "place": "Sweden",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 60.13,
+      "lng": 18.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Waldemar Jungner",
+        "born": 1869,
+        "died": 1924,
+        "birthplace": {
+          "place": "Falköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.17,
+          "lng": 13.55
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Falköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.17,
+          "lng": 13.55,
+          "precision": "city"
+        },
+        "wiki": "Waldemar Jungner"
+      }
+    ],
+    "wiki": "Nickel–cadmium battery"
+  },
+  {
+    "id": "nickel-iron-battery",
+    "title": "Nickel–iron (Edison) battery",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "energy",
+    "summary": "A very durable rechargeable battery with iron and nickel electrodes in potash. Waldemar Jungner experimented with it in 1899; Thomas Edison patented and sold it from 1901 for electric vehicles and later for backup power.",
+    "location": {
+      "place": "West Orange, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.8,
+      "lng": -74.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Thomas Edison",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Milan, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.3,
+          "lng": -82.6
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Edison line of Dutch origin, settled in New Jersey in the 1730s.",
+        "wiki": "Thomas Edison"
+      },
+      {
+        "name": "Waldemar Jungner",
+        "born": 1869,
+        "died": 1924,
+        "birthplace": {
+          "place": "Falköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.17,
+          "lng": 13.55
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Falköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.17,
+          "lng": 13.55,
+          "precision": "city"
+        },
+        "wiki": "Waldemar Jungner"
+      }
+    ],
+    "wiki": "Nickel–iron battery"
+  },
+  {
+    "id": "vanadium-redox-flow-battery",
+    "title": "Vanadium redox flow battery",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "energy",
+    "summary": "Maria Skyllas-Kazacos at the University of New South Wales stored energy in tanks of vanadium dissolved in sulfuric acid, a flow battery whose capacity scales with tank size; it is used for grid storage.",
+    "location": {
+      "place": "University of New South Wales, Sydney",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -33.92,
+      "lng": 151.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Skyllas-Kazacos",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Kalymnos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.0,
+          "lng": 27.0
+        },
+        "ethnicity": "Greek",
+        "heritage": {
+          "place": "Kalymnos",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 37.0,
+          "lng": 27.0,
+          "precision": "city"
+        },
+        "heritageNote": "Born on the Greek island of Kalymnos; her career has been in Australia.",
+        "wiki": "Maria Skyllas-Kazacos"
+      }
+    ],
+    "wiki": "Vanadium redox battery"
+  },
+  {
+    "id": "leclanche-cell",
+    "title": "Leclanché cell",
+    "year": 1866,
+    "yearLabel": "1866",
+    "category": "energy",
+    "summary": "Georges Leclanché's zinc–carbon cell with an ammonium chloride electrolyte and manganese dioxide depolariser was cheap and long-lasting; its chemistry became the basis of the common dry cell.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georges Leclanché",
+        "born": 1839,
+        "died": 1882,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "wiki": "Georges Leclanché"
+      }
+    ],
+    "wiki": "Leclanché cell"
+  },
+  {
+    "id": "alkaline-battery",
+    "title": "Alkaline battery",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "energy",
+    "summary": "Lewis Urry at Eveready, with Karl Kordesch, developed the zinc–manganese dioxide cell with an alkaline electrolyte, which lasted far longer than zinc–carbon cells and became the standard household battery.",
+    "location": {
+      "place": "Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lewis Urry",
+        "born": 1927,
+        "died": 2004,
+        "birthplace": {
+          "place": "Pontypool, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.1,
+          "lng": -78.63
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line.",
+        "wiki": "Lewis Urry"
+      },
+      {
+        "name": "Karl Kordesch",
+        "born": 1922,
+        "died": 2011,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "wiki": "Karl Kordesch"
+      }
+    ],
+    "wiki": "Alkaline battery"
+  },
+  {
+    "id": "electrolysis-of-water",
+    "title": "Electrolysis of water",
+    "year": 1800,
+    "yearLabel": "1800",
+    "category": "chemistry",
+    "summary": "Weeks after Volta announced his pile, William Nicholson and Anthony Carlisle used it to split water into hydrogen and oxygen, founding electrochemistry; Deiman and van Troostwijk had done it with static electricity in 1789.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Nicholson",
+        "born": 1753,
+        "died": 1815,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "wiki": "William Nicholson (chemist)"
+      },
+      {
+        "name": "Anthony Carlisle",
+        "born": 1768,
+        "died": 1840,
+        "birthplace": {
+          "place": "Stillington, County Durham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -1.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Stillington, County Durham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -1.42,
+          "precision": "city"
+        },
+        "wiki": "Anthony Carlisle"
+      }
+    ],
+    "wiki": "Electrolysis of water"
+  },
+  {
+    "id": "sichuan-natural-gas-pipelines",
+    "title": "Natural gas fuel and bamboo gas pipelines",
+    "year": -400,
+    "yearLabel": "c. 400 BCE",
+    "category": "energy",
+    "summary": "In Sichuan, gas escaping from brine wells was led through bamboo pipes and burned to boil brine for salt, one of the earliest known uses of natural gas as a fuel.",
+    "location": {
+      "place": "Ziliujing, Zigong, Sichuan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.35,
+      "lng": 104.78
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Chinese brine-well workers of Sichuan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (ancient Sichuan)",
+        "heritage": {
+          "place": "Sichuan Basin",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.35,
+          "lng": 104.78,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Natural gas"
+  },
+  {
+    "id": "peltier-effect",
+    "title": "Peltier effect (thermoelectric cooling)",
+    "year": 1834,
+    "yearLabel": "1834",
+    "category": "physics",
+    "summary": "Jean Peltier found that a current through a junction of two different conductors heats or cools it, the reverse of the Seebeck effect; it is used in solid-state coolers.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean Charles Athanase Peltier",
+        "born": 1785,
+        "died": 1845,
+        "birthplace": {
+          "place": "Ham, Somme",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.75,
+          "lng": 3.07
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Ham, Somme",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.75,
+          "lng": 3.07,
+          "precision": "city"
+        },
+        "wiki": "Jean Charles Athanase Peltier"
+      }
+    ],
+    "wiki": "Thermoelectric effect"
+  },
+  {
+    "id": "honda-fujishima-water-splitting",
+    "title": "Photocatalytic water splitting (Honda–Fujishima effect)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "chemistry",
+    "summary": "Akira Fujishima and Kenichi Honda showed that a titanium dioxide electrode under ultraviolet light splits water, founding photocatalysis and research into making hydrogen fuel from sunlight.",
+    "location": {
+      "place": "University of Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.71,
+      "lng": 139.76
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Akira Fujishima",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Setagaya, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.65,
+          "lng": 139.65
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Setagaya, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.65,
+          "lng": 139.65,
+          "precision": "city"
+        },
+        "wiki": "Akira Fujishima"
+      },
+      {
+        "name": "Kenichi Honda",
+        "born": 1925,
+        "died": 2011,
+        "birthplace": {
+          "place": "Saitama Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.86,
+          "lng": 139.65
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Saitama Prefecture",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.86,
+          "lng": 139.65,
+          "precision": "region"
+        },
+        "wiki": "Kenichi Honda"
+      }
+    ],
+    "wiki": "Akira Fujishima"
+  }
+]

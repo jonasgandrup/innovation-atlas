@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "word2vec",
+    "title": "Word2Vec word embeddings",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "computing",
+    "summary": "A fast, shallow neural method from Google that learns a vector for every word from billions of words of text, so that related words sit close together and analogies become vector arithmetic; it made word embeddings a standard tool of language AI.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Tomáš Mikolov",
+        "wiki": "Tomáš Mikolov",
+        "born": 1982,
+        "died": null,
+        "birthplace": {
+          "place": "Šumperk",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.97,
+          "lng": 16.97
+        },
+        "ethnicity": "Czech",
+        "heritage": {
+          "place": "Šumperk",
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "lat": 49.97,
+          "lng": 16.97,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ilya Sutskever",
+        "wiki": "Ilya Sutskever",
+        "born": 1986,
+        "died": null,
+        "birthplace": {
+          "place": "Gorky (now Nizhny Novgorod)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Gorky (now Nizhny Novgorod)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44,
+          "precision": "city"
+        },
+        "heritageNote": "Born in the USSR to a Jewish family; grew up in Israel and Canada."
+      },
+      {
+        "name": "Jeff Dean",
+        "wiki": "Jeff Dean",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Hawaii",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 21.5,
+          "lng": -158
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Word2Vec"
+  },
+  {
+    "id": "generative-adversarial-network",
+    "title": "Generative adversarial network (GAN)",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "computing",
+    "summary": "A machine-learning framework devised at the Université de Montréal in which two neural networks compete, one generating fake samples and the other trying to spot them; GANs produced the first convincing AI-generated faces and images.",
+    "location": {
+      "place": "Montreal",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.5,
+      "lng": -73.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ian Goodfellow",
+        "wiki": "Ian Goodfellow",
+        "born": 1987,
+        "died": null,
+        "birthplace": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Generative adversarial network"
+  },
+  {
+    "id": "alphago",
+    "title": "AlphaGo defeats a Go champion",
+    "year": 2016,
+    "yearLabel": "2015–16",
+    "category": "computing",
+    "summary": "DeepMind's program combined deep neural networks with Monte Carlo tree search, learning from human games and self-play; it beat Fan Hui in 2015 and world-class player Lee Sedol 4–1 in Seoul in March 2016, a decade earlier than many experts expected.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.53,
+      "lng": -0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David Silver",
+        "wiki": "David Silver (computer scientist)",
+        "born": 1976,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "British",
+        "heritage": {
+          "place": "United Kingdom",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace and ancestry not documented; British, placed at country level."
+      },
+      {
+        "name": "Aja Huang",
+        "wiki": "Aja Huang",
+        "born": 1978,
+        "died": null,
+        "birthplace": {
+          "place": "Taiwan",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 23.7,
+          "lng": 120.96
+        },
+        "ethnicity": "Taiwanese",
+        "heritage": {
+          "place": "Taiwan",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 23.7,
+          "lng": 120.96,
+          "precision": "country"
+        },
+        "heritageNote": "Taiwanese; city of birth not documented."
+      },
+      {
+        "name": "Demis Hassabis",
+        "wiki": "Demis Hassabis",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "British (Greek Cypriot & Chinese Singaporean)",
+        "heritage": {
+          "place": "Cyprus",
+          "country": "Cyprus",
+          "iso2": "CY",
+          "lat": 35.13,
+          "lng": 33.43,
+          "precision": "country"
+        },
+        "heritageNote": "Father Greek Cypriot; mother Chinese Singaporean."
+      }
+    ],
+    "wiki": "AlphaGo"
+  },
+  {
+    "id": "variational-autoencoder",
+    "title": "Variational autoencoder (VAE)",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "computing",
+    "summary": "A neural network that learns a compressed probabilistic code for data and can sample new examples from it, trained with the 'reparameterisation trick' devised at the University of Amsterdam; VAEs became a core building block of generative AI, including image generators.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Durk Kingma",
+        "wiki": "Durk Kingma",
+        "born": 1983,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Dutch; birthplace not documented."
+      },
+      {
+        "name": "Max Welling",
+        "wiki": "Max Welling",
+        "born": 1968,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Dutch; birthplace not documented."
+      }
+    ],
+    "wiki": "Variational autoencoder"
+  },
+  {
+    "id": "random-decision-forests",
+    "title": "Random decision forests",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "A classifier that votes across many decision trees, each grown on a random subset of the features, introduced at Bell Labs; Leo Breiman and Adele Cutler's 2001 'random forests' extension made it one of the most widely used machine-learning methods.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tin Kam Ho",
+        "wiki": "Tin Kam Ho",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Hong Kong Chinese",
+        "heritage": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.32,
+          "lng": 114.17,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not documented; educated in Hong Kong before emigrating to the US."
+      }
+    ],
+    "wiki": "Random forest"
+  },
+  {
+    "id": "sycamore-quantum-supremacy",
+    "title": "Quantum supremacy with the Sycamore processor",
+    "year": 2019,
+    "yearLabel": "2019",
+    "category": "physics",
+    "summary": "Google's 53-qubit superconducting chip ran a random-circuit sampling task in 200 seconds that the team estimated would take a classical supercomputer 10,000 years; IBM disputed the estimate, but it was the first claimed quantum computational advantage.",
+    "location": {
+      "place": "Santa Barbara, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.42,
+      "lng": -119.7
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John M. Martinis",
+        "wiki": "John M. Martinis",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "San Pedro, Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.74,
+          "lng": -118.29
+        },
+        "ethnicity": "American (Croatian descent)",
+        "heritage": {
+          "place": "Komiža, Vis",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.04,
+          "lng": 16.09,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Croatian immigrant from Komiža on the island of Vis."
+      }
+    ],
+    "wiki": "Sycamore (processor)"
+  },
+  {
+    "id": "optogenetics",
+    "title": "Optogenetics",
+    "year": 2005,
+    "yearLabel": "2002–05",
+    "category": "biology",
+    "summary": "Controlling genetically chosen neurons with flashes of light, using light-gated ion channels such as channelrhodopsin-2 that Nagel and Hegemann found in green algae and Deisseroth's Stanford lab put into neurons in 2005; it transformed neuroscience and won the 2026 Nobel Prize.",
+    "location": {
+      "place": "Stanford, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Karl Deisseroth",
+        "wiki": "Karl Deisseroth",
+        "born": 1971,
+        "died": null,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Georg Nagel",
+        "wiki": "Georg Nagel",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Weingarten",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.81,
+          "lng": 9.64
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Weingarten",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.81,
+          "lng": 9.64,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Peter Hegemann",
+        "wiki": "Peter Hegemann",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Münster",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.96,
+          "lng": 7.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Münster",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.96,
+          "lng": 7.63,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Optogenetics",
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2026,
+        "laureates": [
+          "Karl Deisseroth",
+          "Peter Hegemann",
+          "Georg Nagel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intestinal-organoids",
+    "title": "Organoids grown from adult stem cells",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "biology",
+    "summary": "Hans Clevers' laboratory in Utrecht showed that a single LGR5-expressing intestinal stem cell can grow into a miniature, self-organising gut in a dish; organoids of brain, liver, kidney and tumours followed, used to model disease and test drugs on patients' own cells.",
+    "location": {
+      "place": "Utrecht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.09,
+      "lng": 5.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hans Clevers",
+        "wiki": "Hans Clevers",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Eindhoven",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.44,
+          "lng": 5.48
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Eindhoven",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.44,
+          "lng": 5.48,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Organoid"
+  },
+  {
+    "id": "synthia-synthetic-genome-cell",
+    "title": "First cell controlled by a synthetic genome (Synthia)",
+    "year": 2010,
+    "yearLabel": "2010",
+    "category": "biology",
+    "summary": "A J. Craig Venter Institute team chemically synthesised a 1.08-million-base bacterial genome from a computer file and transplanted it into a cell whose own DNA had been removed; the resulting self-replicating Mycoplasma, JCVI-syn1.0, was a landmark of synthetic biology.",
+    "location": {
+      "place": "Rockville, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.08,
+      "lng": -77.15
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hamilton O. Smith",
+        "wiki": "Hamilton O. Smith",
+        "born": 1931,
+        "died": 2025,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "J. Craig Venter",
+        "wiki": "J. Craig Venter",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Salt Lake City, Utah",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.76,
+          "lng": -111.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Clyde A. Hutchison III",
+        "wiki": "Clyde A. Hutchison III",
+        "born": 1938,
+        "died": 2025,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Mycoplasma laboratorium"
+  },
+  {
+    "id": "top7-de-novo-protein-design",
+    "title": "Top7, a computationally designed new protein",
+    "year": 2003,
+    "yearLabel": "2003",
+    "category": "chemistry",
+    "summary": "Brian Kuhlman and Gautam Dantas in David Baker's University of Washington lab used the Rosetta software to design a 93-residue protein with a fold never seen in nature, and it folded as predicted; computational protein design won Baker the 2024 Nobel Prize in Chemistry.",
+    "location": {
+      "place": "Seattle, Washington",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.65,
+      "lng": -122.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David Baker",
+        "wiki": "David Baker (biochemist)",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Seattle, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.33
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born to a Jewish family in Seattle; the family's homeland before migration is not documented."
+      }
+    ],
+    "wiki": "Top7",
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2024,
+        "laureates": [
+          "David Baker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nanopore-sequencing",
+    "title": "Nanopore DNA sequencing",
+    "year": 2014,
+    "yearLabel": "1989–2014",
+    "category": "biology",
+    "summary": "Reading DNA by threading single strands through a protein pore and measuring changes in ionic current, an idea Deamer sketched in 1989 and Bayley's stochastic sensing helped realise; Oxford Nanopore's 2014 pocket-sized sequencer let genomes be read almost anywhere.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David W. Deamer",
+        "wiki": "David W. Deamer",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Santa Monica, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.02,
+          "lng": -118.48
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Hagan Bayley",
+        "wiki": "Hagan Bayley",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Wales; town not documented."
+      }
+    ],
+    "wiki": "Nanopore sequencing"
+  },
+  {
+    "id": "negative-index-metamaterial",
+    "title": "Negative-index metamaterials",
+    "year": 2000,
+    "yearLabel": "2000",
+    "category": "physics",
+    "summary": "Artificial materials built from arrays of split-ring resonators and wires that bend microwaves the 'wrong' way, realising Victor Veselago's 1967 prediction: Pendry showed how to make them and Smith's team demonstrated one in 2000, leading to superlenses and a 2006 invisibility cloak.",
+    "location": {
+      "place": "San Diego, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.88,
+      "lng": -117.23
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Pendry",
+        "wiki": "John Pendry",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.24,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "David R. Smith",
+        "wiki": "David R. Smith (physicist)",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Okinawa",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 26.21,
+          "lng": 127.68
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Okinawa to an American family; ancestry not documented, inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Metamaterial"
+  },
+  {
+    "id": "topological-insulator",
+    "title": "Topological insulators (quantum spin Hall effect)",
+    "year": 2007,
+    "yearLabel": "2005–07",
+    "category": "physics",
+    "summary": "Materials that insulate inside but conduct along their edges or surfaces in states protected by topology: Kane and Mele (2005) and Bernevig, Hughes and Zhang (2006) predicted them, and Molenkamp's group in Würzburg observed the effect in mercury telluride quantum wells in 2007.",
+    "location": {
+      "place": "Würzburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.79,
+      "lng": 9.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles L. Kane",
+        "wiki": "Charles L. Kane",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "Urbana, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.11,
+          "lng": -88.2
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Eugene J. Mele",
+        "wiki": "Eugene J. Mele",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Philadelphia, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.16
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Shoucheng Zhang",
+        "wiki": "Shoucheng Zhang",
+        "born": 1963,
+        "died": 2018,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Laurens W. Molenkamp",
+        "wiki": "Laurens W. Molenkamp",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Dutch; city of birth not documented."
+      }
+    ],
+    "wiki": "Topological insulator"
+  },
+  {
+    "id": "superconducting-charge-qubit",
+    "title": "Superconducting charge qubit",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "physics",
+    "summary": "At NEC's laboratory in Tsukuba, Nakamura, Yuri Pashkin and Tsai showed the first coherent electrical control of a quantum bit in a solid-state circuit, a tiny superconducting 'Cooper-pair box'; superconducting qubits went on to power Google's and IBM's quantum processors.",
+    "location": {
+      "place": "Tsukuba, Ibaraki",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 36.08,
+      "lng": 140.11
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yasunobu Nakamura",
+        "wiki": "Yasunobu Nakamura",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Osaka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.69,
+          "lng": 135.5,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jaw-Shen Tsai",
+        "wiki": "Jaw-Shen Tsai",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Taipei",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 25.04,
+          "lng": 121.56
+        },
+        "ethnicity": "Taiwanese",
+        "heritage": {
+          "place": "Taipei",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 25.04,
+          "lng": 121.56,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Charge qubit"
+  },
+  {
+    "id": "experimental-quantum-teleportation",
+    "title": "Experimental quantum teleportation",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "physics",
+    "summary": "Transferring the unknown quantum state of a photon to another photon using entanglement and a classical message, as proposed in 1993; groups led by Sandu Popescu in Rome and Anton Zeilinger in Innsbruck achieved it independently in 1997, a basis for quantum networks.",
+    "location": {
+      "place": "Innsbruck",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.26,
+      "lng": 11.39
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anton Zeilinger",
+        "wiki": "Anton Zeilinger",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "Ried im Innkreis",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 13.49
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Ried im Innkreis",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 13.49,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sandu Popescu",
+        "wiki": "Sandu Popescu",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Oradea",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.07,
+          "lng": 21.92
+        },
+        "ethnicity": "Romanian-born British",
+        "heritage": {
+          "place": "Oradea",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.07,
+          "lng": 21.92,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Quantum teleportation"
+  },
+  {
+    "id": "cultured-meat-burger",
+    "title": "First cultured-meat burger",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "agriculture",
+    "summary": "Mark Post's team at Maastricht University grew some 20,000 strands of beef muscle from cow stem cells and pressed them into a hamburger, cooked and tasted on live television in London on 5 August 2013; it launched the cultured-meat industry.",
+    "location": {
+      "place": "Maastricht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 50.85,
+      "lng": 5.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mark Post",
+        "wiki": "Mark Post",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.88
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.88,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Cultured meat"
+  },
+  {
+    "id": "magic-angle-graphene-superconductivity",
+    "title": "Superconductivity in magic-angle twisted graphene",
+    "year": 2018,
+    "yearLabel": "2018",
+    "category": "physics",
+    "summary": "Pablo Jarillo-Herrero's MIT group found that two graphene sheets twisted by about 1.1 degrees, the 'magic angle', become a correlated insulator and a superconductor, founding 'twistronics', the tuning of materials by stacking angle.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pablo Jarillo-Herrero",
+        "wiki": "Pablo Jarillo-Herrero",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "Valencia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.47,
+          "lng": -0.38
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Valencia",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 39.47,
+          "lng": -0.38,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Twistronics"
+  },
+  {
+    "id": "weyl-fermion-discovery",
+    "title": "Discovery of Weyl fermions in a crystal",
+    "year": 2015,
+    "yearLabel": "2015",
+    "category": "physics",
+    "summary": "M. Zahid Hasan's Princeton-led team used photoemission spectroscopy on tantalum arsenide to observe Weyl fermions, massless particles predicted by Hermann Weyl in 1929, as emergent states in a 'Weyl semimetal' with exotic Fermi-arc surface states.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "M. Zahid Hasan",
+        "wiki": "M. Zahid Hasan",
+        "born": 1971,
+        "died": null,
+        "birthplace": {
+          "place": "Dhaka",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 23.73,
+          "lng": 90.39
+        },
+        "ethnicity": "Bengali",
+        "heritage": {
+          "place": "Dhaka",
+          "country": "Bangladesh",
+          "iso2": "BD",
+          "lat": 23.73,
+          "lng": 90.39,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Weyl semimetal"
+  }
+]
