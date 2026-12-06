@@ -1,0 +1,448 @@
+[
+  {
+    "id": "ming-treasure-fleet-zheng-he",
+    "title": "Ming treasure fleet and Zheng He's voyages",
+    "year": 1405,
+    "yearLabel": "1405–1433",
+    "category": "transport",
+    "summary": "Admiral Zheng He led seven Ming voyages of large wooden junks across the Indian Ocean to Southeast Asia, India, Arabia and East Africa; the size of the biggest 'treasure ships' (70 m or over 100 m) is still debated.",
+    "location": {
+      "place": "Nanjing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.06,
+      "lng": 118.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zheng He",
+        "born": 1371,
+        "died": 1433,
+        "birthplace": {
+          "place": "Kunyang, near Kunming, Yunnan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.04,
+          "lng": 102.71
+        },
+        "ethnicity": "Hui Chinese",
+        "heritage": {
+          "place": "Kunyang, near Kunming, Yunnan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.04,
+          "lng": 102.71,
+          "precision": "city"
+        },
+        "heritageNote": "Born into a Hui Muslim family of Yunnan.",
+        "wiki": "Zheng He"
+      }
+    ],
+    "wiki": "Chinese treasure ship"
+  },
+  {
+    "id": "ceyuan-haijing-li-ye",
+    "title": "Ceyuan haijing (tian yuan algebra)",
+    "year": 1248,
+    "yearLabel": "1248",
+    "category": "mathematics",
+    "summary": "Li Ye's Sea Mirror of Circle Measurements solved 170 geometry problems by polynomial equations written with the tian yuan ('celestial unknown') coefficient-array notation, a high point of Chinese algebra.",
+    "location": {
+      "place": "Northern China (Mongol Empire)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 38.04,
+      "lng": 114.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Ye",
+        "born": 1192,
+        "died": 1279,
+        "birthplace": {
+          "place": "Zhongdu (now Beijing)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.87,
+          "lng": 116.33
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Zhongdu (now Beijing)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.87,
+          "lng": 116.33,
+          "precision": "city"
+        },
+        "wiki": "Li Ye (mathematician)"
+      }
+    ],
+    "wiki": "Ceyuan haijing"
+  },
+  {
+    "id": "jigu-suanjing-cubic-equations",
+    "title": "Cubic equations of the Jigu Suanjing",
+    "year": 626,
+    "yearLabel": "c. 626",
+    "category": "mathematics",
+    "summary": "Tang mathematician Wang Xiaotong's Continuation of Ancient Mathematics set up and solved 25 cubic equations arising from engineering problems such as towers, dikes and canals, a major step in Chinese algebra.",
+    "location": {
+      "place": "Chang'an (now Xi'an)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.27,
+      "lng": 108.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Xiaotong",
+        "born": 580,
+        "died": 640,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 35.86,
+          "lng": 104.2,
+          "precision": "country"
+        },
+        "heritageNote": "Birthplace not recorded.",
+        "wiki": "Wang Xiaotong"
+      }
+    ],
+    "wiki": "Jigu Suanjing"
+  },
+  {
+    "id": "dunhuang-star-chart",
+    "title": "Dunhuang Star Chart",
+    "year": 700,
+    "yearLabel": "Tang dynasty (7th–8th century)",
+    "category": "astronomy",
+    "summary": "A Tang-dynasty paper scroll found in the Mogao Caves that maps the whole visible sky in sections; it is regarded as the world's oldest known complete star atlas.",
+    "location": {
+      "place": "Dunhuang (Mogao Caves)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 40.04,
+      "lng": 94.8
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese (Tang)",
+        "heritage": {
+          "place": "Dunhuang, Gansu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 40.14,
+          "lng": 94.66,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dunhuang Star Chart"
+  },
+  {
+    "id": "minggatu-infinite-series",
+    "title": "Infinite series and Catalan numbers (Minggatu)",
+    "year": 1730,
+    "yearLabel": "1730s",
+    "category": "mathematics",
+    "summary": "At the Qing astronomical bureau, Minggatu derived more than ten infinite-series formulas for trigonometric functions without calculus and, in the 1730s, first used the numbers later named after Catalan.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Minggatu",
+        "born": 1692,
+        "died": 1763,
+        "birthplace": {
+          "place": "Plain White Banner, Inner Mongolia (approximate)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 42.25,
+          "lng": 115
+        },
+        "ethnicity": "Mongol (Sharaid clan)",
+        "heritage": {
+          "place": "Plain White Banner, Inner Mongolia (approximate)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 42.25,
+          "lng": 115,
+          "precision": "region"
+        },
+        "wiki": "Minggatu"
+      }
+    ],
+    "wiki": "Minggatu"
+  },
+  {
+    "id": "lin-shu-density-wave-theory",
+    "title": "Density wave theory of spiral arms",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "astronomy",
+    "summary": "C. C. Lin and Frank Shu proposed that galaxies' spiral arms are long-lived density waves rotating at a fixed pattern speed, through which stars and gas pass, explaining why the arms do not wind up.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chia-Chiao Lin",
+        "born": 1916,
+        "died": 2013,
+        "birthplace": {
+          "place": "Beijing",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.9,
+          "lng": 116.41
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Beijing",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 39.9,
+          "lng": 116.41,
+          "precision": "city"
+        },
+        "wiki": "Chia-Chiao Lin"
+      },
+      {
+        "name": "Frank Shu",
+        "born": 1943,
+        "died": 2023,
+        "birthplace": {
+          "place": "Kunming",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.04,
+          "lng": 102.71
+        },
+        "ethnicity": "Chinese American",
+        "heritage": {
+          "place": "Kunming",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.04,
+          "lng": 102.71,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Kunming, China; moved to the United States as a child.",
+        "wiki": "Frank Shu"
+      }
+    ],
+    "wiki": "Density wave theory"
+  },
+  {
+    "id": "pair-annihilation-gamma-chao",
+    "title": "Anomalous gamma-ray absorption and annihilation radiation",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "physics",
+    "summary": "At Caltech, Chung-Yao Chao measured unexpectedly strong absorption of hard gamma rays in lead and an accompanying re-emitted radiation, later understood as electron–positron pair production and annihilation.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chung-Yao Chao",
+        "born": 1902,
+        "died": 1998,
+        "birthplace": {
+          "place": "Zhuji, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.72,
+          "lng": 120.23
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Zhuji, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.72,
+          "lng": 120.23,
+          "precision": "city"
+        },
+        "wiki": "Chung-Yao Chao"
+      }
+    ],
+    "wiki": "Chung-Yao Chao"
+  },
+  {
+    "id": "honcheonsigye-armillary-clock",
+    "title": "Honcheonsigye armillary clock",
+    "year": 1669,
+    "yearLabel": "1669",
+    "category": "engineering",
+    "summary": "Joseon astronomer Song I-yeong combined a weight-driven clockwork, using clock technology Christiaan Huygens had introduced only twelve years earlier, with an armillary sphere that shows the heavens and strikes the hours.",
+    "location": {
+      "place": "Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Song I-yeong",
+        "born": 1619,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Korea",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.91,
+          "lng": 127.77,
+          "precision": "country"
+        },
+        "heritageNote": "Joseon court astronomer; birthplace not recorded.",
+        "wiki": "Song I-yeong"
+      }
+    ],
+    "wiki": "Honcheonsigye"
+  },
+  {
+    "id": "pin-diode-nishizawa",
+    "title": "PIN diode",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "engineering",
+    "summary": "Jun-ichi Nishizawa invented the PIN diode, with an undoped layer between p- and n-type regions, now used in photodetectors, RF switches and power rectifiers; he later devised the static induction transistor.",
+    "location": {
+      "place": "Sendai",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 38.27,
+      "lng": 140.87
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jun-ichi Nishizawa",
+        "born": 1926,
+        "died": 2018,
+        "birthplace": {
+          "place": "Sendai",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 38.27,
+          "lng": 140.87
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Sendai",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 38.27,
+          "lng": 140.87,
+          "precision": "city"
+        },
+        "wiki": "Jun-ichi Nishizawa"
+      }
+    ],
+    "wiki": "Jun-ichi Nishizawa"
+  },
+  {
+    "id": "iron-chain-bridges-thangtong-gyalpo",
+    "title": "Iron-chain suspension bridges of Tibet",
+    "year": 1430,
+    "yearLabel": "15th century",
+    "category": "engineering",
+    "summary": "The Tibetan yogi and engineer Thangtong Gyalpo is said to have built 58 suspension bridges hung from forged iron chains across Himalayan rivers in Tibet and Bhutan; several are still in use.",
+    "location": {
+      "place": "Central Tibet",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.65,
+      "lng": 91.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thangtong Gyalpo",
+        "born": 1385,
+        "died": 1464,
+        "birthplace": null,
+        "ethnicity": "Tibetan",
+        "heritage": {
+          "place": "Tibet",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.65,
+          "lng": 91.1,
+          "precision": "region"
+        },
+        "heritageNote": "Sources give 1385–1464 or 1361–1485; birthplace in Tibet not precisely documented.",
+        "wiki": "Thang Tong Gyalpo"
+      }
+    ],
+    "wiki": "Thang Tong Gyalpo"
+  },
+  {
+    "id": "tripitaka-koreana",
+    "title": "Tripitaka Koreana woodblocks",
+    "year": 1251,
+    "yearLabel": "1237–1251",
+    "category": "communication",
+    "summary": "Goryeo carvers cut the whole Buddhist canon into some 81,000 double-sided woodblocks, kept at Haeinsa temple; it is the most complete and accurate surviving canon in Classical Chinese.",
+    "location": {
+      "place": "Ganghwa Island",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.71,
+      "lng": 126.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Goryeo woodblock carvers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean (Goryeo)",
+        "heritage": {
+          "place": "Ganghwa Island, Goryeo",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 37.71,
+          "lng": 126.45,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Tripitaka Koreana"
+  }
+]

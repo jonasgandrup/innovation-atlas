@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ssh-secure-shell",
+    "title": "SSH (Secure Shell) protocol",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "computing",
+    "summary": "An encrypted protocol for logging into and running commands on remote computers, written at Helsinki University of Technology after a password-sniffing attack on the university network; it replaced Telnet and rlogin and secures most server administration today.",
+    "location": {
+      "place": "Espoo",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 60.18,
+      "lng": 24.83
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tatu Ylönen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Finnish",
+        "heritage": {
+          "place": "Finland",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 61.92,
+          "lng": 25.75,
+          "precision": "country"
+        },
+        "heritageNote": "Finnish; birthplace not documented."
+      }
+    ],
+    "wiki": "SSH",
+    "sources": [
+      {
+        "title": "SSH (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/SSH"
+      }
+    ]
+  },
+  {
+    "id": "css-cascading-style-sheets",
+    "title": "Cascading Style Sheets (CSS)",
+    "year": 1994,
+    "yearLabel": "1994–96",
+    "category": "computing",
+    "summary": "A style-sheet language that separates the look of web pages from their content, proposed by Håkon Wium Lie at CERN in 1994 and developed with Bert Bos into a W3C recommendation in 1996; it styles virtually every web page.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.23,
+      "lng": 6.05
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Håkon Wium Lie",
+        "wiki": "Håkon Wium Lie",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Halden",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.13,
+          "lng": 11.38
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Halden",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.13,
+          "lng": 11.38,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Bert Bos",
+        "wiki": "Bert Bos",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.31
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.31,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "CSS"
+  },
+  {
+    "id": "c-sharp-programming-language",
+    "title": "C# programming language",
+    "year": 2000,
+    "yearLabel": "2000",
+    "category": "computing",
+    "summary": "A general-purpose, object-oriented language for Microsoft's .NET platform designed by a team led by Anders Hejlsberg, earlier the author of Turbo Pascal and Delphi; it became one of the most used languages for business software and games.",
+    "location": {
+      "place": "Redmond, Washington",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.67,
+      "lng": -122.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anders Hejlsberg",
+        "wiki": "Anders Hejlsberg",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "C Sharp (programming language)"
+  },
+  {
+    "id": "go-programming-language",
+    "title": "Go programming language",
+    "year": 2009,
+    "yearLabel": "2007–09",
+    "category": "computing",
+    "summary": "A compiled language with built-in concurrency and fast builds, designed at Google by Robert Griesemer, Rob Pike and Ken Thompson out of frustration with C++; it underpins much cloud software, including Docker and Kubernetes.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.42,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Griesemer",
+        "wiki": "Robert Griesemer",
+        "born": 1964,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Swiss; birthplace not documented."
+      },
+      {
+        "name": "Rob Pike",
+        "wiki": "Rob Pike",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Canada",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 56.13,
+          "lng": -106.35
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Ken Thompson",
+        "wiki": "Ken Thompson",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "New Orleans",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.95,
+          "lng": -90.07
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Go (programming language)"
+  },
+  {
+    "id": "turbo-codes",
+    "title": "Turbo codes",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "communication",
+    "summary": "Error-correcting codes that pass soft information back and forth between two decoders, coming within a fraction of a decibel of Shannon's theoretical limit; invented in Brest, they were adopted in 3G and 4G mobile phones and deep-space links.",
+    "location": {
+      "place": "Brest",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.39,
+      "lng": -4.49
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Claude Berrou",
+        "wiki": "Claude Berrou",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Penmarch",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.81,
+          "lng": -4.34
+        },
+        "ethnicity": "French (Breton)",
+        "heritage": {
+          "place": "Penmarch",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.81,
+          "lng": -4.34,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Alain Glavieux",
+        "wiki": "Alain Glavieux",
+        "born": 1949,
+        "died": 2004,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.88,
+          "lng": 2.36
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.88,
+          "lng": 2.36,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Turbo code"
+  },
+  {
+    "id": "kinect-motion-sensing",
+    "title": "Kinect motion-sensing camera",
+    "year": 2010,
+    "yearLabel": "2010",
+    "category": "everyday",
+    "summary": "A depth-sensing camera for the Xbox 360 that tracked players' bodies without any controller; it became the fastest-selling consumer electronics device of its time and a cheap 3D sensor for robotics and research.",
+    "location": {
+      "place": "Redmond, Washington",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.64,
+      "lng": -122.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alex Kipman",
+        "wiki": "Alex Kipman",
+        "born": 1979,
+        "died": null,
+        "birthplace": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Kinect"
+  },
+  {
+    "id": "v8-javascript-engine",
+    "title": "V8 JavaScript engine",
+    "year": 2008,
+    "yearLabel": "2008",
+    "category": "computing",
+    "summary": "A JavaScript engine that compiles scripts straight to machine code, built for Google Chrome by a team in Aarhus led by Lars Bak; its speed made complex web applications practical and it later powered the Node.js server platform.",
+    "location": {
+      "place": "Aarhus",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 56.16,
+      "lng": 10.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lars Bak",
+        "wiki": "Lars Bak (computer programmer)",
+        "born": 1965,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        },
+        "heritageNote": "Danish; birthplace not documented."
+      }
+    ],
+    "wiki": "V8 (JavaScript engine)"
+  },
+  {
+    "id": "mathematica",
+    "title": "Mathematica",
+    "year": 1988,
+    "yearLabel": "1988",
+    "category": "computing",
+    "summary": "A computer-algebra and technical-computing system with symbolic mathematics, graphics and a notebook interface, launched by Wolfram Research in Champaign, Illinois; it became a standard tool for scientists and engineers.",
+    "location": {
+      "place": "Champaign, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.12,
+      "lng": -88.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stephen Wolfram",
+        "wiki": "Stephen Wolfram",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "Ashkenazi Jewish (British)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born in London to Hugo and Sybil Wolfram, German Jewish refugees."
+      }
+    ],
+    "wiki": "Wolfram Mathematica"
+  },
+  {
+    "id": "pgp-encryption",
+    "title": "Pretty Good Privacy (PGP)",
+    "year": 1991,
+    "yearLabel": "1991",
+    "category": "computing",
+    "summary": "Free public-key encryption software for email and files released by Phil Zimmermann, which brought strong cryptography to ordinary users; a US criminal investigation over its spread abroad was dropped in 1996, and its OpenPGP standard is still in use.",
+    "location": {
+      "place": "Boulder, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.01,
+      "lng": -105.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Phil Zimmermann",
+        "wiki": "Phil Zimmermann",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Camden, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.94,
+          "lng": -75.11
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "wiki": "Pretty Good Privacy"
+  },
+  {
+    "id": "dna-computing",
+    "title": "DNA computing",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "computing",
+    "summary": "Leonard Adleman solved a small Hamiltonian-path problem using strands of DNA in a test tube as the computer, showing that molecules can carry out massively parallel computation and founding molecular computing.",
+    "location": {
+      "place": "Los Angeles, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.02,
+      "lng": -118.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonard Adleman",
+        "wiki": "Leonard Adleman",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "San Francisco",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.77,
+          "lng": -122.42
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "wiki": "DNA computing"
+  },
+  {
+    "id": "quantum-cascade-laser",
+    "title": "Quantum cascade laser",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "physics",
+    "summary": "A semiconductor laser in which electrons cascade down a staircase of engineered quantum wells, emitting a photon at each step, so the colour is set by layer thickness rather than material; made at Bell Labs, it is used for infrared gas sensing.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jérôme Faist",
+        "wiki": "Jérôme Faist",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.15,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Federico Capasso",
+        "wiki": "Federico Capasso",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.89,
+          "lng": 12.48
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.89,
+          "lng": 12.48,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Quantum-cascade laser"
+  },
+  {
+    "id": "optical-lattice-clock",
+    "title": "Optical lattice clock",
+    "year": 2003,
+    "yearLabel": "2001–03",
+    "category": "physics",
+    "summary": "An atomic clock that traps thousands of atoms in a laser lattice tuned to a 'magic wavelength' that leaves their clock transition undisturbed, proposed and built by Hidetoshi Katori in Tokyo; such clocks lose less than a second over the age of the universe.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.71,
+      "lng": 139.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hidetoshi Katori",
+        "wiki": "Hidetoshi Katori",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Kita, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.75,
+          "lng": 139.73
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kita, Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.75,
+          "lng": 139.73,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Optical lattice clock"
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft",
+    "year": 2009,
+    "yearLabel": "2009–11",
+    "category": "everyday",
+    "summary": "An open-ended block-building video game first released by Markus Persson in Stockholm in 2009, in which players mine, craft and build in procedurally generated worlds; it became the best-selling video game of all time and is widely used in classrooms.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Markus Persson",
+        "wiki": "Markus Persson",
+        "born": 1979,
+        "died": null,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Minecraft"
+  },
+  {
+    "id": "tencent-qq",
+    "title": "Tencent QQ instant messenger",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "communication",
+    "summary": "A free desktop instant-messaging service launched by Tencent in Shenzhen, which brought hundreds of millions of Chinese users online and funded the company that later built WeChat.",
+    "location": {
+      "place": "Shenzhen",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 22.54,
+      "lng": 114.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pony Ma",
+        "wiki": "Pony Ma",
+        "born": 1971,
+        "died": null,
+        "birthplace": {
+          "place": "Chaoyang District, Shantou",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.26,
+          "lng": 116.6
+        },
+        "ethnicity": "Han Chinese (Teochew)",
+        "heritage": {
+          "place": "Chaoyang District, Shantou",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.26,
+          "lng": 116.6,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Tencent QQ"
+  },
+  {
+    "id": "alibaba-online-marketplace",
+    "title": "Alibaba online marketplace",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "computing",
+    "summary": "A business-to-business trading website started by Jack Ma and 17 co-founders in his Hangzhou apartment to connect Chinese manufacturers with buyers worldwide; it grew into Taobao, Alipay and one of the largest e-commerce groups.",
+    "location": {
+      "place": "Hangzhou, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.27,
+      "lng": 120.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jack Ma",
+        "wiki": "Jack Ma",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Hangzhou, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.25,
+          "lng": 120.17
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Hangzhou, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30.25,
+          "lng": 120.17,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Alibaba Group"
+  }
+]
