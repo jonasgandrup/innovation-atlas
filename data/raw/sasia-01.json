@@ -1,0 +1,849 @@
+[
+  {
+    "id": "zebu-domestication",
+    "title": "Domestication of zebu (humped) cattle",
+    "year": -6000,
+    "yearLabel": "c. 6500–5000 BCE",
+    "category": "agriculture",
+    "summary": "Zebu cattle were domesticated from the Indian aurochs in the north-western subcontinent; at Mehrgarh cattle bones become more common and smaller over time, the earliest evidence. Heat-tolerant zebu now dominate cattle herds across the tropics.",
+    "location": { "place": "Mehrgarh, Balochistan", "country": "Pakistan", "iso2": "PK", "lat": 29.39, "lng": 67.62 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic people of Mehrgarh",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic South Asian (Mehrgarh)",
+        "heritage": { "place": "Kachi Plain, Balochistan", "country": "Pakistan", "iso2": "PK", "lat": 29.39, "lng": 67.62, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "indus-script",
+    "title": "Indus script",
+    "year": -2600,
+    "yearLabel": "c. 2600–1900 BCE",
+    "category": "communication",
+    "summary": "Harappans carved short sequences drawn from several hundred distinct signs on stamp seals, tablets and pottery across the Indus cities. Generally regarded as South Asia's earliest writing, it remains undeciphered.",
+    "location": { "place": "Harappa, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 30.63, "lng": 72.86 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Harappans (Indus Valley civilisation)",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Harappan",
+        "heritage": { "place": "Indus Valley (Harappan civilisation)", "country": "Pakistan", "iso2": "PK", "lat": 27.33, "lng": 68.14, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "brahmi-script",
+    "title": "Brahmi script",
+    "year": -260,
+    "yearLabel": "c. 260 BCE (Ashokan edicts)",
+    "category": "communication",
+    "summary": "The Brahmi abugida, whose earliest securely dated use is in Emperor Ashoka's edicts, wrote consonants with attached vowel marks. It is the ancestor of Devanagari, Bengali, Tamil, Tibetan, Thai, Khmer, Javanese and dozens of other Asian scripts.",
+    "location": { "place": "Pataliputra (now Patna)", "country": "India", "iso2": "IN", "lat": 25.59, "lng": 85.14 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mauryan-era Indians",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "Magadha (Mauryan heartland)", "country": "India", "iso2": "IN", "lat": 25.59, "lng": 85.14, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "charaka-samhita",
+    "title": "Charaka Samhita (Ayurvedic internal medicine)",
+    "year": -100,
+    "yearLabel": "c. 2nd century BCE – 2nd century CE (debated)",
+    "category": "medicine",
+    "summary": "The Caraka Saṃhitā, a founding text of Ayurveda, systematised internal medicine: examining patients, prognosis, diet, hundreds of plant-based remedies and a code of conduct for physicians. The text was revised in later centuries.",
+    "location": { "place": "Northern India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charaka",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96, "precision": "country" },
+        "heritageNote": "Dates and birthplace are unknown; the surviving text was revised by Dṛḍhabala."
+      }
+    ]
+  },
+  {
+    "id": "biso-kotuwa-reservoir-sluice",
+    "title": "Biso kotuwa reservoir sluice",
+    "year": -200,
+    "yearLabel": "c. 3rd–2nd century BCE",
+    "category": "engineering",
+    "summary": "Sinhalese engineers fitted irrigation reservoirs with the biso kotuwa, a lined valve pit that let water out at controlled pressure without scouring the earthen dam, a key element of Sri Lanka's ancient tank irrigation system.",
+    "location": { "place": "Anuradhapura", "country": "Sri Lanka", "iso2": "LK", "lat": 8.31, "lng": 80.4 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sinhalese hydraulic engineers (Anuradhapura Kingdom)",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Sinhalese",
+        "heritage": { "place": "Anuradhapura, Rajarata", "country": "Sri Lanka", "iso2": "LK", "lat": 8.31, "lng": 80.4, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "kallanai-grand-anicut",
+    "title": "Kallanai (Grand Anicut) diversion weir",
+    "year": 150,
+    "yearLabel": "c. 2nd century CE (traditional dating)",
+    "category": "engineering",
+    "summary": "A massive weir of unhewn stone across the Kaveri, traditionally credited to the Chola king Karikalan, diverted river water into the delta's irrigation canals; remodelled in the 19th century, it is among the oldest water-regulating works still in use.",
+    "location": { "place": "Kallanai, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 10.83, "lng": 78.82 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Chola Tamils",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Tamil",
+        "heritage": { "place": "Kaveri delta (Chola country)", "country": "India", "iso2": "IN", "lat": 10.79, "lng": 79.14, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "kuttaka-aryabhata",
+    "title": "Kuṭṭaka algorithm for linear Diophantine equations",
+    "year": 499,
+    "yearLabel": "499 CE",
+    "category": "mathematics",
+    "summary": "In the Āryabhaṭīya, Aryabhata gave the kuṭṭaka ('pulveriser'), a method of repeated division for finding whole-number solutions of equations like ax − by = c, used for astronomical cycle problems; it parallels the extended Euclidean algorithm.",
+    "location": { "place": "Kusumapura (Pataliputra, now Patna)", "country": "India", "iso2": "IN", "lat": 25.59, "lng": 85.14 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aryabhata",
+        "born": 476, "died": 550,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96, "precision": "country" },
+        "heritageNote": "Birthplace disputed (Ashmaka or Kusumapura); he worked at Kusumapura (Patna)."
+      }
+    ]
+  },
+  {
+    "id": "bhaskara-i-sine-approximation",
+    "title": "Bhāskara I's sine approximation formula",
+    "year": 629,
+    "yearLabel": "c. 629",
+    "category": "mathematics",
+    "summary": "Bhāskara I's Mahābhāskarīya gave a simple rational formula, sin x ≈ 16x(π − x) / [5π² − 4x(π − x)], that approximates sines to about two decimal places without any table.",
+    "location": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bhāskara I",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96, "precision": "country" },
+        "heritageNote": "Lived c. 600–680; birthplace uncertain (Saurashtra or Ashmaka have been suggested)."
+      }
+    ]
+  },
+  {
+    "id": "brahmagupta-interpolation-formula",
+    "title": "Second-order interpolation formula",
+    "year": 665,
+    "yearLabel": "665",
+    "category": "mathematics",
+    "summary": "In his astronomical handbook Khaṇḍakhādyaka, Brahmagupta interpolated between tabulated sine values using second differences, an early form of the Newton–Stirling interpolation formula found in Europe a millennium later.",
+    "location": { "place": "Bhillamala (now Bhinmal), Rajasthan", "country": "India", "iso2": "IN", "lat": 25.0, "lng": 72.27 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brahmagupta",
+        "born": 598, "died": 668,
+        "birthplace": { "place": "Bhillamala (now Bhinmal), Rajasthan", "country": "India", "iso2": "IN", "lat": 25.0, "lng": 72.27 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Bhillamala (now Bhinmal), Rajasthan", "country": "India", "iso2": "IN", "lat": 25.0, "lng": 72.27, "precision": "city" },
+        "heritageNote": "Lived and worked at Bhillamala, generally taken as his birthplace."
+      }
+    ]
+  },
+  {
+    "id": "virahanka-hemachandra-numbers",
+    "title": "Fibonacci numbers in Sanskrit prosody",
+    "year": 700,
+    "yearLabel": "c. 600–800 (Virahāṅka); c. 1150 (Hemachandra)",
+    "category": "mathematics",
+    "summary": "Counting the rhythms that fill a line with short (1) and long (2) syllables, Virahāṅka found each total is the sum of the previous two: 1, 2, 3, 5, 8… Gopāla and Hemachandra restated the rule before Fibonacci's Liber Abaci (1202).",
+    "location": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Virahāṅka",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96, "precision": "country" },
+        "heritageNote": "Prosodist of the 6th–8th century; birthplace unknown."
+      },
+      {
+        "name": "Hemachandra",
+        "born": 1088, "died": 1172,
+        "birthplace": { "place": "Dhandhuka, Gujarat", "country": "India", "iso2": "IN", "lat": 22.38, "lng": 71.98 },
+        "ethnicity": "Gujarati (Jain)",
+        "heritage": { "place": "Dhandhuka, Gujarat", "country": "India", "iso2": "IN", "lat": 22.38, "lng": 71.98, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "sri-lanka-wind-powered-furnaces",
+    "title": "Monsoon wind-powered iron and steel furnaces",
+    "year": 700,
+    "yearLabel": "c. 7th–11th century CE",
+    "category": "engineering",
+    "summary": "On hill ridges at Samanalawewa, ironworkers built furnaces with open fronts facing the monsoon, which drove air into the charge without bellows and yielded high-carbon steel; archaeologists have found dozens of such smelting sites.",
+    "location": { "place": "Samanalawewa", "country": "Sri Lanka", "iso2": "LK", "lat": 6.68, "lng": 80.8 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Sri Lankan ironworkers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Sinhalese (ancient Sri Lankan)",
+        "heritage": { "place": "Samanalawewa, southern hill country", "country": "Sri Lanka", "iso2": "LK", "lat": 6.68, "lng": 80.8, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "zawar-zinc-distillation",
+    "title": "Industrial zinc distillation (Zawar)",
+    "year": 1100,
+    "yearLabel": "c. 11th–12th century",
+    "category": "chemistry",
+    "summary": "At Zawar, Rajasthan, zinc ore was heated in banks of clay retorts set mouth-down so that zinc vapour condensed in vessels below: the earliest known large-scale production of metallic zinc, centuries before Europe mastered it.",
+    "location": { "place": "Zawar, Rajasthan", "country": "India", "iso2": "IN", "lat": 24.35, "lng": 73.7 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Medieval Mewari zinc smelters",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Rajasthani (Mewari)",
+        "heritage": { "place": "Mewar, Rajasthan", "country": "India", "iso2": "IN", "lat": 24.58, "lng": 73.71, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "roller-cotton-gin-india",
+    "title": "Roller cotton gin",
+    "year": 500,
+    "yearLabel": "by c. 5th century CE",
+    "category": "engineering",
+    "summary": "Indian cotton workers separated seeds from fibre by rolling cotton under an iron rod on a flat stone, a tool shown in the Ajanta cave paintings; later geared two-roller gins (charkhi) spread across Asia.",
+    "location": { "place": "Ajanta caves, Maharashtra", "country": "India", "iso2": "IN", "lat": 20.55, "lng": 75.7 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Indian cotton workers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indian",
+        "heritage": { "place": "Deccan, western India", "country": "India", "iso2": "IN", "lat": 20.55, "lng": 75.7, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "bombay-dock-dry-dock",
+    "title": "Bombay Dock, Asia's first dry dock",
+    "year": 1750,
+    "yearLabel": "1750",
+    "category": "transport",
+    "summary": "Parsi master shipbuilder Lovji Nusserwanjee Wadia built a dry dock at Bombay, completed in 1750 and described as the first in Asia; his yard went on to build durable teak warships and merchantmen for the East India Company and Royal Navy.",
+    "location": { "place": "Bombay Dockyard (now Mumbai)", "country": "India", "iso2": "IN", "lat": 18.93, "lng": 72.84 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lovji Nusserwanjee Wadia",
+        "born": 1702, "died": 1774,
+        "birthplace": { "place": "Surat, Gujarat", "country": "India", "iso2": "IN", "lat": 21.17, "lng": 72.83 },
+        "ethnicity": "Parsi",
+        "heritage": { "place": "Surat, Gujarat", "country": "India", "iso2": "IN", "lat": 21.17, "lng": 72.83, "precision": "city" },
+        "heritageNote": "Parsis descend from Zoroastrian Persians who settled in Gujarat over a thousand years ago."
+      }
+    ]
+  },
+  {
+    "id": "shampooing-sake-dean-mahomed",
+    "title": "Shampooing therapeutic baths",
+    "year": 1814,
+    "yearLabel": "1814",
+    "category": "everyday",
+    "summary": "Sake Dean Mahomed opened a bathhouse in Brighton offering Indian-style 'shampooing' (from Hindi chāmpo, to press or knead) massage with herbal vapour baths, popularising the practice and the word that later came to mean washing the hair.",
+    "location": { "place": "Brighton", "country": "United Kingdom", "iso2": "GB", "lat": 50.82, "lng": -0.14 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sake Dean Mahomed",
+        "born": 1759, "died": 1851,
+        "birthplace": { "place": "Patna, Bihar", "country": "India", "iso2": "IN", "lat": 25.59, "lng": 85.14 },
+        "ethnicity": "Indian Muslim (Bihari)",
+        "heritage": { "place": "Patna, Bihar", "country": "India", "iso2": "IN", "lat": 25.59, "lng": 85.14, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mercurous-nitrite-ray",
+    "title": "Stable mercurous nitrite",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "chemistry",
+    "summary": "Prafulla Chandra Ray prepared mercurous nitrite, a compound then thought too unstable to isolate, launching a long series of studies on nitrites; he also founded Bengal Chemicals, India's first modern pharmaceutical company.",
+    "location": { "place": "Presidency College, Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Prafulla Chandra Ray",
+        "born": 1861, "died": 1944,
+        "birthplace": { "place": "Raruli-Katipara, Khulna district", "country": "Bangladesh", "iso2": "BD", "lat": 22.59, "lng": 89.33 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Raruli-Katipara, Khulna district", "country": "Bangladesh", "iso2": "BD", "lat": 22.59, "lng": 89.33, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "automatic-sluice-gates-visvesvaraya",
+    "title": "Automatic reservoir flood gates",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "engineering",
+    "summary": "M. Visvesvaraya patented self-acting sluice gates that open when water rises above a set level and close as it falls, raising storage without endangering the dam; first fitted at Khadakwasla near Pune, later at Gwalior and Krishnaraja Sagar.",
+    "location": { "place": "Khadakwasla reservoir, near Pune", "country": "India", "iso2": "IN", "lat": 18.44, "lng": 73.77 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "M. Visvesvaraya",
+        "born": 1861, "died": 1962,
+        "birthplace": { "place": "Muddenahalli, Karnataka", "country": "India", "iso2": "IN", "lat": 13.4, "lng": 77.71 },
+        "ethnicity": "Kannadiga (Telugu-origin family)",
+        "heritage": { "place": "Muddenahalli, Karnataka", "country": "India", "iso2": "IN", "lat": 13.4, "lng": 77.71, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mock-theta-functions",
+    "title": "Mock theta functions",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "mathematics",
+    "summary": "In his last letter to Hardy, months before his death, Ramanujan described 17 'mock theta functions' that behave almost like modular forms; their true nature was explained only in 2002, and they now appear in number theory and black-hole physics.",
+    "location": { "place": "Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Srinivasa Ramanujan",
+        "born": 1887, "died": 1920,
+        "birthplace": { "place": "Erode, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.34, "lng": 77.72 },
+        "ethnicity": "Tamil",
+        "heritage": { "place": "Erode, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.34, "lng": 77.72, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "ajmaline-isolation",
+    "title": "Ajmaline and Rauvolfia alkaloids",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "chemistry",
+    "summary": "Salimuzzaman Siddiqui isolated ajmaline and related alkaloids from the snakeroot Rauvolfia serpentina, a traditional remedy; ajmaline became an anti-arrhythmic drug, and Rauvolfia research later yielded reserpine for hypertension.",
+    "location": { "place": "Ayurvedic and Unani Tibbia College, Delhi", "country": "India", "iso2": "IN", "lat": 28.65, "lng": 77.19 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Salimuzzaman Siddiqui",
+        "born": 1897, "died": 1994,
+        "birthplace": { "place": "Subeha, Barabanki district, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 26.93, "lng": 81.19 },
+        "ethnicity": "Urdu-speaking Indian Muslim",
+        "heritage": { "place": "Barabanki district, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 26.93, "lng": 81.19, "precision": "region" },
+        "heritageNote": "Born in Subeha, Barabanki district; moved to Pakistan in 1951 and led its scientific research council."
+      }
+    ]
+  },
+  {
+    "id": "sugarcane-hybrids-janaki-ammal",
+    "title": "Sugarcane cytogenetics and hybrid canes",
+    "year": 1934,
+    "yearLabel": "1934–39",
+    "category": "agriculture",
+    "summary": "At the Sugarcane Breeding Institute in Coimbatore, E. K. Janaki Ammal studied cane chromosomes and made crosses, including with related grasses, that helped breed high-sugar varieties suited to Indian conditions.",
+    "location": { "place": "Coimbatore, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.02, "lng": 76.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "E. K. Janaki Ammal",
+        "born": 1897, "died": 1984,
+        "birthplace": { "place": "Tellicherry (now Thalassery), Kerala", "country": "India", "iso2": "IN", "lat": 11.75, "lng": 75.49 },
+        "ethnicity": "Malayali",
+        "heritage": { "place": "Tellicherry (now Thalassery), Kerala", "country": "India", "iso2": "IN", "lat": 11.75, "lng": 75.49, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "bhabha-scattering",
+    "title": "Bhabha scattering",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "physics",
+    "summary": "Homi J. Bhabha calculated how electrons scatter off positrons, including their annihilation, using Dirac's theory; Bhabha scattering is now used to measure luminosity at electron–positron colliders.",
+    "location": { "place": "Cambridge", "country": "United Kingdom", "iso2": "GB", "lat": 52.21, "lng": 0.12 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Homi J. Bhabha",
+        "born": 1909, "died": 1966,
+        "birthplace": { "place": "Bombay (now Mumbai)", "country": "India", "iso2": "IN", "lat": 18.96, "lng": 72.82 },
+        "ethnicity": "Parsi",
+        "heritage": { "place": "Bombay (now Mumbai)", "country": "India", "iso2": "IN", "lat": 18.96, "lng": 72.82, "precision": "city" },
+        "heritageNote": "Parsi family long settled in Bombay; Parsis descend from Zoroastrian Persians who migrated to India."
+      }
+    ]
+  },
+  {
+    "id": "kosambi-mapping-function",
+    "title": "Kosambi mapping function",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "biology",
+    "summary": "D. D. Kosambi derived a formula converting the observed recombination frequency between two genes into map distance while allowing for crossover interference; it remains a standard option in genetic linkage-mapping software.",
+    "location": { "place": "Pune", "country": "India", "iso2": "IN", "lat": 18.52, "lng": 73.86 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "D. D. Kosambi",
+        "born": 1907, "died": 1966,
+        "birthplace": { "place": "Kosben, Goa (Portuguese India)", "country": "India", "iso2": "IN", "lat": 15.3, "lng": 74.12 },
+        "ethnicity": "Konkani (Goan)",
+        "heritage": { "place": "Goa", "country": "India", "iso2": "IN", "lat": 15.3, "lng": 74.12, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "pentoxylon",
+    "title": "Pentoxylon, a new group of fossil seed plants",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "biology",
+    "summary": "From Jurassic fossils of the Rajmahal Hills, Birbal Sahni reconstructed Pentoxylon, a previously unknown group of seed plants whose stems had five vascular strands, an important find for understanding early seed-plant evolution.",
+    "location": { "place": "Lucknow", "country": "India", "iso2": "IN", "lat": 26.85, "lng": 80.95 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Birbal Sahni",
+        "born": 1891, "died": 1949,
+        "birthplace": { "place": "Bhera, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 32.48, "lng": 72.91 },
+        "ethnicity": "Punjabi",
+        "heritage": { "place": "Bhera, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 32.48, "lng": 72.91, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "kaprekar-constant",
+    "title": "Kaprekar's constant (6174)",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "mathematics",
+    "summary": "Schoolteacher D. R. Kaprekar found that repeatedly subtracting the ascending from the descending arrangement of the digits of any four-digit number with at least two different digits reaches 6174 within seven steps.",
+    "location": { "place": "Devlali, Maharashtra", "country": "India", "iso2": "IN", "lat": 19.89, "lng": 73.83 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "D. R. Kaprekar",
+        "born": 1905, "died": 1986,
+        "birthplace": { "place": "Dahanu, Maharashtra", "country": "India", "iso2": "IN", "lat": 19.97, "lng": 72.73 },
+        "ethnicity": "Marathi",
+        "heritage": { "place": "Dahanu, Maharashtra", "country": "India", "iso2": "IN", "lat": 19.97, "lng": 72.73, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "flexible-fibrescope",
+    "title": "Flexible fibre-optic imaging bundle",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "physics",
+    "summary": "Harold Hopkins and Narinder Singh Kapany (and, separately, Abraham van Heel) showed that an aligned bundle of thousands of thin glass fibres carries an image around bends, the basis of fibrescopes and endoscopes; Kapany later coined 'fibre optics'.",
+    "location": { "place": "Imperial College, London", "country": "United Kingdom", "iso2": "GB", "lat": 51.5, "lng": -0.18 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Narinder Singh Kapany",
+        "born": 1926, "died": 2020,
+        "birthplace": { "place": "Moga, Punjab", "country": "India", "iso2": "IN", "lat": 30.82, "lng": 75.17 },
+        "ethnicity": "Punjabi Sikh",
+        "heritage": { "place": "Moga, Punjab", "country": "India", "iso2": "IN", "lat": 30.82, "lng": 75.17, "precision": "city" }
+      },
+      {
+        "name": "Harold Hopkins",
+        "born": 1918, "died": 1994,
+        "birthplace": { "place": "Leicester", "country": "United Kingdom", "iso2": "GB", "lat": 52.64, "lng": -1.13 },
+        "ethnicity": "English",
+        "heritage": { "place": "Leicester", "country": "United Kingdom", "iso2": "GB", "lat": 52.64, "lng": -1.13, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "collagen-triple-helix",
+    "title": "Triple-helix structure of collagen",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "biology",
+    "summary": "G. N. Ramachandran and Gopinath Kartha in Madras proposed that collagen, the body's most abundant protein, is built from three intertwined helical chains; refined in 1955, the triple helix is the accepted structure.",
+    "location": { "place": "University of Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "G. N. Ramachandran",
+        "born": 1922, "died": 2001,
+        "birthplace": { "place": "Ernakulam, Kerala", "country": "India", "iso2": "IN", "lat": 9.98, "lng": 76.28 },
+        "ethnicity": "Tamil (Indian)",
+        "heritage": { "place": "Ernakulam, Kerala", "country": "India", "iso2": "IN", "lat": 9.98, "lng": 76.28, "precision": "city" },
+        "heritageNote": "Tamil family; born in Ernakulam, Kerala, where his father taught."
+      }
+    ]
+  },
+  {
+    "id": "human-chromosome-number",
+    "title": "Human chromosome number (46)",
+    "year": 1955,
+    "yearLabel": "1955–56",
+    "category": "biology",
+    "summary": "Using improved cell-culture and squash techniques in Lund, Joe Hin Tjio and Albert Levan counted 46 chromosomes in human cells, correcting the figure of 48 accepted for three decades and opening the way to clinical cytogenetics.",
+    "location": { "place": "Lund", "country": "Sweden", "iso2": "SE", "lat": 55.7, "lng": 13.19 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joe Hin Tjio",
+        "born": 1919, "died": 2001,
+        "birthplace": { "place": "Pekalongan, Java", "country": "Indonesia", "iso2": "ID", "lat": -6.89, "lng": 109.68 },
+        "ethnicity": "Chinese Indonesian",
+        "heritage": { "place": "China", "country": "China", "iso2": "CN", "lat": 35.86, "lng": 104.2, "precision": "country" },
+        "heritageNote": "Born in Java to an ethnic Chinese family; the family's ancestral home in China is not documented."
+      },
+      {
+        "name": "Albert Levan",
+        "born": 1905, "died": 1998,
+        "birthplace": { "place": "Gothenburg", "country": "Sweden", "iso2": "SE", "lat": 57.71, "lng": 11.97 },
+        "ethnicity": "Swedish",
+        "heritage": { "place": "Gothenburg", "country": "Sweden", "iso2": "SE", "lat": 57.71, "lng": 11.97, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "v-minus-a-theory",
+    "title": "V−A theory of the weak interaction",
+    "year": 1957,
+    "yearLabel": "1957–58",
+    "category": "physics",
+    "summary": "E. C. G. Sudarshan and Robert Marshak proposed that the weak force acts only through 'vector minus axial-vector' currents, explaining parity violation in beta decay; Feynman and Gell-Mann published the same structure in 1958.",
+    "location": { "place": "University of Rochester, New York", "country": "United States", "iso2": "US", "lat": 43.13, "lng": -77.63 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "E. C. George Sudarshan",
+        "born": 1931, "died": 2018,
+        "birthplace": { "place": "Pallam, Kottayam, Kerala", "country": "India", "iso2": "IN", "lat": 9.55, "lng": 76.53 },
+        "ethnicity": "Malayali (Syrian Christian)",
+        "heritage": { "place": "Pallam, Kottayam, Kerala", "country": "India", "iso2": "IN", "lat": 9.55, "lng": 76.53, "precision": "city" }
+      },
+      {
+        "name": "Robert Marshak",
+        "born": 1916, "died": 1992,
+        "birthplace": { "place": "The Bronx, New York City", "country": "United States", "iso2": "US", "lat": 40.84, "lng": -73.86 },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": { "place": "Pale of Settlement (ancestral, approximate)", "country": "Belarus", "iso2": "BY", "lat": 53.0, "lng": 27.5, "precision": "region" },
+        "heritageNote": "Son of Jewish immigrants from the Russian Empire; the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Richard Feynman",
+        "born": 1918, "died": 1988,
+        "birthplace": { "place": "Queens, New York City", "country": "United States", "iso2": "US", "lat": 40.73, "lng": -73.79 },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": { "place": "Minsk", "country": "Belarus", "iso2": "BY", "lat": 53.9, "lng": 27.56, "precision": "city" },
+        "heritageNote": "Father Melville Feynman was born in Minsk; mother's family were Polish-Jewish immigrants."
+      },
+      {
+        "name": "Murray Gell-Mann",
+        "born": 1929, "died": 2019,
+        "birthplace": { "place": "New York City", "country": "United States", "iso2": "US", "lat": 40.71, "lng": -74.01 },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": { "place": "Czernowitz (now Chernivtsi)", "country": "Ukraine", "iso2": "UA", "lat": 48.29, "lng": 25.94, "precision": "city" },
+        "heritageNote": "Son of Jewish immigrants from Czernowitz (Austria-Hungary, now Chernivtsi, Ukraine)."
+      }
+    ]
+  },
+  {
+    "id": "cholera-toxin",
+    "title": "Cholera toxin",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "medicine",
+    "summary": "Sambhu Nath De showed in Calcutta that bacteria-free culture filtrates of Vibrio cholerae make fluid pour into rabbit intestine, proving that cholera is caused by a secreted toxin; the finding guided rehydration treatment and vaccine research.",
+    "location": { "place": "Calcutta Medical College (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sambhu Nath De",
+        "born": 1915, "died": 1985,
+        "birthplace": { "place": "Garibati, Hooghly district, Bengal", "country": "India", "iso2": "IN", "lat": 22.9, "lng": 88.39 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Hooghly district, West Bengal", "country": "India", "iso2": "IN", "lat": 22.9, "lng": 88.39, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "euler-graeco-latin-square-disproof",
+    "title": "Disproof of Euler's Graeco-Latin square conjecture",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "mathematics",
+    "summary": "R. C. Bose and S. S. Shrikhande, then E. T. Parker, built pairs of orthogonal Latin squares of orders 22 and 10, overturning Euler's 1782 conjecture that none exist for orders 4k+2; the 'Euler's spoilers' result advanced combinatorial design.",
+    "location": { "place": "Chapel Hill, North Carolina", "country": "United States", "iso2": "US", "lat": 35.91, "lng": -79.06 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "R. C. Bose",
+        "born": 1901, "died": 1987,
+        "birthplace": { "place": "Hoshangabad (now Narmadapuram), Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 22.75, "lng": 77.72 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Hoshangabad (now Narmadapuram), Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 22.75, "lng": 77.72, "precision": "city" },
+        "heritageNote": "Born to a Bengali family in Hoshangabad, where his father practised medicine."
+      },
+      {
+        "name": "S. S. Shrikhande",
+        "born": 1917, "died": 2020,
+        "birthplace": { "place": "Sagar, Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 23.84, "lng": 78.74 },
+        "ethnicity": "Marathi",
+        "heritage": { "place": "Sagar, Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 23.84, "lng": 78.74, "precision": "city" }
+      },
+      {
+        "name": "E. T. Parker",
+        "born": 1926, "died": 1991,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": { "place": "England", "country": "United Kingdom", "iso2": "GB", "lat": 52.36, "lng": -1.17, "precision": "country" },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "bch-codes",
+    "title": "BCH error-correcting codes",
+    "year": 1960,
+    "yearLabel": "1959–60",
+    "category": "computing",
+    "summary": "Alexis Hocquenghem and, independently, R. C. Bose and D. K. Ray-Chaudhuri devised cyclic codes that can be designed to correct a chosen number of errors; BCH codes and their Reed–Solomon relatives protect data in storage, satellite links and QR codes.",
+    "location": { "place": "Chapel Hill, North Carolina", "country": "United States", "iso2": "US", "lat": 35.91, "lng": -79.06 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "R. C. Bose",
+        "born": 1901, "died": 1987,
+        "birthplace": { "place": "Hoshangabad (now Narmadapuram), Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 22.75, "lng": 77.72 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Hoshangabad (now Narmadapuram), Madhya Pradesh", "country": "India", "iso2": "IN", "lat": 22.75, "lng": 77.72, "precision": "city" },
+        "heritageNote": "Born to a Bengali family in Hoshangabad, where his father practised medicine."
+      },
+      {
+        "name": "D. K. Ray-Chaudhuri",
+        "born": 1933, "died": null,
+        "birthplace": { "place": "Narayanganj, Bengal", "country": "Bangladesh", "iso2": "BD", "lat": 23.62, "lng": 90.5 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Narayanganj, Bengal", "country": "Bangladesh", "iso2": "BD", "lat": 23.62, "lng": 90.5, "precision": "city" }
+      },
+      {
+        "name": "Alexis Hocquenghem",
+        "born": 1908, "died": 1990,
+        "birthplace": null,
+        "ethnicity": "French",
+        "heritage": { "place": "France", "country": "France", "iso2": "FR", "lat": 46.23, "lng": 2.21, "precision": "country" },
+        "heritageNote": "French mathematician; exact birthplace not confirmed."
+      }
+    ]
+  },
+  {
+    "id": "ommaya-reservoir",
+    "title": "Ommaya reservoir",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "medicine",
+    "summary": "Neurosurgeon Ayub Ommaya devised a small dome-shaped reservoir placed under the scalp and connected by a catheter to a brain ventricle, letting doctors deliver drugs such as chemotherapy directly into the cerebrospinal fluid.",
+    "location": { "place": "National Institutes of Health, Bethesda, Maryland", "country": "United States", "iso2": "US", "lat": 38.98, "lng": -77.1 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ayub K. Ommaya",
+        "born": 1930, "died": 2008,
+        "birthplace": { "place": "Mian Channu, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 30.44, "lng": 72.36 },
+        "ethnicity": "Pakistani",
+        "heritage": { "place": "Mian Channu, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 30.44, "lng": 72.36, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "marsilea-anticonvulsant-ayush-56",
+    "title": "Anticonvulsant from Marsilea minuta (Ayush-56)",
+    "year": 1963,
+    "yearLabel": "1960s",
+    "category": "chemistry",
+    "summary": "Organic chemist Asima Chatterjee's research on medicinal plants, including the water clover Marsilea minuta, led to Ayush-56, an anti-epileptic drug derived from a traditional herb; she also did major work on vinca alkaloids and antimalarials.",
+    "location": { "place": "University of Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Asima Chatterjee",
+        "born": 1917, "died": 2006,
+        "birthplace": { "place": "Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "indian-ozonesonde",
+    "title": "Indian ozonesonde and ozone network",
+    "year": 1964,
+    "yearLabel": "1960–64",
+    "category": "physics",
+    "summary": "Meteorologist Anna Mani led the India Meteorological Department's development of a balloon-borne ozonesonde, first flown in 1964, and built networks of ozone and solar-radiation stations that made India self-reliant in weather instruments.",
+    "location": { "place": "India Meteorological Department, Pune", "country": "India", "iso2": "IN", "lat": 18.53, "lng": 73.85 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anna Mani",
+        "born": 1918, "died": 2001,
+        "birthplace": { "place": "Peermade, Travancore (now Kerala)", "country": "India", "iso2": "IN", "lat": 9.57, "lng": 76.98 },
+        "ethnicity": "Malayali (Syrian Christian)",
+        "heritage": { "place": "Peermade, Kerala", "country": "India", "iso2": "IN", "lat": 9.57, "lng": 76.98, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "anther-culture-haploids",
+    "title": "Haploid plants from anther culture",
+    "year": 1964,
+    "yearLabel": "1964–66",
+    "category": "biology",
+    "summary": "Sipra Guha and Satish Maheshwari at Delhi University found that cultured anthers of Datura produced embryos from pollen grains, giving haploid plants; anther culture became a standard shortcut for breeding pure lines of crops.",
+    "location": { "place": "University of Delhi", "country": "India", "iso2": "IN", "lat": 28.69, "lng": 77.21 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sipra Guha-Mukherjee",
+        "born": 1938, "died": 2007,
+        "birthplace": { "place": "Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Calcutta (now Kolkata)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "synthetic-gene-khorana",
+    "title": "First synthetic gene",
+    "year": 1970,
+    "yearLabel": "1970–72",
+    "category": "biology",
+    "summary": "Har Gobind Khorana's group chemically assembled the 77-base-pair gene for a yeast alanine transfer RNA from short synthetic DNA pieces joined by ligase, the first artificial gene; in 1976 they made one that worked inside bacteria.",
+    "location": { "place": "University of Wisconsin, Madison", "country": "United States", "iso2": "US", "lat": 43.07, "lng": -89.4 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Har Gobind Khorana",
+        "born": 1922, "died": 2011,
+        "birthplace": { "place": "Raipur, near Multan, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 30.2, "lng": 71.47 },
+        "ethnicity": "Punjabi (Indian)",
+        "heritage": { "place": "Raipur, near Multan, Punjab", "country": "Pakistan", "iso2": "PK", "lat": 30.2, "lng": 71.47, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "oil-eating-bacterium-patent",
+    "title": "Engineered oil-eating bacterium (first patented living organism)",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "biology",
+    "summary": "At General Electric, Ananda Chakrabarty combined plasmids in a Pseudomonas bacterium so it could break down several components of crude oil; the 1980 US Supreme Court ruling allowing its patent opened the way for biotechnology patents.",
+    "location": { "place": "GE Research Laboratory, Schenectady, New York", "country": "United States", "iso2": "US", "lat": 42.81, "lng": -73.94 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ananda Mohan Chakrabarty",
+        "born": 1938, "died": 2020,
+        "birthplace": { "place": "Sainthia, West Bengal", "country": "India", "iso2": "IN", "lat": 23.95, "lng": 87.68 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Sainthia, West Bengal", "country": "India", "iso2": "IN", "lat": 23.95, "lng": 87.68, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "file-transfer-protocol",
+    "title": "File Transfer Protocol (FTP)",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "computing",
+    "summary": "As a student at MIT, Abhay Bhushan wrote RFC 114, the first specification of the File Transfer Protocol for moving files between ARPANET computers; revised versions of FTP became a workhorse of the Internet.",
+    "location": { "place": "MIT, Cambridge, Massachusetts", "country": "United States", "iso2": "US", "lat": 42.36, "lng": -71.09 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abhay Bhushan",
+        "born": 1944, "died": null,
+        "birthplace": { "place": "Allahabad (now Prayagraj)", "country": "India", "iso2": "IN", "lat": 25.44, "lng": 81.85 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Allahabad (now Prayagraj)", "country": "India", "iso2": "IN", "lat": 25.44, "lng": 81.85, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "igbt",
+    "title": "Insulated-gate bipolar transistor (IGBT)",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "energy",
+    "summary": "At General Electric, B. Jayant Baliga developed the IGBT, which pairs a MOS gate with bipolar conduction to switch high power efficiently; it now controls motors, trains and electric cars and runs inverters for solar and wind power.",
+    "location": { "place": "GE Research Laboratory, Schenectady, New York", "country": "United States", "iso2": "US", "lat": 42.81, "lng": -73.94 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "B. Jayant Baliga",
+        "born": 1948, "died": null,
+        "birthplace": { "place": "Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "excimer-laser-surgery",
+    "title": "Excimer laser surgery (ablative photodecomposition)",
+    "year": 1981,
+    "yearLabel": "1981",
+    "category": "medicine",
+    "summary": "At IBM, Rangaswamy Srinivasan, working with James Wynne and Samuel Blum, found that ultraviolet excimer laser pulses etch tissue precisely without heating the surroundings, the basis of PRK and LASIK eye surgery.",
+    "location": { "place": "IBM Thomas J. Watson Research Center, Yorktown Heights, New York", "country": "United States", "iso2": "US", "lat": 41.21, "lng": -73.8 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Rangaswamy Srinivasan",
+        "born": 1929, "died": null,
+        "birthplace": { "place": "Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27 },
+        "ethnicity": "Tamil",
+        "heritage": { "place": "Madras (now Chennai)", "country": "India", "iso2": "IN", "lat": 13.08, "lng": 80.27, "precision": "city" }
+      }
+    ]
+  }
+]

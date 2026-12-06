@@ -32,13 +32,13 @@ const SETTLER = new Set(["US", "CA", "AU", "NZ"]);
 // Ordered: the first matching rule wins. Colour follows an explicit ethnicity when it disagrees with the
 // heritage country (e.g. an Andalusian Arab in Spain, a Byzantine Greek in Anatolia); the dot stays put.
 const ETHNIC_RULES = [
-  [/native american|american indian|indigenous|first nations|pueblo|anasazi|hohokam|mississippian|cahokia|hopewell|iroquois|haudenosaunee|cherokee|navajo|lakota|ojibwe|inuit|yupik|aleut|māori|maori|aboriginal|torres strait|hawaiian|polynesian|micronesian|melanesian|mestizo|\bmaya|aztec|nahua|mexica|\binca|quechua|aymara|olmec|zapotec|mixtec|toltec|tiwanaku|moche|nazca|chimú|chimu|taíno|taino|guaraní|guarani|mapuche/i, G.AM],
+  [/native american|american indian|indigenous|first nations|salish|kwakwaka|haida|tlingit|o'odham|tewa\b|thule|ngarrindjeri|gunditjmara|guaran|mapuche|pueblo|anasazi|hohokam|mississippian|cahokia|hopewell|iroquois|haudenosaunee|cherokee|navajo|lakota|ojibwe|inuit|yupik|aleut|māori|maori|aboriginal|torres strait|hawaiian|polynesian|micronesian|melanesian|mestizo|\bmaya|aztec|nahua|mexica|\binca|quechua|aymara|olmec|zapotec|mixtec|toltec|tiwanaku|moche|nazca|chimú|chimu|taíno|taino|guaraní|guarani|mapuche/i, G.AM],
   [/\barab|berber|amazigh|tunisian|algerian|moroccan|libyan|\bmoor|persian|iranian|\bturk|turco|ottoman|kurd|armenian|assyrian|egyptian|coptic|phoenician|carthaginian|babylonian|sumerian|akkadian|elamite|hittite|levantine|lebanese|syrian|iraqi|palestinian|jordanian|saudi|yemeni|hebrew|israelite|mizrahi|north african|central asian|uzbek|tajik|khwarazm|sogdian|bactrian|parthian|azerbaijani|azeri|georgian|afghan|pashtun|kazakh|kyrgyz|turkmen|nabataean|mesopotamian/i, G.ME],
   [/african|\bblack\b|yoruba|igbo|akan|ashanti|zulu|xhosa|hausa|fulani|mandinka|malian|ghanaian|nigerian|kenyan|ethiopian|amhara|tigray|agaw|aksumite|somali|swahili|nubian|kushite|bantu|shona|congolese|ugandan|tanzanian|senegalese|cameroonian|zimbabwean|malagasy|sudanese|surinamese|haitian|jamaican|afro-|creole/i, G.AF],
   [/\bindian\b|indo-|pakistani|bengali|bangladeshi|tamil|punjabi|gujarati|sindhi|telugu|marathi|kannad|malayali|kashmiri|sri lankan|sinhalese|nepali|bihari|rajput|odia|harappan|vedic|mauryan|gupta/i, G.SA],
   [/chinese|\bhan\b|japanese|korean|vietnamese|filipin|\bthai\b|khmer|\bmalay\b|malaysian|indonesian|javanese|balinese|taiwanese|mongol|tibetan|manchu|burmese|cantonese|hakka|singaporean|\bsilla|goryeo|joseon/i, G.EA],
   [/italian|sicilian|venetian|florentine|genoese|tuscan|lombard|neapolitan|\broman\b|etruscan|spanish|castilian|catalan|basque|galician|portuguese|greek|hellen|byzantine|maltese|cypriot|sardinian|andalusian/i, G.SE],
-  [/polish|russian|ukrainian|hungarian|magyar|czech|bohemian|moravian|slovak|serbian|croatian|bosnian|slovene|slovenian|romanian|bulgarian|lithuanian|latvian|estonian|belarusian|moldovan|albanian|macedonian|montenegrin|slavic|baltic|tatar|soviet/i, G.EE],
+  [/polish|\brussian|ukrainian|hungarian|magyar|czech|bohemian|moravian|slovak|serbian|croatian|bosnian|slovene|slovenian|romanian|bulgarian|lithuanian|latvian|estonian|belarusian|moldovan|albanian|macedonian|montenegrin|slavic|baltic|tatar|soviet/i, G.EE],
   [/english|scottish|\bscots|irish|welsh|british|cornish|anglo|german|prussian|bavarian|saxon|swabian|dutch|flemish|frisian|french|breton|norman|walloon|belgian|swiss|austrian|danish|swedish|norwegian|finnish|icelandic|nordic|scandinavian|viking|norse|luxembourg|huguenot|celtic|gaulish/i, G.NW],
 ];
 
@@ -65,7 +65,12 @@ function groupFor(p) {
   const iso = p.heritage?.iso2;
   const eg = ethnicGroup(p.ethnicity || "");
   const ig = iso && !SETTLER.has(iso) ? isoToGroup[iso] : null;
-  if (ig && eg?.strong && eg.g !== ig) return { group: eg.g, how: `override: ethnicity over heritage country ${iso} (${ig})` };
+  if (ig && eg?.strong && eg.g !== ig) {
+    // "Kenyan (English descent)": the parenthetical confirms the heritage country, so the nationality doesn't override it
+    const paren = (p.ethnicity.match(/\((.*?)\)/g) || []).filter((t) => /descent|parent|ancestry|father|mother/i.test(t)).join(" ").replace(SETTLER_DEMONYM, " ");
+    if (ETHNIC_RULES.some(([re, g]) => g === ig && re.test(paren))) return { group: ig, how: "iso (descent noted)" };
+    return { group: eg.g, how: `override: ethnicity over heritage country ${iso} (${ig})` };
+  }
   if (ig) return { group: ig, how: "iso" };
   if (eg) return { group: eg.g, how: `ethnicity (heritage country ${iso})` };
   return { group: G.NW, how: `DEFAULT (heritage country ${iso})` };

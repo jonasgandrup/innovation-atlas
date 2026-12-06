@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "chloroform-anaesthesia-simpson",
+    "title": "Chloroform anaesthesia",
+    "year": 1847,
+    "yearLabel": "1847",
+    "category": "medicine",
+    "summary": "James Young Simpson introduced chloroform as a general anaesthetic in Edinburgh, first testing it on himself and friends; easier to use than ether, it spread rapidly in surgery and childbirth.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Young Simpson",
+        "born": 1811,
+        "died": 1870,
+        "birthplace": {
+          "place": "Bathgate, West Lothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.9,
+          "lng": -3.64
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Bathgate, West Lothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.9,
+          "lng": -3.64,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cellular-pathology-virchow",
+    "title": "Cellular pathology",
+    "year": 1858,
+    "yearLabel": "1858",
+    "category": "medicine",
+    "summary": "Rudolf Virchow argued that every cell arises from another cell and that disease is a disturbance of the body's cells, founding modern pathology on the microscopic study of diseased tissue.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf Virchow",
+        "born": 1821,
+        "died": 1902,
+        "birthplace": {
+          "place": "Schivelbein, Pomerania (now Świdwin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.77,
+          "lng": 15.78
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schivelbein, Pomerania (now Świdwin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.77,
+          "lng": 15.78,
+          "precision": "city"
+        },
+        "heritageNote": "Schivelbein was then in Prussian Pomerania; now Świdwin, Poland."
+      }
+    ]
+  },
+  {
+    "id": "anthrax-life-cycle-koch",
+    "title": "Anthrax bacterium proven as a cause of disease",
+    "year": 1876,
+    "yearLabel": "1876",
+    "category": "medicine",
+    "summary": "Working as a country doctor, Robert Koch traced the full life cycle of Bacillus anthracis, including its spores: the first proof that a specific microbe causes a specific disease. His method became Koch's postulates.",
+    "location": {
+      "place": "Wollstein (now Wolsztyn)",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.12,
+      "lng": 16.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Koch",
+        "born": 1843,
+        "died": 1910,
+        "birthplace": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Clausthal, Harz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.8,
+          "lng": 10.34,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alzheimers-disease",
+    "title": "Alzheimer's disease",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "medicine",
+    "summary": "Alois Alzheimer described the plaques and tangles in the brain of his patient Auguste Deter, defining the most common cause of dementia; Emil Kraepelin named the disease after him in 1910.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alois Alzheimer",
+        "born": 1864,
+        "died": 1915,
+        "birthplace": {
+          "place": "Marktbreit, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.67,
+          "lng": 10.15
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Marktbreit, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.67,
+          "lng": 10.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "parkinsons-disease",
+    "title": "Parkinson's disease",
+    "year": 1817,
+    "yearLabel": "1817",
+    "category": "medicine",
+    "summary": "In An Essay on the Shaking Palsy, the London surgeon James Parkinson gave the first clear description of the tremor, stooped posture and shuffling gait of the disease that now bears his name.",
+    "location": {
+      "place": "Hoxton, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.53,
+      "lng": -0.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Parkinson",
+        "born": 1755,
+        "died": 1824,
+        "birthplace": {
+          "place": "Shoreditch, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.08
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Shoreditch, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.53,
+          "lng": -0.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ophthalmoscope-helmholtz",
+    "title": "Ophthalmoscope",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "medicine",
+    "summary": "Hermann von Helmholtz built an instrument that reflects light into the eye so a physician can see the living retina, opening the way to modern ophthalmology and the diagnosis of eye and brain disease.",
+    "location": {
+      "place": "Königsberg (now Kaliningrad)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.71,
+      "lng": 20.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann von Helmholtz",
+        "born": 1821,
+        "died": 1894,
+        "birthplace": {
+          "place": "Potsdam",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.39,
+          "lng": 13.07
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Potsdam",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.39,
+          "lng": 13.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blood-pressure-cuff-sphygmomanometer",
+    "title": "Cuff sphygmomanometer (blood-pressure measurement)",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "medicine",
+    "summary": "Scipione Riva-Rocci devised the inflatable arm cuff with a mercury manometer for measuring blood pressure; in 1905 Nikolai Korotkov added listening for the sounds that give systolic and diastolic readings.",
+    "location": {
+      "place": "Turin",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.07,
+      "lng": 7.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Scipione Riva-Rocci",
+        "born": 1863,
+        "died": 1937,
+        "birthplace": {
+          "place": "Almese, Piedmont",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.12,
+          "lng": 7.43
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Almese, Piedmont",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.12,
+          "lng": 7.43,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Nikolai Korotkov",
+        "born": 1874,
+        "died": 1920,
+        "birthplace": {
+          "place": "Kursk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.73,
+          "lng": 36.19
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kursk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.73,
+          "lng": 36.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "obstetric-ultrasound-donald",
+    "title": "Medical ultrasound imaging in obstetrics",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "Ian Donald, with John MacVicar and engineer Tom Brown, adapted an industrial flaw detector to image the body with pulsed ultrasound and published the first images of a fetus; ultrasound became routine in pregnancy care.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ian Donald",
+        "born": 1910,
+        "died": 1987,
+        "birthplace": {
+          "place": "Liskeard, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.45,
+          "lng": -4.47
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Cornwall into a Scottish family of physicians."
+      }
+    ]
+  },
+  {
+    "id": "portable-defibrillator",
+    "title": "Portable defibrillator",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "medicine",
+    "summary": "Frank Pantridge and colleagues in Belfast put a portable defibrillator into an ambulance, taking treatment of cardiac arrest to the patient; the idea led to mobile coronary care and today's public-access defibrillators.",
+    "location": {
+      "place": "Belfast",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 54.6,
+      "lng": -5.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Pantridge",
+        "born": 1916,
+        "died": 2004,
+        "birthplace": {
+          "place": "Hillsborough, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.46,
+          "lng": -6.08
+        },
+        "ethnicity": "Northern Irish",
+        "heritage": {
+          "place": "Hillsborough, County Down",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.46,
+          "lng": -6.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ibuprofen",
+    "title": "Ibuprofen",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "medicine",
+    "summary": "At Boots in Nottingham, a team led by pharmacologist Stewart Adams screened hundreds of compounds and patented ibuprofen in 1961; it became one of the world's most widely used painkillers and anti-inflammatory drugs.",
+    "location": {
+      "place": "Nottingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.95,
+      "lng": -1.15
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Stewart Adams",
+        "born": 1923,
+        "died": 2019,
+        "birthplace": {
+          "place": "Byfield, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.18,
+          "lng": -1.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Byfield, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.18,
+          "lng": -1.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ampere-electrodynamics",
+    "title": "Electrodynamics (Ampère's force law)",
+    "year": 1820,
+    "yearLabel": "1820",
+    "category": "physics",
+    "summary": "Days after hearing of Ørsted's discovery, André-Marie Ampère showed that parallel electric currents attract or repel each other and gave a mathematical law for the force; the SI unit of current is named after him.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "André-Marie Ampère",
+        "born": 1775,
+        "died": 1836,
+        "birthplace": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "foucault-pendulum",
+    "title": "Foucault pendulum",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "physics",
+    "summary": "Léon Foucault hung a 67-metre pendulum in the Panthéon in Paris whose plane of swing slowly rotated, the first direct laboratory demonstration that the Earth turns on its axis.",
+    "location": {
+      "place": "Panthéon, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Léon Foucault",
+        "born": 1819,
+        "died": 1868,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "photoelectric-effect-light-quanta",
+    "title": "Light quanta and the photoelectric effect",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "physics",
+    "summary": "Albert Einstein proposed that light consists of energy quanta, explaining why light ejects electrons from metals only above a threshold frequency; the work founded the photon concept and earned the 1921 Nobel Prize.",
+    "location": {
+      "place": "Bern",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.95,
+      "lng": 7.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Einstein",
+        "born": 1879,
+        "died": 1955,
+        "birthplace": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.4,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family long settled in Swabia; later Swiss and US citizen."
+      }
+    ]
+  },
+  {
+    "id": "uncertainty-principle",
+    "title": "Uncertainty principle",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "physics",
+    "summary": "Werner Heisenberg showed that a particle's position and momentum cannot both be known exactly at the same time, a basic limit built into quantum mechanics rather than a flaw of measuring instruments.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Werner Heisenberg",
+        "born": 1901,
+        "died": 1976,
+        "birthplace": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.95
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Würzburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.79,
+          "lng": 9.95,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geiger-muller-counter",
+    "title": "Geiger–Müller counter",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "physics",
+    "summary": "Hans Geiger, who first built a particle counter with Rutherford in 1908, and his student Walther Müller made a sensitive gas-filled tube that clicks for each ionising particle, the standard portable radiation detector.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hans Geiger",
+        "born": 1882,
+        "died": 1945,
+        "birthplace": {
+          "place": "Neustadt an der Haardt (now an der Weinstraße)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.35,
+          "lng": 8.14
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Neustadt an der Haardt (now an der Weinstraße)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.35,
+          "lng": 8.14,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Walther Müller",
+        "born": 1905,
+        "died": 1979,
+        "birthplace": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.74,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "braun-cathode-ray-tube",
+    "title": "Cathode-ray tube (Braun tube)",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "communication",
+    "summary": "Ferdinand Braun built the first cathode-ray tube with a fluorescent screen and a deflected electron beam, used first as an oscilloscope; it became the display of televisions, radar sets and computer monitors.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ferdinand Braun",
+        "born": 1850,
+        "died": 1918,
+        "birthplace": {
+          "place": "Fulda",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.55,
+          "lng": 9.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Fulda",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.55,
+          "lng": 9.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "splitting-the-atom-cockcroft-walton",
+    "title": "Splitting the atom with a particle accelerator",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "John Cockcroft and Ernest Walton built a high-voltage accelerator at the Cavendish Laboratory and split lithium nuclei with protons, the first nuclear reaction produced entirely by artificial means.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Cockcroft",
+        "born": 1897,
+        "died": 1967,
+        "birthplace": {
+          "place": "Todmorden, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.71,
+          "lng": -2.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Todmorden, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.71,
+          "lng": -2.1,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ernest Walton",
+        "born": 1903,
+        "died": 1995,
+        "birthplace": {
+          "place": "Dungarvan, County Waterford",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.09,
+          "lng": -7.62
+        },
+        "ethnicity": "Irish",
+        "heritage": {
+          "place": "Dungarvan, County Waterford",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 52.09,
+          "lng": -7.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "caesium-atomic-clock",
+    "title": "Caesium atomic clock",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "physics",
+    "summary": "Louis Essen and Jack Parry at the National Physical Laboratory built the first accurate caesium-beam atomic clock; in 1967 the second was redefined by the caesium atom, the basis of GPS and global timekeeping.",
+    "location": {
+      "place": "Teddington, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.42,
+      "lng": -0.33
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Louis Essen",
+        "born": 1908,
+        "died": 1997,
+        "birthplace": {
+          "place": "Nottingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.95,
+          "lng": -1.15
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Nottingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.95,
+          "lng": -1.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "celsius-temperature-scale",
+    "title": "Celsius temperature scale",
+    "year": 1742,
+    "yearLabel": "1742",
+    "category": "physics",
+    "summary": "Anders Celsius proposed a thermometer scale fixed by the freezing and boiling points of water and divided into 100 degrees; soon inverted to its present form, it became the everyday scale in most of the world.",
+    "location": {
+      "place": "Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anders Celsius",
+        "born": 1701,
+        "died": 1744,
+        "birthplace": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemical-symbols-berzelius",
+    "title": "Modern chemical symbols and formulae",
+    "year": 1813,
+    "yearLabel": "1813",
+    "category": "chemistry",
+    "summary": "Jöns Jacob Berzelius replaced alchemical signs with one- or two-letter abbreviations of the Latin names of elements, such as O, Fe and Cu, and wrote compounds as formulae with numbers, the notation chemists still use.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jöns Jacob Berzelius",
+        "born": 1779,
+        "died": 1848,
+        "birthplace": {
+          "place": "Väversunda, Östergötland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.37,
+          "lng": 14.76
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Väversunda, Östergötland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.37,
+          "lng": 14.76,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "isolation-of-aluminium",
+    "title": "Isolation of aluminium",
+    "year": 1825,
+    "yearLabel": "1825–1827",
+    "category": "chemistry",
+    "summary": "Hans Christian Ørsted first produced impure aluminium metal by reducing aluminium chloride in 1825, and Friedrich Wöhler isolated it more cleanly in 1827, opening the study of what became the most used non-ferrous metal.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hans Christian Ørsted",
+        "born": 1777,
+        "died": 1851,
+        "birthplace": {
+          "place": "Rudkøbing, Langeland",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 54.94,
+          "lng": 10.71
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Rudkøbing, Langeland",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 54.94,
+          "lng": 10.71,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Friedrich Wöhler",
+        "born": 1800,
+        "died": 1882,
+        "birthplace": {
+          "place": "Eschersheim, Frankfurt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.16,
+          "lng": 8.66
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Eschersheim, Frankfurt",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.16,
+          "lng": 8.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ptfe-teflon",
+    "title": "PTFE (Teflon)",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "engineering",
+    "summary": "Roy Plunkett at DuPont found that a cylinder of tetrafluoroethylene gas had polymerised into a slippery white solid, PTFE; sold as Teflon, it is used in non-stick pans, seals and cable insulation.",
+    "location": {
+      "place": "Deepwater, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.69,
+      "lng": -75.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roy Plunkett",
+        "born": 1910,
+        "died": 1994,
+        "birthplace": {
+          "place": "New Carlisle, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.94,
+          "lng": -84.03
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "polyester-terylene",
+    "title": "Polyester fibre (PET, Terylene)",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "engineering",
+    "summary": "John Rex Whinfield and his assistant James Tennant Dickson of the Calico Printers' Association made polyethylene terephthalate, the polyester behind Terylene and Dacron fabrics and, later, plastic drinks bottles.",
+    "location": {
+      "place": "Broad Oak Printworks, Accrington",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.75,
+      "lng": -2.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Rex Whinfield",
+        "born": 1901,
+        "died": 1966,
+        "birthplace": {
+          "place": "Sutton, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.36,
+          "lng": -0.19
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sutton, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.36,
+          "lng": -0.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cellophane",
+    "title": "Cellophane",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "engineering",
+    "summary": "Swiss chemist Jacques Brandenberger developed a clear, flexible film of regenerated cellulose; patented around 1912 and later made moistureproof, cellophane became the first widely used transparent packaging film.",
+    "location": {
+      "place": "Thaon-les-Vosges",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.25,
+      "lng": 6.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacques E. Brandenberger",
+        "born": 1872,
+        "died": 1954,
+        "birthplace": {
+          "place": "Zurich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Zurich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "laminated-safety-glass",
+    "title": "Laminated safety glass",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "engineering",
+    "summary": "After noticing that a dropped flask coated with cellulose nitrate cracked but did not shatter, Édouard Bénédictus patented glass bonded to a plastic layer, later used in gas-mask eyepieces and car windscreens.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Édouard Bénédictus",
+        "born": 1878,
+        "died": 1930,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equals-sign-recorde",
+    "title": "Equals sign",
+    "year": 1557,
+    "yearLabel": "1557",
+    "category": "mathematics",
+    "summary": "In The Whetstone of Witte, Welsh mathematician Robert Recorde introduced the sign = 'because no two things can be more equal', and brought the + and − signs into English algebra.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Recorde",
+        "born": 1512,
+        "died": 1558,
+        "birthplace": {
+          "place": "Tenby, Pembrokeshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.67,
+          "lng": -4.7
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Tenby, Pembrokeshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.67,
+          "lng": -4.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "least-squares-method",
+    "title": "Method of least squares",
+    "year": 1805,
+    "yearLabel": "1805",
+    "category": "mathematics",
+    "summary": "Adrien-Marie Legendre published the method of fitting a curve to data by minimising the sum of squared errors; Carl Friedrich Gauss, who had used it earlier, gave it a probabilistic foundation in 1809.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Adrien-Marie Legendre",
+        "born": 1752,
+        "died": 1833,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Carl Friedrich Gauss",
+        "born": 1777,
+        "died": 1855,
+        "birthplace": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "matrix-algebra-cayley",
+    "title": "Matrix algebra",
+    "year": 1858,
+    "yearLabel": "1858",
+    "category": "mathematics",
+    "summary": "Arthur Cayley's memoir on the theory of matrices treated arrays of numbers as objects that can be added and multiplied, founding the matrix algebra used throughout physics, engineering and computing.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur Cayley",
+        "born": 1821,
+        "died": 1895,
+        "birthplace": {
+          "place": "Richmond, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.46,
+          "lng": -0.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Richmond, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.46,
+          "lng": -0.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "regression-and-correlation",
+    "title": "Regression and correlation",
+    "year": 1888,
+    "yearLabel": "1886–1888",
+    "category": "mathematics",
+    "summary": "Studying heredity, Francis Galton discovered regression to the mean in the heights of parents and children and introduced the correlation coefficient, cornerstones of modern statistics.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francis Galton",
+        "born": 1822,
+        "died": 1911,
+        "birthplace": {
+          "place": "Sparkbrook, Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -1.87
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sparkbrook, Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -1.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dijkstra-shortest-path-algorithm",
+    "title": "Dijkstra's shortest-path algorithm",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "computing",
+    "summary": "Edsger Dijkstra devised an efficient algorithm for finding the shortest route through a network, conceived in 1956 and published in 1959; it underlies route planning and network routing.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edsger W. Dijkstra",
+        "born": 1930,
+        "died": 2002,
+        "birthplace": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "c-plus-plus",
+    "title": "C++ programming language",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "computing",
+    "summary": "Bjarne Stroustrup extended C with classes and other abstractions at Bell Labs, releasing C++ commercially in 1985; it became a dominant language for operating systems, games and performance-critical software.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bjarne Stroustrup",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Aarhus",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.16,
+          "lng": 10.2
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Aarhus",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.16,
+          "lng": 10.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "python-programming-language",
+    "title": "Python programming language",
+    "year": 1991,
+    "yearLabel": "1991",
+    "category": "computing",
+    "summary": "Guido van Rossum created Python at the Centrum Wiskunde & Informatica in Amsterdam as a readable general-purpose language; first released in 1991, it became one of the most widely used languages, notably in data science.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Guido van Rossum",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Haarlem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.38,
+          "lng": 4.64
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Haarlem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.38,
+          "lng": 4.64,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "network-email",
+    "title": "Networked email",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "communication",
+    "summary": "Ray Tomlinson at BBN sent the first email between computers on the ARPANET and chose the @ sign to separate user and host names, a convention still used in every email address.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ray Tomlinson",
+        "born": 1941,
+        "died": 2016,
+        "birthplace": {
+          "place": "Amsterdam, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.94,
+          "lng": -74.19
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "ethernet",
+    "title": "Ethernet",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "communication",
+    "summary": "Robert Metcalfe, with David Boggs, designed Ethernet at Xerox PARC to link computers in a local network over shared cable; standardised in the 1980s, it became the basis of wired office and home networks.",
+    "location": {
+      "place": "Palo Alto, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.44,
+      "lng": -122.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert Metcalfe",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "hard-disk-drive",
+    "title": "Hard disk drive",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "computing",
+    "summary": "An IBM team in San Jose led by Reynold B. Johnson built the IBM 350 disk storage unit for the RAMAC computer, the first hard disk drive, storing about 3.75 MB on fifty spinning platters.",
+    "location": {
+      "place": "San Jose, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.34,
+      "lng": -121.89
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Reynold B. Johnson",
+        "born": 1906,
+        "died": 1998,
+        "birthplace": {
+          "place": "Dassel, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.08,
+          "lng": -94.31
+        },
+        "ethnicity": "Swedish American",
+        "heritage": {
+          "place": "Sweden",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.13,
+          "lng": 18.64,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Swedish immigrant parents; their home parish is not documented."
+      }
+    ]
+  },
+  {
+    "id": "home-video-game-console",
+    "title": "Home video game console",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "everyday",
+    "summary": "Ralph Baer at Sanders Associates built the 'Brown Box', a prototype that played games on an ordinary television set; licensed to Magnavox, it became the 1972 Odyssey, the first home video game console.",
+    "location": {
+      "place": "Nashua, New Hampshire",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.77,
+      "lng": -71.47
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ralph H. Baer",
+        "born": 1922,
+        "died": 2014,
+        "birthplace": {
+          "place": "Pirmasens",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.2,
+          "lng": 7.6
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pirmasens",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.2,
+          "lng": 7.6,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family that fled Nazi Germany for the United States in 1938."
+      }
+    ]
+  },
+  {
+    "id": "lstm-neural-network",
+    "title": "Long short-term memory (LSTM) neural network",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "computing",
+    "summary": "Sepp Hochreiter and Jürgen Schmidhuber designed a recurrent neural network with gated memory cells that can learn long-range patterns; LSTMs powered speech recognition and machine translation in the 2010s.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sepp Hochreiter",
+        "born": 1967,
+        "died": null,
+        "birthplace": {
+          "place": "Mühldorf am Inn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.25,
+          "lng": 12.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Mühldorf am Inn",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.25,
+          "lng": 12.52,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jürgen Schmidhuber",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fax-transmission",
+    "title": "Facsimile (fax) transmission",
+    "year": 1843,
+    "yearLabel": "1843–1865",
+    "category": "communication",
+    "summary": "Alexander Bain patented a device that scanned and reproduced images over telegraph wires using synchronised pendulums; Giovanni Caselli's pantelegraph ran the first commercial fax service, Paris–Lyon, in 1865.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alexander Bain",
+        "born": 1810,
+        "died": 1877,
+        "birthplace": {
+          "place": "Watten, Caithness",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 58.48,
+          "lng": -3.3
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Watten, Caithness",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 58.48,
+          "lng": -3.3,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Giovanni Caselli",
+        "born": 1815,
+        "died": 1891,
+        "birthplace": {
+          "place": "Siena",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.32,
+          "lng": 11.33
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Siena",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.32,
+          "lng": 11.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "esperanto",
+    "title": "Esperanto",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "communication",
+    "summary": "Eye doctor L. L. Zamenhof published a constructed language with a regular grammar and a European-based vocabulary to ease communication between peoples; Esperanto is the most widely spoken constructed language.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "L. L. Zamenhof",
+        "born": 1859,
+        "died": 1917,
+        "birthplace": {
+          "place": "Białystok",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.13,
+          "lng": 23.16
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Białystok",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.13,
+          "lng": 23.16,
+          "precision": "city"
+        },
+        "heritageNote": "Lithuanian-Jewish (Litvak) family of Białystok, then in the Russian Empire."
+      }
+    ]
+  },
+  {
+    "id": "steam-powered-printing-press",
+    "title": "Steam-powered cylinder printing press",
+    "year": 1814,
+    "yearLabel": "1814",
+    "category": "communication",
+    "summary": "Friedrich Koenig and Andreas Bauer built a steam-driven press with a rotating impression cylinder; The Times was printed on it in 1814 at over 1,000 sheets an hour, making cheap mass-circulation newspapers possible.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Friedrich Koenig",
+        "born": 1774,
+        "died": 1833,
+        "birthplace": {
+          "place": "Eisleben",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.53,
+          "lng": 11.55
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Eisleben",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.53,
+          "lng": 11.55,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Andreas Bauer",
+        "born": 1783,
+        "died": 1860,
+        "birthplace": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

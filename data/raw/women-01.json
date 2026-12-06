@@ -1,0 +1,1929 @@
+[
+  {
+    "id": "sophie-germain-theorem",
+    "title": "Sophie Germain's theorem on Fermat's Last Theorem",
+    "year": 1825,
+    "yearLabel": "1825",
+    "category": "mathematics",
+    "summary": "Showed that the first case of Fermat's Last Theorem holds for every prime exponent p for which 2p + 1 is also prime (now called Sophie Germain primes); the first general result on the problem, published by Legendre in 1825.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sophie Germain",
+        "born": 1776,
+        "died": 1831,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "elastic-plate-theory-germain",
+    "title": "Mathematical theory of vibrating elastic plates",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "physics",
+    "summary": "Her prize-winning memoir for the Paris Academy derived an equation for the vibrations of thin elastic plates, explaining Chladni's sand figures and helping found the mathematical theory of elasticity.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sophie Germain",
+        "born": 1776,
+        "died": 1831,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "polar-area-diagram-nightingale",
+    "title": "Polar area diagram ('coxcomb')",
+    "year": 1858,
+    "yearLabel": "1858",
+    "category": "mathematics",
+    "summary": "Nightingale's wedge-shaped charts of Crimean War deaths showed that most soldiers died of preventable disease rather than wounds, an early and influential use of statistical graphics to drive health reform.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Florence Nightingale",
+        "born": 1820,
+        "died": 1910,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Florence to English parents during a long tour of Europe."
+      }
+    ]
+  },
+  {
+    "id": "kovalevskaya-top",
+    "title": "Kovalevskaya top (integrable rigid-body rotation)",
+    "year": 1888,
+    "yearLabel": "1888",
+    "category": "physics",
+    "summary": "Found a new integrable case of a heavy rigid body spinning about a fixed point, the third after those of Euler and Lagrange; the work won the Paris Academy's Prix Bordin in 1888.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sofia Kovalevskaya",
+        "born": 1850,
+        "died": 1891,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "noetherian-rings-ideal-theory",
+    "title": "Ideal theory in rings (Noetherian rings)",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "mathematics",
+    "summary": "Her paper 'Idealtheorie in Ringbereichen' recast algebra around abstract rings satisfying the ascending chain condition, founding modern commutative ring theory and shaping abstract algebra.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emmy Noether",
+        "born": 1882,
+        "died": 1935,
+        "birthplace": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Erlangen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.6,
+          "lng": 11,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Erlangen; dismissed in 1933 and emigrated to the US."
+      }
+    ]
+  },
+  {
+    "id": "cartwright-littlewood-chaos",
+    "title": "Erratic solutions of forced nonlinear oscillators",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "mathematics",
+    "summary": "Studying the van der Pol equation behind radio and radar amplifiers, Cartwright and Littlewood proved that a periodically forced nonlinear oscillator can behave erratically, an early rigorous glimpse of chaos.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mary Cartwright",
+        "born": 1900,
+        "died": 1998,
+        "birthplace": {
+          "place": "Aynho, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.99,
+          "lng": -1.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Aynho, Northamptonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.99,
+          "lng": -1.24,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "J. E. Littlewood",
+        "born": 1885,
+        "died": 1977,
+        "birthplace": {
+          "place": "Rochester, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.39,
+          "lng": 0.51
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rochester, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.39,
+          "lng": 0.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "einstein-equations-cauchy-problem",
+    "title": "Well-posedness of Einstein's field equations",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "physics",
+    "summary": "Proved that Einstein's equations of general relativity have a unique local solution for suitable initial data, establishing the theory as a well-posed evolution problem and grounding numerical relativity.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yvonne Choquet-Bruhat",
+        "born": 1923,
+        "died": 2025,
+        "birthplace": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mrdp-theorem-hilberts-tenth",
+    "title": "Unsolvability of Hilbert's tenth problem (MRDP theorem)",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "mathematics",
+    "summary": "Showed that no algorithm can decide whether an arbitrary Diophantine equation has integer solutions; Matiyasevich completed in 1970 the approach built over two decades by Julia Robinson, Martin Davis and Hilary Putnam.",
+    "location": {
+      "place": "Leningrad (now Saint Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Julia Robinson",
+        "born": 1919,
+        "died": 1985,
+        "birthplace": {
+          "place": "St. Louis, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.63,
+          "lng": -90.2
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Yuri Matiyasevich",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Leningrad (now Saint Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.94,
+          "lng": 30.31
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Leningrad (now Saint Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.94,
+          "lng": 30.31,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Martin Davis",
+        "born": 1928,
+        "died": 2023,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Łódź",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.76,
+          "lng": 19.46,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Jewish immigrants from Łódź, Poland."
+      },
+      {
+        "name": "Hilary Putnam",
+        "born": 1926,
+        "died": 2016,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "principia-french-translation",
+    "title": "French translation and commentary of Newton's Principia",
+    "year": 1749,
+    "yearLabel": "1749 (published 1759)",
+    "category": "physics",
+    "summary": "Finished just before her death, du Châtelet's translation of Newton's Principia with an algebraic commentary brought Newtonian mechanics to French readers and remains the standard French edition.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Émilie du Châtelet",
+        "born": 1706,
+        "died": 1749,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "halley-comet-return-prediction",
+    "title": "Predicted 1759 return of Halley's comet",
+    "year": 1758,
+    "yearLabel": "1758",
+    "category": "astronomy",
+    "summary": "By months of hand calculation of Jupiter's and Saturn's pull, Clairaut, Lalande and Lepaute predicted the comet's 1759 perihelion to within about a month, a public triumph for Newtonian gravitation.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nicole-Reine Lepaute",
+        "born": 1723,
+        "died": 1788,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Alexis Clairaut",
+        "born": 1713,
+        "died": 1765,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jérôme Lalande",
+        "born": 1732,
+        "died": 1807,
+        "birthplace": {
+          "place": "Bourg-en-Bresse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.21,
+          "lng": 5.23
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bourg-en-Bresse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.21,
+          "lng": 5.23,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "comet-1702-maria-kirch",
+    "title": "Comet of 1702, first discovered by a woman",
+    "year": 1702,
+    "yearLabel": "1702",
+    "category": "astronomy",
+    "summary": "Maria Margaretha Kirch spotted comet C/1702 H1 from Berlin; it was first reported under her husband Gottfried's name, but she is recognised as the first woman to discover a comet.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Margaretha Kirch",
+        "born": 1670,
+        "died": 1720,
+        "birthplace": {
+          "place": "Panitzsch, near Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.35,
+          "lng": 12.54
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Panitzsch, near Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.35,
+          "lng": 12.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sunspot-butterfly-diagram",
+    "title": "Sunspot butterfly diagram",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "astronomy",
+    "summary": "Plotting sunspot latitudes over time, the Maunders showed that spots appear at mid-latitudes early in each 11-year cycle and drift toward the equator, the butterfly pattern still used to track solar cycles.",
+    "location": {
+      "place": "Royal Observatory, Greenwich",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.48,
+      "lng": 0
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Annie Maunder",
+        "born": 1868,
+        "died": 1947,
+        "birthplace": {
+          "place": "Strabane, County Tyrone",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.83,
+          "lng": -7.46
+        },
+        "ethnicity": "Northern Irish",
+        "heritage": {
+          "place": "Strabane, County Tyrone",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.83,
+          "lng": -7.46,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Edward Walter Maunder",
+        "born": 1851,
+        "died": 1928,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "galactic-centre-black-hole",
+    "title": "Supermassive black hole at the Galactic Centre",
+    "year": 1998,
+    "yearLabel": "1996–2002",
+    "category": "astronomy",
+    "summary": "Tracking stars orbiting the Milky Way's centre with infrared telescopes, teams led by Ghez and Genzel showed that a compact object of about four million solar masses, Sagittarius A*, must be a supermassive black hole.",
+    "location": {
+      "place": "W. M. Keck Observatory, Mauna Kea, Hawaii",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 19.83,
+      "lng": -155.47
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Andrea Ghez",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (Italian-Jewish paternal descent)",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        },
+        "heritageNote": "Father was born in Rome to a Jewish family with roots in Tunisia and Frankfurt."
+      },
+      {
+        "name": "Reinhard Genzel",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Bad Homburg vor der Höhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 8.62
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bad Homburg vor der Höhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.23,
+          "lng": 8.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "protactinium-231-discovery",
+    "title": "Protactinium-231",
+    "year": 1918,
+    "yearLabel": "1918",
+    "category": "chemistry",
+    "summary": "Meitner and Hahn isolated protactinium-231, the long-lived parent of actinium; a short-lived isotope of element 91 had been seen in 1913, but their find gave the element its name and a form that could be studied.",
+    "location": {
+      "place": "Berlin-Dahlem",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.46,
+      "lng": 13.29
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lise Meitner",
+        "born": 1878,
+        "died": 1968,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family; fled Nazi Germany for Sweden in 1938."
+      },
+      {
+        "name": "Otto Hahn",
+        "born": 1879,
+        "died": 1968,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "auger-meitner-effect",
+    "title": "Auger (Meitner–Auger) effect",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "physics",
+    "summary": "When an inner-shell vacancy in an atom is filled, the energy can eject a second electron; Meitner described the effect in 1922 and Pierre Auger independently in 1923, and it underpins Auger electron spectroscopy.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lise Meitner",
+        "born": 1878,
+        "died": 1968,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family; fled Nazi Germany for Sweden in 1938."
+      },
+      {
+        "name": "Pierre Auger",
+        "born": 1899,
+        "died": 1993,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rhenium-discovery",
+    "title": "Discovery of rhenium",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "chemistry",
+    "summary": "With X-ray spectroscopist Otto Berg, the Noddacks detected element 75 in platinum ore and columbite; named after the Rhine, rhenium was the last stable element to be discovered.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ida Noddack",
+        "born": 1896,
+        "died": 1978,
+        "birthplace": {
+          "place": "Lackhausen (now part of Wesel)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.67,
+          "lng": 6.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lackhausen (now part of Wesel)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.67,
+          "lng": 6.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Walter Noddack",
+        "born": 1893,
+        "died": 1960,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nuclear-shell-model",
+    "title": "Nuclear shell model",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "physics",
+    "summary": "Explained the 'magic numbers' of protons and neutrons that make some nuclei unusually stable by arranging nucleons in shells with strong spin–orbit coupling; Goeppert Mayer and Jensen shared the 1963 Nobel Prize.",
+    "location": {
+      "place": "Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Maria Goeppert Mayer",
+        "born": 1906,
+        "died": 1972,
+        "birthplace": {
+          "place": "Kattowitz (now Katowice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.26,
+          "lng": 19.02
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Kattowitz (now Katowice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.26,
+          "lng": 19.02,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a German academic family in then-German Kattowitz; emigrated to the US in 1930."
+      },
+      {
+        "name": "J. Hans D. Jensen",
+        "born": 1907,
+        "died": 1973,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "two-photon-absorption-theory",
+    "title": "Theory of two-photon absorption",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "physics",
+    "summary": "Her doctoral thesis predicted that an atom can absorb two photons at once; confirmed after the laser was invented, the effect underlies two-photon microscopy, and its unit, the GM, is named after her.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Goeppert Mayer",
+        "born": 1906,
+        "died": 1972,
+        "birthplace": {
+          "place": "Kattowitz (now Katowice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.26,
+          "lng": 19.02
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Kattowitz (now Katowice)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.26,
+          "lng": 19.02,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a German academic family in then-German Kattowitz; emigrated to the US in 1930."
+      }
+    ]
+  },
+  {
+    "id": "nuclear-emulsion-disintegration-stars",
+    "title": "Nuclear emulsion and cosmic-ray 'disintegration stars'",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "physics",
+    "summary": "Blau and Wambacher developed photographic emulsions that record the tracks of charged particles and found 'stars' of tracks left by cosmic rays shattering nuclei; the method later revealed the pion.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marietta Blau",
+        "born": 1894,
+        "died": 1970,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family; forced to emigrate in 1938."
+      },
+      {
+        "name": "Hertha Wambacher",
+        "born": 1903,
+        "died": 1950,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electric-arc-ayrton",
+    "title": "Explanation of the hissing electric arc",
+    "year": 1899,
+    "yearLabel": "1899–1902",
+    "category": "physics",
+    "summary": "Showed that the hiss and flicker of carbon arc lamps came from oxygen reaching the electrodes and set out the arc's voltage–current laws; she was the first woman to read a paper to the Institution of Electrical Engineers.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hertha Ayrton",
+        "born": 1854,
+        "died": 1923,
+        "birthplace": {
+          "place": "Portsea, Hampshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.8,
+          "lng": -1.1
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Daughter of Levi Marks, a Polish-Jewish watchmaker who settled in Portsea."
+      }
+    ]
+  },
+  {
+    "id": "pockels-surface-trough",
+    "title": "Surface film trough",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "physics",
+    "summary": "Working at home, Pockels built a sliding-barrier trough to measure the surface tension of contaminated water; published in Nature through Lord Rayleigh, it founded the study of surface films and led to the Langmuir trough.",
+    "location": {
+      "place": "Braunschweig",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.27,
+      "lng": 10.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Agnes Pockels",
+        "born": 1862,
+        "died": 1935,
+        "birthplace": {
+          "place": "Venice",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.44,
+          "lng": 12.33
+        },
+        "ethnicity": "German-Austrian",
+        "heritage": {
+          "place": "Austria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.52,
+          "lng": 14.55,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Austrian-ruled Venice to an Austrian army captain; the family settled in Braunschweig in 1871."
+      }
+    ]
+  },
+  {
+    "id": "non-reflective-glass",
+    "title": "Non-reflective ('invisible') glass",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "engineering",
+    "summary": "Blodgett built up films of barium stearate one molecule thick so that reflections cancel by interference, the first anti-reflective coating for glass, later used on camera lenses, eyeglasses and periscopes.",
+    "location": {
+      "place": "General Electric Research Laboratory, Schenectady, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.81,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Katharine Burr Blodgett",
+        "born": 1898,
+        "died": 1979,
+        "birthplace": {
+          "place": "Schenectady, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.81,
+          "lng": -73.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "gas-chromatography-cremer",
+    "title": "Gas chromatography",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "chemistry",
+    "summary": "Cremer devised gas–solid chromatography, separating gases as they pass through an adsorbent column; wartime chaos delayed publication, and with Martin and James's gas–liquid method it became a core analytical technique.",
+    "location": {
+      "place": "Innsbruck",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.27,
+      "lng": 11.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Erika Cremer",
+        "born": 1900,
+        "died": 1996,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "planar-benzene-ring-lonsdale",
+    "title": "X-ray proof that the benzene ring is flat",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "chemistry",
+    "summary": "Lonsdale's X-ray analysis of hexamethylbenzene crystals showed that the benzene ring is flat and hexagonal, the first direct determination of the shape of an aromatic ring.",
+    "location": {
+      "place": "Leeds",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.8,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kathleen Lonsdale",
+        "born": 1903,
+        "died": 1971,
+        "birthplace": {
+          "place": "Newbridge, County Kildare",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.18,
+          "lng": -6.8
+        },
+        "ethnicity": "British",
+        "heritage": {
+          "place": "Great Britain",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54,
+          "lng": -2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Ireland to a British family with a Scottish mother; they moved to England in 1908."
+      }
+    ]
+  },
+  {
+    "id": "penicillin-structure",
+    "title": "Molecular structure of penicillin",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "chemistry",
+    "summary": "Using X-ray crystallography, Hodgkin and Barbara Low determined penicillin's structure and its unusual beta-lactam ring, guiding the later development of semi-synthetic antibiotics.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dorothy Crowfoot Hodgkin",
+        "born": 1910,
+        "died": 1994,
+        "birthplace": {
+          "place": "Cairo",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.04,
+          "lng": 31.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Cairo to English parents working in Egypt."
+      },
+      {
+        "name": "Barbara Low",
+        "born": 1920,
+        "died": 2019,
+        "birthplace": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "insulin-crystal-structure",
+    "title": "Three-dimensional structure of insulin",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "chemistry",
+    "summary": "After some 35 years of effort, Hodgkin's Oxford group solved the X-ray crystal structure of insulin, the most complex of her structures, informing later work on insulin and diabetes treatment.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dorothy Crowfoot Hodgkin",
+        "born": 1910,
+        "died": 1994,
+        "birthplace": {
+          "place": "Cairo",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.04,
+          "lng": 31.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Cairo to English parents working in Egypt."
+      }
+    ]
+  },
+  {
+    "id": "tobacco-mosaic-virus-structure",
+    "title": "Structure of tobacco mosaic virus",
+    "year": 1956,
+    "yearLabel": "1955–1958",
+    "category": "biology",
+    "summary": "Franklin's X-ray studies at Birkbeck showed that tobacco mosaic virus is a hollow helical rod of protein subunits with its RNA wound inside; with Aaron Klug this founded the structural biology of viruses.",
+    "location": {
+      "place": "Birkbeck College, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Rosalind Franklin",
+        "born": 1920,
+        "died": 1958,
+        "birthplace": {
+          "place": "Notting Hill, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.2
+        },
+        "ethnicity": "Ashkenazi Jewish (Anglo-Jewish)",
+        "heritage": {
+          "place": "Notting Hill, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.2,
+          "precision": "city"
+        },
+        "heritageNote": "From a long-established Anglo-Jewish family in London."
+      },
+      {
+        "name": "Aaron Klug",
+        "born": 1926,
+        "died": 2018,
+        "birthplace": {
+          "place": "Želva",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.22,
+          "lng": 25.1
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Želva",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.22,
+          "lng": 25.1,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Lithuania that moved to South Africa when he was two."
+      }
+    ]
+  },
+  {
+    "id": "carbon-nanotube-electronic-structure",
+    "title": "Electronic structure of carbon nanotubes",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "physics",
+    "summary": "Dresselhaus and colleagues predicted that a carbon nanotube is metallic or semiconducting depending on how its graphene sheet is rolled, a guiding result for nanotube electronics.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mildred Dresselhaus",
+        "born": 1930,
+        "died": 2017,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Daughter of Jewish immigrants from Poland."
+      }
+    ]
+  },
+  {
+    "id": "ocean-floor-map-tharp-heezen",
+    "title": "Mapping the Mid-Atlantic Ridge rift and ocean floor",
+    "year": 1957,
+    "yearLabel": "1952–1957",
+    "category": "physics",
+    "summary": "Plotting echo soundings, Tharp found a rift valley running along the Mid-Atlantic Ridge and with Heezen mapped the ocean floor, evidence that helped win acceptance for continental drift and plate tectonics.",
+    "location": {
+      "place": "Lamont Geological Observatory, Palisades, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41,
+      "lng": -73.91
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marie Tharp",
+        "born": 1920,
+        "died": 2006,
+        "birthplace": {
+          "place": "Ypsilanti, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.24,
+          "lng": -83.61
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Bruce Heezen",
+        "born": 1924,
+        "died": 1977,
+        "birthplace": {
+          "place": "Vinton, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.17,
+          "lng": -92.02
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "assembly-language-booth",
+    "title": "Assembly language",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "computing",
+    "summary": "Kathleen Booth devised the first assembly language, a symbolic notation for machine instructions, for the ARC computer built with Andrew Booth at Birkbeck; assemblers became the standard bridge between programmers and hardware.",
+    "location": {
+      "place": "Birkbeck College, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kathleen Booth",
+        "born": 1922,
+        "died": 2022,
+        "birthplace": {
+          "place": "Stourbridge, Worcestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -2.15
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Stourbridge, Worcestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -2.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eniac-monte-carlo-stored-program",
+    "title": "Monte Carlo code on the converted ENIAC",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "computing",
+    "summary": "Klára Dán von Neumann wrote and ran the Monte Carlo neutron-diffusion code on the reconfigured ENIAC, one of the first programs in the modern stored-program style ever executed.",
+    "location": {
+      "place": "Aberdeen Proving Ground, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.47,
+      "lng": -76.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Klára Dán von Neumann",
+        "born": 1911,
+        "died": 1963,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Budapest Jewish family; emigrated to the US in 1938."
+      }
+    ]
+  },
+  {
+    "id": "address-programming-language",
+    "title": "Address programming language",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "computing",
+    "summary": "Yushchenko's Address language for Soviet Ukrainian computers introduced indirect addressing, an early form of pointers, and was one of the first high-level programming languages.",
+    "location": {
+      "place": "Kyiv",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 50.45,
+      "lng": 30.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kateryna Yushchenko",
+        "born": 1919,
+        "died": 2001,
+        "birthplace": {
+          "place": "Chyhyryn",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.08,
+          "lng": 32.66
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Chyhyryn",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.08,
+          "lng": 32.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "flow-matic",
+    "title": "FLOW-MATIC, English-like business language",
+    "year": 1955,
+    "yearLabel": "1955–1959",
+    "category": "computing",
+    "summary": "Hopper's team at Remington Rand built FLOW-MATIC, the first programming language to use English-like statements for data processing; it was the main model for COBOL.",
+    "location": {
+      "place": "Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Grace Hopper",
+        "born": 1906,
+        "died": 1992,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (Scottish & Dutch descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal Murray line of Scottish descent; mother's Van Horne line Dutch."
+      }
+    ]
+  },
+  {
+    "id": "control-flow-analysis-allen",
+    "title": "Control-flow analysis for optimizing compilers",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "computing",
+    "summary": "Allen's work on control-flow analysis and program optimization at IBM laid the foundations of modern optimizing compilers and automatic parallelization; she was the first woman to win the Turing Award.",
+    "location": {
+      "place": "Yorktown Heights, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.27,
+      "lng": -73.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frances E. Allen",
+        "born": 1932,
+        "died": 2020,
+        "birthplace": {
+          "place": "Peru, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.58,
+          "lng": -73.53
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "clu-abstract-data-types",
+    "title": "Abstract data types and the CLU language",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "computing",
+    "summary": "Liskov formalised abstract data types and built CLU, which introduced data abstraction, iterators and structured exception handling, ideas central to later object-oriented languages.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Barbara Liskov",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "inverse-document-frequency",
+    "title": "Inverse document frequency (IDF)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "computing",
+    "summary": "Spärck Jones proposed weighting search terms by how rarely they occur across a collection; combined with term frequency as TF-IDF, it became a cornerstone of search engines.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karen Spärck Jones",
+        "born": 1935,
+        "died": 2007,
+        "birthplace": {
+          "place": "Huddersfield, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.65,
+          "lng": -1.78
+        },
+        "ethnicity": "British (Norwegian mother)",
+        "heritage": {
+          "place": "Huddersfield, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.65,
+          "lng": -1.78,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Yorkshire to Owen Jones, a chemistry lecturer, and Ida Spärck, from Norway."
+      }
+    ]
+  },
+  {
+    "id": "spanning-tree-protocol",
+    "title": "Spanning Tree Protocol",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "communication",
+    "summary": "Perlman's algorithm lets Ethernet bridges automatically build a loop-free path through a network and route around failures, making large self-configuring local area networks practical.",
+    "location": {
+      "place": "Digital Equipment Corporation, Maynard, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.43,
+      "lng": -71.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Radia Perlman",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Portsmouth, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.84,
+          "lng": -76.3
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "data-secretary-word-processor",
+    "title": "Data Secretary electronic word processor",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "computing",
+    "summary": "Berezin's Redactron Data Secretary was one of the first dedicated electronic word processors, letting typists edit and store text before printing and paving the way for office computing.",
+    "location": {
+      "place": "Hauppauge, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.83,
+      "lng": -73.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Evelyn Berezin",
+        "born": 1925,
+        "died": 2018,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Daughter of Jewish immigrants from the Russian Empire; specific town not documented."
+      }
+    ]
+  },
+  {
+    "id": "apollo-flight-software",
+    "title": "Apollo on-board flight software",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "computing",
+    "summary": "Hamilton led the MIT team that wrote the Apollo guidance computer's on-board flight software, whose priority scheduling shed low-priority tasks during Apollo 11's landing alarms; she popularised the term 'software engineering'.",
+    "location": {
+      "place": "MIT Instrumentation Laboratory, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Margaret Hamilton",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Paoli, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.56,
+          "lng": -86.47
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "atlas-of-protein-sequence",
+    "title": "Atlas of Protein Sequence and Structure",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "computing",
+    "summary": "Dayhoff compiled the first comprehensive database of protein sequences, introduced the one-letter amino-acid code and built substitution matrices for comparing sequences, founding bioinformatics.",
+    "location": {
+      "place": "Silver Spring, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -77.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Margaret Oakley Dayhoff",
+        "born": 1925,
+        "died": 1983,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  }
+]

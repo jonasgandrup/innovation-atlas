@@ -1,0 +1,581 @@
+[
+  {
+    "id": "dong-son-bronze-drums",
+    "title": "Đông Sơn bronze drums",
+    "year": -600,
+    "yearLabel": "c. 600 BCE – 300 CE",
+    "category": "engineering",
+    "summary": "Bronze-casters of the Đông Sơn culture in the Red and Ma river valleys made large cast-bronze kettle drums decorated with boats, birds, dancers and star motifs; traded across Southeast Asia, they are masterpieces of prehistoric metal casting.",
+    "location": { "place": "Đông Sơn, Thanh Hóa", "country": "Vietnam", "iso2": "VN", "lat": 19.8, "lng": 105.77 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Đông Sơn culture",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Lạc Việt (Đông Sơn culture)",
+        "heritage": { "place": "Red and Ma river valleys, northern Vietnam", "country": "Vietnam", "iso2": "VN", "lat": 19.8, "lng": 105.77, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "khmer-script",
+    "title": "Khmer script",
+    "year": 611,
+    "yearLabel": "611 CE (earliest dated inscription)",
+    "category": "communication",
+    "summary": "Adapting a southern Indian Brahmi-derived script, the Khmer began writing their own Austroasiatic language; the oldest dated Khmer inscription, from Angkor Borei, is from 611 CE. The script later gave rise to the Thai and Lao alphabets.",
+    "location": { "place": "Angkor Borei, Takeo", "country": "Cambodia", "iso2": "KH", "lat": 10.99, "lng": 104.98 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Angkorian Khmer",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Khmer",
+        "heritage": { "place": "Lower Mekong (pre-Angkorian Khmer lands)", "country": "Cambodia", "iso2": "KH", "lat": 10.99, "lng": 104.98, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "subak-irrigation",
+    "title": "Subak cooperative irrigation",
+    "year": 1000,
+    "yearLabel": "c. 9th–11th century",
+    "category": "agriculture",
+    "summary": "Balinese rice farmers organised subak associations that share water from canals and tunnels through a network of water temples, coordinating planting and fallow periods to control pests; the system still waters Bali's rice terraces.",
+    "location": { "place": "Jatiluwih, Tabanan, Bali", "country": "Indonesia", "iso2": "ID", "lat": -8.37, "lng": 115.13 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Balinese rice farmers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Balinese",
+        "heritage": { "place": "Bali", "country": "Indonesia", "iso2": "ID", "lat": -8.34, "lng": 115.09, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "tempe-fermented-soybean",
+    "title": "Tempe (mould-fermented soybean cake)",
+    "year": 1815,
+    "yearLabel": "in use by c. 1815 (probably older)",
+    "category": "everyday",
+    "summary": "Javanese cooks learned to bind cooked soybeans into firm cakes by fermenting them with Rhizopus moulds, a cheap, protein-rich food; tempe is first recorded in the Serat Centhini of the early 1800s and is now eaten worldwide.",
+    "location": { "place": "Central Java", "country": "Indonesia", "iso2": "ID", "lat": -7.15, "lng": 110.14 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Javanese",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Javanese",
+        "heritage": { "place": "Central Java", "country": "Indonesia", "iso2": "ID", "lat": -7.15, "lng": 110.14, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "flores-mass-produced-yo-yo",
+    "title": "Mass-produced yo-yo",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "everyday",
+    "summary": "Filipino immigrant Pedro Flores founded the first US yo-yo factory in Santa Barbara, selling wooden yo-yos whose string looped around the axle so they could spin ('sleep') at its end; his promotions sparked the first yo-yo craze.",
+    "location": { "place": "Santa Barbara, California", "country": "United States", "iso2": "US", "lat": 34.42, "lng": -119.7 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pedro Flores",
+        "born": 1896, "died": 1964,
+        "birthplace": { "place": "Vintar, Ilocos Norte", "country": "Philippines", "iso2": "PH", "lat": 18.23, "lng": 120.65 },
+        "ethnicity": "Filipino (Ilocano)",
+        "heritage": { "place": "Vintar, Ilocos Norte", "country": "Philippines", "iso2": "PH", "lat": 18.23, "lng": 120.65, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "banana-ketchup",
+    "title": "Banana ketchup",
+    "year": 1935,
+    "yearLabel": "1930s",
+    "category": "everyday",
+    "summary": "Food technologist María Orosa, working to cut the Philippines' dependence on imports, developed a ketchup made from abundant bananas instead of tomatoes; mass-produced from 1942, it became a Filipino staple. She also made rice-bran wafers against beriberi.",
+    "location": { "place": "Manila", "country": "Philippines", "iso2": "PH", "lat": 14.6, "lng": 120.98 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "María Orosa",
+        "born": 1893, "died": 1945,
+        "birthplace": { "place": "Taal, Batangas", "country": "Philippines", "iso2": "PH", "lat": 13.88, "lng": 120.92 },
+        "ethnicity": "Filipino (Tagalog)",
+        "heritage": { "place": "Taal, Batangas", "country": "Philippines", "iso2": "PH", "lat": 13.88, "lng": 120.92, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "planned-liver-resection-ton-that-tung",
+    "title": "Planned liver resection (Tôn Thất Tùng method)",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "medicine",
+    "summary": "Building on his mapping of the liver's internal blood vessels, surgeon Tôn Thất Tùng in Hanoi developed a fast resection technique, crushing liver tissue with the fingers and tying vessels inside the liver, which cut bleeding and operating time.",
+    "location": { "place": "Việt Đức Hospital, Hanoi", "country": "Vietnam", "iso2": "VN", "lat": 21.03, "lng": 105.85 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tôn Thất Tùng",
+        "born": 1912, "died": 1982,
+        "birthplace": { "place": "Thanh Hóa", "country": "Vietnam", "iso2": "VN", "lat": 19.81, "lng": 105.78 },
+        "ethnicity": "Vietnamese (Kinh)",
+        "heritage": { "place": "Thanh Hóa", "country": "Vietnam", "iso2": "VN", "lat": 19.81, "lng": 105.78, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "tuy-cutting-plane-global-optimisation",
+    "title": "Tuy's cutting-plane method (global optimisation)",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "mathematics",
+    "summary": "Hoàng Tụy introduced a cutting-plane technique for minimising concave functions over polyhedra, one of the first methods to find a global rather than merely local optimum; it helped found the field of global optimisation.",
+    "location": { "place": "Hanoi", "country": "Vietnam", "iso2": "VN", "lat": 21.03, "lng": 105.85 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hoàng Tụy",
+        "born": 1927, "died": 2019,
+        "birthplace": { "place": "Điện Bàn, Quảng Nam", "country": "Vietnam", "iso2": "VN", "lat": 15.89, "lng": 108.25 },
+        "ethnicity": "Vietnamese (Kinh)",
+        "heritage": { "place": "Điện Bàn, Quảng Nam", "country": "Vietnam", "iso2": "VN", "lat": 15.89, "lng": 108.25, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "aryabhata-satellite",
+    "title": "Aryabhata, India's first satellite",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "astronomy",
+    "summary": "Built in Bangalore by a team led by U. R. Rao and launched on a Soviet rocket on 19 April 1975, the 360-kg Aryabhata carried X-ray astronomy, solar and ionospheric experiments and gave India its first satellite engineering experience.",
+    "location": { "place": "ISRO Satellite Centre, Peenya, Bangalore", "country": "India", "iso2": "IN", "lat": 13.03, "lng": 77.52 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "U. R. Rao",
+        "born": 1932, "died": 2017,
+        "birthplace": { "place": "Adamaru, Udupi district, Karnataka", "country": "India", "iso2": "IN", "lat": 13.34, "lng": 74.75 },
+        "ethnicity": "Kannadiga",
+        "heritage": { "place": "Udupi district, Karnataka", "country": "India", "iso2": "IN", "lat": 13.34, "lng": 74.75, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "slv-3-rohini-launch",
+    "title": "SLV-3, India's first satellite launch vehicle",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "astronomy",
+    "summary": "Led by project director A. P. J. Abdul Kalam, the four-stage solid-fuel SLV-3 placed the Rohini satellite in orbit from Sriharikota on 18 July 1980, making India one of the few nations able to launch satellites on its own rockets.",
+    "location": { "place": "Sriharikota, Andhra Pradesh", "country": "India", "iso2": "IN", "lat": 13.72, "lng": 80.23 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "A. P. J. Abdul Kalam",
+        "born": 1931, "died": 2015,
+        "birthplace": { "place": "Rameswaram, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 9.29, "lng": 79.31 },
+        "ethnicity": "Tamil (Muslim)",
+        "heritage": { "place": "Rameswaram, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 9.29, "lng": 79.31, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "conotoxins",
+    "title": "Conotoxins (cone-snail venom peptides)",
+    "year": 1981,
+    "yearLabel": "late 1970s–1981",
+    "category": "biology",
+    "summary": "Lourdes Cruz and Baldomero Olivera, starting with scant equipment in Manila, showed that cone-snail venoms are cocktails of small peptides that each block specific nerve channels; conotoxins became research tools and the source of the painkiller ziconotide.",
+    "location": { "place": "University of the Philippines, Manila", "country": "Philippines", "iso2": "PH", "lat": 14.58, "lng": 120.98 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lourdes J. Cruz",
+        "born": 1942, "died": null,
+        "birthplace": { "place": "Tanza, Cavite", "country": "Philippines", "iso2": "PH", "lat": 14.39, "lng": 120.85 },
+        "ethnicity": "Filipino (Tagalog)",
+        "heritage": { "place": "Tanza, Cavite", "country": "Philippines", "iso2": "PH", "lat": 14.39, "lng": 120.85, "precision": "city" }
+      },
+      {
+        "name": "Baldomero M. Olivera",
+        "born": 1941, "died": null,
+        "birthplace": null,
+        "ethnicity": "Filipino",
+        "heritage": { "place": "Philippines", "country": "Philippines", "iso2": "PH", "lat": 12.88, "lng": 121.77, "precision": "country" },
+        "heritageNote": "Filipino biochemist raised in the Philippines; exact birthplace not confirmed."
+      }
+    ]
+  },
+  {
+    "id": "ashtekar-variables",
+    "title": "Ashtekar variables",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "physics",
+    "summary": "Abhay Ashtekar recast general relativity in new variables resembling those of gauge theories, greatly simplifying Einstein's equations; the reformulation became the foundation of loop quantum gravity.",
+    "location": { "place": "Syracuse University, New York", "country": "United States", "iso2": "US", "lat": 43.04, "lng": -76.14 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abhay Ashtekar",
+        "born": 1949, "died": null,
+        "birthplace": { "place": "Shirpur, Maharashtra", "country": "India", "iso2": "IN", "lat": 21.35, "lng": 74.88 },
+        "ethnicity": "Marathi",
+        "heritage": { "place": "Shirpur, Maharashtra", "country": "India", "iso2": "IN", "lat": 21.35, "lng": 74.88, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "noise-cancelling-headset-bose",
+    "title": "Active noise-cancelling headset",
+    "year": 1986,
+    "yearLabel": "1978–89",
+    "category": "everyday",
+    "summary": "Amar Bose's team built headsets whose microphones and electronics generate 'anti-noise'; prototypes protected the Voyager crew on its 1986 non-stop flight around the world, and an aviation headset went on sale in 1989. Earlier patents had set out the principle.",
+    "location": { "place": "Framingham, Massachusetts", "country": "United States", "iso2": "US", "lat": 42.28, "lng": -71.42 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Amar Bose",
+        "born": 1929, "died": 2013,
+        "birthplace": { "place": "Philadelphia, Pennsylvania", "country": "United States", "iso2": "US", "lat": 39.95, "lng": -75.17 },
+        "ethnicity": "Bengali-American",
+        "heritage": { "place": "Bengal (paternal homeland)", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36, "precision": "region" },
+        "heritageNote": "Father was a Bengali emigrant from British India; mother was American of European descent."
+      }
+    ]
+  },
+  {
+    "id": "sosrobahu-flyover-technique",
+    "title": "Sosrobahu flyover construction technique",
+    "year": 1988,
+    "yearLabel": "1988",
+    "category": "engineering",
+    "summary": "Tjokorda Raka Sukawati devised a way to cast flyover pier heads parallel to the road below, then float each on oil-filled hydraulic pads and swivel it 90° into place, avoiding traffic closures; first used in Jakarta, it was later used in Manila.",
+    "location": { "place": "Cawang, Jakarta", "country": "Indonesia", "iso2": "ID", "lat": -6.24, "lng": 106.87 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tjokorda Raka Sukawati",
+        "born": 1931, "died": 2014,
+        "birthplace": { "place": "Ubud, Bali", "country": "Indonesia", "iso2": "ID", "lat": -8.51, "lng": 115.26 },
+        "ethnicity": "Balinese",
+        "heritage": { "place": "Ubud, Bali", "country": "Indonesia", "iso2": "ID", "lat": -8.51, "lng": 115.26, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "centchroman-saheli",
+    "title": "Centchroman (Saheli), non-steroidal contraceptive pill",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "medicine",
+    "summary": "A Central Drug Research Institute team led by Nitya Anand developed centchroman (ormeloxifene), a weekly oral contraceptive that acts as a selective oestrogen-receptor modulator rather than a hormone; it was approved in India in 1990.",
+    "location": { "place": "Central Drug Research Institute, Lucknow", "country": "India", "iso2": "IN", "lat": 26.85, "lng": 80.95 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nitya Anand",
+        "born": 1925, "died": 2024,
+        "birthplace": { "place": "Lyallpur (now Faisalabad), Punjab", "country": "Pakistan", "iso2": "PK", "lat": 31.42, "lng": 73.08 },
+        "ethnicity": "Punjabi",
+        "heritage": { "place": "Lyallpur (now Faisalabad), Punjab", "country": "Pakistan", "iso2": "PK", "lat": 31.42, "lng": 73.08, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "param-8000-supercomputer",
+    "title": "PARAM 8000 supercomputer",
+    "year": 1991,
+    "yearLabel": "1991",
+    "category": "computing",
+    "summary": "After the US restricted supercomputer exports to India, the Centre for Development of Advanced Computing under Vijay Bhatkar built PARAM 8000, a parallel machine of transputer nodes and India's first indigenous supercomputer.",
+    "location": { "place": "C-DAC, Pune", "country": "India", "iso2": "IN", "lat": 18.52, "lng": 73.86 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vijay Bhatkar",
+        "born": 1946, "died": null,
+        "birthplace": { "place": "Muramba, Akola district, Maharashtra", "country": "India", "iso2": "IN", "lat": 20.7, "lng": 77.0 },
+        "ethnicity": "Marathi",
+        "heritage": { "place": "Akola district, Maharashtra", "country": "India", "iso2": "IN", "lat": 20.7, "lng": 77.0, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "mimo-spatial-multiplexing",
+    "title": "MIMO spatial multiplexing",
+    "year": 1992,
+    "yearLabel": "1992–94",
+    "category": "communication",
+    "summary": "Arogyaswami Paulraj and Thomas Kailath at Stanford patented sending several independent data streams at once on the same frequency through multiple antennas; this MIMO technique now underpins Wi-Fi, 4G and 5G.",
+    "location": { "place": "Stanford University, California", "country": "United States", "iso2": "US", "lat": 37.43, "lng": -122.17 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arogyaswami Paulraj",
+        "born": 1944, "died": null,
+        "birthplace": { "place": "Pollachi, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 10.66, "lng": 77.01 },
+        "ethnicity": "Tamil",
+        "heritage": { "place": "Pollachi, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 10.66, "lng": 77.01, "precision": "city" }
+      },
+      {
+        "name": "Thomas Kailath",
+        "born": 1935, "died": null,
+        "birthplace": { "place": "Pune", "country": "India", "iso2": "IN", "lat": 18.52, "lng": 73.86 },
+        "ethnicity": "Malayali (Syrian Christian)",
+        "heritage": { "place": "Kerala", "country": "India", "iso2": "IN", "lat": 10.85, "lng": 76.27, "precision": "region" },
+        "heritageNote": "Born in Pune to a Malayali Syrian Christian family from Kerala."
+      }
+    ]
+  },
+  {
+    "id": "chaipattana-aerator",
+    "title": "Chaipattana low-speed surface aerator",
+    "year": 1993,
+    "yearLabel": "1989–93",
+    "category": "engineering",
+    "summary": "King Bhumibol Adulyadej designed a paddle-wheel aerator that churns and oxygenates polluted water at low speed to treat wastewater in Thailand's canals and ponds; its 1993 Thai patent is described as the first granted to a reigning monarch.",
+    "location": { "place": "Chitralada Palace, Bangkok", "country": "Thailand", "iso2": "TH", "lat": 13.77, "lng": 100.52 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bhumibol Adulyadej",
+        "born": 1927, "died": 2016,
+        "birthplace": { "place": "Cambridge, Massachusetts", "country": "United States", "iso2": "US", "lat": 42.37, "lng": -71.11 },
+        "ethnicity": "Thai",
+        "heritage": { "place": "Bangkok", "country": "Thailand", "iso2": "TH", "lat": 13.76, "lng": 100.5, "precision": "city" },
+        "heritageNote": "Born in the US while his father, a Thai prince, studied at Harvard."
+      }
+    ]
+  },
+  {
+    "id": "uv-waterworks",
+    "title": "UV Waterworks drinking-water disinfection",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "engineering",
+    "summary": "After a cholera epidemic in India and Bangladesh, Ashok Gadgil designed a cheap, gravity-fed unit that kills pathogens in drinking water with an ultraviolet lamp hung above the flowing water, using little power; it was licensed for village water systems.",
+    "location": { "place": "Lawrence Berkeley National Laboratory, California", "country": "United States", "iso2": "US", "lat": 37.88, "lng": -122.25 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ashok Gadgil",
+        "born": 1950, "died": null,
+        "birthplace": { "place": "Bombay (now Mumbai)", "country": "India", "iso2": "IN", "lat": 19.08, "lng": 72.88 },
+        "ethnicity": "Marathi",
+        "heritage": { "place": "Bombay (now Mumbai)", "country": "India", "iso2": "IN", "lat": 19.08, "lng": 72.88, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "low-cost-small-incision-cataract-surgery",
+    "title": "Low-cost sutureless small-incision cataract surgery",
+    "year": 1995,
+    "yearLabel": "1990s",
+    "category": "medicine",
+    "summary": "Nepali ophthalmologist Sanduk Ruit refined a fast sutureless small-incision method of removing cataracts and implanting lenses, while his Tilganga institute made intraocular lenses for a few dollars each, enabling mass eye camps in remote areas.",
+    "location": { "place": "Tilganga Institute of Ophthalmology, Kathmandu", "country": "Nepal", "iso2": "NP", "lat": 27.71, "lng": 85.35 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sanduk Ruit",
+        "born": 1954, "died": null,
+        "birthplace": { "place": "Olangchung Gola, Taplejung", "country": "Nepal", "iso2": "NP", "lat": 27.68, "lng": 87.78 },
+        "ethnicity": "Nepali",
+        "heritage": { "place": "Olangchung Gola, Taplejung", "country": "Nepal", "iso2": "NP", "lat": 27.68, "lng": 87.78, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "grovers-algorithm",
+    "title": "Grover's quantum search algorithm",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "computing",
+    "summary": "Lov Grover at Bell Labs showed that a quantum computer can find a marked item among N unsorted possibilities in about √N steps instead of N; its technique, amplitude amplification, is a core tool of quantum algorithms.",
+    "location": { "place": "Bell Labs, Murray Hill, New Jersey", "country": "United States", "iso2": "US", "lat": 40.68, "lng": -74.4 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lov Grover",
+        "born": 1961, "died": null,
+        "birthplace": { "place": "Meerut, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 28.98, "lng": 77.71 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Meerut, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 28.98, "lng": 77.71, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hotmail-webmail",
+    "title": "Hotmail web-based email",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "communication",
+    "summary": "Sabeer Bhatia and Jack Smith launched Hotmail, one of the first free email services used entirely through a web browser; it signed up millions of users within about a year and a half and was bought by Microsoft in 1997.",
+    "location": { "place": "Sunnyvale, California", "country": "United States", "iso2": "US", "lat": 37.37, "lng": -122.04 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sabeer Bhatia",
+        "born": 1968, "died": null,
+        "birthplace": { "place": "Chandigarh", "country": "India", "iso2": "IN", "lat": 30.73, "lng": 76.78 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Chandigarh", "country": "India", "iso2": "IN", "lat": 30.73, "lng": 76.78, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "nipah-virus",
+    "title": "Nipah virus",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "medicine",
+    "summary": "During a deadly encephalitis outbreak among Malaysian pig farmers, Chua Kaw Bing at the University of Malaya, working with Lam Sai Kit's team, isolated an unknown paramyxovirus from a patient's spinal fluid; it was named after Sungai Nipah village.",
+    "location": { "place": "University of Malaya, Kuala Lumpur", "country": "Malaysia", "iso2": "MY", "lat": 3.12, "lng": 101.65 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chua Kaw Bing",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Malaysian Chinese",
+        "heritage": { "place": "China", "country": "China", "iso2": "CN", "lat": 35.86, "lng": 104.2, "precision": "country" },
+        "heritageNote": "Malaysian of Chinese descent; birthplace and ancestral home in China not documented."
+      },
+      {
+        "name": "Lam Sai Kit",
+        "born": 1938, "died": null,
+        "birthplace": { "place": "Ipoh, Perak", "country": "Malaysia", "iso2": "MY", "lat": 4.6, "lng": 101.08 },
+        "ethnicity": "Malaysian Chinese",
+        "heritage": { "place": "China", "country": "China", "iso2": "CN", "lat": 35.86, "lng": 104.2, "precision": "country" },
+        "heritageNote": "Born in Malaya to a Chinese family; ancestral home in China not documented."
+      }
+    ]
+  },
+  {
+    "id": "sono-arsenic-filter",
+    "title": "SONO arsenic filter",
+    "year": 2001,
+    "yearLabel": "c. 2000–2006",
+    "category": "engineering",
+    "summary": "Chemist Abul Hussam developed a cheap household filter of sand, brick chips and a composite iron matrix that removes arsenic from Bangladesh's contaminated tube-well water; tens of thousands were installed and it won the 2007 Grainger Challenge Prize.",
+    "location": { "place": "Kushtia", "country": "Bangladesh", "iso2": "BD", "lat": 23.9, "lng": 89.12 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abul Hussam",
+        "born": 1952, "died": null,
+        "birthplace": { "place": "Kushtia", "country": "Bangladesh", "iso2": "BD", "lat": 23.9, "lng": 89.12 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Kushtia", "country": "Bangladesh", "iso2": "BD", "lat": 23.9, "lng": 89.12, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "nanocomposite-dental-filling",
+    "title": "Nanocomposite dental filling",
+    "year": 2002,
+    "yearLabel": "2002",
+    "category": "medicine",
+    "summary": "At 3M, chemist Sumita Mitra developed Filtek Supreme, the first dental filling material built from nanoparticles and nanoclusters, combining the strength of earlier composites with a lasting polish; it is now used worldwide.",
+    "location": { "place": "3M, Maplewood, Minnesota", "country": "United States", "iso2": "US", "lat": 44.95, "lng": -93.0 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sumita Mitra",
+        "born": 1949, "died": null,
+        "birthplace": { "place": "Kolkata", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36 },
+        "ethnicity": "Bengali",
+        "heritage": { "place": "Kolkata", "country": "India", "iso2": "IN", "lat": 22.57, "lng": 88.36, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "gpo-vir-generic-hiv-pill",
+    "title": "GPO-VIR generic fixed-dose HIV pill",
+    "year": 2002,
+    "yearLabel": "2001–02",
+    "category": "medicine",
+    "summary": "Pharmacist Krisana Kraisintu led Thailand's Government Pharmaceutical Organization in producing GPO-VIR, a cheap single pill combining stavudine, lamivudine and nevirapine that made HIV treatment affordable; she later helped set up drug production in Africa.",
+    "location": { "place": "Government Pharmaceutical Organization, Bangkok", "country": "Thailand", "iso2": "TH", "lat": 13.76, "lng": 100.53 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Krisana Kraisintu",
+        "born": 1952, "died": null,
+        "birthplace": { "place": "Ko Samui, Surat Thani", "country": "Thailand", "iso2": "TH", "lat": 9.51, "lng": 100.01 },
+        "ethnicity": "Thai",
+        "heritage": { "place": "Ko Samui, Surat Thani", "country": "Thailand", "iso2": "TH", "lat": 9.51, "lng": 100.01, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "higher-composition-laws",
+    "title": "Higher composition laws",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "mathematics",
+    "summary": "Manjul Bhargava found thirteen new composition laws extending Gauss's 200-year-old law for combining binary quadratic forms, starting from a 2×2×2 cube of integers, and used them to count number fields; the work led to his 2014 Fields Medal.",
+    "location": { "place": "Princeton, New Jersey", "country": "United States", "iso2": "US", "lat": 40.35, "lng": -74.66 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Manjul Bhargava",
+        "born": 1974, "died": null,
+        "birthplace": { "place": "Hamilton, Ontario", "country": "Canada", "iso2": "CA", "lat": 43.26, "lng": -79.87 },
+        "ethnicity": "Indian-American",
+        "heritage": { "place": "India", "country": "India", "iso2": "IN", "lat": 20.59, "lng": 78.96, "precision": "country" },
+        "heritageNote": "Born in Canada to Indian immigrant parents and raised in the US."
+      }
+    ]
+  },
+  {
+    "id": "low-cost-sanitary-pad-machine",
+    "title": "Low-cost sanitary pad-making machine",
+    "year": 2006,
+    "yearLabel": "c. 2006",
+    "category": "everyday",
+    "summary": "Arunachalam Muruganantham, a school dropout from Coimbatore, built simple machines that make sanitary pads from wood pulp at a fraction of commercial cost, letting rural women's groups produce and sell affordable pads.",
+    "location": { "place": "Coimbatore, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.02, "lng": 76.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arunachalam Muruganantham",
+        "born": 1962, "died": null,
+        "birthplace": { "place": "Coimbatore, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.02, "lng": 76.96 },
+        "ethnicity": "Tamil",
+        "heritage": { "place": "Coimbatore, Tamil Nadu", "country": "India", "iso2": "IN", "lat": 11.02, "lng": 76.96, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "foldscope",
+    "title": "Foldscope paper microscope",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "medicine",
+    "summary": "Manu Prakash and Jim Cybulski at Stanford designed a microscope folded from a printed sheet of paper with a tiny ball lens; costing under a dollar in parts yet magnifying over 100×, it is used for field diagnosis of parasites and in science education.",
+    "location": { "place": "Stanford University, California", "country": "United States", "iso2": "US", "lat": 37.43, "lng": -122.17 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Manu Prakash",
+        "born": 1980, "died": null,
+        "birthplace": { "place": "Meerut, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 28.98, "lng": 77.71 },
+        "ethnicity": "Indian",
+        "heritage": { "place": "Meerut, Uttar Pradesh", "country": "India", "iso2": "IN", "lat": 28.98, "lng": 77.71, "precision": "city" }
+      }
+    ]
+  }
+]

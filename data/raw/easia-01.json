@@ -1,0 +1,469 @@
+[
+  {
+    "id": "qimin-yaoshu",
+    "title": "Qimin Yaoshu agricultural encyclopedia",
+    "year": 544,
+    "yearLabel": "c. 544",
+    "category": "agriculture",
+    "summary": "Jia Sixie's 'Essential Techniques for the Common People', the oldest complete Chinese agricultural treatise, covering crop rotation, soil preparation, seed selection, grafting, animal husbandry and fermented foods such as vinegar and bean paste.",
+    "location": { "place": "Qingzhou region, Shandong", "country": "China", "iso2": "CN", "lat": 36.70, "lng": 118.48 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jia Sixie",
+        "born": null, "died": null,
+        "birthplace": { "place": "Yidu (now Shouguang), Shandong", "country": "China", "iso2": "CN", "lat": 36.88, "lng": 118.74 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Yidu (now Shouguang), Shandong", "country": "China", "iso2": "CN", "lat": 36.88, "lng": 118.74, "precision": "city" },
+        "heritageNote": "Northern Wei official, governor of Gaoyang commandery; exact birth and death years unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "square-pallet-chain-pump",
+    "title": "Square-pallet chain pump",
+    "year": 186,
+    "yearLabel": "by 186 CE",
+    "category": "agriculture",
+    "summary": "An endless chain of wooden pallets dragged through a trough to lift water. Eastern Han records describe the official Bi Lan building such pumps at Luoyang in 186; treadle- and animal-driven versions became the standard irrigation pump of East Asia.",
+    "location": { "place": "Luoyang", "country": "China", "iso2": "CN", "lat": 34.62, "lng": 112.45 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Eastern Han Chinese engineers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Luoyang, Central Plains", "country": "China", "iso2": "CN", "lat": 34.62, "lng": 112.45, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "zhenjiu-jiayi-jing",
+    "title": "Systematic Classic of Acupuncture and Moxibustion",
+    "year": 260,
+    "yearLabel": "c. 260",
+    "category": "medicine",
+    "summary": "Huangfu Mi organised earlier medical texts into the first systematic manual of acupuncture and moxibustion (Zhenjiu Jiayi Jing), fixing the names and locations of 349 points; it remained the basis of acupuncture teaching in China, Korea and Japan.",
+    "location": { "place": "Anding commandery (now Lingtai, Gansu)", "country": "China", "iso2": "CN", "lat": 35.07, "lng": 107.62 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Huangfu Mi",
+        "born": 215, "died": 282,
+        "birthplace": { "place": "Chaona, Anding (now Lingtai, Gansu)", "country": "China", "iso2": "CN", "lat": 35.07, "lng": 107.62 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Chaona, Anding (now Lingtai, Gansu)", "country": "China", "iso2": "CN", "lat": 35.07, "lng": 107.62, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "qianjin-yaofang-sun-simiao",
+    "title": "Essential Prescriptions Worth a Thousand Gold",
+    "year": 652,
+    "yearLabel": "652",
+    "category": "medicine",
+    "summary": "Sun Simiao's 30-volume compendium (Beiji Qianjin Yaofang) of some 5,300 prescriptions, opening with an influential essay on medical ethics and giving women's and children's diseases their own sections; he is revered in China as the 'King of Medicine'.",
+    "location": { "place": "Chang'an (now Xi'an)", "country": "China", "iso2": "CN", "lat": 34.27, "lng": 108.94 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sun Simiao",
+        "born": 581, "died": 682,
+        "birthplace": { "place": "Huayuan, Jingzhao (now Yaozhou, Tongchuan, Shaanxi)", "country": "China", "iso2": "CN", "lat": 34.91, "lng": 108.99 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Huayuan, Jingzhao (now Yaozhou, Tongchuan, Shaanxi)", "country": "China", "iso2": "CN", "lat": 34.91, "lng": 108.99, "precision": "city" },
+        "heritageNote": "Birth year traditionally given as 581; some scholars argue for an earlier date."
+      }
+    ]
+  },
+  {
+    "id": "zhuotong-percussion-drilling",
+    "title": "Bamboo-cased percussion drilling (zhuotong wells)",
+    "year": 1041,
+    "yearLabel": "1040s",
+    "category": "engineering",
+    "summary": "Sichuan salt makers drilled narrow boreholes with iron bits on bamboo cables and lined them with hollow bamboo tubes, reaching deep brine and natural gas; the technique culminated in Zigong's Shenhai well (1835), the first to pass 1,000 m.",
+    "location": { "place": "Sichuan salt-well district (Zigong area)", "country": "China", "iso2": "CN", "lat": 29.34, "lng": 104.78 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Song dynasty salt-well drillers of Sichuan",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Sichuan Basin", "country": "China", "iso2": "CN", "lat": 29.34, "lng": 104.78, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "yang-hui-magic-squares",
+    "title": "Construction of magic squares (Yang Hui)",
+    "year": 1275,
+    "yearLabel": "1275",
+    "category": "mathematics",
+    "summary": "In his Xugu Zhaiqi Suanfa, Song mathematician Yang Hui presented magic squares of orders 3 to 10 and magic circles, with explicit methods for constructing some of them, the most extensive treatment of the subject of its time.",
+    "location": { "place": "Qiantang (now Hangzhou)", "country": "China", "iso2": "CN", "lat": 30.27, "lng": 120.16 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yang Hui",
+        "born": null, "died": null,
+        "birthplace": { "place": "Qiantang (now Hangzhou)", "country": "China", "iso2": "CN", "lat": 30.27, "lng": 120.16 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Qiantang (now Hangzhou)", "country": "China", "iso2": "CN", "lat": 30.27, "lng": 120.16, "precision": "city" },
+        "heritageNote": "Lived c. 1238–1298; exact dates unrecorded."
+      }
+    ]
+  },
+  {
+    "id": "sayings-of-a-female-doctor",
+    "title": "Sayings of a Female Doctor (Nüyi Zayan)",
+    "year": 1511,
+    "yearLabel": "1511",
+    "category": "medicine",
+    "summary": "Tan Yunxian, a Ming physician trained by her grandmother, published 31 case records of women she treated, among the earliest surviving clinical writings by a woman doctor in China and rare evidence of medicine practised by and for women.",
+    "location": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tan Yunxian",
+        "born": 1461, "died": 1556,
+        "birthplace": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "chinese-smallpox-variolation",
+    "title": "Smallpox variolation by nasal insufflation",
+    "year": 1550,
+    "yearLabel": "16th century",
+    "category": "medicine",
+    "summary": "Chinese physicians protected children against smallpox by blowing powdered scabs from mild cases into the nose. Documented in medical texts by the late 17th century and standardised in the 1742 imperial compendium, it predates European inoculation.",
+    "location": { "place": "Ningguo prefecture, Anhui (traditional place of origin)", "country": "China", "iso2": "CN", "lat": 30.94, "lng": 118.76 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ming dynasty Chinese physicians",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Jiangnan and southern Anhui", "country": "China", "iso2": "CN", "lat": 30.94, "lng": 118.76, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "pan-jixun-yellow-river-training",
+    "title": "Confining the Yellow River to scour its silt",
+    "year": 1578,
+    "yearLabel": "1578",
+    "category": "engineering",
+    "summary": "Pan Jixun narrowed the lower Yellow River between strong dikes so its faster current scoured away its own silt, and used Lake Hongze to flush the Huai junction with clear water; his 'confine the water to attack the silt' method guided Chinese river control for centuries.",
+    "location": { "place": "Huai'an (Qingkou junction), Jiangsu", "country": "China", "iso2": "CN", "lat": 33.61, "lng": 119.02 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pan Jixun",
+        "born": 1521, "died": 1595,
+        "birthplace": { "place": "Wucheng (now Huzhou), Zhejiang", "country": "China", "iso2": "CN", "lat": 30.89, "lng": 120.09 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Wucheng (now Huzhou), Zhejiang", "country": "China", "iso2": "CN", "lat": 30.89, "lng": 120.09, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mongol-yam-relay-network",
+    "title": "Yam relay network of the Mongol Empire",
+    "year": 1234,
+    "yearLabel": "c. 1234",
+    "category": "communication",
+    "summary": "A network of staffed relay stations about a day's ride apart, stocked with fresh horses, that carried officials, messages and goods across Eurasia. Formalised under Ögedei Khan, it let urgent couriers cross the empire in weeks.",
+    "location": { "place": "Karakorum (now Kharkhorin)", "country": "Mongolia", "iso2": "MN", "lat": 47.20, "lng": 102.83 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mongol Empire administrators",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Mongol",
+        "heritage": { "place": "Mongolian heartland (Karakorum)", "country": "Mongolia", "iso2": "MN", "lat": 47.20, "lng": 102.83, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "soyombo-script",
+    "title": "Soyombo script",
+    "year": 1686,
+    "yearLabel": "1686",
+    "category": "communication",
+    "summary": "Zanabazar, the first Jebtsundamba Khutughtu and a celebrated sculptor, designed this abugida for writing Mongolian, Tibetan and Sanskrit; its Soyombo symbol became Mongolia's national emblem and appears on the national flag.",
+    "location": { "place": "Khalkha Mongolia", "country": "Mongolia", "iso2": "MN", "lat": 46.86, "lng": 103.85 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zanabazar",
+        "born": 1635, "died": 1723,
+        "birthplace": { "place": "Yesönzüil, Övörkhangai Province", "country": "Mongolia", "iso2": "MN", "lat": 46.26, "lng": 102.78 },
+        "ethnicity": "Mongolian (Khalkha)",
+        "heritage": { "place": "Övörkhangai Province", "country": "Mongolia", "iso2": "MN", "lat": 46.26, "lng": 102.78, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "cheonsang-yeolcha-bunyajido",
+    "title": "Cheonsang Yeolcha Bunyajido star chart",
+    "year": 1395,
+    "yearLabel": "1395",
+    "category": "astronomy",
+    "summary": "A planisphere of 1,467 stars carved in stone for King Taejo of Joseon, said to be based on a rubbing of an older Goguryeo chart updated with new observations; it is among the oldest surviving complete star maps in the world.",
+    "location": { "place": "Hanseong (now Seoul)", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Joseon court astronomers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Korean",
+        "heritage": { "place": "Hanseong (now Seoul)", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "choe-mu-seon-gunpowder",
+    "title": "Gunpowder production and naval cannon in Korea",
+    "year": 1377,
+    "yearLabel": "1377",
+    "category": "chemistry",
+    "summary": "Choe Mu-seon learned saltpetre refining from a Chinese merchant and persuaded the Goryeo court to found the Hwatong Dogam (Office of Gunpowder Weapons) in 1377; its shipboard cannon helped destroy a large pirate fleet at Jinpo in 1380.",
+    "location": { "place": "Gaegyeong (now Kaesong)", "country": "North Korea", "iso2": "KP", "lat": 37.97, "lng": 126.55 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Choe Mu-seon",
+        "born": 1325, "died": 1395,
+        "birthplace": { "place": "Yeongju (now Yeongcheon), North Gyeongsang", "country": "South Korea", "iso2": "KR", "lat": 35.97, "lng": 128.94 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Yeongju (now Yeongcheon), North Gyeongsang", "country": "South Korea", "iso2": "KR", "lat": 35.97, "lng": 128.94, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "takebe-arcsine-series",
+    "title": "Infinite series for the square of the arcsine",
+    "year": 1722,
+    "yearLabel": "1722",
+    "category": "mathematics",
+    "summary": "In Tetsujutsu Sankei, Takebe Katahiro derived a power series for the square of the arcsine by extrapolating precise numerical calculations of arc length, a high point of Japanese wasan mathematics that preceded Euler's equivalent formula by about 15 years.",
+    "location": { "place": "Edo (now Tokyo)", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Takebe Katahiro",
+        "born": 1664, "died": 1739,
+        "birthplace": { "place": "Edo (now Tokyo)", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Edo (now Tokyo)", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "sake-hiire-pasteurisation",
+    "title": "Heat pasteurisation of sake (hiire)",
+    "year": 1569,
+    "yearLabel": "by 1569",
+    "category": "chemistry",
+    "summary": "Monk-brewers of Nara's Kōfuku-ji gently heated new sake to stop it spoiling; the diary of its Tamon-in sub-temple records this hiire step in 1569, roughly three centuries before Pasteur's heat treatment of wine.",
+    "location": { "place": "Kōfuku-ji (Tamon-in), Nara", "country": "Japan", "iso2": "JP", "lat": 34.68, "lng": 135.83 },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sake brewers of Kōfuku-ji, Nara",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Nara, Yamato Province", "country": "Japan", "iso2": "JP", "lat": 34.68, "lng": 135.83, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "kunitomo-reflecting-telescope",
+    "title": "First Japanese-made reflecting telescope",
+    "year": 1833,
+    "yearLabel": "c. 1833",
+    "category": "astronomy",
+    "summary": "Gunsmith Kunitomo Ikkansai cast and polished his own speculum mirrors to build Gregorian reflecting telescopes, then used one for a year-long series of sunspot drawings (1835–36), among the earliest systematic telescopic observations in Japan.",
+    "location": { "place": "Kunitomo village, Nagahama, Ōmi Province", "country": "Japan", "iso2": "JP", "lat": 35.38, "lng": 136.27 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kunitomo Ikkansai",
+        "born": 1778, "died": 1840,
+        "birthplace": { "place": "Kunitomo village, Nagahama, Ōmi Province", "country": "Japan", "iso2": "JP", "lat": 35.38, "lng": 136.27 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kunitomo village, Nagahama, Ōmi Province", "country": "Japan", "iso2": "JP", "lat": 35.38, "lng": 136.27, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "li-shanlan-identity",
+    "title": "Li Shanlan identity",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "mathematics",
+    "summary": "In Duoji Bilei, part of his collected mathematical works printed in 1867, Li Shanlan stated a summation identity for products of binomial coefficients; Pál Turán later gave a proof and the identity still bears Li's name.",
+    "location": { "place": "Jinling (now Nanjing)", "country": "China", "iso2": "CN", "lat": 32.06, "lng": 118.80 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Li Shanlan",
+        "born": 1811, "died": 1882,
+        "birthplace": { "place": "Haining, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.53, "lng": 120.68 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Haining, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.53, "lng": 120.68, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "huanghu-steamship",
+    "title": "Huanghu, first steamship built in China",
+    "year": 1865,
+    "yearLabel": "1865",
+    "category": "transport",
+    "summary": "Self-taught engineers Xu Shou and Hua Hengfang, after building an experimental steam engine at the Anqing arsenal, completed the wooden paddle steamer Huanghu in 1865, the first steam vessel designed and built in China.",
+    "location": { "place": "Jinling (now Nanjing)", "country": "China", "iso2": "CN", "lat": 32.06, "lng": 118.80 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Xu Shou",
+        "born": 1818, "died": 1884,
+        "birthplace": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31, "precision": "city" }
+      },
+      {
+        "name": "Hua Hengfang",
+        "born": 1833, "died": 1902,
+        "birthplace": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Wuxi, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.49, "lng": 120.31, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "takaki-beriberi-navy-diet",
+    "title": "Dietary prevention of beriberi in the Japanese Navy",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "medicine",
+    "summary": "Naval surgeon Takaki Kanehiro linked beriberi to sailors' polished-rice diet and tested a ration richer in protein, barley and vegetables on the training ship Tsukuba's 1884 voyage; beriberi nearly vanished from the navy, years before vitamins were known.",
+    "location": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Takaki Kanehiro",
+        "born": 1849, "died": 1920,
+        "birthplace": { "place": "Takaoka, Hyūga Province (now Miyazaki)", "country": "Japan", "iso2": "JP", "lat": 31.96, "lng": 131.30 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Takaoka, Hyūga Province (now Miyazaki)", "country": "Japan", "iso2": "JP", "lat": 31.96, "lng": 131.30, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "sasang-constitutional-medicine",
+    "title": "Sasang constitutional medicine",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "medicine",
+    "summary": "In Dongui Suse Bowon, Lee Je-ma classified people into four constitutional types (Taeyang, Soyang, Taeeum and Soeum) with distinct physiology and treatments, founding a distinctively Korean school of traditional medicine still practised today.",
+    "location": { "place": "Hanseong (now Seoul)", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lee Je-ma",
+        "born": 1837, "died": 1900,
+        "birthplace": { "place": "Hamhung, South Hamgyong", "country": "North Korea", "iso2": "KP", "lat": 39.92, "lng": 127.54 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Hamhung, South Hamgyong", "country": "North Korea", "iso2": "KP", "lat": 39.92, "lng": 127.54, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "adrenaline-isolation",
+    "title": "Isolation of crystalline adrenaline",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "medicine",
+    "summary": "Working in New York with his assistant Uenaka Keizō, Takamine Jōkichi obtained pure crystalline adrenaline from animal adrenal glands, the first hormone isolated in pure form; sold as Adrenalin, it was used to control bleeding and treat asthma attacks.",
+    "location": { "place": "New York City", "country": "United States", "iso2": "US", "lat": 40.71, "lng": -74.01 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Takamine Jōkichi",
+        "born": 1854, "died": 1922,
+        "birthplace": { "place": "Takaoka, Etchū Province", "country": "Japan", "iso2": "JP", "lat": 36.75, "lng": 137.02 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Takaoka, Etchū Province", "country": "Japan", "iso2": "JP", "lat": 36.75, "lng": 137.02, "precision": "city" },
+        "heritageNote": "Japanese chemist who worked in the United States from 1890."
+      }
+    ]
+  },
+  {
+    "id": "saturnian-atom-model",
+    "title": "Saturnian model of the atom",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "physics",
+    "summary": "Hantaro Nagaoka proposed that an atom consists of a massive positive centre circled by rings of electrons, like Saturn and its rings; though unstable as formulated, it anticipated Rutherford's 1911 nuclear atom, which cited it.",
+    "location": { "place": "Tokyo Imperial University", "country": "Japan", "iso2": "JP", "lat": 35.71, "lng": 139.76 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hantaro Nagaoka",
+        "born": 1865, "died": 1950,
+        "birthplace": { "place": "Ōmura, Hizen Province (now Nagasaki)", "country": "Japan", "iso2": "JP", "lat": 32.90, "lng": 129.96 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Ōmura, Hizen Province (now Nagasaki)", "country": "Japan", "iso2": "JP", "lat": 32.90, "lng": 129.96, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "f1-hybrid-silkworms",
+    "title": "Mendelian genetics of silkworms and F1 hybrid silkworms",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "agriculture",
+    "summary": "Toyama Kametarō showed that cocoon colour and other silkworm traits follow Mendel's laws and promoted first-generation hybrid silkworms for their vigour; adopted across Japanese sericulture in the 1910s, F1 hybrids greatly raised silk yields.",
+    "location": { "place": "Tokyo Imperial University College of Agriculture, Komaba", "country": "Japan", "iso2": "JP", "lat": 35.66, "lng": 139.68 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Toyama Kametarō",
+        "born": 1867, "died": 1918,
+        "birthplace": { "place": "Kamifurusawa, Aikō District (now Atsugi, Kanagawa)", "country": "Japan", "iso2": "JP", "lat": 35.44, "lng": 139.36 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kamifurusawa, Aikō District (now Atsugi, Kanagawa)", "country": "Japan", "iso2": "JP", "lat": 35.44, "lng": 139.36, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "yilin-gaicuo-anatomy",
+    "title": "Yilin Gaicuo (Correcting the Errors of Medicine)",
+    "year": 1830,
+    "yearLabel": "1830",
+    "category": "medicine",
+    "summary": "After decades of examining the exposed bodies of epidemic victims and executed criminals, Wang Qingren published corrected drawings of the internal organs, challenging classical Chinese anatomy on the basis of direct observation.",
+    "location": { "place": "Beijing", "country": "China", "iso2": "CN", "lat": 39.90, "lng": 116.41 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Qingren",
+        "born": 1768, "died": 1831,
+        "birthplace": { "place": "Yutian, Hebei", "country": "China", "iso2": "CN", "lat": 39.88, "lng": 117.73 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Yutian, Hebei", "country": "China", "iso2": "CN", "lat": 39.88, "lng": 117.73, "precision": "city" }
+      }
+    ]
+  }
+]

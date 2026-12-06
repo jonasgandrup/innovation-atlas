@@ -284,7 +284,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const h = 24;
       const { insets } = propsRef.current;
       let px = x + 12;
-      const maxX = e.W - insets.right - 8;
+      const maxX = e.W - insets.right - 64; // keep clear of the zoom and journeys buttons on the right edge
       if (px + w > maxX) px = x - 12 - w > insets.left + 8 ? x - 12 - w : Math.max(insets.left + 8, maxX - w);
       const py = clamp(y - h / 2, insets.top + 4, e.H - insets.bottom - h - 4);
       return { px, py, w, h };

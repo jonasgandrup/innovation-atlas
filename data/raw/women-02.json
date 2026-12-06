@@ -1,0 +1,1801 @@
+[
+  {
+    "id": "azathioprine",
+    "title": "Azathioprine immunosuppressant",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Elion and Hitchings developed azathioprine, a derivative of mercaptopurine that damps the immune response; it made kidney transplants from unrelated donors possible from 1962.",
+    "location": {
+      "place": "Tuckahoe, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.95,
+      "lng": -73.83
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gertrude B. Elion",
+        "born": 1918,
+        "died": 1999,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Father emigrated from Lithuania; mother from Russian-ruled Poland."
+      },
+      {
+        "name": "George H. Hitchings",
+        "born": 1905,
+        "died": 1998,
+        "birthplace": {
+          "place": "Hoquiam, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 46.98,
+          "lng": -123.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "acyclovir",
+    "title": "Acyclovir, the first selective antiviral drug",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "medicine",
+    "summary": "Elion's group at Burroughs Wellcome developed acyclovir, which is activated only inside herpes-infected cells; the first truly selective antiviral, it opened the way to later antivirals including AZT.",
+    "location": {
+      "place": "Research Triangle Park, North Carolina",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.9,
+      "lng": -78.86
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gertrude B. Elion",
+        "born": 1918,
+        "died": 1999,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Father emigrated from Lithuania; mother from Russian-ruled Poland."
+      }
+    ]
+  },
+  {
+    "id": "radioimmunoassay",
+    "title": "Radioimmunoassay (RIA)",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "medicine",
+    "summary": "Yalow and Berson combined radioactive tracers with antibodies to measure tiny amounts of insulin in blood; radioimmunoassay transformed endocrinology and diagnostics and earned Yalow the 1977 Nobel Prize.",
+    "location": {
+      "place": "Bronx Veterans Administration Hospital, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.87,
+      "lng": -73.91
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Rosalyn Yalow",
+        "born": 1921,
+        "died": 2011,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Father born in New York to Jewish immigrants from the Russian Empire; mother came from Germany as a child."
+      },
+      {
+        "name": "Solomon Berson",
+        "born": 1918,
+        "died": 1972,
+        "birthplace": {
+          "place": "Newark, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.74,
+          "lng": -74.17
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "cystic-fibrosis-identified",
+    "title": "Identification of cystic fibrosis",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "medicine",
+    "summary": "From autopsies of children who had died of malnutrition, Andersen defined cystic fibrosis of the pancreas as a distinct disease in 1938 and went on to develop tests to diagnose it in living patients.",
+    "location": {
+      "place": "Babies Hospital, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.84,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dorothy Hansine Andersen",
+        "born": 1901,
+        "died": 1963,
+        "birthplace": {
+          "place": "Asheville, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.6,
+          "lng": -82.55
+        },
+        "ethnicity": "American (Danish descent)",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        },
+        "heritageNote": "Her father, Hans Peter Andersen, was a Danish immigrant."
+      }
+    ]
+  },
+  {
+    "id": "apgar-score",
+    "title": "Apgar score for newborns",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "medicine",
+    "summary": "A quick 0–10 score of a newborn's heart rate, breathing, muscle tone, reflexes and colour taken minutes after birth; it standardised newborn assessment and is used in delivery rooms worldwide.",
+    "location": {
+      "place": "Columbia-Presbyterian Medical Center, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.84,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Virginia Apgar",
+        "born": 1909,
+        "died": 1974,
+        "birthplace": {
+          "place": "Westfield, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.66,
+          "lng": -74.35
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "pertussis-vaccine",
+    "title": "Effective whooping cough (pertussis) vaccine",
+    "year": 1934,
+    "yearLabel": "1932–1939",
+    "category": "medicine",
+    "summary": "Kendrick and Eldering developed a reliable whole-cell whooping cough vaccine and proved it in a large controlled field trial in Grand Rapids; it later became the P in the combined DTP shot.",
+    "location": {
+      "place": "Grand Rapids, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.96,
+      "lng": -85.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pearl Kendrick",
+        "born": 1890,
+        "died": 1980,
+        "birthplace": {
+          "place": "Wheaton, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.87,
+          "lng": -88.11
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Grace Eldering",
+        "born": 1900,
+        "died": 1988,
+        "birthplace": {
+          "place": "Montana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47,
+          "lng": -109.64
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "nystatin",
+    "title": "Nystatin, first safe antifungal antibiotic",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "medicine",
+    "summary": "Working by post between New York City and Albany, Hazen and Brown isolated nystatin from a soil bacterium, the first safe antifungal antibiotic; they gave its royalties to scientific research.",
+    "location": {
+      "place": "Albany, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.65,
+      "lng": -73.76
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Elizabeth Lee Hazen",
+        "born": 1885,
+        "died": 1975,
+        "birthplace": {
+          "place": "Rich, Coahoma County, Mississippi",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.23,
+          "lng": -90.6
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Rachel Fuller Brown",
+        "born": 1898,
+        "died": 1980,
+        "birthplace": {
+          "place": "Springfield, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.1,
+          "lng": -72.59
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "ppd-tuberculin",
+    "title": "Purified protein derivative (PPD) tuberculin",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "medicine",
+    "summary": "Seibert purified the active protein of tuberculin into a standard 'purified protein derivative', making the tuberculosis skin test reliable; PPD became the US standard in 1941 and the world standard in 1952.",
+    "location": {
+      "place": "Henry Phipps Institute, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Florence Seibert",
+        "born": 1897,
+        "died": 1991,
+        "birthplace": {
+          "place": "Easton, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.69,
+          "lng": -75.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "human-coronavirus-imaging",
+    "title": "First image of a human coronavirus",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "biology",
+    "summary": "Using immune electron microscopy she had pioneered, Almeida imaged the cold virus B814 and recognised a new virus group; it was named 'coronavirus' for the crown-like halo she saw.",
+    "location": {
+      "place": "St Thomas' Hospital, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.5,
+      "lng": -0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "June Almeida",
+        "born": 1930,
+        "died": 2007,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "modern-hospice-palliative-care",
+    "title": "Modern hospice and palliative care",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "medicine",
+    "summary": "Saunders opened St Christopher's Hospice in London, combining regular pain relief, symptom control and emotional care for the dying; it launched the modern hospice and palliative-care movement.",
+    "location": {
+      "place": "Sydenham, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.43,
+      "lng": -0.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cicely Saunders",
+        "born": 1918,
+        "died": 2005,
+        "birthplace": {
+          "place": "Barnet, Hertfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.65,
+          "lng": -0.2
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Barnet, Hertfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.65,
+          "lng": -0.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wills-factor-folic-acid",
+    "title": "Wills factor (folic acid) against anaemia of pregnancy",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "medicine",
+    "summary": "Studying anaemia in pregnant textile workers in Bombay, Wills showed it could be cured with yeast extract (Marmite); her 'Wills factor' was later identified as folic acid.",
+    "location": {
+      "place": "Bombay (now Mumbai)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 19.08,
+      "lng": 72.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lucy Wills",
+        "born": 1888,
+        "died": 1964,
+        "birthplace": {
+          "place": "Sutton Coldfield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.57,
+          "lng": -1.82
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Sutton Coldfield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.57,
+          "lng": -1.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rickets-cod-liver-oil-sunlight",
+    "title": "Cure of rickets by cod-liver oil and sunlight",
+    "year": 1922,
+    "yearLabel": "1919–1922",
+    "category": "medicine",
+    "summary": "In post-war Vienna, Chick's team showed that rickets in children could be prevented and cured with cod-liver oil or sunlight, settling a long debate over its cause.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harriet Chick",
+        "born": 1875,
+        "died": 1977,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "composition-of-foods-tables",
+    "title": "The Chemical Composition of Foods",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "medicine",
+    "summary": "McCance and Widdowson's tables gave the first comprehensive nutrient analysis of British foods; they guided wartime rationing and, in updated form, remain the UK's reference food-composition data.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Elsie Widdowson",
+        "born": 1906,
+        "died": 2000,
+        "birthplace": {
+          "place": "Wallington, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.36,
+          "lng": -0.15
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wallington, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.36,
+          "lng": -0.15,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Robert McCance",
+        "born": 1898,
+        "died": 1993,
+        "birthplace": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93
+        },
+        "ethnicity": "Northern Irish",
+        "heritage": {
+          "place": "Belfast",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.6,
+          "lng": -5.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-birth-control-clinic",
+    "title": "First birth-control clinic",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "medicine",
+    "summary": "Aletta Jacobs, the first woman to qualify as a doctor in the Netherlands, began giving free contraceptive advice and fitting diaphragms in Amsterdam, often called the world's first birth-control clinic.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aletta Jacobs",
+        "born": 1854,
+        "died": 1929,
+        "birthplace": {
+          "place": "Sappemeer",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.16,
+          "lng": 6.79
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Sappemeer",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.16,
+          "lng": 6.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blood-brain-barrier",
+    "title": "Blood–brain barrier",
+    "year": 1921,
+    "yearLabel": "1921",
+    "category": "medicine",
+    "summary": "Stern showed that substances in the blood are selectively kept out of the brain's fluid and named this filter the 'blood–brain barrier', a concept central to neurology and drug design.",
+    "location": {
+      "place": "Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lina Stern",
+        "born": 1878,
+        "died": 1968,
+        "birthplace": {
+          "place": "Libau (now Liepāja)",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.51,
+          "lng": 21.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Libau (now Liepāja)",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.51,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Libau, Courland; worked in Geneva, then in Moscow from 1925."
+      }
+    ]
+  },
+  {
+    "id": "malaria-sporozoite-immunisation",
+    "title": "Immunisation against malaria with weakened sporozoites",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "medicine",
+    "summary": "Nussenzweig showed that mice given radiation-weakened malaria sporozoites were protected from infection, the first proof that a malaria vaccine was possible; the work led to the RTS,S and R21 vaccines.",
+    "location": {
+      "place": "New York University, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ruth Nussenzweig",
+        "born": 1928,
+        "died": 2018,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Viennese Jewish family; fled to Brazil in 1939."
+      }
+    ]
+  },
+  {
+    "id": "brucellosis-raw-milk",
+    "title": "Brucellosis spread by raw milk",
+    "year": 1917,
+    "yearLabel": "1917",
+    "category": "medicine",
+    "summary": "Evans showed that the bacterium behind contagious abortion in cattle also causes undulant fever (brucellosis) in people who drink raw milk, a finding that pushed the adoption of milk pasteurisation.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alice Catherine Evans",
+        "born": 1881,
+        "died": 1975,
+        "birthplace": {
+          "place": "Neath, Bradford County, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.8,
+          "lng": -76.2
+        },
+        "ethnicity": "American (Welsh descent)",
+        "heritage": {
+          "place": "Neath",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.66,
+          "lng": -3.81,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal grandparents emigrated from Neath, Wales, in 1831; her mother was Welsh-born."
+      }
+    ]
+  },
+  {
+    "id": "x-chromosome-inactivation",
+    "title": "X-chromosome inactivation (Lyon hypothesis)",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "biology",
+    "summary": "Lyon proposed that in female mammals one of the two X chromosomes in each cell is randomly switched off early in development, explaining tortoiseshell coats and the inheritance of X-linked diseases.",
+    "location": {
+      "place": "Harwell, Oxfordshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.6,
+      "lng": -1.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mary Lyon",
+        "born": 1925,
+        "died": 2014,
+        "birthplace": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Norwich",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemical-mutagenesis",
+    "title": "Chemical mutagenesis",
+    "year": 1941,
+    "yearLabel": "1941 (published 1946)",
+    "category": "biology",
+    "summary": "Auerbach showed that mustard gas causes mutations in fruit flies, the first proof that chemicals can alter genes; wartime secrecy delayed publication until 1946.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charlotte Auerbach",
+        "born": 1899,
+        "died": 1994,
+        "birthplace": {
+          "place": "Krefeld",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.33,
+          "lng": 6.56
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Krefeld",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.33,
+          "lng": 6.56,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family; emigrated to Britain in 1933."
+      }
+    ]
+  },
+  {
+    "id": "cytological-proof-of-crossing-over",
+    "title": "Cytological proof of crossing-over",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "biology",
+    "summary": "Using maize with visibly marked chromosomes, Creighton and McClintock showed that genetic crossing-over coincides with a physical exchange of chromosome segments, proving that genes lie on chromosomes.",
+    "location": {
+      "place": "Cornell University, Ithaca, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.44,
+      "lng": -76.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harriet Creighton",
+        "born": 1909,
+        "died": 2004,
+        "birthplace": {
+          "place": "Delavan, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.37,
+          "lng": -89.55
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Barbara McClintock",
+        "born": 1902,
+        "died": 1992,
+        "birthplace": {
+          "place": "Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.69
+        },
+        "ethnicity": "American (British descent)",
+        "heritage": {
+          "place": "Great Britain",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54,
+          "lng": -2,
+          "precision": "country"
+        },
+        "heritageNote": "Her father was the son of British immigrants."
+      }
+    ]
+  },
+  {
+    "id": "bacteriophage-lambda",
+    "title": "Bacteriophage lambda",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "biology",
+    "summary": "Esther Lederberg discovered phage lambda hidden in E. coli K-12, a virus that can lie dormant within its host's DNA; it became a key model of gene regulation and a workhorse of genetic engineering.",
+    "location": {
+      "place": "Madison, Wisconsin",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.07,
+      "lng": -89.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Esther Lederberg",
+        "born": 1922,
+        "died": 2006,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "endosymbiotic-theory",
+    "title": "Endosymbiotic origin of mitochondria and chloroplasts",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "biology",
+    "summary": "Margulis argued that mitochondria and chloroplasts descend from bacteria engulfed by early cells; long rejected, the theory was confirmed by DNA evidence and is now textbook biology.",
+    "location": {
+      "place": "Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.35,
+      "lng": -71.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lynn Margulis",
+        "born": 1938,
+        "died": 2011,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "brca1-gene-locus",
+    "title": "BRCA1 breast-cancer gene locus",
+    "year": 1990,
+    "yearLabel": "1990",
+    "category": "medicine",
+    "summary": "King's team showed that a gene on chromosome 17, later named BRCA1, causes inherited breast and ovarian cancer in some families, opening the way to genetic testing for cancer risk.",
+    "location": {
+      "place": "Berkeley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mary-Claire King",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Evanston, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.05,
+          "lng": -87.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "mouse-embryo-transfer",
+    "title": "Mice born from embryos cultured outside the body",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "biology",
+    "summary": "McLaren and John Biggers produced the first mammals grown from embryos cultured outside the body and transferred into a surrogate mother, a step that paved the way for IVF.",
+    "location": {
+      "place": "Royal Veterinary College, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.54,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Anne McLaren",
+        "born": 1927,
+        "died": 2007,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trisomy-21-down-syndrome",
+    "title": "Trisomy 21 as the cause of Down syndrome",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "biology",
+    "summary": "Gautier, Lejeune and Turpin found an extra chromosome 21 in children with Down syndrome, the first chromosomal abnormality linked to a human condition; Gautier did the cell culture, though credit long went to Lejeune.",
+    "location": {
+      "place": "Hôpital Armand-Trousseau, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marthe Gautier",
+        "born": 1925,
+        "died": 2022,
+        "birthplace": {
+          "place": "Montenils, Seine-et-Marne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.84,
+          "lng": 3.49
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montenils, Seine-et-Marne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.84,
+          "lng": 3.49,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jérôme Lejeune",
+        "born": 1926,
+        "died": 1994,
+        "birthplace": {
+          "place": "Montrouge",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.82,
+          "lng": 2.32
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montrouge",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.82,
+          "lng": 2.32,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Raymond Turpin",
+        "born": 1895,
+        "died": 1988,
+        "birthplace": {
+          "place": "Pontoise",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.05,
+          "lng": 2.1
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Pontoise",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.05,
+          "lng": 2.1,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quail-chick-chimera",
+    "title": "Quail–chick chimera cell marker",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "biology",
+    "summary": "Le Douarin grafted quail cells into chick embryos, using the quail's distinctive nuclei as a permanent marker to trace where embryonic cells migrate, revealing the fates of the neural crest.",
+    "location": {
+      "place": "Nantes",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.22,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicole Le Douarin",
+        "born": 1930,
+        "died": null,
+        "birthplace": {
+          "place": "Lorient",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.75,
+          "lng": -3.37
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lorient",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.75,
+          "lng": -3.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "philadelphia-chromosome-translocation",
+    "title": "Chromosome translocation behind leukaemia",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "medicine",
+    "summary": "Rowley showed that the Philadelphia chromosome of chronic myeloid leukaemia results from a swap between chromosomes 9 and 22, the first evidence that chromosome translocations can cause cancer.",
+    "location": {
+      "place": "University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Janet Rowley",
+        "born": 1925,
+        "died": 2013,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "odorant-receptor-genes",
+    "title": "Odorant receptor genes",
+    "year": 1991,
+    "yearLabel": "1991",
+    "category": "biology",
+    "summary": "Buck and Axel discovered a family of about a thousand genes encoding odour receptors in the nose, explaining how mammals tell apart thousands of smells; they shared the 2004 Nobel Prize.",
+    "location": {
+      "place": "Columbia University, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Linda Buck",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Seattle, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47.61,
+          "lng": -122.33
+        },
+        "ethnicity": "American (Irish & Swedish descent)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line of Irish ancestry; mother of Swedish descent."
+      },
+      {
+        "name": "Richard Axel",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from Poland."
+      }
+    ]
+  },
+  {
+    "id": "spemann-mangold-organizer",
+    "title": "Embryonic organizer (Spemann–Mangold organizer)",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "biology",
+    "summary": "Grafting tissue between newt embryos, Hilde Mangold found that the dorsal lip of the blastopore organises neighbouring cells into a second body axis, the founding discovery of embryonic induction.",
+    "location": {
+      "place": "Freiburg im Breisgau",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 47.99,
+      "lng": 7.85
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Hilde Mangold",
+        "born": 1898,
+        "died": 1924,
+        "birthplace": {
+          "place": "Gotha",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.95,
+          "lng": 10.7
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Gotha",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.95,
+          "lng": 10.7,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hans Spemann",
+        "born": 1869,
+        "died": 1941,
+        "birthplace": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "paper-coffee-filter",
+    "title": "Paper coffee filter",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "everyday",
+    "summary": "Melitta Bentz brewed coffee through blotting paper in a perforated brass pot to remove grounds and bitterness; she patented the drip filter and founded the Melitta company.",
+    "location": {
+      "place": "Dresden",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.05,
+      "lng": 13.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Melitta Bentz",
+        "born": 1873,
+        "died": 1950,
+        "birthplace": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "frankfurt-kitchen",
+    "title": "Frankfurt kitchen (fitted kitchen)",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "everyday",
+    "summary": "Schütte-Lihotzky designed a compact, fitted kitchen for Frankfurt's social housing, laid out like an efficient workstation; about 10,000 were built, and it is the ancestor of the modern fitted kitchen.",
+    "location": {
+      "place": "Frankfurt am Main",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.11,
+      "lng": 8.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Margarete Schütte-Lihotzky",
+        "born": 1897,
+        "died": 2000,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "waterproof-diaper-cover",
+    "title": "Waterproof diaper cover ('Boater')",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "everyday",
+    "summary": "Donovan made a reusable waterproof diaper cover from shower-curtain material with snap fasteners instead of safety pins; her 'Boater', patented in 1951, led toward the disposable diaper.",
+    "location": {
+      "place": "Westport, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.14,
+      "lng": -73.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marion Donovan",
+        "born": 1917,
+        "died": 1998,
+        "birthplace": {
+          "place": "Fort Wayne, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.08,
+          "lng": -85.14
+        },
+        "ethnicity": "American (born O'Brien)",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "barbie-doll",
+    "title": "Barbie fashion doll",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "everyday",
+    "summary": "Ruth Handler, co-founder of Mattel, created Barbie, an adult-figured fashion doll inspired by the German Bild Lilli doll, giving girls a grown-up figure to play with; it became one of the best-selling toys ever.",
+    "location": {
+      "place": "Hawthorne, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.92,
+      "lng": -118.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ruth Handler",
+        "born": 1916,
+        "died": 2002,
+        "birthplace": {
+          "place": "Denver, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.74,
+          "lng": -104.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Youngest child of Polish-Jewish immigrants."
+      }
+    ]
+  },
+  {
+    "id": "clarke-calculator",
+    "title": "Clarke calculator for power transmission lines",
+    "year": 1921,
+    "yearLabel": "1921 (patented 1925)",
+    "category": "energy",
+    "summary": "Clarke's graphical calculator solved the equations of long electric power transmission lines many times faster than by hand; she became the first woman employed as an electrical engineer in the US.",
+    "location": {
+      "place": "General Electric, Schenectady, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.81,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edith Clarke",
+        "born": 1883,
+        "died": 1959,
+        "birthplace": {
+          "place": "Howard County, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.27,
+          "lng": -76.8
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "shilling-orifice",
+    "title": "Miss Shilling's orifice (Merlin carburettor restrictor)",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "transport",
+    "summary": "Shilling's simple flow-restricting disc in the carburettor stopped Rolls-Royce Merlin engines cutting out under negative g, removing a dangerous handicap for RAF Spitfires and Hurricanes in dives.",
+    "location": {
+      "place": "Royal Aircraft Establishment, Farnborough",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.29,
+      "lng": -0.76
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Beatrice Shilling",
+        "born": 1909,
+        "died": 1990,
+        "birthplace": {
+          "place": "Waterlooville, Hampshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.88,
+          "lng": -1.03
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Waterlooville, Hampshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.88,
+          "lng": -1.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hydrazine-resistojet",
+    "title": "Hydrazine resistojet satellite thruster",
+    "year": 1967,
+    "yearLabel": "1967 (patented 1972)",
+    "category": "astronomy",
+    "summary": "Brill invented the electrothermal hydrazine thruster, which heats its propellant electrically for more efficient station-keeping; it became standard on communications satellites.",
+    "location": {
+      "place": "RCA Astro-Electronics, near Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.3,
+      "lng": -74.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yvonne Brill",
+        "born": 1924,
+        "died": 2013,
+        "birthplace": {
+          "place": "Winnipeg, Manitoba",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 49.9,
+          "lng": -97.14
+        },
+        "ethnicity": "Canadian (Belgian descent)",
+        "heritage": {
+          "place": "Belgium",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.5,
+          "lng": 4.47,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Winnipeg to Belgian immigrant parents."
+      }
+    ]
+  },
+  {
+    "id": "vostok-6-first-woman-in-space",
+    "title": "First woman in space (Vostok 6)",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "astronomy",
+    "summary": "Tereshkova orbited Earth 48 times in nearly three days aboard Vostok 6, becoming the first woman in space and providing data on how the female body responds to spaceflight.",
+    "location": {
+      "place": "Baikonur Cosmodrome",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Valentina Tereshkova",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Bolshoye Maslennikovo, Yaroslavl Oblast",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 57.8,
+          "lng": 39.6
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Bolshoye Maslennikovo, Yaroslavl Oblast",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 57.8,
+          "lng": 39.6,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mechanical-encyclopedia-ruiz-robles",
+    "title": "Mechanical encyclopedia (e-reader forerunner)",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "communication",
+    "summary": "Teacher Ángela Ruiz Robles patented a 'mechanical encyclopedia', a compact reader with interchangeable reels of text and images and optional sound, now seen as a forerunner of the e-book.",
+    "location": {
+      "place": "Ferrol, Galicia",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 43.48,
+      "lng": -8.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ángela Ruiz Robles",
+        "born": 1895,
+        "died": 1975,
+        "birthplace": {
+          "place": "Villamanín, León",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.92,
+          "lng": -5.66
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Villamanín, León",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 42.92,
+          "lng": -5.66,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "potato-flour-and-spirits",
+    "title": "Flour and spirits from potatoes",
+    "year": 1746,
+    "yearLabel": "1746",
+    "category": "agriculture",
+    "summary": "Ekeblad worked out how to make flour and distilled spirits from potatoes, freeing grain for bread and encouraging potato growing in Sweden; she became the first woman elected to the Royal Swedish Academy of Sciences.",
+    "location": {
+      "place": "Västergötland (Ekeblad family estates)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 58.5,
+      "lng": 13.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eva Ekeblad",
+        "born": 1724,
+        "died": 1786,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "massachusetts-water-survey",
+    "title": "Normal Chlorine Map and first US water-quality standards",
+    "year": 1887,
+    "yearLabel": "1887–1890",
+    "category": "medicine",
+    "summary": "Ellen Swallow Richards ran the analysis of some 40,000 water samples for Massachusetts, producing a 'Normal Chlorine Map' of pollution that led to the first state water-quality standards in the US.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.35,
+      "lng": -71.07
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ellen Swallow Richards",
+        "born": 1842,
+        "died": 1911,
+        "birthplace": {
+          "place": "Dunstable, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.67,
+          "lng": -71.48
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  }
+]

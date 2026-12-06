@@ -1,0 +1,1549 @@
+[
+  {
+    "id": "dry-scouring-jennings",
+    "title": "Dry scouring (early dry cleaning)",
+    "year": 1821,
+    "yearLabel": "1821",
+    "category": "everyday",
+    "summary": "New York tailor Thomas L. Jennings patented a 'dry scouring' process for cleaning clothes, a forerunner of dry cleaning. He was the first African American known to receive a US patent and used his earnings for abolitionist work.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas L. Jennings",
+        "born": 1791,
+        "died": 1856,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Free-born in New York City; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "corn-planter-blair",
+    "title": "Corn seed planter",
+    "year": 1834,
+    "yearLabel": "1834",
+    "category": "agriculture",
+    "summary": "Henry Blair, a free Black farmer in Maryland, patented a seed planter that let a farmer sow corn faster with less labour, followed by a cotton planter in 1836. He was the second African American to receive a US patent.",
+    "location": {
+      "place": "Montgomery County, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.14,
+      "lng": -77.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Blair",
+        "born": 1807,
+        "died": 1860,
+        "birthplace": {
+          "place": "Montgomery County, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.14,
+          "lng": -77.2
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born c. 1807 in Maryland; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "folding-cabinet-bed",
+    "title": "Folding cabinet bed",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "everyday",
+    "summary": "Chicago furniture-store owner Sarah E. Goode patented a bed that folded up into a roll-top desk with storage, meant for people living in cramped apartments. She was one of the first African American women to receive a US patent.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sarah E. Goode",
+        "born": 1855,
+        "died": 1905,
+        "birthplace": {
+          "place": "Toledo, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.65,
+          "lng": -83.54
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born Sarah Jacobs in Toledo, Ohio; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "automatic-elevator-doors",
+    "title": "Automatic elevator shaft doors",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "engineering",
+    "summary": "Alexander Miles patented a mechanism in which a belt on the moving cage worked levers and rollers to open and close the shaft doors automatically, guarding against falls down open shafts. Earlier designs existed, but his helped make automatic doors standard.",
+    "location": {
+      "place": "Duluth, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 46.79,
+      "lng": -92.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Miles",
+        "born": 1838,
+        "died": 1918,
+        "birthplace": {
+          "place": "Circleville, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.6,
+          "lng": -82.95
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Ohio to Michael and Mary Miles; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "street-letter-box",
+    "title": "Street letter box",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "communication",
+    "summary": "Philip B. Downing patented a street letter box with a hinged, weather-tight drop door that kept posted letters safe from rain and theft, so people could post mail at the kerb instead of at the post office; its design resembles curbside mailboxes still in use.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Philip B. Downing",
+        "born": 1857,
+        "died": 1934,
+        "birthplace": {
+          "place": "Providence, Rhode Island",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.82,
+          "lng": -71.41
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Providence, Rhode Island; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "ironing-board-boone",
+    "title": "Curved ironing board",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "everyday",
+    "summary": "New Haven dressmaker Sarah Boone patented a narrow, curved, padded ironing board shaped to fit sleeves and the bodies of women's garments, replacing a plank laid across two chairs; its shape anticipated the modern ironing board.",
+    "location": {
+      "place": "New Haven, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.31,
+      "lng": -72.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sarah Boone",
+        "born": 1832,
+        "died": 1904,
+        "birthplace": {
+          "place": "Craven County, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.12,
+          "lng": -77.08
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born Sarah Marshall in North Carolina; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "ice-cream-scoop-cralle",
+    "title": "Mechanical ice cream scoop",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "everyday",
+    "summary": "Alfred L. Cralle, a porter in Pittsburgh, patented an 'ice cream mold and disher' with a built-in scraper worked by a lever, so a server could release a neat, rounded scoop with one hand. Lever scoops based on the idea are still in use.",
+    "location": {
+      "place": "Pittsburgh, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -79.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred L. Cralle",
+        "born": 1866,
+        "died": 1920,
+        "birthplace": {
+          "place": "Kenbridge, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.96,
+          "lng": -78.13
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Virginia; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "walker-hair-care-system",
+    "title": "Walker System of hair care",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "everyday",
+    "summary": "Madam C. J. Walker (Sarah Breedlove) developed a scalp ointment and a hair-care regimen for Black women, sold by trained agents; her company made her one of the first self-made female millionaires in the United States.",
+    "location": {
+      "place": "Denver, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.74,
+      "lng": -104.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Madam C. J. Walker",
+        "born": 1867,
+        "died": 1919,
+        "birthplace": {
+          "place": "Delta, Louisiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.33,
+          "lng": -90.93
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born Sarah Breedlove to formerly enslaved parents; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "honeybee-colour-vision",
+    "title": "Colour and pattern vision in honeybees",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "biology",
+    "summary": "Zoologist Charles Henry Turner showed by experiment that honeybees see colours and recognise patterns, and later that insects such as moths can hear; he did much of this work while teaching high school in St. Louis.",
+    "location": {
+      "place": "St. Louis, Missouri",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.63,
+      "lng": -90.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Henry Turner",
+        "born": 1867,
+        "died": 1923,
+        "birthplace": {
+          "place": "Cincinnati, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -84.51
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Cincinnati; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "fast-block-to-polyspermy",
+    "title": "Fast block to polyspermy",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "biology",
+    "summary": "Studying sand-dollar eggs at Woods Hole, Ernest Everett Just described the wave of change that sweeps the egg surface at fertilisation and inferred a rapid block that stops further sperm from entering, decades before its electrical basis was shown.",
+    "location": {
+      "place": "Woods Hole, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.53,
+      "lng": -70.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ernest Everett Just",
+        "born": 1883,
+        "died": 1941,
+        "birthplace": {
+          "place": "Charleston, South Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.78,
+          "lng": -79.93
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Charleston; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "molecular-infrared-spectra-imes",
+    "title": "Quantised rotation in molecular infrared spectra",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "physics",
+    "summary": "Elmer Imes recorded high-resolution infrared absorption spectra of hydrogen chloride and other gases, showing that molecular rotation is quantised, one of the first proofs that quantum theory applies to molecules; his line pairs were later traced to chlorine's two isotopes.",
+    "location": {
+      "place": "Ann Arbor, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Elmer Imes",
+        "born": 1883,
+        "died": 1941,
+        "birthplace": {
+          "place": "Memphis, Tennessee",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 35.15,
+          "lng": -90.05
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Memphis; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "zoned-gas-furnace",
+    "title": "Zoned natural-gas central heating",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "energy",
+    "summary": "Alice H. Parker patented a heating furnace fired by natural gas that sent warm air through ducts to individual rooms with separately controlled outlets, a forerunner of zoned central heating and forced-air furnaces.",
+    "location": {
+      "place": "Morristown, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.8,
+      "lng": -74.48
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alice H. Parker",
+        "born": 1895,
+        "died": null,
+        "birthplace": {
+          "place": "Morristown, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.8,
+          "lng": -74.48
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Morristown, New Jersey; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "hinton-test",
+    "title": "Hinton test for syphilis",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "medicine",
+    "summary": "Pathologist William Augustus Hinton developed a flocculation blood test for syphilis that gave far fewer false positives than the Wassermann test; it was adopted by the US Public Health Service, and his 1936 textbook on syphilis was the first by an African American.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Augustus Hinton",
+        "born": 1883,
+        "died": 1959,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Chicago; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "physostigmine-synthesis",
+    "title": "Total synthesis of physostigmine",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "chemistry",
+    "summary": "At DePauw University, Percy Julian and Josef Pikl completed the first total synthesis of physostigmine, the Calabar-bean alkaloid used against glaucoma, proving a rival route by Robert Robinson wrong; Julian later made steroids cheaply from soybeans.",
+    "location": {
+      "place": "Greencastle, Indiana",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.64,
+      "lng": -86.86
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Percy Lavon Julian",
+        "born": 1899,
+        "died": 1975,
+        "birthplace": {
+          "place": "Montgomery, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.37,
+          "lng": -86.3
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Montgomery, Alabama; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "ethylene-oxide-spice-sterilisation",
+    "title": "Ethylene oxide sterilisation of spices",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "chemistry",
+    "summary": "Food chemist Lloyd Augustus Hall and Carroll L. Griffith patented sterilising spices with ethylene oxide gas in a vacuum chamber, killing microbes without cooking; the method was later used for hospital supplies. Hall also improved meat-curing salts.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lloyd Augustus Hall",
+        "born": 1894,
+        "died": 1971,
+        "birthplace": {
+          "place": "Elgin, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.04,
+          "lng": -88.28
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Elgin, Illinois; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "rao-blackwell-theorem",
+    "title": "Rao–Blackwell theorem",
+    "year": 1947,
+    "yearLabel": "1945–47",
+    "category": "mathematics",
+    "summary": "Shows how to improve a statistical estimator by averaging it given a sufficient statistic, never making it worse. Found by C. R. Rao in 1945 and independently by David Blackwell in 1947, it is a basic tool of estimation theory.",
+    "location": {
+      "place": "Howard University, Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.92,
+      "lng": -77.02
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David Blackwell",
+        "born": 1919,
+        "died": 2010,
+        "birthplace": {
+          "place": "Centralia, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.53,
+          "lng": -89.13
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Centralia, Illinois; specific African origin not documented."
+      },
+      {
+        "name": "C. R. Rao",
+        "born": 1920,
+        "died": 2023,
+        "birthplace": {
+          "place": "Huvina Hadagali, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.02,
+          "lng": 75.93
+        },
+        "ethnicity": "Telugu",
+        "heritage": {
+          "place": "Huvina Hadagali, Karnataka",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.02,
+          "lng": 75.93,
+          "precision": "city"
+        },
+        "heritageNote": "Later worked in Britain and the US."
+      }
+    ]
+  },
+  {
+    "id": "tissue-culture-chemotherapy-wright",
+    "title": "Tissue-culture testing of cancer drugs",
+    "year": 1951,
+    "yearLabel": "1950s",
+    "category": "medicine",
+    "summary": "Oncologist Jane Cooke Wright tested anticancer drugs on cells grown from each patient's own tumour rather than on mice, and pioneered methotrexate for breast cancer and the skin lymphoma mycosis fungoides, helping extend chemotherapy to solid tumours.",
+    "location": {
+      "place": "Harlem Hospital, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jane Cooke Wright",
+        "born": 1919,
+        "died": 2013,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Daughter of surgeon Louis T. Wright; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "suction-biopsy-gastroscope",
+    "title": "Direct-vision suction biopsy gastroscope",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "medicine",
+    "summary": "Gastroenterologist Leonidas Berry designed the Eder–Berry gastroscope, which added a suction instrument for taking tissue samples from the stomach lining while viewing it, making gastric biopsy safer and routine.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonidas Berry",
+        "born": 1902,
+        "died": 1995,
+        "birthplace": {
+          "place": "Woodsdale, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.47,
+          "lng": -78.97
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Person County, North Carolina; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "adjustable-sanitary-belt",
+    "title": "Adjustable sanitary belt",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "everyday",
+    "summary": "Mary Beatrice Davidson Kenner patented an adjustable sanitary belt with a moisture-proof napkin pocket, an idea she had first worked on decades earlier; she later patented a walker carrier, a toilet-tissue holder and a back washer.",
+    "location": {
+      "place": "Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.91,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mary Kenner",
+        "born": 1912,
+        "died": 2006,
+        "birthplace": {
+          "place": "Monroe, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.99,
+          "lng": -80.55
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Monroe, North Carolina; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "electret-microphone",
+    "title": "Electret microphone",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "communication",
+    "summary": "Bell Labs physicists James E. West and Gerhard Sessler built a cheap, sensitive microphone from a thin polymer foil that holds a permanent electric charge (an electret); the design is used in most microphones made since, including those in phones.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James E. West",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Prince Edward County, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.3,
+          "lng": -78.39
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Prince Edward County, Virginia; specific African origin not documented."
+      },
+      {
+        "name": "Gerhard M. Sessler",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Rosenfeld",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.29,
+          "lng": 8.72
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Rosenfeld",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.29,
+          "lng": 8.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ncar-general-circulation-model",
+    "title": "NCAR atmospheric general circulation model",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "physics",
+    "summary": "At the National Center for Atmospheric Research, Warren Washington and Akira Kasahara built one of the first computer models of the circulation of the whole atmosphere; its successors became key tools for studying climate change.",
+    "location": {
+      "place": "Boulder, Colorado",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.01,
+      "lng": -105.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Warren M. Washington",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Portland, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Portland, Oregon; specific African origin not documented."
+      },
+      {
+        "name": "Akira Kasahara",
+        "born": 1926,
+        "died": null,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "elements-104-105-berkeley",
+    "title": "Elements 104 and 105 at Berkeley",
+    "year": 1969,
+    "yearLabel": "1969–70",
+    "category": "chemistry",
+    "summary": "A Berkeley team led by Albert Ghiorso, with nuclear chemist James Andrew Harris preparing the heavy-element targets, made and identified isotopes of elements 104 and 105 (rutherfordium and dubnium); priority was long disputed with the Dubna laboratory.",
+    "location": {
+      "place": "Berkeley, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.25
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Andrew Harris",
+        "born": 1932,
+        "died": 2000,
+        "birthplace": {
+          "place": "Waco, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 31.55,
+          "lng": -97.15
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Waco, Texas; specific African origin not documented."
+      },
+      {
+        "name": "Albert Ghiorso",
+        "born": 1915,
+        "died": 2010,
+        "birthplace": {
+          "place": "Vallejo, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.1,
+          "lng": -122.26
+        },
+        "ethnicity": "American (Italian descent)",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "dub-music-remix",
+    "title": "Dub and the studio remix",
+    "year": 1971,
+    "yearLabel": "early 1970s",
+    "category": "everyday",
+    "summary": "Kingston sound engineer King Tubby turned the mixing desk into an instrument, stripping reggae tracks down to drums and bass and reshaping them with echo, reverb and filters; his dub versions pioneered the remix now used across popular music.",
+    "location": {
+      "place": "Kingston",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "lat": 17.99,
+      "lng": -76.79
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "King Tubby (Osbourne Ruddock)",
+        "born": 1941,
+        "died": 1989,
+        "birthplace": {
+          "place": "Kingston",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 17.99,
+          "lng": -76.79
+        },
+        "ethnicity": "Jamaican",
+        "heritage": {
+          "place": "Kingston",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 17.99,
+          "lng": -76.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "far-ultraviolet-camera-moon",
+    "title": "Far Ultraviolet Camera/Spectrograph on the Moon",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "astronomy",
+    "summary": "George Carruthers designed the Far Ultraviolet Camera/Spectrograph, the first telescope operated on the Moon; Apollo 16 astronauts used it to photograph Earth's hydrogen geocorona, aurorae, stars and galaxies in ultraviolet light.",
+    "location": {
+      "place": "Naval Research Laboratory, Washington, D.C.",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.82,
+      "lng": -77.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George R. Carruthers",
+        "born": 1939,
+        "died": 2020,
+        "birthplace": {
+          "place": "Cincinnati, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -84.51
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Cincinnati; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "breakbeat-djing",
+    "title": "Breakbeat DJing",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "everyday",
+    "summary": "At a 1973 party in the Bronx, Jamaican-born DJ Kool Herc used two copies of a record to repeat and extend the drum 'break' that dancers loved, his 'Merry-Go-Round' technique; it became the musical foundation of hip-hop.",
+    "location": {
+      "place": "The Bronx, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.85,
+      "lng": -73.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "DJ Kool Herc (Clive Campbell)",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Kingston",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 17.99,
+          "lng": -76.79
+        },
+        "ethnicity": "Jamaican",
+        "heritage": {
+          "place": "Kingston",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 17.99,
+          "lng": -76.79,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Kingston; moved with his family to the Bronx in 1967."
+      }
+    ]
+  },
+  {
+    "id": "turntable-scratching",
+    "title": "Turntable scratching",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "everyday",
+    "summary": "As a teenager in the Bronx, Grand Wizzard Theodore found that moving a record back and forth under the needle in time with the music made a usable rhythmic sound; 'scratching' became a defining technique of hip-hop and DJ culture.",
+    "location": {
+      "place": "The Bronx, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.85,
+      "lng": -73.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Grand Wizzard Theodore (Theodore Livingston)",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.85,
+          "lng": -73.92
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in the Bronx; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "channel-f-cartridge-console",
+    "title": "Cartridge-based home video game console (Channel F)",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "computing",
+    "summary": "Jerry Lawson led the Fairchild team that created the Channel F, the first home video game console built around a microprocessor and sold with interchangeable ROM game cartridges, the model later followed by Atari and others.",
+    "location": {
+      "place": "Mountain View, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.39,
+      "lng": -122.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gerald 'Jerry' Lawson",
+        "born": 1940,
+        "died": 2011,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Brooklyn; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "implantable-cardioverter-defibrillator",
+    "title": "Implantable cardioverter-defibrillator",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "medicine",
+    "summary": "Michel Mirowski and Morton Mower developed an implanted device that detects deadly heart rhythms and shocks the heart back to normal; in 1980 surgeon Levi Watkins Jr. implanted the first one in a patient at Johns Hopkins Hospital.",
+    "location": {
+      "place": "Baltimore, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michel Mirowski",
+        "born": 1924,
+        "died": 1990,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Ashkenazi Jewish (Polish)",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Warsaw; worked as a cardiologist in Israel before moving to Baltimore."
+      },
+      {
+        "name": "Levi Watkins Jr.",
+        "born": 1944,
+        "died": 2015,
+        "birthplace": {
+          "place": "Parsons, Kansas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.34,
+          "lng": -95.26
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Parsons, Kansas; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "isa-expansion-bus",
+    "title": "ISA expansion bus (IBM PC)",
+    "year": 1981,
+    "yearLabel": "1981",
+    "category": "computing",
+    "summary": "IBM engineers Mark Dean and Dennis Moeller designed the expansion bus of the IBM PC, later called Industry Standard Architecture (ISA), which let plug-in cards for printers, modems and displays connect to the computer; it was the standard PC bus for over a decade.",
+    "location": {
+      "place": "Boca Raton, Florida",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 26.37,
+      "lng": -80.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mark Dean",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Jefferson City, Tennessee",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.12,
+          "lng": -83.49
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Jefferson City, Tennessee; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "super-soaker",
+    "title": "Super Soaker water gun",
+    "year": 1982,
+    "yearLabel": "1982 (sold from 1990)",
+    "category": "everyday",
+    "summary": "Air Force and NASA engineer Lonnie Johnson hit on a pump-pressurised water gun while building a heat pump that used water instead of Freon. Patented in 1988 and sold from 1990 as the Super Soaker, it became one of the best-selling toys of its time.",
+    "location": {
+      "place": "Omaha, Nebraska",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.26,
+      "lng": -95.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lonnie Johnson",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Mobile, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 30.69,
+          "lng": -88.04
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Mobile, Alabama; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "penicillin-prophylaxis-sickle-cell",
+    "title": "Penicillin prophylaxis for sickle cell anaemia",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "medicine",
+    "summary": "A national trial led by Marilyn Hughes Gaston showed that twice-daily penicillin cut serious pneumococcal infections in young children with sickle cell anaemia by 84%, leading to newborn screening for the disease across the United States.",
+    "location": {
+      "place": "Bethesda, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marilyn Hughes Gaston",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Cincinnati, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -84.51
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Cincinnati; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "multilayer-xuv-solar-telescope",
+    "title": "Multilayer-mirror telescopes for the solar corona",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "astronomy",
+    "summary": "Arthur B. C. Walker II's Stanford group flew rocket telescopes with normal-incidence multilayer mirrors and took the first high-resolution images of the Sun's corona in extreme-ultraviolet and soft X-ray light; the optics were adopted by later solar satellites.",
+    "location": {
+      "place": "Stanford, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arthur B. C. Walker II",
+        "born": 1936,
+        "died": 2001,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Cleveland; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "operational-transformation",
+    "title": "Operational transformation",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "computing",
+    "summary": "Clarence 'Skip' Ellis and Simon Gibbs introduced operational transformation in their GROVE group editor, an algorithm that lets several people edit the same document at once while keeping every copy consistent; it underlies tools such as Google Docs.",
+    "location": {
+      "place": "Austin, Texas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 30.27,
+      "lng": -97.74
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Clarence 'Skip' Ellis",
+        "born": 1943,
+        "died": 2014,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Chicago; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "adinkras-supersymmetry",
+    "title": "Adinkras for supersymmetry",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "physics",
+    "summary": "Physicists S. James Gates Jr. and Michael Faux introduced adinkras, graphs named after Akan symbols that encode representations of supersymmetry, turning heavy algebra into diagrams; they were later linked to error-correcting codes.",
+    "location": {
+      "place": "College Park, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -76.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "S. James Gates Jr.",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Tampa, Florida",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 27.95,
+          "lng": -82.46
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Tampa, Florida; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "steelpan-oil-drum",
+    "title": "Concave steelpan from an oil drum",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "everyday",
+    "summary": "Trinidad's steel bands grew out of street percussion on tins and drums; pan maker Ellie Mannette is credited with the first pan made from a 55-gallon oil drum and with sinking its top into a concave bowl, giving room for more tuned notes.",
+    "location": {
+      "place": "Woodbrook, Port of Spain",
+      "country": "Trinidad and Tobago",
+      "iso2": "TT",
+      "lat": 10.66,
+      "lng": -61.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ellie Mannette",
+        "born": 1927,
+        "died": 2018,
+        "birthplace": {
+          "place": "Sans Souci",
+          "country": "Trinidad and Tobago",
+          "iso2": "TT",
+          "lat": 10.83,
+          "lng": -61.01
+        },
+        "ethnicity": "Trinidadian",
+        "heritage": {
+          "place": "Sans Souci",
+          "country": "Trinidad and Tobago",
+          "iso2": "TT",
+          "lat": 10.83,
+          "lng": -61.01,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Sans Souci, Trinidad, and grew up in Woodbrook, Port of Spain."
+      }
+    ]
+  },
+  {
+    "id": "barley-abrasion-process",
+    "title": "Barley abrasion process for malting",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "chemistry",
+    "summary": "At the Brewing Research Foundation, Jamaican-born scientist Geoff Palmer patented barley abrasion: lightly scratching the grain so added gibberellic acid enters evenly and speeds germination. It shortened malting for brewers and distillers.",
+    "location": {
+      "place": "Nutfield, Surrey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.24,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Geoff Palmer",
+        "born": 1940,
+        "died": 2025,
+        "birthplace": {
+          "place": "St Elizabeth Parish",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.05,
+          "lng": -77.73
+        },
+        "ethnicity": "Jamaican",
+        "heritage": {
+          "place": "St Elizabeth Parish",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.05,
+          "lng": -77.73,
+          "precision": "region"
+        },
+        "heritageNote": "Born in St Elizabeth, Jamaica; moved to London as a teenager and later worked in Scotland."
+      }
+    ]
+  }
+]

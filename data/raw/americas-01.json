@@ -1,0 +1,1067 @@
+[
+ {
+  "id": "manioc-domestication",
+  "title": "Domestication of manioc (cassava)",
+  "year": -8300,
+  "yearLabel": "c. 8300 BCE",
+  "category": "agriculture",
+  "summary": "Foragers on the southern rim of the Amazon basin domesticated manioc; phytoliths from forest islands in Bolivia's Llanos de Moxos show it was grown about 10,350 years ago. It became a staple root crop of the tropics worldwide.",
+  "location": {
+   "place": "Llanos de Moxos, Beni",
+   "country": "Bolivia",
+   "iso2": "BO",
+   "lat": -14.83,
+   "lng": -64.9
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Early Holocene peoples of southwestern Amazonia",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous Amazonian",
+    "heritage": {
+     "place": "Southwestern Amazonia (Llanos de Moxos)",
+     "country": "Bolivia",
+     "iso2": "BO",
+     "lat": -14.83,
+     "lng": -64.9,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chili-pepper-domestication",
+  "title": "Domestication of the chili pepper",
+  "year": -4000,
+  "yearLabel": "c. 4000 BCE",
+  "category": "agriculture",
+  "summary": "Mesoamericans domesticated the chili pepper (Capsicum annuum) by about 6,000 years ago, most likely in central-east Mexico. Chilies spread through the Americas and, after 1492, into cuisines worldwide.",
+  "location": {
+   "place": "Tehuacán Valley, Puebla",
+   "country": "Mexico",
+   "iso2": "MX",
+   "lat": 18.46,
+   "lng": -97.39
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Archaic peoples of central-east Mexico",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous Mesoamerican",
+    "heritage": {
+     "place": "Central-east Mexico (Puebla–Veracruz)",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 18.46,
+     "lng": -97.39,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "nixtamalization",
+  "title": "Nixtamalization of maize",
+  "year": -1500,
+  "yearLabel": "c. 1500–1200 BCE",
+  "category": "agriculture",
+  "summary": "Mesoamericans cooked maize in water with lime or ash, loosening hulls and releasing niacin; the process made dough for tortillas and tamales possible and prevented pellagra. The earliest evidence comes from Guatemala's Pacific coast.",
+  "location": {
+   "place": "Pacific coast of Guatemala",
+   "country": "Guatemala",
+   "iso2": "GT",
+   "lat": 14.1,
+   "lng": -91.0
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Early Formative farmers of the Pacific coast of Guatemala",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous Mesoamerican",
+    "heritage": {
+     "place": "Pacific coastal plain, southern Guatemala",
+     "country": "Guatemala",
+     "iso2": "GT",
+     "lat": 14.1,
+     "lng": -91.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "eastern-agricultural-complex",
+  "title": "Eastern Agricultural Complex (sunflower domestication)",
+  "year": -3000,
+  "yearLabel": "c. 3000–1800 BCE",
+  "category": "agriculture",
+  "summary": "Eastern North America was an independent centre of plant domestication: between about 5,000 and 3,800 years ago Native Americans domesticated the sunflower, a squash, marsh elder and goosefoot.",
+  "location": {
+   "place": "Middle Tennessee (Hayes site area)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 35.6,
+   "lng": -87.0
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Archaic peoples of the Eastern Woodlands",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous North American (Eastern Woodlands)",
+    "heritage": {
+     "place": "Eastern Woodlands (mid-South)",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 36.0,
+     "lng": -87.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "three-sisters-intercropping",
+  "title": "Three Sisters intercropping",
+  "year": 1300,
+  "yearLabel": "by c. 1300 CE",
+  "category": "agriculture",
+  "summary": "Maize, beans and squash planted together in mounds: maize stalks support climbing beans, beans add nitrogen, and squash leaves shade out weeds. Complete in the Northeast once beans arrived around 1300, it was the basis of Haudenosaunee farming.",
+  "location": {
+   "place": "Haudenosaunee homeland, central New York",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.9,
+   "lng": -76.0
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Haudenosaunee (Iroquois) farmers",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Haudenosaunee",
+    "heritage": {
+     "place": "Haudenosaunee homeland, central New York",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 42.9,
+     "lng": -76.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hohokam-canal-irrigation",
+  "title": "Hohokam canal irrigation network",
+  "year": 600,
+  "yearLabel": "c. 600–1450 CE",
+  "category": "agriculture",
+  "summary": "The Hohokam dug hundreds of kilometres of canals from the Salt and Gila rivers to water fields in the Sonoran Desert, the largest pre-Columbian irrigation system in North America; some modern Phoenix canals follow their routes.",
+  "location": {
+   "place": "Salt River valley, Phoenix basin",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 33.45,
+   "lng": -112.07
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Hohokam",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Hohokam (ancestral O'odham)",
+    "heritage": {
+     "place": "Salt and Gila river valleys, Arizona",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 33.3,
+     "lng": -111.9,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "old-copper-complex",
+  "title": "Native copper metalworking (Old Copper Complex)",
+  "year": -6500,
+  "yearLabel": "c. 6500–3000 BCE",
+  "category": "engineering",
+  "summary": "Archaic peoples around Lake Superior mined native copper and cold-hammered and annealed it into spear points, knives, awls and fishhooks; organic material in artifacts dates to as early as about 8,500 years ago, among the world's oldest metalworking.",
+  "location": {
+   "place": "Keweenaw Peninsula, Lake Superior",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 47.25,
+   "lng": -88.45
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Archaic peoples of the western Great Lakes",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous North American (Great Lakes Archaic)",
+    "heritage": {
+     "place": "Western Great Lakes",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 46.5,
+     "lng": -88.5,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "arctic-kayak",
+  "title": "Kayak",
+  "year": 1000,
+  "yearLabel": "by c. 1000 CE",
+  "category": "transport",
+  "summary": "Arctic peoples built light, decked skin-on-frame boats for hunting seals, walrus and caribou in icy water. Carried across the Arctic by the Thule ancestors of the Inuit around 1000–1300 CE, the kayak is the model for modern sport kayaks.",
+  "location": {
+   "place": "Bering Strait coast, Alaska",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 65.6,
+   "lng": -167.0
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Thule (ancestral Inuit)",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Inuit (Thule)",
+    "heritage": {
+     "place": "Bering Strait region, Alaska",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 65.6,
+     "lng": -167.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "northwest-coast-clam-gardens",
+  "title": "Clam gardens",
+  "year": -1500,
+  "yearLabel": "by c. 1500 BCE",
+  "category": "agriculture",
+  "summary": "Northwest Coast peoples built rock walls at the low-tide line, creating terraced beaches that greatly increased clam yields. Radiocarbon dates from Quadra Island, British Columbia, show this mariculture is at least 3,500 years old.",
+  "location": {
+   "place": "Quadra Island, British Columbia",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 50.2,
+   "lng": -125.2
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Indigenous peoples of the Northwest Coast",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Coast Salish and Kwakwaka'wakw",
+    "heritage": {
+     "place": "Salish Sea and Discovery Islands",
+     "country": "Canada",
+     "iso2": "CA",
+     "lat": 50.2,
+     "lng": -125.2,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "zapotec-writing",
+  "title": "Zapotec writing",
+  "year": -600,
+  "yearLabel": "c. 600–500 BCE",
+  "category": "communication",
+  "summary": "Carved stones at San José Mogote and Monte Albán in Oaxaca carry some of the earliest Mesoamerican hieroglyphs, including day names of the 260-day ritual calendar; the exact dates are debated.",
+  "location": {
+   "place": "San José Mogote, Valley of Oaxaca",
+   "country": "Mexico",
+   "iso2": "MX",
+   "lat": 17.15,
+   "lng": -96.8
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Zapotec",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Zapotec",
+    "heritage": {
+     "place": "Valley of Oaxaca",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 17.06,
+     "lng": -96.72,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "huaca-prieta-indigo-dye",
+  "title": "Earliest known indigo dye",
+  "year": -4200,
+  "yearLabel": "c. 4200 BCE",
+  "category": "chemistry",
+  "summary": "Cotton textiles from Huaca Prieta on Peru's north coast, about 6,200 years old, were dyed blue with indigo. It is the oldest known use of indigo anywhere, some 1,500 years earlier than evidence from Egypt.",
+  "location": {
+   "place": "Huaca Prieta, Chicama valley",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -7.92,
+   "lng": -79.31
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Preceramic people of Huaca Prieta",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Ancient Andean (north coast of Peru)",
+    "heritage": {
+     "place": "Chicama valley, north coast of Peru",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -7.92,
+     "lng": -79.31,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "chinchorro-mummification",
+  "title": "Artificial mummification (Chinchorro)",
+  "year": -5050,
+  "yearLabel": "c. 5050 BCE",
+  "category": "medicine",
+  "summary": "Chinchorro fisher-foragers of the Atacama coast removed organs, reinforced skeletons with sticks and reeds and remodelled bodies with clay and paint, about two thousand years before Egyptian mummification; the oldest known artificial mummies.",
+  "location": {
+   "place": "Arica, Atacama coast",
+   "country": "Chile",
+   "iso2": "CL",
+   "lat": -18.48,
+   "lng": -70.31
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Chinchorro",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Chinchorro (ancient Andean coast)",
+    "heritage": {
+     "place": "Arica and Parinacota coast",
+     "country": "Chile",
+     "iso2": "CL",
+     "lat": -18.48,
+     "lng": -70.31,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "qhapaq-nan-inca-roads",
+  "title": "Inca road system (Qhapaq Ñan)",
+  "year": 1450,
+  "yearLabel": "c. 1438–1533",
+  "category": "transport",
+  "summary": "The Inca linked their empire with some 30,000 km of paved, stepped and causewayed roads from southern Colombia to central Chile, with way stations (tambos) and relay runners (chasquis) carrying messages across the Andes.",
+  "location": {
+   "place": "Cusco",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -13.53,
+   "lng": -71.97
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Inca",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Inca (Quechua)",
+    "heritage": {
+     "place": "Cusco, Inca heartland",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -13.53,
+     "lng": -71.97,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "inca-rope-suspension-bridges",
+  "title": "Inca rope suspension bridges",
+  "year": 1450,
+  "yearLabel": "15th century",
+  "category": "engineering",
+  "summary": "Inca engineers spanned Andean gorges with suspension bridges of braided grass rope anchored to stone abutments. Q'eswachaka over the Apurímac River is still rebuilt every year by Quechua communities using the same technique.",
+  "location": {
+   "place": "Q'eswachaka, Apurímac River, Cusco region",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -14.38,
+   "lng": -71.48
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Inca",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Inca (Quechua)",
+    "heritage": {
+     "place": "Cusco, Inca heartland",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -13.53,
+     "lng": -71.97,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "inca-earthquake-resistant-masonry",
+  "title": "Earthquake-resistant Inca ashlar masonry",
+  "year": 1440,
+  "yearLabel": "15th century",
+  "category": "engineering",
+  "summary": "Inca masons fitted stone blocks so precisely that no mortar was needed, with inward-leaning walls and trapezoidal doorways; walls in Cusco and Machu Picchu have survived major earthquakes that toppled later colonial buildings.",
+  "location": {
+   "place": "Cusco",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -13.53,
+   "lng": -71.97
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Inca",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Inca (Quechua)",
+    "heritage": {
+     "place": "Cusco, Inca heartland",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -13.53,
+     "lng": -71.97,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "moche-electrochemical-gilding",
+  "title": "Electrochemical gilding of copper (Moche)",
+  "year": 200,
+  "yearLabel": "c. 100–300 CE",
+  "category": "chemistry",
+  "summary": "Metalsmiths of Peru's north coast coated copper objects with very thin, even layers of gold or silver by dissolving the precious metal in corrosive mineral solutions and depositing it electrochemically, without any outside electric current.",
+  "location": {
+   "place": "Loma Negra (Vicús), Piura",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -5.19,
+   "lng": -80.18
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Moche metalsmiths",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Moche",
+    "heritage": {
+     "place": "Moche heartland, north coast of Peru",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -8.11,
+     "lng": -79.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "la-tolita-platinum-working",
+  "title": "Platinum working by sintering",
+  "year": -300,
+  "yearLabel": "c. 300 BCE–400 CE",
+  "category": "engineering",
+  "summary": "Smiths of the La Tolita–Tumaco culture worked platinum, whose melting point was beyond any ancient furnace, by sintering platinum grains with gold; it is the earliest known platinum metallurgy, about 1,400 years before Europe.",
+  "location": {
+   "place": "La Tolita, Esmeraldas",
+   "country": "Ecuador",
+   "iso2": "EC",
+   "lat": 1.24,
+   "lng": -79.02
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "La Tolita–Tumaco culture",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Ancient Pacific-coast Andean (La Tolita–Tumaco)",
+    "heritage": {
+     "place": "Esmeraldas and Tumaco coast",
+     "country": "Ecuador",
+     "iso2": "EC",
+     "lat": 1.24,
+     "lng": -79.02,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "amazonian-dark-earths",
+  "title": "Amazonian dark earths (terra preta)",
+  "year": -450,
+  "yearLabel": "c. 450 BCE–950 CE",
+  "category": "agriculture",
+  "summary": "Amazonian peoples turned poor tropical soils into deep, fertile 'dark earths' by adding charcoal, pottery, bone and household waste. The soils remain fertile today and have inspired modern biochar research.",
+  "location": {
+   "place": "Central Amazon, near Manaus",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -3.1,
+   "lng": -60.0
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Indigenous peoples of the central Amazon",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous Amazonian",
+    "heritage": {
+     "place": "Central Amazon",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -3.1,
+     "lng": -60.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "casarabe-amazonian-urbanism",
+  "title": "Casarabe low-density urban settlements",
+  "year": 500,
+  "yearLabel": "c. 500–1400 CE",
+  "category": "engineering",
+  "summary": "Lidar surveys published in 2022 revealed Casarabe-culture centres in the Bolivian Amazon with platform mounds, conical pyramids, kilometres of raised causeways, canals and reservoirs: a form of tropical, low-density urbanism.",
+  "location": {
+   "place": "Casarabe area, Llanos de Mojos",
+   "country": "Bolivia",
+   "iso2": "BO",
+   "lat": -14.85,
+   "lng": -64.55
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Casarabe culture",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Indigenous Amazonian (Casarabe)",
+    "heritage": {
+     "place": "Llanos de Mojos, Beni",
+     "country": "Bolivia",
+     "iso2": "BO",
+     "lat": -14.85,
+     "lng": -64.55,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tikal-zeolite-water-filtration",
+  "title": "Zeolite water filtration (Tikal)",
+  "year": -150,
+  "yearLabel": "by c. 150 BCE",
+  "category": "engineering",
+  "summary": "At Tikal's Corriental reservoir the Maya built a filter of zeolite and quartz sand, brought from several kilometres away, that removed microbes and toxins from drinking water; it is the oldest known use of zeolite for water purification.",
+  "location": {
+   "place": "Tikal, Petén",
+   "country": "Guatemala",
+   "iso2": "GT",
+   "lat": 17.22,
+   "lng": -89.62
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Maya",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Maya",
+    "heritage": {
+     "place": "Maya Lowlands (Petén)",
+     "country": "Guatemala",
+     "iso2": "GT",
+     "lat": 17.22,
+     "lng": -89.62,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hawaiian-fishponds",
+  "title": "Walled coastal fishponds (loko iʻa)",
+  "year": 1200,
+  "yearLabel": "by c. 1200 CE",
+  "category": "agriculture",
+  "summary": "Native Hawaiians built stone-walled coastal ponds with sluice gates that let young fish in but kept grown fish from leaving, raising mullet and milkfish; radiocarbon dates suggest fishpond aquaculture began on Kauaʻi by about the 12th century.",
+  "location": {
+   "place": "Alekoko fishpond, Kauaʻi",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 21.95,
+   "lng": -159.37
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Native Hawaiians",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Native Hawaiian (Kānaka Maoli)",
+    "heritage": {
+     "place": "Hawaiian Islands",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 20.8,
+     "lng": -156.33,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "nan-madol",
+  "title": "Nan Madol island city",
+  "year": 1180,
+  "yearLabel": "c. 1180–1200 CE",
+  "category": "engineering",
+  "summary": "On the reef off Pohnpei, builders stacked columnar basalt in log-cabin fashion to raise nearly 100 artificial islets linked by canals, seat of the Saudeleur dynasty. Dating shows megalithic construction began around 1180–1200 CE.",
+  "location": {
+   "place": "Nan Madol, Pohnpei",
+   "country": "Micronesia (Federated States of)",
+   "iso2": "FM",
+   "lat": 6.84,
+   "lng": 158.33
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Saudeleur-era Pohnpeians",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Pohnpeian (Micronesian)",
+    "heritage": {
+     "place": "Pohnpei",
+     "country": "Micronesia (Federated States of)",
+     "iso2": "FM",
+     "lat": 6.88,
+     "lng": 158.23,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "marshall-islands-stick-charts",
+  "title": "Marshall Islands stick charts",
+  "year": 1862,
+  "yearLabel": "before 1862",
+  "category": "transport",
+  "summary": "Marshallese navigators tied palm ribs and shells into charts showing how ocean swells bend and cross around islands; studied on land and memorised before voyages, they were first described by Western observers in the 1860s.",
+  "location": {
+   "place": "Marshall Islands",
+   "country": "Marshall Islands",
+   "iso2": "MH",
+   "lat": 7.09,
+   "lng": 171.38
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Marshallese navigators",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Marshallese (Micronesian)",
+    "heritage": {
+     "place": "Marshall Islands",
+     "country": "Marshall Islands",
+     "iso2": "MH",
+     "lat": 7.09,
+     "lng": 171.38,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "wyrie-swamp-boomerangs",
+  "title": "Wooden boomerangs (Wyrie Swamp)",
+  "year": -8000,
+  "yearLabel": "c. 8000 BCE",
+  "category": "engineering",
+  "summary": "Wooden boomerangs about 10,000 years old, preserved in peat at Wyrie Swamp, South Australia, are the oldest known in Australia. Aboriginal peoples refined the boomerang into many forms, including returning types, for hunting and play.",
+  "location": {
+   "place": "Wyrie Swamp, near Millicent, South Australia",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -37.6,
+   "lng": 140.4
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Aboriginal Australians of south-east South Australia",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Aboriginal Australian",
+    "heritage": {
+     "place": "South-east South Australia",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -37.6,
+     "lng": 140.4,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "maori-gunfighter-pa",
+  "title": "Gunfighter pā (anti-artillery fortifications)",
+  "year": 1845,
+  "yearLabel": "1845–1846",
+  "category": "engineering",
+  "summary": "Māori engineers redesigned the pā for musket and cannon warfare, with trenches, firing pits and earth-covered bunkers. Te Ruki Kawiti's pā at Ruapekapeka withstood British bombardment in 1845–46; historians see it as anticipating later trench warfare.",
+  "location": {
+   "place": "Ruapekapeka, Northland",
+   "country": "New Zealand",
+   "iso2": "NZ",
+   "lat": -35.48,
+   "lng": 174.16
+  },
+  "attribution": "culture",
+  "people": [
+   {
+    "name": "Ngāpuhi Māori",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Māori (Ngāpuhi)",
+    "heritage": {
+     "place": "Te Tai Tokerau (Northland)",
+     "country": "New Zealand",
+     "iso2": "NZ",
+     "lat": -35.4,
+     "lng": 174.0,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "unaipon-shearing-handpiece",
+  "title": "Improved sheep-shearing handpiece",
+  "year": 1909,
+  "yearLabel": "1909",
+  "category": "agriculture",
+  "summary": "Ngarrindjeri inventor, preacher and writer David Unaipon patented an improved handpiece for mechanical sheep shears in 1909, based on converting curved motion into straight-line motion. He appears on Australia's 50-dollar note.",
+  "location": {
+   "place": "Adelaide, South Australia",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -34.93,
+   "lng": 138.6
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "David Unaipon",
+    "born": 1872,
+    "died": 1967,
+    "birthplace": {
+     "place": "Point McLeay Mission (now Raukkan), South Australia",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -35.52,
+     "lng": 139.11
+    },
+    "ethnicity": "Ngarrindjeri (Aboriginal Australian)",
+    "heritage": {
+     "place": "Raukkan, Ngarrindjeri Country (Lower Murray)",
+     "country": "Australia",
+     "iso2": "AU",
+     "lat": -35.52,
+     "lng": 139.11,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cherokee-phoenix-newspaper",
+  "title": "Cherokee Phoenix, first Native American newspaper",
+  "year": 1828,
+  "yearLabel": "1828",
+  "category": "communication",
+  "summary": "Edited by Elias Boudinot (Gallegina Uwatie), the Cherokee Phoenix was first printed at New Echota in February 1828 in English and Sequoyah's syllabary, the first newspaper published by a Native American nation.",
+  "location": {
+   "place": "New Echota, Cherokee Nation (now Georgia)",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 34.54,
+   "lng": -84.91
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Elias Boudinot",
+    "born": 1802,
+    "died": 1839,
+    "birthplace": {
+     "place": "Oothcaloga, Cherokee Nation (near Calhoun, Georgia)",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 34.5,
+     "lng": -84.95
+    },
+    "ethnicity": "Cherokee",
+    "heritage": {
+     "place": "Cherokee homeland, southern Appalachians",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.3,
+     "lng": -84.2,
+     "precision": "region"
+    },
+    "heritageNote": "Born Gallegina Uwatie to a Cherokee family; took the name of his benefactor Elias Boudinot at mission school."
+   }
+  ]
+ },
+ {
+  "id": "hokulea-wayfinding-revival",
+  "title": "Revival of non-instrument Pacific wayfinding (Hōkūleʻa)",
+  "year": 1976,
+  "yearLabel": "1976–1980",
+  "category": "transport",
+  "summary": "In 1976 the double-hulled canoe Hōkūleʻa sailed from Hawaiʻi to Tahiti guided only by stars, swells and birds, navigated by Satawalese master Mau Piailug; in 1980 his student Nainoa Thompson repeated the voyage, reviving Polynesian wayfinding.",
+  "location": {
+   "place": "Honolulu, Oʻahu",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 21.31,
+   "lng": -157.86
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mau Piailug",
+    "born": 1932,
+    "died": 2010,
+    "birthplace": {
+     "place": "Satawal, Caroline Islands",
+     "country": "Micronesia (Federated States of)",
+     "iso2": "FM",
+     "lat": 7.36,
+     "lng": 147.03
+    },
+    "ethnicity": "Satawalese (Carolinian)",
+    "heritage": {
+     "place": "Satawal, Caroline Islands",
+     "country": "Micronesia (Federated States of)",
+     "iso2": "FM",
+     "lat": 7.36,
+     "lng": 147.03,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Nainoa Thompson",
+    "born": 1953,
+    "died": null,
+    "birthplace": {
+     "place": "Honolulu, Oʻahu",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 21.31,
+     "lng": -157.86
+    },
+    "ethnicity": "Native Hawaiian",
+    "heritage": {
+     "place": "Hawaiian Islands",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 20.8,
+     "lng": -156.33,
+     "precision": "region"
+    }
+   }
+  ]
+ },
+ {
+  "id": "espejo-smallpox-microorganisms",
+  "title": "Microbial theory of smallpox in the Andes",
+  "year": 1785,
+  "yearLabel": "1785",
+  "category": "medicine",
+  "summary": "In his 1785 'Reflexiones' on smallpox, Quito physician Eugenio Espejo argued that epidemics were spread by tiny living organisms in the air and urged hygiene and isolation, an early statement of germ theory in the Americas.",
+  "location": {
+   "place": "Quito",
+   "country": "Ecuador",
+   "iso2": "EC",
+   "lat": -0.22,
+   "lng": -78.51
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Eugenio Espejo",
+    "born": 1747,
+    "died": 1795,
+    "birthplace": {
+     "place": "Quito",
+     "country": "Ecuador",
+     "iso2": "EC",
+     "lat": -0.22,
+     "lng": -78.51
+    },
+    "ethnicity": "Ecuadorian (Indigenous and mixed descent)",
+    "heritage": {
+     "place": "Quito",
+     "country": "Ecuador",
+     "iso2": "EC",
+     "lat": -0.22,
+     "lng": -78.51,
+     "precision": "city"
+    },
+    "heritageNote": "Son of Luis Chusig (Espejo), an Indigenous man from Cajamarca, and Catalina Aldaz, a Quito woman of mixed descent."
+   }
+  ]
+ },
+ {
+  "id": "san-ildefonso-black-on-black-pottery",
+  "title": "Black-on-black pottery",
+  "year": 1919,
+  "yearLabel": "c. 1918–1919",
+  "category": "everyday",
+  "summary": "At San Ildefonso Pueblo, potter Maria Martinez and her husband Julian developed black-on-black ware, with matte designs painted on burnished surfaces and turned black by smothering the firing; it revived Pueblo pottery as an art form.",
+  "location": {
+   "place": "San Ildefonso Pueblo, New Mexico",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 35.89,
+   "lng": -106.12
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Maria Martinez",
+    "born": 1887,
+    "died": 1980,
+    "birthplace": {
+     "place": "San Ildefonso Pueblo, New Mexico",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.89,
+     "lng": -106.12
+    },
+    "ethnicity": "Tewa (San Ildefonso Pueblo)",
+    "heritage": {
+     "place": "San Ildefonso Pueblo, New Mexico",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.89,
+     "lng": -106.12,
+     "precision": "region"
+    }
+   },
+   {
+    "name": "Julian Martinez",
+    "born": null,
+    "died": 1943,
+    "birthplace": {
+     "place": "San Ildefonso Pueblo, New Mexico",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.89,
+     "lng": -106.12
+    },
+    "ethnicity": "Tewa (San Ildefonso Pueblo)",
+    "heritage": {
+     "place": "San Ildefonso Pueblo, New Mexico",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 35.89,
+     "lng": -106.12,
+     "precision": "region"
+    },
+    "heritageNote": "Birth year uncertain (c. 1880); painter and potter of San Ildefonso Pueblo."
+   }
+  ]
+ }
+]

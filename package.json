@@ -10,7 +10,8 @@
     "geo": "node scripts/build-geo.mjs",
     "data": "node scripts/build-data.mjs",
     "artifact": "next build && node scripts/package-artifact.mjs",
-    "check": "node data/validate.mjs data/raw/*.json"
+    "check": "node data/validate.mjs data/raw/*.json",
+    "audit": "node scripts/audit-data.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

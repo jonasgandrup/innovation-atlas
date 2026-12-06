@@ -4,7 +4,14 @@
     "person": "Carlos Chagas",
     "set": {
       "ethnicity": "Brazilian (Portuguese descent)",
-      "heritage": { "place": "Portugal", "country": "Portugal", "iso2": "PT", "lat": 39.4, "lng": -8.22, "precision": "country" },
+      "heritage": {
+        "place": "Portugal",
+        "country": "Portugal",
+        "iso2": "PT",
+        "lat": 39.4,
+        "lng": -8.22,
+        "precision": "country"
+      },
       "heritageNote": "Born in Oliveira, Minas Gerais. Ancestry not documented; inferred from the paternal surname line."
     },
     "reason": "Consistency: other Latin Americans of European descent (Ferreira, Ondetti, Caldas) are placed by their paternal surname line."
@@ -14,9 +21,49 @@
     "person": "Pablo Valenzuela",
     "set": {
       "ethnicity": "Chilean (Spanish descent)",
-      "heritage": { "place": "Spain", "country": "Spain", "iso2": "ES", "lat": 40.46, "lng": -3.75, "precision": "country" },
+      "heritage": {
+        "place": "Spain",
+        "country": "Spain",
+        "iso2": "ES",
+        "lat": 40.46,
+        "lng": -3.75,
+        "precision": "country"
+      },
       "heritageNote": "Born in Santiago, Chile. Ancestry not documented; inferred from the paternal surname line."
     },
     "reason": "Consistency: other Latin Americans of European descent are placed by their paternal surname line."
+  },
+  {
+    "id": "apollo-11-moon-landing",
+    "person": "Wernher von Braun",
+    "set": {
+      "heritage": {
+        "place": "Wirsitz (now Wyrzysk)",
+        "country": "Poland",
+        "iso2": "PL",
+        "lat": 53.15,
+        "lng": 17.27,
+        "precision": "city"
+      },
+      "heritageNote": "Prussian noble family; born in Wirsitz, then Germany (now Poland)."
+    },
+    "reason": "Consistency with the v2-rocket record (same person)."
+  },
+  {
+    "id": "first-human-spaceflight",
+    "person": "Sergei Korolev",
+    "set": {
+      "ethnicity": "Russian-Ukrainian",
+      "heritage": {
+        "place": "Zhytomyr",
+        "country": "Ukraine",
+        "iso2": "UA",
+        "lat": 50.25,
+        "lng": 28.66,
+        "precision": "city"
+      },
+      "heritageNote": "Russian father and Ukrainian mother; born and raised in Ukraine."
+    },
+    "reason": "Consistency with the sputnik-1 record (same person)."
   }
 ]

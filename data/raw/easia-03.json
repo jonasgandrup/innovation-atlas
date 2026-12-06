@@ -1,0 +1,643 @@
+[
+  {
+    "id": "spontaneous-symmetry-breaking-nambu",
+    "title": "Spontaneous symmetry breaking in particle physics",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "physics",
+    "summary": "Yoichiro Nambu showed how a symmetry of the laws of physics can be hidden in the lowest-energy state, borrowing ideas from superconductivity theory to explain nucleon masses; the concept underlies the Higgs mechanism and much of the Standard Model.",
+    "location": { "place": "University of Chicago", "country": "United States", "iso2": "US", "lat": 41.79, "lng": -87.60 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yoichiro Nambu",
+        "born": 1921, "died": 2015,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" },
+        "heritageNote": "Japanese-born physicist who worked in the United States from 1952."
+      }
+    ]
+  },
+  {
+    "id": "synthetic-crystalline-insulin",
+    "title": "Total synthesis of crystalline bovine insulin",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "chemistry",
+    "summary": "Teams from the Shanghai Institute of Biochemistry, the Shanghai Institute of Organic Chemistry and Peking University synthesised bovine insulin with full biological activity, the first total synthesis of a functional protein.",
+    "location": { "place": "Shanghai Institute of Biochemistry", "country": "China", "iso2": "CN", "lat": 31.20, "lng": 121.44 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wang Yinglai",
+        "born": 1907, "died": 2001,
+        "birthplace": { "place": "Kinmen (Jinmen), Fujian", "country": "Taiwan", "iso2": "TW", "lat": 24.43, "lng": 118.32 },
+        "ethnicity": "Han Chinese (Hokkien)",
+        "heritage": { "place": "Kinmen (Jinmen), Fujian", "country": "Taiwan", "iso2": "TW", "lat": 24.43, "lng": 118.32, "precision": "city" },
+        "heritageNote": "Project leader. Kinmen, historically part of Fujian, is now administered by Taiwan."
+      },
+      {
+        "name": "Niu Jingyi",
+        "born": 1920, "died": 1995,
+        "birthplace": { "place": "Xinghua, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.91, "lng": 119.85 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Xinghua, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.91, "lng": 119.85, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "okazaki-fragments",
+    "title": "Okazaki fragments (discontinuous DNA replication)",
+    "year": 1966,
+    "yearLabel": "1966–68",
+    "category": "biology",
+    "summary": "Reiji and Tsuneko Okazaki showed that one strand of DNA is copied discontinuously in short pieces that are later joined, explaining how both antiparallel strands are replicated at once; the pieces are known as Okazaki fragments.",
+    "location": { "place": "Nagoya University", "country": "Japan", "iso2": "JP", "lat": 35.15, "lng": 136.97 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Reiji Okazaki",
+        "born": 1930, "died": 1975,
+        "birthplace": { "place": "Hiroshima", "country": "Japan", "iso2": "JP", "lat": 34.39, "lng": 132.46 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Hiroshima", "country": "Japan", "iso2": "JP", "lat": 34.39, "lng": 132.46, "precision": "city" }
+      },
+      {
+        "name": "Tsuneko Okazaki",
+        "born": 1933, "died": null,
+        "birthplace": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "immunoglobulin-e",
+    "title": "Immunoglobulin E (IgE)",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "medicine",
+    "summary": "Kimishige and Teruko Ishizaka identified a new class of antibody, immunoglobulin E, as the carrier of allergic reactions, opening the way to modern allergy testing and anti-IgE treatments.",
+    "location": { "place": "Children's Asthma Research Institute and Hospital, Denver", "country": "United States", "iso2": "US", "lat": 39.74, "lng": -104.99 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kimishige Ishizaka",
+        "born": 1925, "died": 2018,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      },
+      {
+        "name": "Teruko Ishizaka",
+        "born": 1926, "died": 2019,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "kawasaki-disease",
+    "title": "Kawasaki disease",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "medicine",
+    "summary": "Paediatrician Tomisaku Kawasaki described 50 children with prolonged fever, rash, red eyes and swollen lymph nodes as a distinct syndrome; Kawasaki disease is now the leading cause of acquired heart disease in children in developed countries.",
+    "location": { "place": "Japanese Red Cross Central Hospital, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.65, "lng": 139.72 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tomisaku Kawasaki",
+        "born": 1925, "died": 2020,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "floating-gate-memory",
+    "title": "Floating-gate memory transistor",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "computing",
+    "summary": "Dawon Kahng and Simon Sze proposed a MOSFET with an electrically isolated 'floating' gate that can store charge for years, the principle behind EPROM, EEPROM and flash memory.",
+    "location": { "place": "Bell Labs, Murray Hill, New Jersey", "country": "United States", "iso2": "US", "lat": 40.68, "lng": -74.40 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dawon Kahng",
+        "born": 1931, "died": 1992,
+        "birthplace": { "place": "Seoul", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Seoul", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98, "precision": "city" }
+      },
+      {
+        "name": "Simon Min Sze",
+        "born": 1936, "died": null,
+        "birthplace": { "place": "Nanjing", "country": "China", "iso2": "CN", "lat": 32.06, "lng": 118.80 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Nanjing", "country": "China", "iso2": "CN", "lat": 32.06, "lng": 118.80, "precision": "city" },
+        "heritageNote": "Born in Nanjing, raised in Taiwan; worked in the United States and later Taiwan."
+      }
+    ]
+  },
+  {
+    "id": "dong-fang-hong-1",
+    "title": "Dong Fang Hong 1, China's first satellite",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "astronomy",
+    "summary": "China's first satellite, launched on a Long March 1 rocket from Jiuquan on 24 April 1970, broadcast the song 'The East Is Red'; China became the fifth country to orbit a satellite with its own launcher.",
+    "location": { "place": "Jiuquan Satellite Launch Center", "country": "China", "iso2": "CN", "lat": 40.96, "lng": 100.29 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Qian Xuesen",
+        "born": 1911, "died": 2009,
+        "birthplace": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47, "precision": "city" },
+        "heritageNote": "Led China's rocket programme; family's ancestral home was Hangzhou, Zhejiang."
+      },
+      {
+        "name": "Sun Jiadong",
+        "born": 1929, "died": null,
+        "birthplace": { "place": "Fuxian (now Wafangdian), Liaoning", "country": "China", "iso2": "CN", "lat": 39.63, "lng": 122.00 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Fuxian (now Wafangdian), Liaoning", "country": "China", "iso2": "CN", "lat": 39.63, "lng": 122.00, "precision": "city" },
+        "heritageNote": "Technical lead of the satellite's design."
+      }
+    ]
+  },
+  {
+    "id": "evolution-by-gene-duplication",
+    "title": "Evolution by gene duplication",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "biology",
+    "summary": "Susumu Ohno argued that duplicated genes, freed from selective constraint, are the main raw material for new gene functions, and that early vertebrates underwent whole-genome duplications; genome sequencing later supported both ideas.",
+    "location": { "place": "City of Hope, Duarte, California", "country": "United States", "iso2": "US", "lat": 34.13, "lng": -117.97 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Susumu Ohno",
+        "born": 1928, "died": 2000,
+        "birthplace": { "place": "Keijō (now Seoul)", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Japan", "country": "Japan", "iso2": "JP", "lat": 36.20, "lng": 138.25, "precision": "country" },
+        "heritageNote": "Born to Japanese parents in Seoul under Japanese rule; worked in the United States from 1952."
+      }
+    ]
+  },
+  {
+    "id": "varicella-vaccine-oka",
+    "title": "Chickenpox vaccine (Oka strain)",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "medicine",
+    "summary": "Michiaki Takahashi attenuated a chickenpox virus taken from a boy named Oka to create a live varicella vaccine; the Oka strain remains the basis of chickenpox vaccines worldwide and of the first shingles vaccine.",
+    "location": { "place": "Research Institute for Microbial Diseases, Osaka University, Suita", "country": "Japan", "iso2": "JP", "lat": 34.82, "lng": 135.52 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michiaki Takahashi",
+        "born": 1928, "died": 2013,
+        "birthplace": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hantaan-virus",
+    "title": "Hantaan virus, the first hantavirus",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "medicine",
+    "summary": "Lee Ho-wang isolated the virus causing Korean haemorrhagic fever from striped field mice caught near the Hantan River, the first hantavirus identified; he later found the related Seoul virus and developed the vaccine Hantavax.",
+    "location": { "place": "Korea University College of Medicine, Seoul", "country": "South Korea", "iso2": "KR", "lat": 37.59, "lng": 127.03 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lee Ho-wang",
+        "born": 1928, "died": 2022,
+        "birthplace": { "place": "Sinheung County, South Hamgyong", "country": "North Korea", "iso2": "KP", "lat": 40.20, "lng": 127.57 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Sinheung County, South Hamgyong", "country": "North Korea", "iso2": "KP", "lat": 40.20, "lng": 127.57, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "antibody-gene-rearrangement",
+    "title": "Somatic rearrangement of antibody genes",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "biology",
+    "summary": "Susumu Tonegawa showed that antibody genes are assembled by cutting and rejoining DNA segments in developing B cells, explaining how a limited genome can produce millions of different antibodies.",
+    "location": { "place": "Basel Institute for Immunology", "country": "Switzerland", "iso2": "CH", "lat": 47.56, "lng": 7.59 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Susumu Tonegawa",
+        "born": 1939, "died": null,
+        "birthplace": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "vcsel",
+    "title": "Vertical-cavity surface-emitting laser (VCSEL)",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "communication",
+    "summary": "Kenichi Iga conceived a semiconductor laser that emits light perpendicular to the chip surface, demonstrated by his group in 1979; VCSELs are now mass-produced light sources for data-centre fibre links, computer mice and face-recognition sensors.",
+    "location": { "place": "Tokyo Institute of Technology", "country": "Japan", "iso2": "JP", "lat": 35.60, "lng": 139.68 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kenichi Iga",
+        "born": 1940, "died": null,
+        "birthplace": { "place": "Hiroshima", "country": "Japan", "iso2": "JP", "lat": 34.39, "lng": 132.46 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Hiroshima", "country": "Japan", "iso2": "JP", "lat": 34.39, "lng": 132.46, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "wu-method-theorem-proving",
+    "title": "Wu's method of mechanical theorem proving",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "mathematics",
+    "summary": "Wu Wenjun devised an algebraic method that turns geometry theorems into systems of polynomial equations and proves them mechanically by computer, a landmark in automated reasoning that proved hundreds of theorems in seconds.",
+    "location": { "place": "Institute of Systems Science, Chinese Academy of Sciences, Beijing", "country": "China", "iso2": "CN", "lat": 39.98, "lng": 116.33 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wu Wenjun",
+        "born": 1919, "died": 2017,
+        "birthplace": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "space-invaders",
+    "title": "Space Invaders",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "everyday",
+    "summary": "Tomohiro Nishikado designed and built the hardware for this Taito arcade shooter; its advancing waves of aliens and saved high score set the template for action video games and set off the arcade boom.",
+    "location": { "place": "Taito, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tomohiro Nishikado",
+        "born": 1944, "died": null,
+        "birthplace": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "chinese-laser-phototypesetting",
+    "title": "Chinese laser phototypesetting",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "communication",
+    "summary": "Wang Xuan's team at Peking University built a laser phototypesetting system that stored thousands of Chinese characters as compressed outlines; it output its first newspaper page in 1979 and went on to replace hot-metal type across Chinese publishing.",
+    "location": { "place": "Peking University, Beijing", "country": "China", "iso2": "CN", "lat": 39.99, "lng": 116.31 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Xuan",
+        "born": 1937, "died": 2006,
+        "birthplace": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47, "precision": "city" },
+        "heritageNote": "Born in Shanghai; the family's ancestral home was Wuxi, Jiangsu."
+      }
+    ]
+  },
+  {
+    "id": "neocognitron",
+    "title": "Neocognitron",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "computing",
+    "summary": "Kunihiko Fukushima's multilayer neural network, modelled on the visual cortex, learned to recognise handwritten patterns regardless of their position; its alternating feature-detecting and pooling layers anticipated convolutional neural networks.",
+    "location": { "place": "NHK Science & Technical Research Laboratories, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.63, "lng": 139.63 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kunihiko Fukushima",
+        "born": 1936, "died": null,
+        "birthplace": { "place": "Taiwan (under Japanese rule)", "country": "Taiwan", "iso2": "TW", "lat": 23.70, "lng": 120.96 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Japan", "country": "Japan", "iso2": "JP", "lat": 36.20, "lng": 138.25, "precision": "country" },
+        "heritageNote": "Born to a Japanese family living in Taiwan, which returned to Japan after the Second World War."
+      }
+    ]
+  },
+  {
+    "id": "pac-man",
+    "title": "Pac-Man",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "everyday",
+    "summary": "Toru Iwatani designed this maze game for Namco to appeal beyond the shooting-game audience; with four ghosts that each chase differently and a character-led design, it became one of the best-selling arcade games and a pop-culture icon.",
+    "location": { "place": "Namco, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.56, "lng": 139.72 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Toru Iwatani",
+        "born": 1955, "died": null,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "d-pad",
+    "title": "Directional pad (D-pad)",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "everyday",
+    "summary": "Gunpei Yokoi created the flat, cross-shaped directional pad for Nintendo's handheld Game & Watch Donkey Kong; it became the standard control on the NES, Game Boy and nearly every later game controller.",
+    "location": { "place": "Nintendo, Kyoto", "country": "Japan", "iso2": "JP", "lat": 34.97, "lng": 135.76 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gunpei Yokoi",
+        "born": 1941, "died": 1997,
+        "birthplace": { "place": "Kyoto", "country": "Japan", "iso2": "JP", "lat": 35.01, "lng": 135.77 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kyoto", "country": "Japan", "iso2": "JP", "lat": 35.01, "lng": 135.77, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hiv-cloning-genetic-map",
+    "title": "Cloning and genetic mapping of HIV",
+    "year": 1985,
+    "yearLabel": "1984–85",
+    "category": "medicine",
+    "summary": "Flossie Wong-Staal led the US National Cancer Institute team that cloned HIV and mapped its genes, work that made genetic tests for the virus possible and showed how it causes AIDS.",
+    "location": { "place": "National Cancer Institute, Bethesda, Maryland", "country": "United States", "iso2": "US", "lat": 39.00, "lng": -77.10 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Flossie Wong-Staal",
+        "born": 1946, "died": 2020,
+        "birthplace": { "place": "Guangzhou", "country": "China", "iso2": "CN", "lat": 23.13, "lng": 113.26 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Guangzhou", "country": "China", "iso2": "CN", "lat": 23.13, "lng": 113.26, "precision": "city" },
+        "heritageNote": "Born in Guangzhou, raised in Hong Kong; moved to the United States at 18."
+      }
+    ]
+  },
+  {
+    "id": "pure-play-foundry",
+    "title": "Pure-play semiconductor foundry (TSMC)",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "engineering",
+    "summary": "Morris Chang founded Taiwan Semiconductor Manufacturing Company to make chips designed by other firms, creating the pure-play foundry model that let 'fabless' companies design chips without owning factories.",
+    "location": { "place": "Hsinchu Science Park", "country": "Taiwan", "iso2": "TW", "lat": 24.78, "lng": 121.01 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Morris Chang",
+        "born": 1931, "died": null,
+        "birthplace": { "place": "Ningbo, Zhejiang", "country": "China", "iso2": "CN", "lat": 29.87, "lng": 121.54 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Ningbo, Zhejiang", "country": "China", "iso2": "CN", "lat": 29.87, "lng": 121.54, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "ybco-superconductor",
+    "title": "Superconductivity above liquid-nitrogen temperature (YBCO)",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "physics",
+    "summary": "Maw-Kuen Wu's group in Huntsville and Paul Chu's in Houston found superconductivity at about 93 K in yttrium barium copper oxide, the first material to superconduct above the boiling point of cheap liquid nitrogen (77 K).",
+    "location": { "place": "University of Alabama in Huntsville", "country": "United States", "iso2": "US", "lat": 34.72, "lng": -86.64 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Maw-Kuen Wu",
+        "born": 1949, "died": null,
+        "birthplace": { "place": "Yuli, Hualien", "country": "Taiwan", "iso2": "TW", "lat": 23.33, "lng": 121.31 },
+        "ethnicity": "Taiwanese (Han Chinese)",
+        "heritage": { "place": "Yuli, Hualien", "country": "Taiwan", "iso2": "TW", "lat": 23.33, "lng": 121.31, "precision": "city" }
+      },
+      {
+        "name": "Paul Ching-Wu Chu",
+        "born": 1941, "died": null,
+        "birthplace": { "place": "Changsha, Hunan", "country": "China", "iso2": "CN", "lat": 28.23, "lng": 112.94 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Changsha, Hunan", "country": "China", "iso2": "CN", "lat": 28.23, "lng": 112.94, "precision": "city" },
+        "heritageNote": "Born in Changsha, raised in Taiwan; family's ancestral home was Taishan, Guangdong."
+      }
+    ]
+  },
+  {
+    "id": "qr-code",
+    "title": "QR code",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "computing",
+    "summary": "Masahiro Hara's team at Denso created a two-dimensional matrix barcode with square position markers that can be read quickly from any angle; released free of patent fees, the QR code spread from car-parts tracking to tickets and mobile payments.",
+    "location": { "place": "Denso, Kariya, Aichi", "country": "Japan", "iso2": "JP", "lat": 34.99, "lng": 136.99 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Masahiro Hara",
+        "born": 1957, "died": null,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "home-page-reader",
+    "title": "Home Page Reader talking web browser",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "computing",
+    "summary": "Chieko Asakawa, blind since her teens, developed IBM Home Page Reader, a browser that read web pages aloud using their HTML structure, one of the first practical ways for blind people to navigate the web.",
+    "location": { "place": "IBM Tokyo Research Laboratory, Yamato, Kanagawa", "country": "Japan", "iso2": "JP", "lat": 35.47, "lng": 139.46 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chieko Asakawa",
+        "born": 1958, "died": null,
+        "birthplace": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "cell-free-fetal-dna",
+    "title": "Fetal DNA in maternal plasma",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "medicine",
+    "summary": "Dennis Lo discovered cell-free fetal DNA circulating in a pregnant woman's blood plasma, the basis of non-invasive prenatal testing that screens for Down syndrome and other conditions from a blood sample.",
+    "location": { "place": "John Radcliffe Hospital, Oxford", "country": "United Kingdom", "iso2": "GB", "lat": 51.76, "lng": -1.22 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dennis Lo",
+        "born": 1963, "died": null,
+        "birthplace": { "place": "Hong Kong", "country": "Hong Kong", "iso2": "HK", "lat": 22.32, "lng": 114.17 },
+        "ethnicity": "Han Chinese (Hong Kong)",
+        "heritage": { "place": "Hong Kong", "country": "Hong Kong", "iso2": "HK", "lat": 22.32, "lng": 114.17, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "i-mode-emoji",
+    "title": "i-mode emoji set",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "communication",
+    "summary": "Shigetaka Kurita designed 176 tiny 12×12-pixel pictograms for NTT Docomo's i-mode mobile internet; although earlier phones had emoji, his influential set helped make them a mobile-messaging staple, later standardised in Unicode.",
+    "location": { "place": "NTT Docomo, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.67, "lng": 139.74 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shigetaka Kurita",
+        "born": 1972, "died": null,
+        "birthplace": { "place": "Gifu Prefecture", "country": "Japan", "iso2": "JP", "lat": 35.42, "lng": 136.76 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Gifu Prefecture", "country": "Japan", "iso2": "JP", "lat": 35.42, "lng": 136.76, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "igzo-thin-film-transistor",
+    "title": "IGZO thin-film transistor",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "engineering",
+    "summary": "Hideo Hosono's group made transparent, flexible thin-film transistors from amorphous indium gallium zinc oxide; IGZO's high electron mobility now drives many high-resolution and low-power LCD and OLED displays.",
+    "location": { "place": "Tokyo Institute of Technology, Suzukakedai, Yokohama", "country": "Japan", "iso2": "JP", "lat": 35.51, "lng": 139.48 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hideo Hosono",
+        "born": 1953, "died": null,
+        "birthplace": { "place": "Kawagoe, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.93, "lng": 139.49 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kawagoe, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.93, "lng": 139.49, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "storm-microscopy",
+    "title": "STORM super-resolution microscopy",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "biology",
+    "summary": "Xiaowei Zhuang's group developed stochastic optical reconstruction microscopy, which switches individual fluorescent molecules on and off to build images about ten times sharper than the diffraction limit of light.",
+    "location": { "place": "Harvard University, Cambridge, Massachusetts", "country": "United States", "iso2": "US", "lat": 42.38, "lng": -71.12 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Xiaowei Zhuang",
+        "born": 1972, "died": null,
+        "birthplace": { "place": "Rugao, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.37, "lng": 120.57 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Rugao, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.37, "lng": 120.57, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "iron-based-superconductors",
+    "title": "Iron-based superconductors",
+    "year": 2008,
+    "yearLabel": "2008",
+    "category": "physics",
+    "summary": "Hideo Hosono's group found superconductivity at 26 K in fluorine-doped LaFeAsO, opening a second family of high-temperature superconductors after the copper oxides, unexpected because iron is strongly magnetic.",
+    "location": { "place": "Tokyo Institute of Technology, Suzukakedai, Yokohama", "country": "Japan", "iso2": "JP", "lat": 35.51, "lng": 139.48 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hideo Hosono",
+        "born": 1953, "died": null,
+        "birthplace": { "place": "Kawagoe, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.93, "lng": 139.49 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kawagoe, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.93, "lng": 139.49, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "perovskite-solar-cell",
+    "title": "Perovskite solar cell",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "energy",
+    "summary": "Tsutomu Miyasaka's group first used lead halide perovskite crystals as the light absorber in a solar cell, at 3.8% efficiency; within about a decade perovskite cells passed 25%, rivalling silicon.",
+    "location": { "place": "Toin University of Yokohama", "country": "Japan", "iso2": "JP", "lat": 35.56, "lng": 139.52 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tsutomu Miyasaka",
+        "born": 1953, "died": null,
+        "birthplace": { "place": "Kamakura, Kanagawa", "country": "Japan", "iso2": "JP", "lat": 35.32, "lng": 139.55 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kamakura, Kanagawa", "country": "Japan", "iso2": "JP", "lat": 35.32, "lng": 139.55, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "bounded-gaps-between-primes",
+    "title": "Bounded gaps between primes",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "mathematics",
+    "summary": "Yitang Zhang proved that infinitely many pairs of primes differ by less than 70 million, the first finite bound on gaps between primes and a major step toward the twin prime conjecture.",
+    "location": { "place": "University of New Hampshire, Durham", "country": "United States", "iso2": "US", "lat": 43.14, "lng": -70.93 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yitang Zhang",
+        "born": 1955, "died": null,
+        "birthplace": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Shanghai", "country": "China", "iso2": "CN", "lat": 31.23, "lng": 121.47, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "fast-radio-telescope",
+    "title": "FAST 500-metre radio telescope",
+    "year": 2016,
+    "yearLabel": "2016",
+    "category": "astronomy",
+    "summary": "Nan Rendong conceived and led construction of the Five-hundred-metre Aperture Spherical Telescope in a natural karst basin in Guizhou, the world's largest single-dish radio telescope, which has discovered hundreds of new pulsars.",
+    "location": { "place": "Pingtang, Guizhou", "country": "China", "iso2": "CN", "lat": 25.65, "lng": 106.86 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nan Rendong",
+        "born": 1945, "died": 2017,
+        "birthplace": { "place": "Liaoyuan, Jilin", "country": "China", "iso2": "CN", "lat": 42.89, "lng": 125.14 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Liaoyuan, Jilin", "country": "China", "iso2": "CN", "lat": 42.89, "lng": 125.14, "precision": "city" }
+      }
+    ]
+  }
+]

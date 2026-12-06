@@ -1,0 +1,1560 @@
+[
+  {
+    "id": "arf-invariant",
+    "title": "Arf invariant",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "mathematics",
+    "summary": "Cahit Arf defined an invariant classifying quadratic forms over fields of characteristic 2; the Arf invariant became a basic tool in topology, knot theory and coding theory.",
+    "location": {
+      "place": "Istanbul University",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.01,
+      "lng": 28.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cahit Arf",
+        "born": 1910,
+        "died": 1997,
+        "birthplace": {
+          "place": "Salonica (now Thessaloniki)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Salonica (now Thessaloniki)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ottoman Salonica to a Turkish family that later settled in Turkey."
+      }
+    ]
+  },
+  {
+    "id": "p-47-thunderbolt",
+    "title": "P-47 Thunderbolt fighter",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "transport",
+    "summary": "Alexander Kartveli designed the P-47 Thunderbolt, a rugged, heavily armed fighter-bomber with a turbosupercharged radial engine; over 15,000 were built, more than any other American fighter.",
+    "location": {
+      "place": "Farmingdale, New York (Republic Aviation)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -73.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Kartveli",
+        "born": 1896,
+        "died": 1974,
+        "birthplace": {
+          "place": "Tiflis (now Tbilisi)",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.72,
+          "lng": 44.79
+        },
+        "ethnicity": "Georgian",
+        "heritage": {
+          "place": "Tbilisi",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.72,
+          "lng": 44.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stellar-associations-ambartsumian",
+    "title": "Stellar associations",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "astronomy",
+    "summary": "Viktor Ambartsumian identified loose, expanding groups of young hot stars, which he called stellar associations, showing that stars are still being born in our galaxy today.",
+    "location": {
+      "place": "Byurakan Observatory",
+      "country": "Armenia",
+      "iso2": "AM",
+      "lat": 40.33,
+      "lng": 44.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Viktor Ambartsumian",
+        "born": 1908,
+        "died": 1996,
+        "birthplace": {
+          "place": "Tiflis (now Tbilisi)",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.72,
+          "lng": 44.79
+        },
+        "ethnicity": "Armenian",
+        "heritage": {
+          "place": "Armenia",
+          "country": "Armenia",
+          "iso2": "AM",
+          "lat": 40.07,
+          "lng": 45.04,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Tiflis to an Armenian family; his father was an Armenian philologist."
+      }
+    ]
+  },
+  {
+    "id": "mig-15-jet-fighter",
+    "title": "MiG-15 swept-wing jet fighter",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "transport",
+    "summary": "The MiG-15, designed by Artem Mikoyan and Mikhail Gurevich, was one of the first successful swept-wing jet fighters; it outperformed rivals in the Korean War and became one of the most produced jet aircraft.",
+    "location": {
+      "place": "Moscow (OKB-155)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Artem Mikoyan",
+        "born": 1905,
+        "died": 1970,
+        "birthplace": {
+          "place": "Sanahin",
+          "country": "Armenia",
+          "iso2": "AM",
+          "lat": 41.09,
+          "lng": 44.67
+        },
+        "ethnicity": "Armenian",
+        "heritage": {
+          "place": "Sanahin",
+          "country": "Armenia",
+          "iso2": "AM",
+          "lat": 41.09,
+          "lng": 44.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Mikhail Gurevich",
+        "born": 1893,
+        "died": 1976,
+        "birthplace": {
+          "place": "Rubanshchina, near Kursk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.73,
+          "lng": 36.19
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Rubanshchina, near Kursk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.73,
+          "lng": 36.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "acquired-immunological-tolerance",
+    "title": "Acquired immunological tolerance",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "medicine",
+    "summary": "Billingham, Brent and Medawar showed that mice exposed to foreign cells before birth later accepted skin grafts from the donor strain, proving that immune tolerance is learned and opening the way to organ transplantation.",
+    "location": {
+      "place": "University College London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Peter Medawar",
+        "born": 1915,
+        "died": 1987,
+        "birthplace": {
+          "place": "Petrópolis",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.51,
+          "lng": -43.18
+        },
+        "ethnicity": "British (Lebanese & English)",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Brazil to a Lebanese father and an English mother."
+      },
+      {
+        "name": "Rupert Billingham",
+        "born": 1921,
+        "died": 2002,
+        "birthplace": {
+          "place": "Warminster, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": -2.18
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Warminster, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.2,
+          "lng": -2.18,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Leslie Brent",
+        "born": 1925,
+        "died": 2019,
+        "birthplace": {
+          "place": "Köslin (now Koszalin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.19,
+          "lng": 16.17
+        },
+        "ethnicity": "German Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Köslin (now Koszalin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 54.19,
+          "lng": 16.17,
+          "precision": "city"
+        },
+        "heritageNote": "Born Lothar Baruch to a Jewish family in German Köslin; reached Britain on the Kindertransport."
+      }
+    ]
+  },
+  {
+    "id": "dacron-arterial-graft",
+    "title": "Dacron arterial graft",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "medicine",
+    "summary": "Michael DeBakey made tubular arterial grafts from knitted Dacron, the first on his wife's sewing machine, giving surgeons a durable synthetic replacement for diseased arteries and aortic aneurysms.",
+    "location": {
+      "place": "Houston, Texas (Baylor College of Medicine)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.71,
+      "lng": -95.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michael DeBakey",
+        "born": 1908,
+        "died": 2008,
+        "birthplace": {
+          "place": "Lake Charles, Louisiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 30.23,
+          "lng": -93.22
+        },
+        "ethnicity": "Lebanese American",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Lebanese Christian immigrants."
+      }
+    ]
+  },
+  {
+    "id": "aharonov-bohm-effect",
+    "title": "Aharonov–Bohm effect",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "physics",
+    "summary": "Aharonov and Bohm predicted that electrons are affected by electromagnetic potentials even where there is no field, which shifts their quantum phase; experiments confirmed it, showing the potentials are physically real.",
+    "location": {
+      "place": "Bristol",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.45,
+      "lng": -2.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yakir Aharonov",
+        "born": 1932,
+        "died": null,
+        "birthplace": {
+          "place": "Haifa",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.79,
+          "lng": 34.99
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      },
+      {
+        "name": "David Bohm",
+        "born": 1917,
+        "died": 1992,
+        "birthplace": {
+          "place": "Wilkes-Barre, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.25,
+          "lng": -75.88
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Munkács (now Mukachevo)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.44,
+          "lng": 22.72,
+          "precision": "city"
+        },
+        "heritageNote": "Father emigrated from Munkács, then in Hungary; mother's family of Lithuanian Jewish origin."
+      }
+    ]
+  },
+  {
+    "id": "topological-k-theory",
+    "title": "Topological K-theory",
+    "year": 1959,
+    "yearLabel": "1959–61",
+    "category": "mathematics",
+    "summary": "Atiyah and Hirzebruch built topological K-theory, which classifies vector bundles over a space; it became a powerful tool in topology and underpinned the Atiyah–Singer index theorem.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael Atiyah",
+        "born": 1929,
+        "died": 2019,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "British (Lebanese & Scottish)",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Father Edward Atiyah was Lebanese; mother Scottish."
+      },
+      {
+        "name": "Friedrich Hirzebruch",
+        "born": 1927,
+        "died": 2012,
+        "birthplace": {
+          "place": "Hamm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.68,
+          "lng": 7.82
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.68,
+          "lng": 7.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bankograph-deposit-machine",
+    "title": "Bankograph automated deposit machine",
+    "year": 1960,
+    "yearLabel": "1960–61",
+    "category": "everyday",
+    "summary": "Luther Simjian's Bankograph let customers deposit cash and cheques at a machine without a teller and get a photographic receipt; trialled by the City Bank of New York in 1961, it anticipated the deposit side of ATMs.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Luther George Simjian",
+        "born": 1905,
+        "died": 1997,
+        "birthplace": {
+          "place": "Aintab (now Gaziantep)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.07,
+          "lng": 37.38
+        },
+        "ethnicity": "Armenian",
+        "heritage": {
+          "place": "Aintab (now Gaziantep)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 37.07,
+          "lng": 37.38,
+          "precision": "city"
+        },
+        "heritageNote": "Born to an Armenian family in Ottoman Aintab; reached the United States via Beirut after the First World War."
+      }
+    ]
+  },
+  {
+    "id": "askaryan-effect",
+    "title": "Askaryan effect (radio emission from particle showers)",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "physics",
+    "summary": "Gurgen Askaryan predicted that particle showers in dense media emit coherent radio pulses from an excess of negative charge; confirmed in 2000, the effect is used to detect ultra-high-energy neutrinos in ice.",
+    "location": {
+      "place": "Moscow (Lebedev Physical Institute)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.71,
+      "lng": 37.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gurgen Askaryan",
+        "born": 1928,
+        "died": 1997,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Armenian",
+        "heritage": {
+          "place": "Armenia",
+          "country": "Armenia",
+          "iso2": "AM",
+          "lat": 40.07,
+          "lng": 45.04,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Moscow to an Armenian family."
+      }
+    ]
+  },
+  {
+    "id": "microneurosurgery-yasargil",
+    "title": "Microneurosurgery",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "medicine",
+    "summary": "Gazi Yaşargil brought the operating microscope and purpose-built instruments into brain surgery, performing one of the first microsurgical bypasses to the brain in 1967 and transforming aneurysm and tumour surgery.",
+    "location": {
+      "place": "Zurich (University Hospital)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gazi Yaşargil",
+        "born": 1925,
+        "died": 2025,
+        "birthplace": {
+          "place": "Lice, Diyarbakır",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.46,
+          "lng": 40.65
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Lice, Diyarbakır",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.46,
+          "lng": 40.65,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "retrosynthetic-analysis",
+    "title": "Retrosynthetic analysis",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "chemistry",
+    "summary": "Elias J. Corey formalised retrosynthetic analysis, planning the synthesis of a complex molecule by working backward to simple starting materials; the method now guides organic synthesis and drug making.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Elias James Corey",
+        "born": 1928,
+        "died": null,
+        "birthplace": {
+          "place": "Methuen, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.73,
+          "lng": -71.19
+        },
+        "ethnicity": "Lebanese American",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Lebanese Christian immigrants."
+      }
+    ]
+  },
+  {
+    "id": "el-sayed-rule",
+    "title": "El-Sayed rule",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "chemistry",
+    "summary": "Mostafa El-Sayed showed that crossing between singlet and triplet excited states is fast only when the type of orbital changes, a rule that explains phosphorescence and photochemistry in organic molecules.",
+    "location": {
+      "place": "Los Angeles (UCLA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mostafa El-Sayed",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Zifta",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.71,
+          "lng": 31.24
+        },
+        "ethnicity": "Egyptian",
+        "heritage": {
+          "place": "Zifta",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 30.71,
+          "lng": 31.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hba1c-diabetes-marker",
+    "title": "Glycated haemoglobin (HbA1c) in diabetes",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "medicine",
+    "summary": "Samuel Rahbar found an abnormal haemoglobin fraction raised in diabetic patients, identified as glycated haemoglobin (HbA1c); it became the standard test of long-term blood-sugar control.",
+    "location": {
+      "place": "Tehran (University of Tehran)",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 35.7,
+      "lng": 51.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Rahbar",
+        "born": 1929,
+        "died": 2012,
+        "birthplace": {
+          "place": "Hamadan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.8,
+          "lng": 48.51
+        },
+        "ethnicity": "Persian Jewish",
+        "heritage": {
+          "place": "Hamadan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.8,
+          "lng": 48.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "glatiramer-acetate-copaxone",
+    "title": "Glatiramer acetate (Copaxone)",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "medicine",
+    "summary": "At the Weizmann Institute, Ruth Arnon, Michael Sela and Dvora Teitelbaum found that a synthetic copolymer suppressed an animal model of multiple sclerosis; as Copaxone it became a leading MS treatment.",
+    "location": {
+      "place": "Rehovot (Weizmann Institute)",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.91,
+      "lng": 34.81
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ruth Arnon",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Tel Aviv",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.09,
+          "lng": 34.78
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      },
+      {
+        "name": "Michael Sela",
+        "born": 1924,
+        "died": 2022,
+        "birthplace": {
+          "place": "Tomaszów Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.53,
+          "lng": 20.01
+        },
+        "ethnicity": "Ashkenazi Jewish (Israeli)",
+        "heritage": {
+          "place": "Tomaszów Mazowiecki",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.53,
+          "lng": 20.01,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hardware-security-module",
+    "title": "Hardware security module (Atalla Box)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "computing",
+    "summary": "Mohamed Atalla's Atalla Box encrypted PINs and banking messages inside tamper-resistant hardware, the first hardware security module; the approach secured ATM networks and electronic payments worldwide.",
+    "location": {
+      "place": "San Francisco Bay Area, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.5,
+      "lng": -122.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mohamed M. Atalla",
+        "born": 1924,
+        "died": 2009,
+        "birthplace": {
+          "place": "Port Said",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.26,
+          "lng": 32.3
+        },
+        "ethnicity": "Egyptian",
+        "heritage": {
+          "place": "Port Said",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 31.26,
+          "lng": 32.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "black-hole-entropy",
+    "title": "Black hole entropy",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "physics",
+    "summary": "Jacob Bekenstein proposed that a black hole has entropy proportional to the area of its event horizon, founding black hole thermodynamics and later work on quantum information and gravity.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacob Bekenstein",
+        "born": 1947,
+        "died": 2015,
+        "birthplace": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13
+        },
+        "ethnicity": "Ashkenazi Jewish (Israeli)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Mexico City to Polish-Jewish immigrants; later an Israeli professor."
+      }
+    ]
+  },
+  {
+    "id": "temporal-logic-of-programs",
+    "title": "Temporal logic for program verification",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "computing",
+    "summary": "Amir Pnueli introduced temporal logic for reasoning about programs that run continuously, such as operating systems; it became a foundation of formal verification and model checking of hardware and software.",
+    "location": {
+      "place": "Philadelphia (University of Pennsylvania)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Amir Pnueli",
+        "born": 1941,
+        "died": 2009,
+        "birthplace": {
+          "place": "Nahalal",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.69,
+          "lng": 35.2
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      }
+    ]
+  },
+  {
+    "id": "lithium-graphite-intercalation",
+    "title": "Lithium–graphite anode",
+    "year": 1980,
+    "yearLabel": "1980–83",
+    "category": "energy",
+    "summary": "Rachid Yazami demonstrated reversible electrochemical intercalation of lithium into graphite, the reaction used in the graphite anode of almost all lithium-ion batteries.",
+    "location": {
+      "place": "Grenoble",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.19,
+      "lng": 5.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rachid Yazami",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Fez",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 34.03,
+          "lng": -5
+        },
+        "ethnicity": "Moroccan",
+        "heritage": {
+          "place": "Fez",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 34.03,
+          "lng": -5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rivastigmine-exelon",
+    "title": "Rivastigmine (Exelon)",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "medicine",
+    "summary": "Marta Weinstock-Rosin developed rivastigmine, a cholinesterase inhibitor that raises acetylcholine in the brain; as Exelon it treats dementia in Alzheimer's and Parkinson's disease.",
+    "location": {
+      "place": "Jerusalem (Hebrew University)",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.77,
+      "lng": 35.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Marta Weinstock-Rosin",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian Jewish (Israeli)",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Vienna; later worked in Israel."
+      }
+    ]
+  },
+  {
+    "id": "bayesian-networks",
+    "title": "Bayesian networks",
+    "year": 1985,
+    "yearLabel": "1985–88",
+    "category": "computing",
+    "summary": "Judea Pearl developed Bayesian networks, graphs of probabilistic dependencies with efficient algorithms for updating beliefs from evidence, a foundation of reasoning under uncertainty in artificial intelligence.",
+    "location": {
+      "place": "Los Angeles (UCLA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Judea Pearl",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Bnei Brak",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.08,
+          "lng": 34.83
+        },
+        "ethnicity": "Israeli Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Bnei Brak to a family that emigrated from Poland in the 1920s."
+      }
+    ]
+  },
+  {
+    "id": "stateful-inspection-firewall",
+    "title": "Stateful-inspection firewall",
+    "year": 1993,
+    "yearLabel": "1993–94",
+    "category": "computing",
+    "summary": "Gil Shwed devised stateful inspection, a firewall that tracks the state of each network connection; Check Point's FireWall-1 made it the standard way to protect networks linked to the internet.",
+    "location": {
+      "place": "Ramat Gan",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.08,
+      "lng": 34.82
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gil Shwed",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Jerusalem",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.77,
+          "lng": 35.21
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      }
+    ]
+  },
+  {
+    "id": "ebay-online-auction",
+    "title": "eBay online auction marketplace",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "everyday",
+    "summary": "Pierre Omidyar launched AuctionWeb, later eBay, an online auction site where strangers traded directly, with a feedback rating system that let buyers and sellers build trust.",
+    "location": {
+      "place": "San Jose, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.34,
+      "lng": -121.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre Omidyar",
+        "born": 1967,
+        "died": null,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "Iranian American",
+        "heritage": {
+          "place": "Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Paris to Iranian parents who had come to study there."
+      }
+    ]
+  },
+  {
+    "id": "f-theory",
+    "title": "F-theory",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "physics",
+    "summary": "Cumrun Vafa introduced F-theory, a geometric formulation of string theory that became a leading framework for building realistic particle-physics models from strings.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cumrun Vafa",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alamouti-space-time-code",
+    "title": "Alamouti space–time block code",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "communication",
+    "summary": "Siavash Alamouti's scheme sends data from two antennas so a receiver can combine both signals with simple processing, gaining transmit diversity; it was built into 3G, Wi-Fi and later wireless standards.",
+    "location": {
+      "place": "Redmond, Washington (AT&T Wireless Services)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.67,
+      "lng": -122.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Siavash Alamouti",
+        "born": 1962,
+        "died": null,
+        "birthplace": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "large-extra-dimensions",
+    "title": "Large extra dimensions (ADD model)",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "physics",
+    "summary": "Arkani-Hamed, Dimopoulos and Dvali proposed that gravity seems weak because it spreads into extra spatial dimensions possibly as large as a millimetre, a testable answer to the hierarchy problem.",
+    "location": {
+      "place": "Stanford, California (SLAC)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.42,
+      "lng": -122.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nima Arkani-Hamed",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Houston, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.76,
+          "lng": -95.37
+        },
+        "ethnicity": "Iranian American",
+        "heritage": {
+          "place": "Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Houston to Iranian physicist parents."
+      },
+      {
+        "name": "Savas Dimopoulos",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Istanbul",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98
+        },
+        "ethnicity": "Greek (Istanbul Greek)",
+        "heritage": {
+          "place": "Istanbul",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.98,
+          "precision": "city"
+        },
+        "heritageNote": "Born to an ethnic Greek family in Istanbul."
+      },
+      {
+        "name": "Gia Dvali",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Tbilisi",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.72,
+          "lng": 44.79
+        },
+        "ethnicity": "Georgian",
+        "heritage": {
+          "place": "Tbilisi",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.72,
+          "lng": 44.79,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ipod-portable-music-player",
+    "title": "iPod portable music player",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "everyday",
+    "summary": "Tony Fadell led the design of the iPod, a pocket hard-drive music player that, with the iTunes store, changed how music was bought and heard and paved the way for Apple's later devices.",
+    "location": {
+      "place": "Cupertino, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.32,
+      "lng": -122.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tony Fadell",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Detroit area, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.33,
+          "lng": -83.05
+        },
+        "ethnicity": "American (Lebanese & Polish descent)",
+        "heritage": {
+          "place": "Lebanon",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.85,
+          "lng": 35.86,
+          "precision": "country"
+        },
+        "heritageNote": "Father from a Lebanese American family in Toledo, Ohio; mother of Polish descent."
+      }
+    ]
+  },
+  {
+    "id": "long-range-haplotype-test",
+    "title": "Long-range haplotype test for natural selection",
+    "year": 2002,
+    "yearLabel": "2002",
+    "category": "biology",
+    "summary": "Pardis Sabeti devised a test that detects recent natural selection in the human genome from unusually long shared stretches of DNA, and used it to show selection at malaria-resistance genes.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Whitehead Institute)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pardis Sabeti",
+        "born": 1975,
+        "died": null,
+        "birthplace": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tehran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.69,
+          "lng": 51.39,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "covalent-organic-frameworks",
+    "title": "Covalent organic frameworks (COFs)",
+    "year": 2005,
+    "yearLabel": "2005",
+    "category": "chemistry",
+    "summary": "Omar Yaghi's group made covalent organic frameworks, crystalline porous solids built from light elements joined by strong covalent bonds, now studied for gas storage, catalysis and separations.",
+    "location": {
+      "place": "Ann Arbor, Michigan",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Omar M. Yaghi",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Amman",
+          "country": "Jordan",
+          "iso2": "JO",
+          "lat": 31.95,
+          "lng": 35.93
+        },
+        "ethnicity": "Palestinian",
+        "heritage": {
+          "place": "Palestine",
+          "country": "Palestine",
+          "iso2": "PS",
+          "lat": 31.95,
+          "lng": 35.23,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Amman, Jordan, to Palestinian refugee parents."
+      }
+    ]
+  },
+  {
+    "id": "non-destructive-photon-counting",
+    "title": "Counting photons without destroying them",
+    "year": 2007,
+    "yearLabel": "2007",
+    "category": "physics",
+    "summary": "Serge Haroche's team trapped microwave photons between superconducting mirrors and probed them repeatedly with atoms without absorbing them, watching quantum jumps of light and decoherence as they happened.",
+    "location": {
+      "place": "Paris (École normale supérieure)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Serge Haroche",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Casablanca",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 33.57,
+          "lng": -7.59
+        },
+        "ethnicity": "Moroccan Jewish (French)",
+        "heritage": {
+          "place": "Marrakesh",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 31.63,
+          "lng": -7.99,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Casablanca; his father was born in Marrakesh to a Moroccan Jewish family; his mother was Russian-born."
+      }
+    ]
+  },
+  {
+    "id": "polar-codes",
+    "title": "Polar codes",
+    "year": 2009,
+    "yearLabel": "2008–09",
+    "category": "communication",
+    "summary": "Erdal Arıkan's polar codes were the first error-correcting codes proven to reach channel capacity with efficient encoding and decoding; they were adopted in 5G mobile standards.",
+    "location": {
+      "place": "Ankara (Bilkent University)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 39.87,
+      "lng": 32.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Erdal Arıkan",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "Ankara",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 39.93,
+          "lng": 32.86
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Ankara",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 39.93,
+          "lng": 32.86,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nanoparticle-breath-diagnosis",
+    "title": "Nanosensor breath test for disease (NaNose)",
+    "year": 2009,
+    "yearLabel": "2009",
+    "category": "medicine",
+    "summary": "Hossam Haick developed arrays of gold-nanoparticle sensors that recognise the chemical patterns of disease in exhaled breath, an approach to non-invasive screening for lung cancer and other illnesses.",
+    "location": {
+      "place": "Haifa (Technion)",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.78,
+      "lng": 35.02
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hossam Haick",
+        "born": 1975,
+        "died": null,
+        "birthplace": {
+          "place": "Nazareth",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.7,
+          "lng": 35.3
+        },
+        "ethnicity": "Arab Israeli (Christian)",
+        "heritage": {
+          "place": "Nazareth",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.7,
+          "lng": 35.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "piezo-mechanosensitive-channels",
+    "title": "PIEZO touch and pressure sensors",
+    "year": 2010,
+    "yearLabel": "2010",
+    "category": "biology",
+    "summary": "Ardem Patapoutian's lab identified PIEZO1 and PIEZO2, ion channels opened directly by mechanical force, explaining how cells sense touch, pressure and stretch.",
+    "location": {
+      "place": "La Jolla, California (Scripps Research)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.84,
+      "lng": -117.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ardem Patapoutian",
+        "born": 1967,
+        "died": null,
+        "birthplace": {
+          "place": "Beirut",
+          "country": "Lebanon",
+          "iso2": "LB",
+          "lat": 33.89,
+          "lng": 35.5
+        },
+        "ethnicity": "Armenian (Lebanese-born)",
+        "heritage": {
+          "place": "Armenia",
+          "country": "Armenia",
+          "iso2": "AM",
+          "lat": 40.07,
+          "lng": 45.04,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Beirut to an Armenian family; the family's ancestral town is not documented."
+      }
+    ]
+  },
+  {
+    "id": "littlebits-magnetic-electronics",
+    "title": "littleBits snap-together electronics",
+    "year": 2011,
+    "yearLabel": "2011",
+    "category": "everyday",
+    "summary": "Ayah Bdeir created littleBits, colour-coded electronic modules that click together with magnets, letting children and designers build working circuits without soldering or programming.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ayah Bdeir",
+        "born": 1982,
+        "died": null,
+        "birthplace": {
+          "place": "Montreal",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.57
+        },
+        "ethnicity": "Syrian Canadian",
+        "heritage": {
+          "place": "Syria",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 34.8,
+          "lng": 38.99,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Montreal to a Syrian family and raised in Beirut."
+      }
+    ]
+  },
+  {
+    "id": "boundedness-of-fano-varieties",
+    "title": "Boundedness of Fano varieties",
+    "year": 2016,
+    "yearLabel": "2016",
+    "category": "mathematics",
+    "summary": "Caucher Birkar proved that Fano varieties of a given dimension with mild singularities fall into bounded families, settling the BAB conjecture in birational geometry; he received the 2018 Fields Medal.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Caucher Birkar",
+        "born": 1978,
+        "died": null,
+        "birthplace": {
+          "place": "Marivan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.52,
+          "lng": 46.18
+        },
+        "ethnicity": "Kurdish (Iranian)",
+        "heritage": {
+          "place": "Marivan",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 35.52,
+          "lng": 46.18,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

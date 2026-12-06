@@ -1,0 +1,1798 @@
+[
+  {
+    "id": "continuous-paper-machine",
+    "title": "Continuous paper-making machine",
+    "year": 1799,
+    "yearLabel": "1799",
+    "category": "communication",
+    "summary": "Louis-Nicolas Robert patented a machine that formed paper on an endless moving wire screen instead of sheet by sheet; developed in England as the Fourdrinier machine, it made paper cheap and plentiful.",
+    "location": {
+      "place": "Essonnes",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.61,
+      "lng": 2.48
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis-Nicolas Robert",
+        "born": 1761,
+        "died": 1828,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "compact-cassette",
+    "title": "Compact cassette",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "communication",
+    "summary": "A Philips team in Hasselt led by Lou Ottens designed a small case holding magnetic tape between two reels; introduced in 1963 and licensed freely, it became the most popular format for recorded music and home taping.",
+    "location": {
+      "place": "Hasselt",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.93,
+      "lng": 5.34
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lou Ottens",
+        "born": 1926,
+        "died": 2021,
+        "birthplace": {
+          "place": "Bellingwolde",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.12,
+          "lng": 7.17
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Bellingwolde",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.12,
+          "lng": 7.17,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "compact-disc",
+    "title": "Compact Disc (CD)",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "communication",
+    "summary": "Philips, under Lou Ottens, demonstrated a laser-read digital audio disc in 1979; a joint Philips–Sony team, including Kees Schouhamer Immink and Sony's Toshitada Doi, set the standard and the CD went on sale in 1982.",
+    "location": {
+      "place": "Eindhoven",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 51.44,
+      "lng": 5.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Lou Ottens",
+        "born": 1926,
+        "died": 2021,
+        "birthplace": {
+          "place": "Bellingwolde",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.12,
+          "lng": 7.17
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Bellingwolde",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.12,
+          "lng": 7.17,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Kees Schouhamer Immink",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bleriot-channel-crossing",
+    "title": "Blériot XI and the first flight across the English Channel",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "transport",
+    "summary": "Louis Blériot flew his own Blériot XI monoplane from near Calais to Dover in about 37 minutes, the first aeroplane crossing of a sea; its tractor-propeller monoplane layout became the norm for aircraft.",
+    "location": {
+      "place": "Calais",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 50.95,
+      "lng": 1.86
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Blériot",
+        "born": 1872,
+        "died": 1936,
+        "birthplace": {
+          "place": "Cambrai",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.18,
+          "lng": 3.24
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Cambrai",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.18,
+          "lng": 3.24,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hovercraft",
+    "title": "Hovercraft",
+    "year": 1959,
+    "yearLabel": "1955–1959",
+    "category": "transport",
+    "summary": "Christopher Cockerell patented a craft that rides on a cushion of air held in by a peripheral jet; the SR.N1 prototype crossed the English Channel in 1959, leading to hovercraft ferries and rescue craft.",
+    "location": {
+      "place": "East Cowes, Isle of Wight",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 50.76,
+      "lng": -1.29
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christopher Cockerell",
+        "born": 1910,
+        "died": 1999,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wankel-rotary-engine",
+    "title": "Wankel rotary engine",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "transport",
+    "summary": "Felix Wankel's engine uses a triangular rotor turning in an oval housing instead of reciprocating pistons; the first working unit ran at NSU in 1957 and later powered NSU and Mazda cars.",
+    "location": {
+      "place": "Neckarsulm",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.19,
+      "lng": 9.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Felix Wankel",
+        "born": 1902,
+        "died": 1988,
+        "birthplace": {
+          "place": "Lahr, Baden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.34,
+          "lng": 7.87
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lahr, Baden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.34,
+          "lng": 7.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "turbocharger",
+    "title": "Turbocharger",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "transport",
+    "summary": "Swiss engineer Alfred Büchi patented the use of an exhaust-driven turbine to compress the air fed to an engine, raising power and efficiency; turbocharging spread to ship and locomotive diesels, then to aircraft and cars.",
+    "location": {
+      "place": "Winterthur",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.5,
+      "lng": 8.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Büchi",
+        "born": 1879,
+        "died": 1959,
+        "birthplace": {
+          "place": "Winterthur",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.5,
+          "lng": 8.72
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Winterthur",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.5,
+          "lng": 8.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gas-lit-traffic-signal",
+    "title": "First traffic signal",
+    "year": 1868,
+    "yearLabel": "1868",
+    "category": "transport",
+    "summary": "Railway engineer John Peake Knight installed a semaphore traffic signal, lit at night by red and green gas lamps, outside the Houses of Parliament in London; it was the ancestor of modern traffic lights.",
+    "location": {
+      "place": "Westminster, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.5,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Peake Knight",
+        "born": 1828,
+        "died": 1886,
+        "birthplace": {
+          "place": "Nottingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.95,
+          "lng": -1.15
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Nottingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.95,
+          "lng": -1.15,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "intermodal-shipping-container",
+    "title": "Intermodal shipping container",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "transport",
+    "summary": "Trucking entrepreneur Malcom McLean sent the converted tanker Ideal X from Newark to Houston with 58 containers that moved straight between truck and ship, slashing freight costs and transforming world trade.",
+    "location": {
+      "place": "Port Newark, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.69,
+      "lng": -74.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Malcom McLean",
+        "born": 1913,
+        "died": 2001,
+        "birthplace": {
+          "place": "Maxton, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.74,
+          "lng": -79.35
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "macadam-roads",
+    "title": "Macadam road construction",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "transport",
+    "summary": "As surveyor of the Bristol turnpikes, John Loudon McAdam built roads of compacted layers of small broken stone on a cambered, well-drained base, a cheap, durable method adopted worldwide and the basis of later tarmac.",
+    "location": {
+      "place": "Bristol",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.45,
+      "lng": -2.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Loudon McAdam",
+        "born": 1756,
+        "died": 1836,
+        "birthplace": {
+          "place": "Ayr",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.63
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Ayr",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.46,
+          "lng": -4.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trouve-electric-vehicle",
+    "title": "Battery electric vehicle",
+    "year": 1881,
+    "yearLabel": "1881",
+    "category": "transport",
+    "summary": "Gustave Trouvé fitted a tricycle with a small electric motor and rechargeable lead–acid batteries and drove it through the streets of Paris, one of the first practical electric road vehicles.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gustave Trouvé",
+        "born": 1839,
+        "died": 1902,
+        "birthplace": {
+          "place": "La Haye-Descartes, Touraine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.97,
+          "lng": 0.7
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "La Haye-Descartes, Touraine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.97,
+          "lng": 0.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electricity-generating-wind-turbine",
+    "title": "Electricity-generating wind turbine",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "energy",
+    "summary": "James Blyth built a cloth-sailed wind turbine at his holiday cottage in Marykirk that charged batteries to light the house, the first known windmill used to generate electricity.",
+    "location": {
+      "place": "Marykirk, Kincardineshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 56.78,
+      "lng": -2.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Blyth",
+        "born": 1839,
+        "died": 1906,
+        "birthplace": {
+          "place": "Marykirk, Kincardineshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.78,
+          "lng": -2.52
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Marykirk, Kincardineshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.78,
+          "lng": -2.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geothermal-power-larderello",
+    "title": "Geothermal electricity",
+    "year": 1904,
+    "yearLabel": "1904",
+    "category": "energy",
+    "summary": "Prince Piero Ginori Conti used natural steam at the Larderello boric-acid works in Tuscany to drive a dynamo that lit five light bulbs; Larderello's first commercial geothermal power station followed in 1913.",
+    "location": {
+      "place": "Larderello, Tuscany",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.24,
+      "lng": 10.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Piero Ginori Conti",
+        "born": 1865,
+        "died": 1939,
+        "birthplace": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Florence",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.77,
+          "lng": 11.26,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-phase-power-transmission",
+    "title": "Three-phase electric power",
+    "year": 1891,
+    "yearLabel": "1888–1891",
+    "category": "energy",
+    "summary": "Mikhail Dolivo-Dobrovolsky of AEG built three-phase generators, transformers and induction motors; in 1891 he and Oskar von Miller transmitted three-phase power 175 km from Lauffen to Frankfurt, the model for today's grids.",
+    "location": {
+      "place": "Frankfurt am Main",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.11,
+      "lng": 8.68
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mikhail Dolivo-Dobrovolsky",
+        "born": 1862,
+        "died": 1919,
+        "birthplace": {
+          "place": "Gatchina",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.57,
+          "lng": 30.13
+        },
+        "ethnicity": "Russian (Polish noble descent)",
+        "heritage": {
+          "place": "Gatchina",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.57,
+          "lng": 30.13,
+          "precision": "city"
+        },
+        "heritageNote": "Father's family was of Polish noble origin, mother Russian; he is usually identified as Russian."
+      },
+      {
+        "name": "Oskar von Miller",
+        "born": 1855,
+        "died": 1934,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fluorescent-lamp",
+    "title": "Fluorescent lamp",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "energy",
+    "summary": "Edmund Germer, with Friedrich Meyer and Hans Spanner, patented a mercury-vapour lamp coated with fluorescent powder; bought by General Electric, fluorescent tubes became the standard efficient light of offices and factories.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Edmund Germer",
+        "born": 1901,
+        "died": 1987,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "miners-safety-lamp",
+    "title": "Miner's safety lamp",
+    "year": 1815,
+    "yearLabel": "1815",
+    "category": "energy",
+    "summary": "Humphry Davy enclosed a lamp flame in fine wire gauze so that it could not ignite firedamp; George Stephenson independently made a similar 'Geordie' lamp the same year, greatly reducing coal-mine explosions.",
+    "location": {
+      "place": "Royal Institution, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Humphry Davy",
+        "born": 1778,
+        "died": 1829,
+        "birthplace": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54
+        },
+        "ethnicity": "Cornish",
+        "heritage": {
+          "place": "Penzance, Cornwall",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.12,
+          "lng": -5.54,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "George Stephenson",
+        "born": 1781,
+        "died": 1848,
+        "birthplace": {
+          "place": "Wylam, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.82
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wylam, Northumberland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.98,
+          "lng": -1.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "incandescent-gas-mantle",
+    "title": "Incandescent gas mantle",
+    "year": 1885,
+    "yearLabel": "1885–1891",
+    "category": "energy",
+    "summary": "Carl Auer von Welsbach impregnated a fabric mantle with rare-earth oxides that glow brightly in a gas flame; his 1891 thorium–cerium mantle multiplied the light of gas lamps and is still used in camping lanterns.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Auer von Welsbach",
+        "born": 1858,
+        "died": 1929,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "screw-cutting-lathe-maudslay",
+    "title": "Precision screw-cutting lathe",
+    "year": 1800,
+    "yearLabel": "c. 1800",
+    "category": "engineering",
+    "summary": "Henry Maudslay built an all-metal lathe with a slide rest and a lead screw driven through change gears, allowing accurate, repeatable screw threads and laying the foundation of precision machine tools.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Maudslay",
+        "born": 1771,
+        "died": 1831,
+        "birthplace": {
+          "place": "Woolwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": 0.06
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Woolwich, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.49,
+          "lng": 0.06,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "steam-hammer",
+    "title": "Steam hammer",
+    "year": 1839,
+    "yearLabel": "1839–1842",
+    "category": "engineering",
+    "summary": "James Nasmyth designed a hammer lifted by a steam cylinder and dropped with controllable force, able to forge huge shafts yet tap gently; patented in 1842, it made heavy forging for ships and locomotives practical.",
+    "location": {
+      "place": "Patricroft, Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Nasmyth",
+        "born": 1808,
+        "died": 1890,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "prestressed-concrete",
+    "title": "Prestressed concrete",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "engineering",
+    "summary": "Eugène Freyssinet patented concrete compressed in advance by tensioned high-strength steel wires, overcoming cracking and creep; prestressing made long-span bridges, slender beams and large precast structures possible.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugène Freyssinet",
+        "born": 1879,
+        "died": 1962,
+        "birthplace": {
+          "place": "Objat, Corrèze",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.26,
+          "lng": 1.41
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Objat, Corrèze",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.26,
+          "lng": 1.41,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cylinder-lawn-mower",
+    "title": "Lawn mower",
+    "year": 1830,
+    "yearLabel": "1830",
+    "category": "everyday",
+    "summary": "Engineer Edwin Budding adapted a cloth-shearing machine into a push mower with a rotating cylinder of blades cutting against a fixed blade, made at Thrupp near Stroud; it made lawns and sports grounds cheap to keep.",
+    "location": {
+      "place": "Thrupp, Stroud",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.73,
+      "lng": -2.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Beard Budding",
+        "born": 1796,
+        "died": 1846,
+        "birthplace": {
+          "place": "Eastington, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -2.32
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Eastington, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -2.32,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s-bend-toilet-trap",
+    "title": "S-bend trap",
+    "year": 1775,
+    "yearLabel": "1775",
+    "category": "everyday",
+    "summary": "Watchmaker Alexander Cumming patented a flushing toilet with an S-shaped bend in the outlet pipe that holds water to block sewer gases, the principle still used in toilets and sinks.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Cumming",
+        "born": 1733,
+        "died": 1814,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "safety-match",
+    "title": "Safety match",
+    "year": 1844,
+    "yearLabel": "1844–1855",
+    "category": "everyday",
+    "summary": "Gustaf Erik Pasch moved the red phosphorus from the match head to a separate striking surface; Johan Edvard Lundström improved and mass-produced the design in Jönköping, making matches far safer and less toxic.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gustaf Erik Pasch",
+        "born": 1788,
+        "died": 1862,
+        "birthplace": {
+          "place": "Norrköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.59,
+          "lng": 16.18
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Norrköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.59,
+          "lng": 16.18,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Johan Edvard Lundström",
+        "born": 1815,
+        "died": 1888,
+        "birthplace": {
+          "place": "Jönköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.78,
+          "lng": 14.16
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Jönköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 57.78,
+          "lng": 14.16,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aerosol-spray-can",
+    "title": "Aerosol spray can",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "everyday",
+    "summary": "Norwegian engineer Erik Rotheim filed a patent for a pressurised can and valve that dispensed liquid as a fine spray using a liquefied-gas propellant, the basis of the modern aerosol can.",
+    "location": {
+      "place": "Oslo",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Erik Rotheim",
+        "born": 1898,
+        "died": 1938,
+        "birthplace": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "absorption-refrigerator",
+    "title": "Absorption refrigerator",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "everyday",
+    "summary": "Students Baltzar von Platen and Carl Munters at KTH invented a refrigerator with no moving parts, driven by heat from gas, kerosene or electricity; Electrolux bought the rights and sold it worldwide for homes, caravans and hotels.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Baltzar von Platen",
+        "born": 1898,
+        "died": 1984,
+        "birthplace": {
+          "place": "Malmö",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.6,
+          "lng": 13
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Malmö",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.6,
+          "lng": 13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Carl Munters",
+        "born": 1897,
+        "died": 1989,
+        "birthplace": {
+          "place": "Dala-Järna, Dalarna",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.55,
+          "lng": 14.37
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Dala-Järna, Dalarna",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.55,
+          "lng": 14.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "crossword-puzzle",
+    "title": "Crossword puzzle",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "everyday",
+    "summary": "Liverpool-born journalist Arthur Wynne published a diamond-shaped 'Word-Cross' puzzle in the New York World's Sunday supplement, the first modern crossword; within a decade crosswords were a worldwide craze.",
+    "location": {
+      "place": "New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur Wynne",
+        "born": 1871,
+        "died": 1945,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "milk-chocolate",
+    "title": "Milk chocolate",
+    "year": 1875,
+    "yearLabel": "1875",
+    "category": "everyday",
+    "summary": "Swiss chocolatier Daniel Peter used Henri Nestlé's condensed milk to overcome the problem of mixing watery milk with cocoa, producing the first solid milk chocolate in Vevey.",
+    "location": {
+      "place": "Vevey",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.46,
+      "lng": 6.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Peter",
+        "born": 1836,
+        "died": 1919,
+        "birthplace": {
+          "place": "Moudon, Vaud",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.67,
+          "lng": 6.8
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Moudon, Vaud",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.67,
+          "lng": 6.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quick-frozen-food",
+    "title": "Quick-frozen food",
+    "year": 1925,
+    "yearLabel": "1924–1930",
+    "category": "everyday",
+    "summary": "Inspired by Inuit fish freezing in Labrador, Clarence Birdseye developed fast freezing between chilled metal plates that kept food's texture and flavour; his packaged Birds Eye frozen foods reached shops in 1930.",
+    "location": {
+      "place": "Gloucester, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.61,
+      "lng": -70.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Clarence Birdseye",
+        "born": 1886,
+        "died": 1956,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "sliced-bread",
+    "title": "Automatic bread-slicing machine",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "everyday",
+    "summary": "Otto Rohwedder's machine sliced whole loaves for wrapping; the Chillicothe Baking Company sold the first commercially sliced bread in July 1928, inspiring the phrase 'the best thing since sliced bread'.",
+    "location": {
+      "place": "Chillicothe, Missouri",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.8,
+      "lng": -93.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Frederick Rohwedder",
+        "born": 1880,
+        "died": 1960,
+        "birthplace": {
+          "place": "Des Moines, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.59,
+          "lng": -93.62
+        },
+        "ethnicity": "German American",
+        "heritage": {
+          "place": "Schleswig-Holstein",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.22,
+          "lng": 9.7,
+          "precision": "region"
+        },
+        "heritageNote": "Both parents emigrated from Schleswig-Holstein; sources differ on whether he was born in Des Moines or Davenport."
+      }
+    ]
+  },
+  {
+    "id": "superphosphate-fertiliser",
+    "title": "Superphosphate fertiliser and long-term field experiments",
+    "year": 1842,
+    "yearLabel": "1842–1843",
+    "category": "agriculture",
+    "summary": "John Bennet Lawes patented superphosphate, made by treating phosphate rock with sulfuric acid, founding the artificial fertiliser industry; with Joseph Henry Gilbert he began the Rothamsted field experiments that still run.",
+    "location": {
+      "place": "Rothamsted, Harpenden",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.81,
+      "lng": -0.36
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Bennet Lawes",
+        "born": 1814,
+        "died": 1900,
+        "birthplace": {
+          "place": "Rothamsted, Harpenden",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.81,
+          "lng": -0.36
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rothamsted, Harpenden",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.81,
+          "lng": -0.36,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Joseph Henry Gilbert",
+        "born": 1817,
+        "died": 1901,
+        "birthplace": {
+          "place": "Hull",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -0.33
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hull",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.74,
+          "lng": -0.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure-yeast-culture",
+    "title": "Pure yeast culture for brewing",
+    "year": 1883,
+    "yearLabel": "1883",
+    "category": "biology",
+    "summary": "At the Carlsberg Laboratory, Emil Christian Hansen isolated single yeast cells and grew pure strains, ending spoiled batches caused by wild yeasts; pure-culture lager yeast was adopted by breweries worldwide.",
+    "location": {
+      "place": "Carlsberg Laboratory, Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.67,
+      "lng": 12.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emil Christian Hansen",
+        "born": 1842,
+        "died": 1909,
+        "birthplace": {
+          "place": "Ribe",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.33,
+          "lng": 8.76
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Ribe",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.33,
+          "lng": 8.76,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lamarckian-evolution",
+    "title": "Lamarck's theory of evolution",
+    "year": 1809,
+    "yearLabel": "1809",
+    "category": "biology",
+    "summary": "In Philosophie zoologique, Jean-Baptiste Lamarck set out the first comprehensive theory that species change over time, though through the inheritance of acquired characteristics, a mechanism later rejected.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean-Baptiste Lamarck",
+        "born": 1744,
+        "died": 1829,
+        "birthplace": {
+          "place": "Bazentin, Picardy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.03,
+          "lng": 2.77
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bazentin, Picardy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.03,
+          "lng": 2.77,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dinosaurs-recognised",
+    "title": "Scientific recognition of dinosaurs",
+    "year": 1824,
+    "yearLabel": "1824–1842",
+    "category": "biology",
+    "summary": "William Buckland described Megalosaurus in 1824 and Gideon Mantell Iguanodon in 1825, the first named dinosaurs; in 1842 Richard Owen grouped them as Dinosauria, a distinct group of giant extinct reptiles.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William Buckland",
+        "born": 1784,
+        "died": 1856,
+        "birthplace": {
+          "place": "Axminster, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.78,
+          "lng": -3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Axminster, Devon",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.78,
+          "lng": -3,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Gideon Mantell",
+        "born": 1790,
+        "died": 1852,
+        "birthplace": {
+          "place": "Lewes, Sussex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.87,
+          "lng": 0.01
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lewes, Sussex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.87,
+          "lng": 0.01,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Richard Owen",
+        "born": 1804,
+        "died": 1892,
+        "birthplace": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lancaster",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.05,
+          "lng": -2.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "deep-time-uniformitarianism",
+    "title": "Deep time and uniformitarian geology",
+    "year": 1788,
+    "yearLabel": "1788",
+    "category": "physics",
+    "summary": "James Hutton argued that slow, ongoing erosion and uplift shaped the Earth over immense time, citing the unconformity at Siccar Point; Charles Lyell's Principles of Geology (1830–33) made the idea standard.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Hutton",
+        "born": 1726,
+        "died": 1797,
+        "birthplace": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Edinburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.95,
+          "lng": -3.19,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Charles Lyell",
+        "born": 1797,
+        "died": 1875,
+        "birthplace": {
+          "place": "Kinnordy, Angus",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.68,
+          "lng": -3.03
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Kinnordy, Angus",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.68,
+          "lng": -3.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ice-age-theory",
+    "title": "Ice age theory",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "physics",
+    "summary": "Building on observations by Ignaz Venetz and Jean de Charpentier, Louis Agassiz argued that great ice sheets once covered much of Europe and North America, explaining erratic boulders and founding glacial geology.",
+    "location": {
+      "place": "Neuchâtel",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.99,
+      "lng": 6.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Agassiz",
+        "born": 1807,
+        "died": 1873,
+        "birthplace": {
+          "place": "Môtier, Fribourg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.08
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Môtier, Fribourg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hodgkin-huxley-nerve-impulse",
+    "title": "Ionic mechanism of the nerve impulse",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "biology",
+    "summary": "Alan Hodgkin and Andrew Huxley measured currents in squid giant axons and explained the nerve impulse as flows of sodium and potassium ions, with a mathematical model still central to neuroscience.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alan Hodgkin",
+        "born": 1914,
+        "died": 1998,
+        "birthplace": {
+          "place": "Banbury, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.06,
+          "lng": -1.34
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Banbury, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.06,
+          "lng": -1.34,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Andrew Huxley",
+        "born": 1917,
+        "died": 2012,
+        "birthplace": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "public-weather-forecasts",
+    "title": "Public weather forecasts",
+    "year": 1861,
+    "yearLabel": "1861",
+    "category": "physics",
+    "summary": "Robert FitzRoy, head of Britain's Meteorological Department, used telegraphed observations to issue storm warnings and the first daily weather forecasts, printed in The Times from August 1861; he coined the word 'forecast'.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert FitzRoy",
+        "born": 1805,
+        "died": 1865,
+        "birthplace": {
+          "place": "Ampton Hall, Suffolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.3,
+          "lng": 0.72
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Ampton Hall, Suffolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.3,
+          "lng": 0.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gregorian-calendar",
+    "title": "Gregorian calendar",
+    "year": 1582,
+    "yearLabel": "1582",
+    "category": "astronomy",
+    "summary": "Based on Aloysius Lilius's proposal and refined by Christopher Clavius, Pope Gregory XIII's reform dropped ten days and skipped three leap years every four centuries, giving the calendar now used worldwide.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Aloysius Lilius",
+        "born": 1510,
+        "died": 1576,
+        "birthplace": {
+          "place": "Cirò, Calabria",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 39.38,
+          "lng": 17.06
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Cirò, Calabria",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 39.38,
+          "lng": 17.06,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Christopher Clavius",
+        "born": 1538,
+        "died": 1612,
+        "birthplace": {
+          "place": "Bamberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.89,
+          "lng": 10.89
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bamberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.89,
+          "lng": 10.89,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "oort-cloud",
+    "title": "Oort cloud",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "astronomy",
+    "summary": "Jan Oort proposed that long-period comets come from a vast spherical cloud of icy bodies at the outer edge of the Solar System, occasionally nudged inward by the gravity of passing stars.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jan Oort",
+        "born": 1900,
+        "died": 1992,
+        "birthplace": {
+          "place": "Franeker, Friesland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.19,
+          "lng": 5.54
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Franeker, Friesland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.19,
+          "lng": 5.54,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-pluto",
+    "title": "Discovery of Pluto",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "astronomy",
+    "summary": "Clyde Tombaugh, a young farm-raised assistant at Lowell Observatory, found Pluto by comparing photographic plates with a blink comparator; it was the first object found in what is now called the Kuiper belt.",
+    "location": {
+      "place": "Lowell Observatory, Flagstaff, Arizona",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.2,
+      "lng": -111.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Clyde Tombaugh",
+        "born": 1906,
+        "died": 1997,
+        "birthplace": {
+          "place": "Streator, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.12,
+          "lng": -88.84
+        },
+        "ethnicity": "American (Pennsylvania Dutch descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Father was of Pennsylvania Dutch (German-American) descent; ancestral towns not documented."
+      }
+    ]
+  }
+]

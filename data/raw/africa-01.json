@@ -1,0 +1,1191 @@
+[
+  {
+    "id": "african-rice-domestication",
+    "title": "Domestication of African rice",
+    "year": -1000,
+    "yearLabel": "c. 1000 BCE",
+    "category": "agriculture",
+    "summary": "Farmers of the inland Niger Delta domesticated African rice (Oryza glaberrima) from a wild West African grass, independently of Asian rice. It is still grown across West Africa and is a parent of the modern NERICA varieties.",
+    "location": {
+      "place": "Inland Niger Delta",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 14.2,
+      "lng": -4.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Rice farmers of the inland Niger Delta",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient West African (Niger valley)",
+        "heritage": {
+          "place": "Inland Niger Delta",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 14.2,
+          "lng": -4.3,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meroitic-script",
+    "title": "Meroitic script",
+    "year": -200,
+    "yearLabel": "c. 2nd century BCE",
+    "category": "communication",
+    "summary": "The Kushites of Meroë devised a 23-sign script for their own language, in hieroglyphic and cursive forms adapted from Egyptian signs but used phonetically, with vowel signs and word dividers. It can be read aloud, but the language is still only partly understood.",
+    "location": {
+      "place": "Meroë",
+      "country": "Sudan",
+      "iso2": "SD",
+      "lat": 16.94,
+      "lng": 33.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Kushites (Meroitic)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Kushite (Nubian)",
+        "heritage": {
+          "place": "Kush (Middle Nile)",
+          "country": "Sudan",
+          "iso2": "SD",
+          "lat": 16.94,
+          "lng": 33.75,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aksum-stelae",
+    "title": "Monolithic stelae of Aksum",
+    "year": 300,
+    "yearLabel": "c. 3rd–4th century CE",
+    "category": "engineering",
+    "summary": "Aksumites quarried, carved and raised single granite shafts carved to look like multi-storey buildings to mark royal tombs. The largest, about 33 m long and some 520 tonnes, is among the biggest single stones people ever tried to erect; it fell, probably during raising.",
+    "location": {
+      "place": "Aksum",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 14.13,
+      "lng": 38.72
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aksumites",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aksumite (Habesha)",
+        "heritage": {
+          "place": "Aksum, Tigray highlands",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.13,
+          "lng": 38.72,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ife-primary-glassmaking",
+    "title": "Primary glassmaking at Ile-Ife",
+    "year": 1100,
+    "yearLabel": "c. 11th–15th century",
+    "category": "engineering",
+    "summary": "Workshops at Igbo Olokun in Ile-Ife made glass from local raw materials to a distinctive high-lime, high-alumina recipe unlike Mediterranean or Islamic glass, and turned it into beads traded widely. It is the earliest known primary glass production in sub-Saharan Africa.",
+    "location": {
+      "place": "Ile-Ife",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 7.47,
+      "lng": 4.56
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ife glassworkers (ancestral Yoruba)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Yoruba",
+        "heritage": {
+          "place": "Ile-Ife",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 7.47,
+          "lng": 4.56,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "benin-earthworks",
+    "title": "Walls and moats of Benin",
+    "year": 1000,
+    "yearLabel": "c. 800–1460 CE",
+    "category": "engineering",
+    "summary": "Edo communities dug ditches and banks around Benin City and hundreds of surrounding villages and their farmland. Surveys estimate over 16,000 km of earthworks in all, among the largest earth-moving works of the pre-industrial world.",
+    "location": {
+      "place": "Benin City",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 6.34,
+      "lng": 5.63
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Edo people of the Benin kingdom",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Edo (Bini)",
+        "heritage": {
+          "place": "Benin City",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 6.34,
+          "lng": 5.63,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bunyoro-caesarean-section",
+    "title": "Caesarean section in Bunyoro",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "medicine",
+    "summary": "The missionary doctor Robert Felkin watched a Banyoro surgeon deliver a baby by caesarean section, using banana wine to clean the skin and dull pain, a hot iron to stop bleeding and iron pins to close the wound. Mother and child survived, showing a practised local technique.",
+    "location": {
+      "place": "Kahura, Bunyoro kingdom",
+      "country": "Uganda",
+      "iso2": "UG",
+      "lat": 1.43,
+      "lng": 31.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Banyoro healers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Banyoro (Nyoro)",
+        "heritage": {
+          "place": "Bunyoro kingdom",
+          "country": "Uganda",
+          "iso2": "UG",
+          "lat": 1.43,
+          "lng": 31.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "banjo",
+    "title": "Banjo",
+    "year": 1688,
+    "yearLabel": "by 1688",
+    "category": "everyday",
+    "summary": "Enslaved Africans in the Caribbean built gourd-bodied lutes with skin soundboards and a short drone string, modelled on West African lutes such as the akonting. Hans Sloane drew examples in Jamaica in 1687–88; the instrument became the American banjo.",
+    "location": {
+      "place": "Jamaica",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "lat": 18.11,
+      "lng": -77.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Enslaved Africans in the Caribbean",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "West African (Afro-Caribbean)",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yoruba-grammar-crowther",
+    "title": "First Yoruba grammar and vocabulary",
+    "year": 1843,
+    "yearLabel": "1843",
+    "category": "communication",
+    "summary": "Samuel Ajayi Crowther, a Yoruba man freed from a slave ship, published the first grammar and vocabulary of Yoruba by a native speaker, laying the groundwork for the Latin-based Yoruba orthography and his later Bible translations.",
+    "location": {
+      "place": "Freetown",
+      "country": "Sierra Leone",
+      "iso2": "SL",
+      "lat": 8.48,
+      "lng": -13.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Ajayi Crowther",
+        "born": 1809,
+        "died": 1891,
+        "birthplace": {
+          "place": "Osogun, Oyo",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 8,
+          "lng": 3.5
+        },
+        "ethnicity": "Yoruba",
+        "heritage": {
+          "place": "Osogun, Oyo",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 8,
+          "lng": 3.5,
+          "precision": "city"
+        },
+        "heritageNote": "Born c. 1809; enslaved in 1821, freed by the Royal Navy and educated in Sierra Leone."
+      }
+    ]
+  },
+  {
+    "id": "cocoa-gold-coast",
+    "title": "Cocoa farming in the Gold Coast",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "agriculture",
+    "summary": "Tetteh Quarshie brought cocoa beans home from Fernando Po (Bioko) and set up a farm and nursery at Mampong-Akuapem that supplied seed to other farmers. Earlier mission plantings had not spread; by about 1911 the Gold Coast was the world's largest cocoa exporter.",
+    "location": {
+      "place": "Mampong, Akuapem",
+      "country": "Ghana",
+      "iso2": "GH",
+      "lat": 5.92,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tetteh Quarshie",
+        "born": 1842,
+        "died": 1892,
+        "birthplace": {
+          "place": "Osu, Accra",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 5.55,
+          "lng": -0.18
+        },
+        "ethnicity": "Ga",
+        "heritage": {
+          "place": "Osu, Accra",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 5.55,
+          "lng": -0.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "osmanya-script",
+    "title": "Osmanya alphabet",
+    "year": 1920,
+    "yearLabel": "c. 1920–22",
+    "category": "communication",
+    "summary": "Osman Yusuf Kenadid, a son of the Sultan of Hobyo, created Osmanya, an alphabet with distinct letters for Somali consonants and vowels. It was used for letters and records and was a leading candidate before Somalia adopted the Latin script in 1972.",
+    "location": {
+      "place": "Hobyo",
+      "country": "Somalia",
+      "iso2": "SO",
+      "lat": 5.35,
+      "lng": 48.53
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Osman Yusuf Kenadid",
+        "born": 1889,
+        "died": 1972,
+        "birthplace": null,
+        "ethnicity": "Somali (Majeerteen)",
+        "heritage": {
+          "place": "Hobyo Sultanate, Mudug coast",
+          "country": "Somalia",
+          "iso2": "SO",
+          "lat": 5.35,
+          "lng": 48.53,
+          "precision": "region"
+        },
+        "heritageNote": "Born 1889, reportedly at Ceel Huur in the Hobyo Sultanate; son of Sultan Yusuf Ali Kenadid."
+      }
+    ]
+  },
+  {
+    "id": "madecassol",
+    "title": "Madecassol wound-healing drug",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "medicine",
+    "summary": "Malagasy biochemist Albert Rakoto Ratsimamanga, with botanist Pierre Boiteau and the Laroche-Navarron laboratories, developed Madecassol from the Malagasy medicinal herb Centella asiatica; based on asiaticoside, it is still used for wounds, burns and scars.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Albert Rakoto Ratsimamanga",
+        "born": 1907,
+        "died": 2001,
+        "birthplace": {
+          "place": "Antananarivo",
+          "country": "Madagascar",
+          "iso2": "MG",
+          "lat": -18.88,
+          "lng": 47.51
+        },
+        "ethnicity": "Malagasy (Merina)",
+        "heritage": {
+          "place": "Antananarivo",
+          "country": "Madagascar",
+          "iso2": "MG",
+          "lat": -18.88,
+          "lng": 47.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nko-script",
+    "title": "N'Ko script",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "communication",
+    "summary": "Solomana Kanté created N'Ko, a right-to-left alphabet with tone marks for the Manding languages, after reading a claim that African languages could not be written. It spread through schools and print and is now in Unicode, used in Guinea, Mali and beyond.",
+    "location": {
+      "place": "Bingerville",
+      "country": "Côte d'Ivoire",
+      "iso2": "CI",
+      "lat": 5.36,
+      "lng": -3.89
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Solomana Kanté",
+        "born": 1922,
+        "died": 1987,
+        "birthplace": {
+          "place": "Soumankoyi, near Kankan",
+          "country": "Guinea",
+          "iso2": "GN",
+          "lat": 10.39,
+          "lng": -9.31
+        },
+        "ethnicity": "Maninka (Mandinka)",
+        "heritage": {
+          "place": "Soumankoyi, near Kankan",
+          "country": "Guinea",
+          "iso2": "GN",
+          "lat": 10.39,
+          "lng": -9.31,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aro-village-system",
+    "title": "Aro village system of community psychiatry",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "medicine",
+    "summary": "Psychiatrist Thomas Adeoye Lambo had Aro Hospital patients live with relatives in nearby villages during treatment, combining drugs and therapy with family and community support and traditional healers; it became an influential early model of community mental health care.",
+    "location": {
+      "place": "Aro, Abeokuta",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 7.15,
+      "lng": 3.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Adeoye Lambo",
+        "born": 1923,
+        "died": 2004,
+        "birthplace": {
+          "place": "Abeokuta",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 7.15,
+          "lng": 3.35
+        },
+        "ethnicity": "Yoruba (Egba)",
+        "heritage": {
+          "place": "Abeokuta",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 7.15,
+          "lng": 3.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bete-syllabary",
+    "title": "Bété syllabary",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "communication",
+    "summary": "The Ivorian artist and thinker Frédéric Bruly Bouabré devised a script of over 400 pictographic syllable signs for the Bété language, each drawn from an everyday object or idea, to record Bété oral knowledge in writing.",
+    "location": {
+      "place": "Côte d'Ivoire",
+      "country": "Côte d'Ivoire",
+      "iso2": "CI",
+      "lat": 7.54,
+      "lng": -5.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frédéric Bruly Bouabré",
+        "born": 1923,
+        "died": 2014,
+        "birthplace": {
+          "place": "Zéprégühé, near Daloa",
+          "country": "Côte d'Ivoire",
+          "iso2": "CI",
+          "lat": 6.88,
+          "lng": -6.45
+        },
+        "ethnicity": "Bété",
+        "heritage": {
+          "place": "Zéprégühé, near Daloa",
+          "country": "Côte d'Ivoire",
+          "iso2": "CI",
+          "lat": 6.88,
+          "lng": -6.45,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fpg-dna-glycosylase",
+    "title": "Formamidopyrimidine-DNA glycosylase (DNA repair enzyme)",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "biology",
+    "summary": "Christopher Chetsanga and Tomas Lindahl discovered a bacterial enzyme that removes guanine bases whose rings have been broken open by DNA-damaging chemicals, one of the first known enzymes of base-excision DNA repair.",
+    "location": {
+      "place": "Gothenburg",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 57.71,
+      "lng": 11.97
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Christopher Chetsanga",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Murewa",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -17.65,
+          "lng": 31.78
+        },
+        "ethnicity": "Shona",
+        "heritage": {
+          "place": "Murewa",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -17.65,
+          "lng": 31.78,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Tomas Lindahl",
+        "born": 1938,
+        "died": null,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zai-planting-pits-sawadogo",
+    "title": "Improved zaï planting pits",
+    "year": 1980,
+    "yearLabel": "1980s",
+    "category": "agriculture",
+    "summary": "During the Sahel droughts, farmer Yacouba Sawadogo revived the traditional zaï technique, enlarging planting pits and filling them with manure to catch rain and attract termites. It restored barren land, grew a forest on his farm and spread across the Sahel.",
+    "location": {
+      "place": "Gourga, near Ouahigouya",
+      "country": "Burkina Faso",
+      "iso2": "BF",
+      "lat": 13.58,
+      "lng": -2.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yacouba Sawadogo",
+        "born": 1946,
+        "died": 2023,
+        "birthplace": null,
+        "ethnicity": "Mossi",
+        "heritage": {
+          "place": "Gourga, Yatenga province",
+          "country": "Burkina Faso",
+          "iso2": "BF",
+          "lat": 13.58,
+          "lng": -2.42,
+          "precision": "region"
+        },
+        "heritageNote": "Born c. 1946; farmed at Gourga in Yatenga province, northern Burkina Faso."
+      }
+    ]
+  },
+  {
+    "id": "turkana-boy",
+    "title": "Turkana Boy (early Homo skeleton)",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "biology",
+    "summary": "Fossil hunter Kamoya Kimeu spotted a skull fragment west of Lake Turkana that led Richard Leakey and Alan Walker's team to excavate KNM-WT 15000, a youth of about 1.5 million years ago and the most complete early Homo skeleton ever found.",
+    "location": {
+      "place": "Nariokotome, West Turkana",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 4.12,
+      "lng": 35.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kamoya Kimeu",
+        "born": 1938,
+        "died": 2022,
+        "birthplace": {
+          "place": "Makueni County",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -1.8,
+          "lng": 37.62
+        },
+        "ethnicity": "Kamba",
+        "heritage": {
+          "place": "Ukambani (Makueni)",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -1.8,
+          "lng": 37.62,
+          "precision": "region"
+        }
+      },
+      {
+        "name": "Richard Leakey",
+        "born": 1944,
+        "died": 2022,
+        "birthplace": {
+          "place": "Nairobi",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -1.29,
+          "lng": 36.82
+        },
+        "ethnicity": "Kenyan (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Nairobi to Louis and Mary Leakey; the paternal line descends from English missionaries."
+      },
+      {
+        "name": "Alan Walker",
+        "born": 1938,
+        "died": 2017,
+        "birthplace": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adlam-script",
+    "title": "Adlam alphabet",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "communication",
+    "summary": "Teenage brothers Ibrahima and Abdoulaye Barry invented ADLaM, an alphabet for the Fulani language (Pular/Fulfulde), and spread it through hand-copied booklets. Added to Unicode in 2016, it is now used by Fulani communities across West Africa and beyond.",
+    "location": {
+      "place": "Nzérékoré",
+      "country": "Guinea",
+      "iso2": "GN",
+      "lat": 7.76,
+      "lng": -8.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ibrahima Barry",
+        "born": 1975,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Fulani (Fula)",
+        "heritage": {
+          "place": "Nzérékoré",
+          "country": "Guinea",
+          "iso2": "GN",
+          "lat": 7.76,
+          "lng": -8.82,
+          "precision": "city"
+        },
+        "heritageNote": "Fulani family based in Nzérékoré; aged about 14 in 1989. Exact birthplace not documented."
+      },
+      {
+        "name": "Abdoulaye Barry",
+        "born": 1979,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Fulani (Fula)",
+        "heritage": {
+          "place": "Nzérékoré",
+          "country": "Guinea",
+          "iso2": "GN",
+          "lat": 7.76,
+          "lng": -8.82,
+          "precision": "city"
+        },
+        "heritageNote": "Fulani family based in Nzérékoré; aged about 10 in 1989. Exact birthplace not documented."
+      }
+    ]
+  },
+  {
+    "id": "pot-in-pot-cooler",
+    "title": "Pot-in-pot evaporative cooler",
+    "year": 1995,
+    "yearLabel": "mid-1990s",
+    "category": "everyday",
+    "summary": "Teacher Mohammed Bah Abba developed a cheap cooler from a clay pot set inside a larger one with wet sand between them; evaporation keeps vegetables fresh for days without electricity. He adapted an old principle and spread it to farmers in northern Nigeria.",
+    "location": {
+      "place": "Jigawa State",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 12.2,
+      "lng": 9.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mohammed Bah Abba",
+        "born": 1964,
+        "died": 2010,
+        "birthplace": {
+          "place": "Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 9.08,
+          "lng": 8.68
+        },
+        "ethnicity": "Nigerian",
+        "heritage": {
+          "place": "Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 9.08,
+          "lng": 8.68,
+          "precision": "country"
+        },
+        "heritageNote": "Northern Nigerian; exact birthplace not documented in sources checked."
+      }
+    ]
+  },
+  {
+    "id": "hydra-chip-multiprocessor",
+    "title": "Single-chip multiprocessor (Hydra)",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "computing",
+    "summary": "Kunle Olukotun's Stanford group argued for and built Hydra, which placed several simple processor cores on one chip instead of one complex core. Commercialised in Sun's Niagara processor, the approach became the multicore design used in nearly all computers.",
+    "location": {
+      "place": "Stanford, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kunle Olukotun",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "British-born Nigerian (Yoruba)",
+        "heritage": {
+          "place": "Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 9.08,
+          "lng": 8.68,
+          "precision": "country"
+        },
+        "heritageNote": "Born Oyekunle Ayinde Olukotun in London; his Yoruba name reflects Nigerian Yoruba parentage. Family town not documented."
+      }
+    ]
+  },
+  {
+    "id": "ardipithecus-kadabba",
+    "title": "Ardipithecus kadabba",
+    "year": 2001,
+    "yearLabel": "1997–2001",
+    "category": "biology",
+    "summary": "Yohannes Haile-Selassie found and described 5.8- to 5.2-million-year-old fossils in Ethiopia's Middle Awash from one of the earliest known hominins, later named Ardipithecus kadabba, living close to the split of the human and chimpanzee lineages.",
+    "location": {
+      "place": "Middle Awash, Afar Region",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 10.4,
+      "lng": 40.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yohannes Haile-Selassie",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "Adigrat",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.28,
+          "lng": 39.46
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Adigrat",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.28,
+          "lng": 39.46,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "selam-dikika-child",
+    "title": "Selam, the Dikika child (Australopithecus afarensis)",
+    "year": 2000,
+    "yearLabel": "2000 (published 2006)",
+    "category": "biology",
+    "summary": "Zeresenay Alemseged's team found the 3.3-million-year-old skeleton of a roughly three-year-old Australopithecus afarensis child at Dikika, the oldest and most complete juvenile human relative known, showing how early hominins grew.",
+    "location": {
+      "place": "Dikika, Afar Region",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 11.05,
+      "lng": 40.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Zeresenay Alemseged",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Axum",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.13,
+          "lng": 38.72
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Axum",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.13,
+          "lng": 38.72,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "solid-acid-fuel-cell",
+    "title": "Solid acid fuel cell",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "energy",
+    "summary": "Sossina Haile's group at Caltech demonstrated the first fuel cell with a solid acid electrolyte, caesium hydrogen sulfate, which conducts protons at about 150 °C without being kept wet, opening a new family of intermediate-temperature fuel cells.",
+    "location": {
+      "place": "Pasadena, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sossina M. Haile",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Addis Ababa",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.03,
+          "lng": 38.74
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Addis Ababa",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.03,
+          "lng": 38.74,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cte-in-american-football",
+    "title": "Chronic traumatic encephalopathy in American football",
+    "year": 2005,
+    "yearLabel": "2002–05",
+    "category": "medicine",
+    "summary": "Examining the brain of former NFL centre Mike Webster, forensic pathologist Bennet Omalu found tau-protein tangles and published the first documented case of chronic traumatic encephalopathy in a professional American football player, changing how sport treats head impacts.",
+    "location": {
+      "place": "Pittsburgh, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -79.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bennet Omalu",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Enugwu-Ukwu, Anambra State",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 6.18,
+          "lng": 7
+        },
+        "ethnicity": "Igbo",
+        "heritage": {
+          "place": "Anambra State (Igboland)",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 6.18,
+          "lng": 7,
+          "precision": "region"
+        },
+        "heritageNote": "Born during the Nigerian Civil War; sources give Enugwu-Ukwu or nearby Nnokwa, both in Anambra State."
+      }
+    ]
+  },
+  {
+    "id": "ushahidi-crowdmapping",
+    "title": "Ushahidi crowdmapping platform",
+    "year": 2008,
+    "yearLabel": "2008",
+    "category": "communication",
+    "summary": "After Kenya's 2007–08 post-election violence, Ory Okolloh proposed a site mapping citizens' reports and a small team built Ushahidi, open-source software that plots text-message and web reports on a map; it became a standard tool for crisis and election monitoring.",
+    "location": {
+      "place": "Nairobi",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": -1.29,
+      "lng": 36.82
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ory Okolloh",
+        "born": 1977,
+        "died": null,
+        "birthplace": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91
+        },
+        "ethnicity": "Kenyan",
+        "heritage": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91,
+          "precision": "country"
+        },
+        "heritageNote": "Kenyan; exact birthplace not documented in sources checked."
+      },
+      {
+        "name": "Juliana Rotich",
+        "born": 1977,
+        "died": null,
+        "birthplace": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91
+        },
+        "ethnicity": "Kenyan",
+        "heritage": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91,
+          "precision": "country"
+        },
+        "heritageNote": "Kenyan; exact birthplace not documented in sources checked."
+      },
+      {
+        "name": "David Kobia",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91
+        },
+        "ethnicity": "Kenyan",
+        "heritage": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91,
+          "precision": "country"
+        },
+        "heritageNote": "Kenyan; exact birthplace not documented in sources checked."
+      }
+    ]
+  },
+  {
+    "id": "neurogrid",
+    "title": "Neurogrid neuromorphic computer",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "computing",
+    "summary": "Kwabena Boahen's Stanford lab built Neurogrid, a board of 16 custom chips whose analogue circuits simulate a million neurons in real time on a few watts, far more efficiently than a conventional computer running the same model.",
+    "location": {
+      "place": "Stanford, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kwabena Boahen",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Ghana",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 7.95,
+          "lng": -1.02
+        },
+        "ethnicity": "Ghanaian (Akan)",
+        "heritage": {
+          "place": "Ghana",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 7.95,
+          "lng": -1.02,
+          "precision": "country"
+        },
+        "heritageNote": "Born and raised in Ghana; exact birthplace not documented in sources checked."
+      }
+    ]
+  },
+  {
+    "id": "mab114-ebola-antibody",
+    "title": "mAb114 antibody treatment for Ebola",
+    "year": 2016,
+    "yearLabel": "2016–19",
+    "category": "medicine",
+    "summary": "Jean-Jacques Muyembe-Tamfum's institute and US NIH scientists isolated mAb114, an antibody from a survivor of the 1995 Kikwit Ebola outbreak. In the 2019 PALM trial in DR Congo it sharply cut deaths, and it was approved in 2020 as Ebanga.",
+    "location": {
+      "place": "Kinshasa",
+      "country": "Democratic Republic of the Congo",
+      "iso2": "CD",
+      "lat": -4.32,
+      "lng": 15.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jean-Jacques Muyembe-Tamfum",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Democratic Republic of the Congo",
+          "country": "Democratic Republic of the Congo",
+          "iso2": "CD",
+          "lat": -4.04,
+          "lng": 21.76
+        },
+        "ethnicity": "Congolese",
+        "heritage": {
+          "place": "Democratic Republic of the Congo",
+          "country": "Democratic Republic of the Congo",
+          "iso2": "CD",
+          "lat": -4.04,
+          "lng": 21.76,
+          "precision": "country"
+        },
+        "heritageNote": "Congolese; exact birthplace not documented in sources checked."
+      }
+    ]
+  },
+  {
+    "id": "gender-shades-audit",
+    "title": "Gender Shades audit of face-analysis bias",
+    "year": 2018,
+    "yearLabel": "2018",
+    "category": "computing",
+    "summary": "Joy Buolamwini and Timnit Gebru tested commercial face-analysis systems and found error rates of up to 34.7% for darker-skinned women but under 1% for lighter-skinned men; the study pushed vendors to retrain their systems and shaped AI-fairness research.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joy Buolamwini",
+        "born": 1990,
+        "died": null,
+        "birthplace": {
+          "place": "Edmonton, Alberta",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 53.55,
+          "lng": -113.49
+        },
+        "ethnicity": "Ghanaian-American-Canadian",
+        "heritage": {
+          "place": "Ghana",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 7.95,
+          "lng": -1.02,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Edmonton to Ghanaian parents; raised in Ghana and the US."
+      },
+      {
+        "name": "Timnit Gebru",
+        "born": 1983,
+        "died": null,
+        "birthplace": {
+          "place": "Addis Ababa",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.03,
+          "lng": 38.74
+        },
+        "ethnicity": "Eritrean",
+        "heritage": {
+          "place": "Eritrea",
+          "country": "Eritrea",
+          "iso2": "ER",
+          "lat": 15.18,
+          "lng": 39.78,
+          "precision": "country"
+        },
+        "heritageNote": "Born and raised in Addis Ababa in an Eritrean family; left Ethiopia as a teenager during the Eritrean–Ethiopian war."
+      }
+    ]
+  }
+]

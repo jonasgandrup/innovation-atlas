@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "cattle-domestication-upper-mesopotamia",
+    "title": "Domestication of cattle",
+    "year": -8500,
+    "yearLabel": "c. 8500 BCE",
+    "category": "agriculture",
+    "summary": "Early farmers of the upper Euphrates and Tigris valleys domesticated the wild aurochs, producing taurine cattle that supplied meat, milk and hides and later pulled ploughs and carts.",
+    "location": {
+      "place": "Çayönü, Diyarbakır Province",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 38.22,
+      "lng": 39.73
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic B farmers of Upper Mesopotamia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Upper Mesopotamian)",
+        "heritage": {
+          "place": "Upper Euphrates and Tigris valleys",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.22,
+          "lng": 39.73,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "olive-cultivation-levant",
+    "title": "Olive cultivation and olive oil",
+    "year": -4500,
+    "yearLabel": "c. 5th millennium BCE",
+    "category": "agriculture",
+    "summary": "Chalcolithic farmers of the Jordan Valley cultivated the olive, one of the first fruit trees grown; its pressed oil, used for food, lamps and ointments, became a staple of Mediterranean life and trade.",
+    "location": {
+      "place": "Teleilat Ghassul, Jordan Valley",
+      "country": "Jordan",
+      "iso2": "JO",
+      "lat": 31.81,
+      "lng": 35.6
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Chalcolithic farmers of the southern Levant",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chalcolithic Levantine (Ghassulian)",
+        "heritage": {
+          "place": "Jordan Valley (southern Levant)",
+          "country": "Jordan",
+          "iso2": "JO",
+          "lat": 31.81,
+          "lng": 35.6,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "potters-wheel-mesopotamia",
+    "title": "Potter's wheel",
+    "year": -4000,
+    "yearLabel": "c. 4500–3500 BCE",
+    "category": "engineering",
+    "summary": "Mesopotamian potters began shaping clay on a slowly turning wheel in the Ubaid period; by the Uruk period faster wheels allowed quick, standardised production of vessels, one of the first uses of rotary motion in manufacture.",
+    "location": {
+      "place": "Southern Mesopotamia (Ur and Uruk)",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.32,
+      "lng": 45.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ubaid and Uruk-period Mesopotamians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesopotamian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cylinder-seals-mesopotamia",
+    "title": "Cylinder seals",
+    "year": -3500,
+    "yearLabel": "c. 3500 BCE",
+    "category": "communication",
+    "summary": "Carved stone cylinders rolled across wet clay left a continuous raised image, used to sign documents, seal jars and doors and mark ownership; a form of repeatable printing by rolling.",
+    "location": {
+      "place": "Uruk",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.32,
+      "lng": 45.64
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumerians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Sumerian",
+        "heritage": {
+          "place": "Sumer (southern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 31.32,
+          "lng": 45.64,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wadi-al-jarf-harbour",
+    "title": "Wadi al-Jarf harbour",
+    "year": -2600,
+    "yearLabel": "c. 2600 BCE",
+    "category": "engineering",
+    "summary": "Under Khufu, Egyptians built a Red Sea port with a long stone jetty and rock-cut boat galleries to sail to the Sinai copper mines; it is among the oldest known artificial harbours, and its papyri are the oldest inscribed ones found.",
+    "location": {
+      "place": "Wadi al-Jarf, Red Sea coast",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 28.89,
+      "lng": 32.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "linear-elamite-script",
+    "title": "Linear Elamite script",
+    "year": -2300,
+    "yearLabel": "c. 2300 BCE",
+    "category": "communication",
+    "summary": "A largely phonetic script used in Elam, south-west Iran, in the late 3rd millennium BCE alongside cuneiform; its partial decipherment in 2020–22 showed it to be one of the earliest true writing systems outside Mesopotamia and Egypt.",
+    "location": {
+      "place": "Susa",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 32.19,
+      "lng": 48.26
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Elamites",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Elamite",
+        "heritage": {
+          "place": "Elam (Susiana and Anshan)",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.19,
+          "lng": 48.26,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "egyptian-diagonal-star-clocks",
+    "title": "Diagonal star clocks and the 12-hour night",
+    "year": -2100,
+    "yearLabel": "c. 2100 BCE",
+    "category": "astronomy",
+    "summary": "Tables painted inside coffin lids tracked the rising of 36 decan stars through the year, dividing the night into 12 hours; combined with 12 daytime hours, the scheme is the origin of the 24-hour day.",
+    "location": {
+      "place": "Asyut",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 27.18,
+      "lng": 31.18
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ybc-7289-square-root-of-two",
+    "title": "Square root of 2 to six decimals (YBC 7289)",
+    "year": -1800,
+    "yearLabel": "c. 1800–1600 BCE",
+    "category": "mathematics",
+    "summary": "A Babylonian school tablet shows a square with its diagonal marked with √2 written in base 60 as 1;24,51,10, accurate to about six decimal places, the most precise computation known from the ancient world.",
+    "location": {
+      "place": "Southern Mesopotamia (exact provenance unknown)",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 31.5,
+      "lng": 45.8
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Old Babylonian scribes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ugaritic-alphabet",
+    "title": "Ugaritic cuneiform alphabet",
+    "year": -1400,
+    "yearLabel": "c. 1400 BCE",
+    "category": "communication",
+    "summary": "Scribes at Ugarit wrote a 30-letter alphabet with cuneiform wedges pressed into clay; tablets listing the letters in a fixed sequence are among the earliest abecedaries and confirm the old Semitic letter order.",
+    "location": {
+      "place": "Ugarit (Ras Shamra)",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 35.6,
+      "lng": 35.78
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Scribes of Ugarit",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ugaritic (Canaanite)",
+        "heritage": {
+          "place": "Ugarit, northern Levantine coast",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 35.6,
+          "lng": 35.78,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hurrian-hymn-music-notation",
+    "title": "Oldest notated music (Hurrian Hymn to Nikkal)",
+    "year": -1400,
+    "yearLabel": "c. 1400 BCE",
+    "category": "communication",
+    "summary": "A clay tablet from Ugarit records a Hurrian hymn to the goddess Nikkal with its words and instructions for playing it on the lyre, the oldest substantially complete written piece of music known.",
+    "location": {
+      "place": "Ugarit (Ras Shamra)",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 35.6,
+      "lng": 35.78
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hurrian musicians and scribes of Ugarit",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Hurrian",
+        "heritage": {
+          "place": "Hurrian lands of Upper Mesopotamia (Mitanni)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 36.83,
+          "lng": 40.04,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kikkuli-horse-training-manual",
+    "title": "Horse-training manual of Kikkuli",
+    "year": -1350,
+    "yearLabel": "c. 1350 BCE",
+    "category": "transport",
+    "summary": "Kikkuli, a horse trainer from Mitanni, set out a detailed months-long conditioning programme of feeding, rest and graded runs for chariot horses, preserved on Hittite tablets; it is the oldest known horse-training manual.",
+    "location": {
+      "place": "Hattusa (Boğazkale)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 40.02,
+      "lng": 34.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kikkuli",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Hurrian (Mitanni)",
+        "heritage": {
+          "place": "Mitanni (Upper Khabur)",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 36.83,
+          "lng": 40.04,
+          "precision": "region"
+        },
+        "heritageNote": "Known only from the text, which calls him a horse trainer from the land of Mitanni; birthplace unknown."
+      }
+    ]
+  },
+  {
+    "id": "egyptian-grain-pregnancy-test",
+    "title": "Grain-germination pregnancy test",
+    "year": -1300,
+    "yearLabel": "c. 1300 BCE",
+    "category": "medicine",
+    "summary": "Egyptian medical papyri describe testing pregnancy by having a woman urinate on barley and emmer seeds: growth meant pregnancy. A 1963 trial found pregnant women's urine often did spur growth, unlike that of other women.",
+    "location": {
+      "place": "Memphis (Saqqara)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 29.87,
+      "lng": 31.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Egyptian",
+        "heritage": {
+          "place": "Nile Valley (Ancient Egypt)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 29.84,
+          "lng": 31.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dromedary-camel-domestication",
+    "title": "Domestication of the dromedary camel",
+    "year": -1000,
+    "yearLabel": "c. 1000 BCE",
+    "category": "transport",
+    "summary": "Herders in south-eastern Arabia domesticated the one-humped camel; able to go days without water, camels carried the incense caravans of Arabia and later opened regular trade routes across the Sahara.",
+    "location": {
+      "place": "South-eastern Arabian Peninsula",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "lat": 24.5,
+      "lng": 55.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Iron Age herders of south-eastern Arabia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Arabian",
+        "heritage": {
+          "place": "South-eastern Arabia",
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "lat": 24.5,
+          "lng": 55.5,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "menua-canal-urartu",
+    "title": "Menua Canal",
+    "year": -800,
+    "yearLabel": "c. 800 BCE",
+    "category": "engineering",
+    "summary": "King Menua of Urartu had a long stone-walled canal built to carry spring water across valleys to his capital Tushpa (Van) and its orchards; parts of it still carry water today.",
+    "location": {
+      "place": "Van (ancient Tushpa)",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 38.5,
+      "lng": 43.38
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Urartians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Urartian",
+        "heritage": {
+          "place": "Lake Van basin (Urartu)",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.5,
+          "lng": 43.38,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "library-of-ashurbanipal",
+    "title": "Library of Ashurbanipal",
+    "year": -650,
+    "yearLabel": "c. 650 BCE",
+    "category": "communication",
+    "summary": "The Assyrian king Ashurbanipal had tens of thousands of cuneiform tablets collected and copied at Nineveh, labelled and grouped by subject; one of the first systematically assembled libraries, it preserved the Epic of Gilgamesh.",
+    "location": {
+      "place": "Nineveh",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 36.36,
+      "lng": 43.15
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neo-Assyrian scribes (under Ashurbanipal)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Assyrian",
+        "heritage": {
+          "place": "Assyria (northern Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 36.36,
+          "lng": 43.15,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "old-persian-cuneiform",
+    "title": "Old Persian cuneiform script",
+    "year": -520,
+    "yearLabel": "c. 520 BCE",
+    "category": "communication",
+    "summary": "Under Darius I, Persian scribes devised a simplified, largely syllabic cuneiform of about 36 sound signs for Old Persian; its trilingual Behistun inscription later became the key to deciphering all cuneiform.",
+    "location": {
+      "place": "Behistun, Kermanshah Province",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 34.39,
+      "lng": 47.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Achaemenid Persians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Persis (Fars), Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 29.94,
+          "lng": 52.89,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babylonian-zodiac",
+    "title": "Zodiac of twelve equal signs",
+    "year": -400,
+    "yearLabel": "c. 400 BCE",
+    "category": "astronomy",
+    "summary": "Babylonian astronomers divided the Sun's yearly path into 12 equal signs of 30 degrees, a uniform coordinate system for computing planetary positions that passed into Greek astronomy and astrology.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonian (Chaldean) astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "babylonian-jupiter-trapezoid",
+    "title": "Trapezoid computation of Jupiter's motion",
+    "year": -350,
+    "yearLabel": "c. 350–50 BCE",
+    "category": "astronomy",
+    "summary": "Babylonian tablets find Jupiter's displacement as the area of a trapezoid under a graph of its daily motion against time, a geometric method not seen again until 14th-century scholars in Oxford and Paris.",
+    "location": {
+      "place": "Babylon",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Babylonian (Chaldean) astronomers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Babylonian",
+        "heritage": {
+          "place": "Babylonia (central Mesopotamia)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nabataean-water-management-petra",
+    "title": "Nabataean desert water system of Petra",
+    "year": -50,
+    "yearLabel": "c. 1st century BCE",
+    "category": "engineering",
+    "summary": "The Nabataeans of Petra built dams, rock-cut channels, terracotta pipelines and hundreds of cisterns to capture flash floods and spring water, sustaining a large city and gardens in the desert.",
+    "location": {
+      "place": "Petra",
+      "country": "Jordan",
+      "iso2": "JO",
+      "lat": 30.33,
+      "lng": 35.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Nabataeans",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Nabataean (Arab)",
+        "heritage": {
+          "place": "Nabataea (Petra)",
+          "country": "Jordan",
+          "iso2": "JO",
+          "lat": 30.33,
+          "lng": 35.44,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trajans-bridge-apollodorus",
+    "title": "Trajan's Bridge over the Danube",
+    "year": 105,
+    "yearLabel": "103–105",
+    "category": "engineering",
+    "summary": "Apollodorus of Damascus spanned the lower Danube with timber arches on 20 masonry piers, a bridge over 1 km long; for about a thousand years it was the longest arch bridge ever built.",
+    "location": {
+      "place": "Drobeta (now Drobeta-Turnu Severin)",
+      "country": "Romania",
+      "iso2": "RO",
+      "lat": 44.63,
+      "lng": 22.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Apollodorus of Damascus",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Syrian (Greek-speaking Damascene)",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        },
+        "heritageNote": "Known by his Damascene origin; his family background is not otherwise documented."
+      }
+    ]
+  },
+  {
+    "id": "georgian-alphabet",
+    "title": "Georgian alphabet",
+    "year": 430,
+    "yearLabel": "by c. 430",
+    "category": "communication",
+    "summary": "The Georgian (Asomtavruli) alphabet, with one letter for each sound of the language, appears in inscriptions from the 430s and carried Georgian Christian literature; its later Mkhedruli form is still in use.",
+    "location": {
+      "place": "Kingdom of Kartli (Mtskheta)",
+      "country": "Georgia",
+      "iso2": "GE",
+      "lat": 41.85,
+      "lng": 44.72
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Christian Georgians of Kartli",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Georgian",
+        "heritage": {
+          "place": "Kartli (eastern Georgia)",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 41.85,
+          "lng": 44.72,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bamiyan-oil-paint",
+    "title": "Earliest known oil painting (Bamiyan)",
+    "year": 650,
+    "yearLabel": "c. 650",
+    "category": "chemistry",
+    "summary": "Buddhist murals in caves behind the Bamiyan Buddhas were painted with drying-oil binders, the earliest known oil paintings, centuries before oil paint came into wide use in Europe.",
+    "location": {
+      "place": "Bamiyan valley",
+      "country": "Afghanistan",
+      "iso2": "AF",
+      "lat": 34.82,
+      "lng": 67.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Buddhist painters of Bamiyan",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Central Asian Buddhist (Bamiyan)",
+        "heritage": {
+          "place": "Bamiyan valley",
+          "country": "Afghanistan",
+          "iso2": "AF",
+          "lat": 34.82,
+          "lng": 67.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "baghdad-paper-mill",
+    "title": "Paper mill of Baghdad",
+    "year": 794,
+    "yearLabel": "794–95",
+    "category": "communication",
+    "summary": "Under the Barmakid vizier al-Fadl ibn Yahya, Baghdad gained its first paper mill; cheap paper spread through Abbasid government offices and fuelled a boom in books, copying and scholarship across the Islamic world.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Abbasid papermakers of Baghdad",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Abbasid Iraqi (Arab and Persian)",
+        "heritage": {
+          "place": "Baghdad (Abbasid Iraq)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.36,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "book-of-plants-al-dinawari",
+    "title": "Book of Plants (Kitab al-Nabat)",
+    "year": 880,
+    "yearLabel": "c. 880",
+    "category": "biology",
+    "summary": "Abu Hanifa al-Dinawari described hundreds of plants with their habitats, growth, uses and names, drawing on Bedouin knowledge and observation; the work founded botany as a field of Arabic scholarship.",
+    "location": {
+      "place": "Dinawar",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 34.6,
+      "lng": 47.43
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Hanifa al-Dinawari",
+        "born": null,
+        "died": 895,
+        "birthplace": {
+          "place": "Dinawar",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.6,
+          "lng": 47.43
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Dinawar",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 34.6,
+          "lng": 47.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fakhri-sextant-al-khujandi",
+    "title": "Fakhri mural sextant",
+    "year": 994,
+    "yearLabel": "994",
+    "category": "astronomy",
+    "summary": "Abu Mahmud al-Khujandi built a huge mural sextant at Rayy, set in the meridian, to measure the Sun's noon altitudes and obtain the obliquity of the ecliptic; it was the largest astronomical instrument of its time.",
+    "location": {
+      "place": "Rayy (near Tehran)",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 35.59,
+      "lng": 51.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Mahmud al-Khujandi",
+        "born": 940,
+        "died": 1000,
+        "birthplace": {
+          "place": "Khujand",
+          "country": "Tajikistan",
+          "iso2": "TJ",
+          "lat": 40.28,
+          "lng": 69.62
+        },
+        "ethnicity": "Persian (Central Asian)",
+        "heritage": {
+          "place": "Khujand",
+          "country": "Tajikistan",
+          "iso2": "TJ",
+          "lat": 40.28,
+          "lng": 69.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hollow-needle-cataract-ammar-al-mawsili",
+    "title": "Hollow-needle cataract extraction",
+    "year": 1010,
+    "yearLabel": "c. 1000–1010",
+    "category": "medicine",
+    "summary": "In his book on the treatment of eye diseases, Ammar al-Mawsili described removing a soft cataract by suction through a hollow metal needle, an early forerunner of modern cataract aspiration.",
+    "location": {
+      "place": "Cairo (Fatimid Egypt)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ammar ibn Ali al-Mawsili",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Mosul",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 36.34,
+          "lng": 43.13
+        },
+        "ethnicity": "Iraqi Arab (Mosuli)",
+        "heritage": {
+          "place": "Mosul",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 36.34,
+          "lng": 43.13,
+          "precision": "city"
+        },
+        "heritageNote": "Origin known from his nisba al-Mawsili ('of Mosul'); he practised in Egypt under the Fatimid caliph al-Hakim."
+      }
+    ]
+  },
+  {
+    "id": "polynomial-algebra-al-karaji",
+    "title": "Arithmetic of polynomials and early induction",
+    "year": 1010,
+    "yearLabel": "c. 1010",
+    "category": "mathematics",
+    "summary": "In al-Fakhri and al-Badi, al-Karaji treated powers of an unknown arithmetically, freeing algebra from geometry, and used an early form of mathematical induction for binomial coefficients and sums of cubes.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abu Bakr al-Karaji",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Persian (probably)",
+        "heritage": {
+          "place": "Iran",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 32.43,
+          "lng": 53.69,
+          "precision": "country"
+        },
+        "heritageNote": "His nisba is usually read as Karaj in Persia, though some read it as Karkh in Baghdad; birthplace not securely known."
+      }
+    ]
+  },
+  {
+    "id": "al-bahir-al-samawal",
+    "title": "Al-Bahir: polynomial division and negative powers",
+    "year": 1150,
+    "yearLabel": "c. 1150",
+    "category": "mathematics",
+    "summary": "Written when he was about 19, al-Samaw'al's al-Bahir extended al-Karaji's algebra with negative powers of the unknown, long division of polynomials and decimal-style approximation of roots.",
+    "location": {
+      "place": "Baghdad",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 33.31,
+      "lng": 44.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Al-Samaw'al al-Maghribi",
+        "born": 1130,
+        "died": 1180,
+        "birthplace": {
+          "place": "Baghdad",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.36
+        },
+        "ethnicity": "Maghrebi Jewish (later Muslim)",
+        "heritage": {
+          "place": "Fez",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 34.03,
+          "lng": -5,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Baghdad to the rabbi Judah ibn Abun of Fez and a mother from Basra; converted to Islam in 1163."
+      }
+    ]
+  },
+  {
+    "id": "treatise-on-the-quadrilateral-tusi",
+    "title": "Trigonometry as an independent science",
+    "year": 1260,
+    "yearLabel": "c. 1260",
+    "category": "mathematics",
+    "summary": "Nasir al-Din al-Tusi's Treatise on the Quadrilateral was the first work to present plane and spherical trigonometry as a subject in its own right rather than a tool of astronomy, including the law of sines.",
+    "location": {
+      "place": "Maragheh",
+      "country": "Iran",
+      "iso2": "IR",
+      "lat": 37.39,
+      "lng": 46.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nasir al-Din al-Tusi",
+        "born": 1201,
+        "died": 1274,
+        "birthplace": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52
+        },
+        "ethnicity": "Persian",
+        "heritage": {
+          "place": "Tus",
+          "country": "Iran",
+          "iso2": "IR",
+          "lat": 36.49,
+          "lng": 59.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "coffee-drinking-yemen",
+    "title": "Coffee as a brewed drink",
+    "year": 1450,
+    "yearLabel": "mid-15th century",
+    "category": "everyday",
+    "summary": "Sufi mystics in Yemen roasted coffee beans and brewed them into a drink to stay awake during night devotions; from Yemen coffee and coffee houses spread to Mecca, Cairo and Istanbul by the 16th century.",
+    "location": {
+      "place": "Aden and Sufi communities of Yemen",
+      "country": "Yemen",
+      "iso2": "YE",
+      "lat": 12.79,
+      "lng": 45.03
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sufis of Yemen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Yemeni Arab",
+        "heritage": {
+          "place": "Yemen",
+          "country": "Yemen",
+          "iso2": "YE",
+          "lat": 15.55,
+          "lng": 48.52,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "imperial-surgery-sabuncuoglu",
+    "title": "Illustrated surgical atlas (Cerrahiyyetü'l-Haniyye)",
+    "year": 1465,
+    "yearLabel": "1465",
+    "category": "medicine",
+    "summary": "Şerafeddin Sabuncuoğlu's Imperial Surgery, the first major surgical text in Turkish, illustrated operations and instruments in colour, including female surgeons treating women patients.",
+    "location": {
+      "place": "Amasya",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 40.65,
+      "lng": 35.83
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Şerafeddin Sabuncuoğlu",
+        "born": 1385,
+        "died": 1468,
+        "birthplace": {
+          "place": "Amasya",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.65,
+          "lng": 35.83
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Amasya",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.65,
+          "lng": 35.83,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "navigation-treatise-ibn-majid",
+    "title": "Indian Ocean navigation manual (Kitab al-Fawa'id)",
+    "year": 1490,
+    "yearLabel": "c. 1490",
+    "category": "transport",
+    "summary": "The navigator Ahmad ibn Majid compiled star altitudes, sailing routes, monsoon seasons and coastlines of the Indian Ocean into the Book of Useful Information on the Principles of Navigation, the fullest Arab sailing manual of its age.",
+    "location": {
+      "place": "Julfar (Ras al-Khaimah)",
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "lat": 25.84,
+      "lng": 55.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ahmad ibn Majid",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Julfar (Ras al-Khaimah)",
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "lat": 25.84,
+          "lng": 55.97
+        },
+        "ethnicity": "Arab",
+        "heritage": {
+          "place": "Julfar (Ras al-Khaimah)",
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "lat": 25.84,
+          "lng": 55.97,
+          "precision": "city"
+        },
+        "heritageNote": "Born in the 1420s or 1430s into a family of navigators from Julfar."
+      }
+    ]
+  },
+  {
+    "id": "steam-turbine-spit-taqi-al-din",
+    "title": "Steam-driven spit (impulse steam turbine)",
+    "year": 1551,
+    "yearLabel": "1551",
+    "category": "energy",
+    "summary": "In The Sublime Methods of Spiritual Machines, Taqi al-Din described a spit turned by a jet of steam striking the vanes of a wheel, an early impulse steam turbine.",
+    "location": {
+      "place": "Ottoman Egypt (probably Cairo)",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Taqi al-Din Muhammad ibn Ma'ruf",
+        "born": 1526,
+        "died": 1585,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Ottoman Syrian (Arab, Kurdish or Turkish origin debated)",
+        "heritage": {
+          "place": "Syria",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 34.8,
+          "lng": 38.99,
+          "precision": "country"
+        },
+        "heritageNote": "Ethnic origin debated; he claimed descent from the Ayyubid dynasty."
+      }
+    ]
+  },
+  {
+    "id": "selimiye-mosque-dome-sinan",
+    "title": "Selimiye Mosque dome",
+    "year": 1575,
+    "yearLabel": "1568–75",
+    "category": "engineering",
+    "summary": "Mimar Sinan raised the Selimiye Mosque's dome, about 31 m across, on eight piers, merging the interior into one open space; it crowned a career of over 300 buildings for the Ottoman state.",
+    "location": {
+      "place": "Edirne",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 41.68,
+      "lng": 26.56
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mimar Sinan",
+        "born": 1490,
+        "died": 1588,
+        "birthplace": {
+          "place": "Ağırnas, near Kayseri",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.79,
+          "lng": 35.62
+        },
+        "ethnicity": "Ottoman (Anatolian Christian convert; Greek or Armenian origin debated)",
+        "heritage": {
+          "place": "Ağırnas, near Kayseri",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.79,
+          "lng": 35.62,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Christian family in Ağırnas and recruited through the devshirme; whether Greek or Armenian is debated."
+      }
+    ]
+  }
+]

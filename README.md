@@ -31,6 +31,11 @@ npm run dev          # http://localhost:3000
 Research records live in `data/raw/*.json`, one array per file. The schema and the heritage rules are documented in
 `data/BRIEF.md`, and `npm run check` validates every record. `npm run data` also re-validates records after applying corrections.
 
+`npm run audit` checks the merged data for what the schema can't see: heritage in a settler country for someone who
+isn't Indigenous there, likely duplicate innovations, and the same person described differently in two records.
+`node scripts/export-review.mjs <dir> <parts> [fromYear] [toYear] [--only prefix,…]` writes one-line-per-person sheets
+for fact-checking.
+
 `npm run data` prints a review report, covering
 - duplicates it dropped
 - people whose colour group came from their ethnicity label rather than their heritage country (for example an

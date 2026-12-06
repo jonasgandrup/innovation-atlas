@@ -1,0 +1,1483 @@
+[
+ {
+  "id": "herbig-haro-objects",
+  "title": "Herbig–Haro objects",
+  "year": 1951,
+  "yearLabel": "1951–1952",
+  "category": "astronomy",
+  "summary": "George Herbig at Lick Observatory and Guillermo Haro at Tonantzintla, Mexico, independently described small bright nebulae near newborn stars, now known as Herbig–Haro objects: shock waves where jets from young stars hit surrounding gas.",
+  "location": {
+   "place": "Tonantzintla Observatory, Puebla",
+   "country": "Mexico",
+   "iso2": "MX",
+   "lat": 19.03,
+   "lng": -98.31
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Guillermo Haro",
+    "born": 1913,
+    "died": 1988,
+    "birthplace": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13
+    },
+    "ethnicity": "Mexican",
+    "heritage": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "George Herbig",
+    "born": 1920,
+    "died": 2013,
+    "birthplace": {
+     "place": "Wheeling, West Virginia",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 40.06,
+     "lng": -80.72
+    },
+    "ethnicity": "American",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "lemaitre-vallarta-cosmic-ray-theory",
+  "title": "Theory of cosmic rays in Earth's magnetic field",
+  "year": 1933,
+  "yearLabel": "1933",
+  "category": "physics",
+  "summary": "Georges Lemaître and Manuel Sandoval Vallarta calculated how Earth's magnetic field steers incoming cosmic-ray particles, explaining the latitude effect and predicting the east–west asymmetry that showed most primary cosmic rays carry positive charge.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.36,
+   "lng": -71.09
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Manuel Sandoval Vallarta",
+    "born": 1899,
+    "died": 1977,
+    "birthplace": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13
+    },
+    "ethnicity": "Mexican",
+    "heritage": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Georges Lemaître",
+    "born": 1894,
+    "died": 1966,
+    "birthplace": {
+     "place": "Charleroi",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.41,
+     "lng": 4.44
+    },
+    "ethnicity": "Belgian (Walloon)",
+    "heritage": {
+     "place": "Charleroi",
+     "country": "Belgium",
+     "iso2": "BE",
+     "lat": 50.41,
+     "lng": 4.44,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cybernetics-teleology",
+  "title": "Cybernetics: feedback and purposeful behaviour",
+  "year": 1943,
+  "yearLabel": "1943",
+  "category": "computing",
+  "summary": "In 'Behavior, Purpose and Teleology', Arturo Rosenblueth, Norbert Wiener and Julian Bigelow explained goal-directed behaviour in animals and machines through negative feedback, laying the foundation of the field Wiener named cybernetics in 1948.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.36,
+   "lng": -71.09
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Arturo Rosenblueth",
+    "born": 1900,
+    "died": 1970,
+    "birthplace": {
+     "place": "Ciudad Guerrero, Chihuahua",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 28.55,
+     "lng": -107.49
+    },
+    "ethnicity": "Ashkenazi Jewish (Mexican-born)",
+    "heritage": {
+     "place": "Hungary",
+     "country": "Hungary",
+     "iso2": "HU",
+     "lat": 47.16,
+     "lng": 19.5,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Chihuahua to a Hungarian-Jewish immigrant father; his mother was of Mexican-Jewish and Irish descent."
+   },
+   {
+    "name": "Norbert Wiener",
+    "born": 1894,
+    "died": 1964,
+    "birthplace": {
+     "place": "Columbia, Missouri",
+     "country": "United States",
+     "iso2": "US",
+     "lat": 38.95,
+     "lng": -92.33
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Białystok",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 53.13,
+     "lng": 23.16,
+     "precision": "city"
+    },
+    "heritageNote": "Father, the linguist Leo Wiener, was born in Białystok (then Russian Empire) and emigrated to the US."
+   }
+  ]
+ },
+ {
+  "id": "calcium-neurotransmitter-release",
+  "title": "Calcium trigger for neurotransmitter release",
+  "year": 1967,
+  "yearLabel": "1967",
+  "category": "biology",
+  "summary": "At University College London, Bernard Katz and Mexican neurophysiologist Ricardo Miledi showed that calcium ions entering the nerve terminal are what trigger the release of neurotransmitter at the synapse.",
+  "location": {
+   "place": "University College London",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.52,
+   "lng": -0.13
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Ricardo Miledi",
+    "born": 1927,
+    "died": 2017,
+    "birthplace": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13
+    },
+    "ethnicity": "Mexican",
+    "heritage": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "iso2": "MX",
+     "lat": 19.43,
+     "lng": -99.13,
+     "precision": "city"
+    }
+   },
+   {
+    "name": "Bernard Katz",
+    "born": 1911,
+    "died": 2003,
+    "birthplace": {
+     "place": "Leipzig",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.34,
+     "lng": 12.37
+    },
+    "ethnicity": "Ashkenazi Jewish",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Born in Leipzig to Russian-Jewish parents; the family's home town in the Russian Empire is not documented."
+   }
+  ]
+ },
+ {
+  "id": "captcha",
+  "title": "CAPTCHA",
+  "year": 2000,
+  "yearLabel": "2000",
+  "category": "computing",
+  "summary": "At Carnegie Mellon, Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford devised CAPTCHAs, distorted-text puzzles easy for humans but hard for computers, to block automated abuse; von Ahn's reCAPTCHA (2007) also digitized books.",
+  "location": {
+   "place": "Carnegie Mellon University, Pittsburgh",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.44,
+   "lng": -79.94
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Luis von Ahn",
+    "born": 1978,
+    "died": null,
+    "birthplace": {
+     "place": "Guatemala City",
+     "country": "Guatemala",
+     "iso2": "GT",
+     "lat": 14.63,
+     "lng": -90.51
+    },
+    "ethnicity": "Guatemalan (German paternal descent)",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Born and raised in Guatemala City; of German descent on his father's side."
+   }
+  ]
+ },
+ {
+  "id": "prostacyclin-discovery",
+  "title": "Discovery of prostacyclin",
+  "year": 1976,
+  "yearLabel": "1976",
+  "category": "medicine",
+  "summary": "At the Wellcome laboratories near London, a team led by Salvador Moncada with Ryszard Gryglewski, Stuart Bunting and John Vane discovered prostacyclin, made by blood-vessel walls, which relaxes arteries and stops platelets from clumping.",
+  "location": {
+   "place": "Wellcome Research Laboratories, Beckenham",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 51.41,
+   "lng": -0.03
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Salvador Moncada",
+    "born": 1944,
+    "died": null,
+    "birthplace": {
+     "place": "Tegucigalpa",
+     "country": "Honduras",
+     "iso2": "HN",
+     "lat": 14.07,
+     "lng": -87.19
+    },
+    "ethnicity": "Honduran",
+    "heritage": {
+     "place": "Tegucigalpa",
+     "country": "Honduras",
+     "iso2": "HN",
+     "lat": 14.07,
+     "lng": -87.19,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Tegucigalpa; the family moved to El Salvador in 1948, where he studied medicine."
+   }
+  ]
+ },
+ {
+  "id": "vasimr-plasma-rocket",
+  "title": "VASIMR plasma rocket engine",
+  "year": 1977,
+  "yearLabel": "late 1970s",
+  "category": "astronomy",
+  "summary": "Costa Rican-born physicist and astronaut Franklin Chang-Díaz conceived the VASIMR engine, which ionizes gas with radio waves, heats the plasma and expels it through a magnetic nozzle, offering variable thrust for long space missions.",
+  "location": {
+   "place": "Cambridge, Massachusetts",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 42.36,
+   "lng": -71.09
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Franklin Chang-Díaz",
+    "born": 1950,
+    "died": null,
+    "birthplace": {
+     "place": "San José",
+     "country": "Costa Rica",
+     "iso2": "CR",
+     "lat": 9.93,
+     "lng": -84.08
+    },
+    "ethnicity": "Costa Rican (Chinese paternal descent)",
+    "heritage": {
+     "place": "China",
+     "country": "China",
+     "iso2": "CN",
+     "lat": 35.86,
+     "lng": 104.2,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal grandfather was a Chinese immigrant to Costa Rica; mother from a Costa Rican criollo family."
+   }
+  ]
+ },
+ {
+  "id": "quimi-hib-synthetic-vaccine",
+  "title": "First synthetic-antigen vaccine (Quimi-Hib)",
+  "year": 2004,
+  "yearLabel": "2004",
+  "category": "medicine",
+  "summary": "A University of Havana team led by Vicente Vérez-Bencomo, with René Roy of Canada, made Quimi-Hib, the first licensed vaccine with a chemically synthesized antigen, protecting children against Haemophilus influenzae type b.",
+  "location": {
+   "place": "Havana",
+   "country": "Cuba",
+   "iso2": "CU",
+   "lat": 23.11,
+   "lng": -82.37
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Vicente Vérez-Bencomo",
+    "born": 1953,
+    "died": null,
+    "birthplace": {
+     "place": "Havana",
+     "country": "Cuba",
+     "iso2": "CU",
+     "lat": 23.11,
+     "lng": -82.37
+    },
+    "ethnicity": "Cuban",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Havana. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "meningococcal-b-vaccine",
+  "title": "First meningococcal B vaccine (VA-MENGOC-BC)",
+  "year": 1987,
+  "yearLabel": "1980s",
+  "category": "medicine",
+  "summary": "Cuban researchers led by Concepción Campa developed VA-MENGOC-BC, the first vaccine shown to protect against serogroup B meningococcal disease; trials in 1987–89 helped end a Cuban epidemic.",
+  "location": {
+   "place": "Havana",
+   "country": "Cuba",
+   "iso2": "CU",
+   "lat": 23.11,
+   "lng": -82.37
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Concepción Campa",
+    "born": 1951,
+    "died": null,
+    "birthplace": {
+     "place": "Sagua La Grande, Villa Clara",
+     "country": "Cuba",
+     "iso2": "CU",
+     "lat": 22.81,
+     "lng": -80.08
+    },
+    "ethnicity": "Cuban",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Sagua La Grande. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "jamaica-hope-cattle",
+  "title": "Jamaica Hope tropical dairy cattle",
+  "year": 1952,
+  "yearLabel": "1952",
+  "category": "agriculture",
+  "summary": "Jamaican animal scientist Thomas Lecky bred Jamaica Hope, a heat-tolerant dairy breed from Jersey, Indian Sahiwal and Holstein stock and Jamaica's first native cattle breed, followed by the Jamaica Red and Jamaica Black beef breeds.",
+  "location": {
+   "place": "Hope Farm, Kingston",
+   "country": "Jamaica",
+   "iso2": "JM",
+   "lat": 18.02,
+   "lng": -76.75
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Thomas Lecky",
+    "born": 1904,
+    "died": 1994,
+    "birthplace": {
+     "place": "Swift River, Portland Parish",
+     "country": "Jamaica",
+     "iso2": "JM",
+     "lat": 18.14,
+     "lng": -76.53
+    },
+    "ethnicity": "Jamaican",
+    "heritage": {
+     "place": "Jamaica",
+     "country": "Jamaica",
+     "iso2": "JM",
+     "lat": 18.11,
+     "lng": -77.3,
+     "precision": "country"
+    },
+    "heritageNote": "Raised on a small farm in Portland Parish; ancestry beyond Jamaica is not documented."
+   }
+  ]
+ },
+ {
+  "id": "tanguis-cotton",
+  "title": "Tangüis cotton",
+  "year": 1911,
+  "yearLabel": "c. 1911",
+  "category": "agriculture",
+  "summary": "In Peru's Pisco valley, Puerto Rican-born grower Fermín Tangüis selected a wilt-resistant, long-staple cotton after years of trials; Tangüis cotton rescued Peru's cotton industry and became its leading export variety.",
+  "location": {
+   "place": "Pisco valley",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -13.71,
+   "lng": -76.2
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Fermín Tangüis",
+    "born": 1851,
+    "died": 1930,
+    "birthplace": {
+     "place": "San Juan",
+     "country": "Puerto Rico",
+     "iso2": "PR",
+     "lat": 18.47,
+     "lng": -66.11
+    },
+    "ethnicity": "Puerto Rican",
+    "heritage": {
+     "place": "Puerto Rico",
+     "country": "Puerto Rico",
+     "iso2": "PR",
+     "lat": 18.22,
+     "lng": -66.59,
+     "precision": "country"
+    },
+    "heritageNote": "Born in San Juan; settled in Peru. Ancestry beyond Puerto Rico is not documented."
+   }
+  ]
+ },
+ {
+  "id": "chronic-mountain-sickness",
+  "title": "Chronic mountain sickness (Monge's disease)",
+  "year": 1925,
+  "yearLabel": "1925",
+  "category": "medicine",
+  "summary": "Peruvian physician Carlos Monge Medrano described chronic mountain sickness, a loss of adaptation to high altitude marked by excess red blood cells, and founded the study of Andean high-altitude physiology.",
+  "location": {
+   "place": "Lima",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -12.05,
+   "lng": -77.04
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Carlos Monge Medrano",
+    "born": 1884,
+    "died": 1970,
+    "birthplace": {
+     "place": "Lima",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -12.05,
+     "lng": -77.04
+    },
+    "ethnicity": "Peruvian",
+    "heritage": {
+     "place": "Lima",
+     "country": "Peru",
+     "iso2": "PE",
+     "lat": -12.05,
+     "lng": -77.04,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "spf66-malaria-vaccine",
+  "title": "SPf66 synthetic malaria vaccine",
+  "year": 1987,
+  "yearLabel": "1987",
+  "category": "medicine",
+  "summary": "Manuel Elkin Patarroyo's team in Bogotá created SPf66, the first chemically synthesized peptide vaccine against malaria; trials gave modest protection in South America but little in Africa and Asia, so it was not adopted.",
+  "location": {
+   "place": "Bogotá",
+   "country": "Colombia",
+   "iso2": "CO",
+   "lat": 4.71,
+   "lng": -74.07
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Manuel Elkin Patarroyo",
+    "born": 1946,
+    "died": null,
+    "birthplace": {
+     "place": "Ataco, Tolima",
+     "country": "Colombia",
+     "iso2": "CO",
+     "lat": 3.59,
+     "lng": -75.38
+    },
+    "ethnicity": "Colombian",
+    "heritage": {
+     "place": "Ataco, Tolima",
+     "country": "Colombia",
+     "iso2": "CO",
+     "lat": 3.59,
+     "lng": -75.38,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "convit-leprosy-immunotherapy",
+  "title": "Leprosy immunotherapy vaccine",
+  "year": 1975,
+  "yearLabel": "mid-1970s",
+  "category": "medicine",
+  "summary": "Venezuelan physician Jacinto Convit combined heat-killed leprosy bacilli, grown in armadillos, with BCG vaccine to treat and prevent leprosy; it was widely trialled, though its benefit over BCG alone remains disputed.",
+  "location": {
+   "place": "Caracas",
+   "country": "Venezuela",
+   "iso2": "VE",
+   "lat": 10.49,
+   "lng": -66.88
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Jacinto Convit",
+    "born": 1913,
+    "died": 2014,
+    "birthplace": {
+     "place": "Caracas",
+     "country": "Venezuela",
+     "iso2": "VE",
+     "lat": 10.49,
+     "lng": -66.88
+    },
+    "ethnicity": "Venezuelan (Catalan father)",
+    "heritage": {
+     "place": "Catalonia",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 41.59,
+     "lng": 1.52,
+     "precision": "region"
+    },
+    "heritageNote": "Father, Francesc Convit i Martí, was a Catalan immigrant to Venezuela."
+   }
+  ]
+ },
+ {
+  "id": "diamond-knife-ultramicrotomy",
+  "title": "Diamond knife for ultrathin sectioning",
+  "year": 1953,
+  "yearLabel": "1953",
+  "category": "engineering",
+  "summary": "Venezuelan scientist Humberto Fernández-Morán introduced the diamond knife for cutting ultrathin sections of tissue for electron microscopy; diamond blades became the standard tool of ultramicrotomy.",
+  "location": {
+   "place": "Stockholm",
+   "country": "Sweden",
+   "iso2": "SE",
+   "lat": 59.33,
+   "lng": 18.07
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Humberto Fernández-Morán",
+    "born": 1924,
+    "died": 1999,
+    "birthplace": {
+     "place": "Maracaibo",
+     "country": "Venezuela",
+     "iso2": "VE",
+     "lat": 10.65,
+     "lng": -71.61
+    },
+    "ethnicity": "Venezuelan",
+    "heritage": {
+     "place": "Maracaibo",
+     "country": "Venezuela",
+     "iso2": "VE",
+     "lat": 10.65,
+     "lng": -71.61,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "immune-response-genes",
+  "title": "Immune response (Ir) genes",
+  "year": 1963,
+  "yearLabel": "1963–1969",
+  "category": "biology",
+  "summary": "Working with inbred guinea pigs, Baruj Benacerraf found that the ability to respond to particular antigens is inherited through single immune response genes, later mapped to the major histocompatibility complex.",
+  "location": {
+   "place": "New York University, New York",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.73,
+   "lng": -73.99
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Baruj Benacerraf",
+    "born": 1920,
+    "died": 2011,
+    "birthplace": {
+     "place": "Caracas",
+     "country": "Venezuela",
+     "iso2": "VE",
+     "lat": 10.49,
+     "lng": -66.88
+    },
+    "ethnicity": "Sephardi Jewish (Venezuelan-born)",
+    "heritage": {
+     "place": "Morocco",
+     "country": "Morocco",
+     "iso2": "MA",
+     "lat": 31.79,
+     "lng": -7.09,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Caracas to Sephardi parents: a father from Spanish Morocco and a mother from Algeria."
+   }
+  ]
+ },
+ {
+  "id": "citrated-blood-transfusion",
+  "title": "Citrated (stored) blood transfusion",
+  "year": 1914,
+  "yearLabel": "1914",
+  "category": "medicine",
+  "summary": "On 9 November 1914 in Buenos Aires, Luis Agote transfused blood kept from clotting with sodium citrate; with Albert Hustin's work in Brussels that year, citrate made indirect transfusion, and later blood banks, practical.",
+  "location": {
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "iso2": "AR",
+   "lat": -34.6,
+   "lng": -58.38
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Luis Agote",
+    "born": 1868,
+    "died": 1954,
+    "birthplace": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -34.6,
+     "lng": -58.38
+    },
+    "ethnicity": "Argentine",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Buenos Aires. Ancestry not documented; inferred from the paternal (Basque) surname line."
+   }
+  ]
+ },
+ {
+  "id": "el-apostol-animated-feature",
+  "title": "First animated feature film (El Apóstol)",
+  "year": 1917,
+  "yearLabel": "1917",
+  "category": "communication",
+  "summary": "Italian-born Argentine animator Quirino Cristiani made El Apóstol (1917), a political satire built from cut-out animation and the first known animated feature film; no copy survives.",
+  "location": {
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "iso2": "AR",
+   "lat": -34.6,
+   "lng": -58.38
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Quirino Cristiani",
+    "born": 1896,
+    "died": 1984,
+    "birthplace": {
+     "place": "Santa Giuletta, Pavia",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.03,
+     "lng": 9.18
+    },
+    "ethnicity": "Italian",
+    "heritage": {
+     "place": "Santa Giuletta, Pavia",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 45.03,
+     "lng": 9.18,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Lombardy; emigrated to Argentina with his family as a child."
+   }
+  ]
+ },
+ {
+  "id": "pescara-cyclic-pitch-helicopter",
+  "title": "Cyclic-pitch helicopter rotor control",
+  "year": 1924,
+  "yearLabel": "1924",
+  "category": "transport",
+  "summary": "Argentine engineer Raúl Pateras Pescara built coaxial-rotor helicopters in Barcelona and Paris that varied blade pitch cyclically for control and could autorotate; in April 1924 his No. 3 set a helicopter distance record of 736 m.",
+  "location": {
+   "place": "Issy-les-Moulineaux, Paris",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.82,
+   "lng": 2.27
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Raúl Pateras Pescara",
+    "born": 1890,
+    "died": 1966,
+    "birthplace": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -34.6,
+     "lng": -58.38
+    },
+    "ethnicity": "Argentine",
+    "heritage": {
+     "place": "Italy",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.87,
+     "lng": 12.57,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "finochietto-rib-spreader",
+  "title": "Finochietto rib spreader",
+  "year": 1936,
+  "yearLabel": "1936",
+  "category": "medicine",
+  "summary": "Argentine surgeon Enrique Finochietto improved the rib spreader with a crank-driven rack, a locking ratchet and fenestrated blades; the Finochietto retractor remains a standard instrument of chest surgery.",
+  "location": {
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "iso2": "AR",
+   "lat": -34.6,
+   "lng": -58.38
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Enrique Finochietto",
+    "born": 1881,
+    "died": 1948,
+    "birthplace": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -34.6,
+     "lng": -58.38
+    },
+    "ethnicity": "Argentine",
+    "heritage": {
+     "place": "Italy",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.87,
+     "lng": 12.57,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "calderon-zygmund-singular-integrals",
+  "title": "Calderón–Zygmund theory of singular integrals",
+  "year": 1952,
+  "yearLabel": "1952",
+  "category": "mathematics",
+  "summary": "Argentine mathematician Alberto Calderón and his teacher Antoni Zygmund developed the theory of singular integral operators, a central tool of modern harmonic analysis and partial differential equations.",
+  "location": {
+   "place": "University of Chicago",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 41.79,
+   "lng": -87.6
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Alberto Calderón",
+    "born": 1920,
+    "died": 1998,
+    "birthplace": {
+     "place": "Mendoza",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -32.89,
+     "lng": -68.83
+    },
+    "ethnicity": "Argentine",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Antoni Zygmund",
+    "born": 1900,
+    "died": 1992,
+    "birthplace": {
+     "place": "Warsaw",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 52.23,
+     "lng": 21.01
+    },
+    "ethnicity": "Polish",
+    "heritage": {
+     "place": "Warsaw",
+     "country": "Poland",
+     "iso2": "PL",
+     "lat": 52.23,
+     "lng": 21.01,
+     "precision": "city"
+    }
+   }
+  ]
+ },
+ {
+  "id": "liotta-total-artificial-heart",
+  "title": "Total artificial heart in a human",
+  "year": 1969,
+  "yearLabel": "1969",
+  "category": "medicine",
+  "summary": "The total artificial heart designed by Argentine surgeon Domingo Liotta was implanted by Denton Cooley in Houston on 4 April 1969, keeping a patient alive for 64 hours until a transplant: the first artificial heart used in a person.",
+  "location": {
+   "place": "Texas Heart Institute, Houston",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 29.71,
+   "lng": -95.4
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Domingo Liotta",
+    "born": 1924,
+    "died": 2022,
+    "birthplace": {
+     "place": "Diamante, Entre Ríos",
+     "country": "Argentina",
+     "iso2": "AR",
+     "lat": -32.07,
+     "lng": -60.64
+    },
+    "ethnicity": "Argentine (Italian parents)",
+    "heritage": {
+     "place": "Italy",
+     "country": "Italy",
+     "iso2": "IT",
+     "lat": 41.87,
+     "lng": 12.57,
+     "precision": "country"
+    },
+    "heritageNote": "Son of Italian immigrants to Argentina."
+   }
+  ]
+ },
+ {
+  "id": "autopoiesis",
+  "title": "Autopoiesis",
+  "year": 1973,
+  "yearLabel": "1973",
+  "category": "biology",
+  "summary": "Chilean biologists Humberto Maturana and Francisco Varela defined living systems as autopoietic, networks that continuously produce and maintain themselves, an idea that influenced biology, cognitive science and systems theory.",
+  "location": {
+   "place": "University of Chile, Santiago",
+   "country": "Chile",
+   "iso2": "CL",
+   "lat": -33.45,
+   "lng": -70.67
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Humberto Maturana",
+    "born": 1928,
+    "died": 2021,
+    "birthplace": {
+     "place": "Santiago",
+     "country": "Chile",
+     "iso2": "CL",
+     "lat": -33.45,
+     "lng": -70.67
+    },
+    "ethnicity": "Chilean",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   },
+   {
+    "name": "Francisco Varela",
+    "born": 1946,
+    "died": 2001,
+    "birthplace": {
+     "place": "Talcahuano",
+     "country": "Chile",
+     "iso2": "CL",
+     "lat": -36.72,
+     "lng": -73.12
+    },
+    "ethnicity": "Chilean",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "montevideo-units-uterine-activity",
+  "title": "Measurement of uterine contractions in labour",
+  "year": 1957,
+  "yearLabel": "1957",
+  "category": "medicine",
+  "summary": "Uruguayan obstetricians Roberto Caldeyro-Barcia and Hermógenes Álvarez recorded pressure inside the womb during labour and defined Montevideo units of uterine activity, a foundation of modern labour and fetal monitoring.",
+  "location": {
+   "place": "Montevideo",
+   "country": "Uruguay",
+   "iso2": "UY",
+   "lat": -34.9,
+   "lng": -56.16
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Roberto Caldeyro-Barcia",
+    "born": 1921,
+    "died": 1996,
+    "birthplace": {
+     "place": "Montevideo",
+     "country": "Uruguay",
+     "iso2": "UY",
+     "lat": -34.9,
+     "lng": -56.16
+    },
+    "ethnicity": "Uruguayan",
+    "heritage": {
+     "place": "Spain",
+     "country": "Spain",
+     "iso2": "ES",
+     "lat": 40.46,
+     "lng": -3.75,
+     "precision": "country"
+    },
+    "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "stevia-sweetener",
+  "title": "Stevia leaf sweetener",
+  "year": 1899,
+  "yearLabel": "1899",
+  "category": "everyday",
+  "summary": "Guaraní peoples of Paraguay long sweetened yerba mate with the leaves of ka'a he'ẽ ('sweet herb'); in 1899 Swiss-born botanist Moisés Bertoni described the plant for science, opening the way to stevia sweeteners.",
+  "location": {
+   "place": "Asunción",
+   "country": "Paraguay",
+   "iso2": "PY",
+   "lat": -25.26,
+   "lng": -57.58
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Guaraní people",
+    "born": null,
+    "died": null,
+    "birthplace": null,
+    "ethnicity": "Guaraní",
+    "heritage": {
+     "place": "Guaraní lands, eastern Paraguay",
+     "country": "Paraguay",
+     "iso2": "PY",
+     "lat": -25.5,
+     "lng": -55.5,
+     "precision": "region"
+    }
+   },
+   {
+    "name": "Moisés Bertoni",
+    "born": 1857,
+    "died": 1929,
+    "birthplace": {
+     "place": "Lottigna, Ticino",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.47,
+     "lng": 8.95
+    },
+    "ethnicity": "Swiss (Italian-speaking)",
+    "heritage": {
+     "place": "Lottigna, Ticino",
+     "country": "Switzerland",
+     "iso2": "CH",
+     "lat": 46.47,
+     "lng": 8.95,
+     "precision": "city"
+    },
+    "heritageNote": "Born in Ticino; emigrated to Argentina in 1884 and settled in Paraguay."
+   }
+  ]
+ },
+ {
+  "id": "vital-brazil-specific-antivenoms",
+  "title": "Specific snake antivenom sera",
+  "year": 1901,
+  "yearLabel": "1901",
+  "category": "medicine",
+  "summary": "Vital Brazil showed that antivenom serum works only against the venom of the snake genus used to make it, and produced separate anti-Bothrops and anti-Crotalus sera and a polyvalent serum at the Butantan institute he founded.",
+  "location": {
+   "place": "Instituto Butantan, São Paulo",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -23.56,
+   "lng": -46.72
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Vital Brazil",
+    "born": 1865,
+    "died": 1950,
+    "birthplace": {
+     "place": "Campanha, Minas Gerais",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -21.84,
+     "lng": -45.4
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Campanha, Minas Gerais. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "tartar-emetic-leishmaniasis",
+  "title": "Antimony treatment for leishmaniasis",
+  "year": 1912,
+  "yearLabel": "1912",
+  "category": "medicine",
+  "summary": "Brazilian physician Gaspar Vianna introduced intravenous tartar emetic (antimony potassium tartrate) as the first effective treatment for mucocutaneous leishmaniasis; antimony drugs remained the main therapy for a century.",
+  "location": {
+   "place": "Instituto Oswaldo Cruz, Rio de Janeiro",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -22.88,
+   "lng": -43.24
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Gaspar Vianna",
+    "born": 1885,
+    "died": 1914,
+    "birthplace": {
+     "place": "Belém, Pará",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -1.46,
+     "lng": -48.49
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Belém, Pará. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "rickettsia-prowazekii",
+  "title": "Typhus agent Rickettsia prowazekii",
+  "year": 1916,
+  "yearLabel": "1916",
+  "category": "biology",
+  "summary": "In Hamburg, Brazilian pathologist Henrique da Rocha Lima identified the agent of epidemic typhus inside body lice and named it Rickettsia prowazekii after Howard Ricketts and Stanislaus von Prowazek, who both died studying typhus.",
+  "location": {
+   "place": "Institute for Tropical Diseases, Hamburg",
+   "country": "Germany",
+   "iso2": "DE",
+   "lat": 53.55,
+   "lng": 9.99
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Henrique da Rocha Lima",
+    "born": 1879,
+    "died": 1956,
+    "birthplace": {
+     "place": "Rio de Janeiro",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -22.91,
+     "lng": -43.17
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Rio de Janeiro. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "bradykinin-discovery",
+  "title": "Discovery of bradykinin",
+  "year": 1949,
+  "yearLabel": "1949",
+  "category": "biology",
+  "summary": "Maurício Rocha e Silva, with Wilson Beraldo and Gastão Rosenfeld, discovered bradykinin, a blood-pressure-lowering peptide released from plasma by jararaca snake venom; the work led towards ACE-inhibitor drugs.",
+  "location": {
+   "place": "Instituto Biológico, São Paulo",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -23.59,
+   "lng": -46.65
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Maurício Rocha e Silva",
+    "born": 1910,
+    "died": 1983,
+    "birthplace": {
+     "place": "Rio de Janeiro",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -22.91,
+     "lng": -43.17
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Rio de Janeiro. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "urca-process",
+  "title": "Urca process (neutrino cooling of stars)",
+  "year": 1941,
+  "yearLabel": "1941",
+  "category": "astronomy",
+  "summary": "George Gamow and Brazilian physicist Mário Schenberg proposed that collapsing stellar cores lose energy through neutrinos emitted in repeated electron captures and beta decays, the 'Urca process', a key idea in supernova theory.",
+  "location": {
+   "place": "Washington, D.C.",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 38.9,
+   "lng": -77.04
+  },
+  "attribution": "team",
+  "people": [
+   {
+    "name": "Mário Schenberg",
+    "born": 1914,
+    "died": 1990,
+    "birthplace": {
+     "place": "Recife",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -8.05,
+     "lng": -34.88
+    },
+    "ethnicity": "Ashkenazi Jewish (Brazilian-born)",
+    "heritage": {
+     "place": "Pale of Settlement (ancestral, approximate)",
+     "country": "Belarus",
+     "iso2": "BY",
+     "lat": 53.0,
+     "lng": 27.5,
+     "precision": "region"
+    },
+    "heritageNote": "Son of Russian-Jewish immigrants to Brazil (of German-Jewish origin); their home town is not documented."
+   },
+   {
+    "name": "George Gamow",
+    "born": 1904,
+    "died": 1968,
+    "birthplace": {
+     "place": "Odessa (now Odesa)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 46.48,
+     "lng": 30.72
+    },
+    "ethnicity": "Russian",
+    "heritage": {
+     "place": "Odessa (now Odesa)",
+     "country": "Ukraine",
+     "iso2": "UA",
+     "lat": 46.48,
+     "lng": 30.72,
+     "precision": "city"
+    },
+    "heritageNote": "Russian family of Odessa; left the USSR in 1933 and settled in the US."
+   }
+  ]
+ },
+ {
+  "id": "art-therapy-nise-da-silveira",
+  "title": "Art studios as psychiatric therapy",
+  "year": 1946,
+  "yearLabel": "1946",
+  "category": "medicine",
+  "summary": "Rejecting electroshock and lobotomy, psychiatrist Nise da Silveira opened painting and modelling studios for patients at a Rio de Janeiro psychiatric hospital in 1946, pioneering art-based therapy; the work led to the Museum of Images of the Unconscious.",
+  "location": {
+   "place": "Engenho de Dentro, Rio de Janeiro",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -22.9,
+   "lng": -43.29
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Nise da Silveira",
+    "born": 1905,
+    "died": 1999,
+    "birthplace": {
+     "place": "Maceió, Alagoas",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -9.67,
+     "lng": -35.74
+    },
+    "ethnicity": "Brazilian",
+    "heritage": {
+     "place": "Portugal",
+     "country": "Portugal",
+     "iso2": "PT",
+     "lat": 39.4,
+     "lng": -8.22,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Maceió, Alagoas. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "ethanol-car-engine-brazil",
+  "title": "Hydrated-ethanol car engine",
+  "year": 1976,
+  "yearLabel": "1975–1979",
+  "category": "energy",
+  "summary": "At Brazil's Aerospace Technical Centre, Urbano Ernesto Stumpf led the team that adapted car engines to run on pure hydrated ethanol, underpinning the Proálcool programme and the first mass-produced ethanol car, the Fiat 147 (1979).",
+  "location": {
+   "place": "Centro Técnico Aeroespacial, São José dos Campos",
+   "country": "Brazil",
+   "iso2": "BR",
+   "lat": -23.21,
+   "lng": -45.87
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Urbano Ernesto Stumpf",
+    "born": 1916,
+    "died": 1998,
+    "birthplace": {
+     "place": "Não-Me-Toque, Rio Grande do Sul",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -28.46,
+     "lng": -52.82
+    },
+    "ethnicity": "Brazilian (German descent)",
+    "heritage": {
+     "place": "Germany",
+     "country": "Germany",
+     "iso2": "DE",
+     "lat": 51.17,
+     "lng": 10.45,
+     "precision": "country"
+    },
+    "heritageNote": "Born in Não-Me-Toque, Rio Grande do Sul. Ancestry not documented; inferred from the paternal surname line."
+   }
+  ]
+ },
+ {
+  "id": "santos-dumont-demoiselle",
+  "title": "Demoiselle light monoplane",
+  "year": 1907,
+  "yearLabel": "1907–1909",
+  "category": "transport",
+  "summary": "Santos-Dumont's Demoiselle, a tiny monoplane of bamboo, silk and wire, was among the first light aircraft; in 1909 he released its design free of patents, and copies were built in several countries, a forerunner of homebuilt aircraft.",
+  "location": {
+   "place": "Saint-Cyr-l'École, near Paris",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.8,
+   "lng": 2.06
+  },
+  "attribution": "individual",
+  "people": [
+   {
+    "name": "Alberto Santos-Dumont",
+    "born": 1873,
+    "died": 1932,
+    "birthplace": {
+     "place": "Palmira (now Santos Dumont), Minas Gerais",
+     "country": "Brazil",
+     "iso2": "BR",
+     "lat": -21.46,
+     "lng": -43.55
+    },
+    "ethnicity": "Brazilian (French paternal descent)",
+    "heritage": {
+     "place": "France",
+     "country": "France",
+     "iso2": "FR",
+     "lat": 46.23,
+     "lng": 2.21,
+     "precision": "country"
+    },
+    "heritageNote": "Paternal grandfather was a French immigrant to Brazil; mother of Portuguese-Brazilian descent."
+   }
+  ]
+ }
+]

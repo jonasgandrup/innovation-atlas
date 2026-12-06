@@ -1,0 +1,513 @@
+[
+  {
+    "id": "oryzanin-vitamin-b1",
+    "title": "Oryzanin (vitamin B1) from rice bran",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "medicine",
+    "summary": "Suzuki Umetarō extracted from rice bran an anti-beriberi substance he named oryzanin and argued it was a new essential nutrient; announced in 1910, it was an early isolation of what became known as vitamin B1 (thiamine), independent of Casimir Funk.",
+    "location": { "place": "Tokyo Imperial University College of Agriculture, Komaba", "country": "Japan", "iso2": "JP", "lat": 35.66, "lng": 139.68 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Suzuki Umetarō",
+        "born": 1874, "died": 1943,
+        "birthplace": { "place": "Haibara District (now Makinohara), Shizuoka", "country": "Japan", "iso2": "JP", "lat": 34.74, "lng": 138.22 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Haibara District (now Makinohara), Shizuoka", "country": "Japan", "iso2": "JP", "lat": 34.74, "lng": 138.22, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hashimoto-thyroiditis",
+    "title": "Hashimoto's thyroiditis",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "medicine",
+    "summary": "Hakaru Hashimoto described four patients whose enlarged thyroid glands were densely infiltrated by lymphocytes ('struma lymphomatosa'); later recognised as an autoimmune disease, it is the commonest cause of hypothyroidism where iodine intake is adequate.",
+    "location": { "place": "Kyushu Imperial University, Fukuoka", "country": "Japan", "iso2": "JP", "lat": 33.62, "lng": 130.42 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hakaru Hashimoto",
+        "born": 1881, "died": 1934,
+        "birthplace": { "place": "Iga, Mie", "country": "Japan", "iso2": "JP", "lat": 34.77, "lng": 136.13 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Iga, Mie", "country": "Japan", "iso2": "JP", "lat": 34.77, "lng": 136.13, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "syphilis-general-paresis-noguchi",
+    "title": "Syphilis bacterium found in the brains of paretic patients",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "medicine",
+    "summary": "Hideyo Noguchi, with J. W. Moore, found Treponema pallidum in the brains of patients with general paresis, proving that this common form of dementia and paralysis was late-stage syphilis of the nervous system.",
+    "location": { "place": "Rockefeller Institute, New York City", "country": "United States", "iso2": "US", "lat": 40.76, "lng": -73.96 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hideyo Noguchi",
+        "born": 1876, "died": 1928,
+        "birthplace": { "place": "Inawashiro, Fukushima", "country": "Japan", "iso2": "JP", "lat": 37.56, "lng": 140.10 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Inawashiro, Fukushima", "country": "Japan", "iso2": "JP", "lat": 37.56, "lng": 140.10, "precision": "city" },
+        "heritageNote": "Japanese bacteriologist who worked in the United States from 1900."
+      }
+    ]
+  },
+  {
+    "id": "feng-ru-aircraft",
+    "title": "First powered flight by a Chinese aviator in his own aircraft",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "transport",
+    "summary": "Self-taught engineer Feng Ru built a biplane in Oakland, California, and flew it on 21 September 1909, the first powered flight by a Chinese aviator; he returned to China to build aircraft and died in a crash in 1912.",
+    "location": { "place": "Oakland, California", "country": "United States", "iso2": "US", "lat": 37.80, "lng": -122.27 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Feng Ru",
+        "born": 1884, "died": 1912,
+        "birthplace": { "place": "Enping, Guangdong", "country": "China", "iso2": "CN", "lat": 22.18, "lng": 112.31 },
+        "ethnicity": "Han Chinese (Cantonese)",
+        "heritage": { "place": "Enping, Guangdong", "country": "China", "iso2": "CN", "lat": 22.18, "lng": 112.31, "precision": "city" },
+        "heritageNote": "Emigrated to the United States as a boy and returned to China in 1911."
+      }
+    ]
+  },
+  {
+    "id": "klein-nishina-formula",
+    "title": "Klein–Nishina formula",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "physics",
+    "summary": "Oskar Klein and Yoshio Nishina used Dirac's relativistic electron theory to calculate how photons scatter off free electrons; its agreement with gamma-ray experiments was an early triumph of relativistic quantum theory.",
+    "location": { "place": "Institute for Theoretical Physics, Copenhagen", "country": "Denmark", "iso2": "DK", "lat": 55.70, "lng": 12.57 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yoshio Nishina",
+        "born": 1890, "died": 1951,
+        "birthplace": { "place": "Satoshō, Okayama", "country": "Japan", "iso2": "JP", "lat": 34.51, "lng": 133.55 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Satoshō, Okayama", "country": "Japan", "iso2": "JP", "lat": 34.51, "lng": 133.55, "precision": "city" }
+      },
+      {
+        "name": "Oskar Klein",
+        "born": 1894, "died": 1977,
+        "birthplace": { "place": "Mörby, Danderyd", "country": "Sweden", "iso2": "SE", "lat": 59.40, "lng": 18.04 },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": { "place": "Humenné", "country": "Slovakia", "iso2": "SK", "lat": 48.93, "lng": 21.91, "precision": "city" },
+        "heritageNote": "Son of Stockholm's chief rabbi Gottlieb Klein, who was born in Humenné (then Hungary, now Slovakia)."
+      }
+    ]
+  },
+  {
+    "id": "deep-focus-earthquakes",
+    "title": "Deep-focus earthquakes",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "physics",
+    "summary": "Kiyoo Wadati proved from Japanese seismic records that some earthquakes start hundreds of kilometres below the surface, and later showed they lie on inclined zones; these Wadati–Benioff zones became key evidence for subduction in plate tectonics.",
+    "location": { "place": "Central Meteorological Observatory, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.76 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kiyoo Wadati",
+        "born": 1902, "died": 1995,
+        "birthplace": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Nagoya", "country": "Japan", "iso2": "JP", "lat": 35.18, "lng": 136.91, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "catechin-from-green-tea",
+    "title": "Isolation of catechin from green tea",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "chemistry",
+    "summary": "Agricultural chemist Michiyo Tsujimura isolated catechin, the main astringent compound of green tea, after earlier showing that green tea is rich in vitamin C; in 1932 she became Japan's first woman doctor of agriculture.",
+    "location": { "place": "RIKEN, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.73, "lng": 139.74 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michiyo Tsujimura",
+        "born": 1888, "died": 1969,
+        "birthplace": { "place": "Okegawa, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.99, "lng": 139.56 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Okegawa, Saitama", "country": "Japan", "iso2": "JP", "lat": 35.99, "lng": 139.56, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mk-magnet-steel",
+    "title": "MK magnet steel",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "engineering",
+    "summary": "Tokushichi Mishima found that iron–nickel–aluminium alloys make strong, cheap permanent magnets; MK steel, developed further abroad as Alnico, dominated permanent-magnet production for decades.",
+    "location": { "place": "Tokyo Imperial University", "country": "Japan", "iso2": "JP", "lat": 35.71, "lng": 139.76 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tokushichi Mishima",
+        "born": 1893, "died": 1975,
+        "birthplace": { "place": "Tsuna District, Awaji Island, Hyōgo", "country": "Japan", "iso2": "JP", "lat": 34.44, "lng": 134.91 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tsuna District, Awaji Island, Hyōgo", "country": "Japan", "iso2": "JP", "lat": 34.44, "lng": 134.91, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "triangle-of-u",
+    "title": "Triangle of U (Brassica genome relationships)",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "biology",
+    "summary": "Woo Jang-choon showed how three ancestral Brassica genomes combined to form the hybrid species rapeseed, Indian mustard and Ethiopian mustard, and confirmed it by recreating rapeseed artificially; the 'Triangle of U' is a classic model of plant speciation.",
+    "location": { "place": "Imperial Agricultural Experiment Station, Kōnosu, Saitama", "country": "Japan", "iso2": "JP", "lat": 36.07, "lng": 139.52 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Woo Jang-choon",
+        "born": 1898, "died": 1959,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Korean (Korean father, Japanese mother)",
+        "heritage": { "place": "Korea", "country": "South Korea", "iso2": "KR", "lat": 36.50, "lng": 127.80, "precision": "country" },
+        "heritageNote": "Born in Tokyo to a Korean father and Japanese mother; identified as Korean and moved to Korea in 1950."
+      }
+    ]
+  },
+  {
+    "id": "norin-10-wheat",
+    "title": "Norin 10 semi-dwarf wheat",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "agriculture",
+    "summary": "Gonjirō Inazuka bred this short-stemmed wheat carrying the Rht1 and Rht2 dwarfing genes; taken to the United States after 1945, it supplied the semi-dwarf genes in the high-yielding wheats of the Green Revolution.",
+    "location": { "place": "Iwate Prefectural Agricultural Experiment Station", "country": "Japan", "iso2": "JP", "lat": 39.70, "lng": 141.15 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gonjirō Inazuka",
+        "born": 1897, "died": 1988,
+        "birthplace": { "place": "Nanto, Toyama", "country": "Japan", "iso2": "JP", "lat": 36.56, "lng": 136.88 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Nanto, Toyama", "country": "Japan", "iso2": "JP", "lat": 36.56, "lng": 136.88, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "artificial-snow-crystals",
+    "title": "Artificial snow crystals",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "physics",
+    "summary": "Ukichiro Nakaya grew the first artificial snow crystals in a cold laboratory at Hokkaido Imperial University and mapped how their shapes depend on temperature and humidity in the Nakaya diagram.",
+    "location": { "place": "Hokkaido Imperial University, Sapporo", "country": "Japan", "iso2": "JP", "lat": 43.07, "lng": 141.34 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ukichiro Nakaya",
+        "born": 1900, "died": 1962,
+        "birthplace": { "place": "Katayamazu (now Kaga), Ishikawa", "country": "Japan", "iso2": "JP", "lat": 36.33, "lng": 136.31 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Katayamazu (now Kaga), Ishikawa", "country": "Japan", "iso2": "JP", "lat": 36.33, "lng": 136.31, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "qiantang-river-bridge",
+    "title": "Qiantang River Bridge",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "engineering",
+    "summary": "Mao Yisheng designed and built the double-deck road and rail bridge across the Qiantang River at Hangzhou, sinking pneumatic caissons through deep silt; it was the first major modern bridge designed and built by Chinese engineers.",
+    "location": { "place": "Hangzhou, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.20, "lng": 120.14 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mao Yisheng",
+        "born": 1896, "died": 1989,
+        "birthplace": { "place": "Zhenjiang, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.19, "lng": 119.42 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Zhenjiang, Jiangsu", "country": "China", "iso2": "CN", "lat": 32.19, "lng": 119.42, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "vinylon-fibre",
+    "title": "Vinylon synthetic fibre",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "chemistry",
+    "summary": "Ichiro Sakurada, Ri Sung-gi and Hiroshi Kawakami at Kyoto Imperial University made a strong synthetic fibre from polyvinyl alcohol treated with formaldehyde; vinylon was the first synthetic fibre developed in Japan and later became North Korea's national fibre.",
+    "location": { "place": "Kyoto Imperial University", "country": "Japan", "iso2": "JP", "lat": 35.03, "lng": 135.78 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ichiro Sakurada",
+        "born": 1904, "died": 1986,
+        "birthplace": { "place": "Kyoto", "country": "Japan", "iso2": "JP", "lat": 35.01, "lng": 135.77 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Kyoto", "country": "Japan", "iso2": "JP", "lat": 35.01, "lng": 135.77, "precision": "city" }
+      },
+      {
+        "name": "Ri Sung-gi",
+        "born": 1905, "died": 1996,
+        "birthplace": { "place": "Damyang, South Jeolla", "country": "South Korea", "iso2": "KR", "lat": 35.32, "lng": 126.99 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Damyang, South Jeolla", "country": "South Korea", "iso2": "KR", "lat": 35.32, "lng": 126.99, "precision": "city" },
+        "heritageNote": "Moved to North Korea during the Korean War and led its vinylon industry."
+      }
+    ]
+  },
+  {
+    "id": "ternary-fission",
+    "title": "Ternary fission of uranium",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "physics",
+    "summary": "Working in the Joliot-Curie laboratory in Paris, Qian Sanqiang and He Zehui led the discovery that a uranium nucleus occasionally splits into three fragments instead of two, and explained the mechanism; they also reported rarer four-fragment fission.",
+    "location": { "place": "Collège de France, Paris", "country": "France", "iso2": "FR", "lat": 48.85, "lng": 2.35 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Qian Sanqiang",
+        "born": 1913, "died": 1992,
+        "birthplace": { "place": "Shaoxing, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.00, "lng": 120.58 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Shaoxing, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.00, "lng": 120.58, "precision": "city" },
+        "heritageNote": "Born in Shaoxing; the family's ancestral home was Huzhou, Zhejiang."
+      },
+      {
+        "name": "He Zehui",
+        "born": 1914, "died": 2011,
+        "birthplace": { "place": "Suzhou, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.30, "lng": 120.58 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Suzhou, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.30, "lng": 120.58, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "chern-classes",
+    "title": "Chern classes",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "mathematics",
+    "summary": "Shiing-Shen Chern defined characteristic classes for complex vector bundles, building on his intrinsic proof of the generalised Gauss–Bonnet theorem; Chern classes became basic tools of topology, geometry and theoretical physics.",
+    "location": { "place": "Institute for Advanced Study, Princeton", "country": "United States", "iso2": "US", "lat": 40.33, "lng": -74.67 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shiing-Shen Chern",
+        "born": 1911, "died": 2004,
+        "birthplace": { "place": "Jiaxing, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.75, "lng": 120.76 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Jiaxing, Zhejiang", "country": "China", "iso2": "CN", "lat": 30.75, "lng": 120.76, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mingkwai-chinese-typewriter",
+    "title": "MingKwai Chinese typewriter",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "communication",
+    "summary": "Writer Lin Yutang built a compact Chinese typewriter on which the typist chose characters by their shape components on a 72-key keyboard and confirmed them in a 'magic eye' viewer, an important forerunner of computer input methods for Chinese.",
+    "location": { "place": "New York City", "country": "United States", "iso2": "US", "lat": 40.71, "lng": -74.01 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lin Yutang",
+        "born": 1895, "died": 1976,
+        "birthplace": { "place": "Banzai, Pinghe, Fujian", "country": "China", "iso2": "CN", "lat": 24.36, "lng": 117.31 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Banzai, Pinghe, Fujian", "country": "China", "iso2": "CN", "lat": 24.36, "lng": 117.31, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "seedless-watermelon",
+    "title": "Seedless (triploid) watermelon",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "agriculture",
+    "summary": "Hitoshi Kihara crossed colchicine-induced tetraploid watermelons with ordinary diploids to produce sterile triploid plants bearing seedless fruit, the basis of today's commercial seedless watermelons.",
+    "location": { "place": "Kyoto University", "country": "Japan", "iso2": "JP", "lat": 35.03, "lng": 135.78 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hitoshi Kihara",
+        "born": 1893, "died": 1986,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hangul-typewriter-kong",
+    "title": "Three-set Hangul typewriter",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "communication",
+    "summary": "Ophthalmologist Kong Byung-woo designed a Hangul typewriter that typed initial consonants, vowels and final consonants from separate key sets, making fast Korean typing practical; his three-set layout influenced later Korean keyboards.",
+    "location": { "place": "Seoul", "country": "South Korea", "iso2": "KR", "lat": 37.57, "lng": 126.98 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kong Byung-woo",
+        "born": 1907, "died": 1995,
+        "birthplace": { "place": "Byeokdong, North Pyongan", "country": "North Korea", "iso2": "KP", "lat": 40.60, "lng": 125.43 },
+        "ethnicity": "Korean",
+        "heritage": { "place": "Byeokdong, North Pyongan", "country": "North Korea", "iso2": "KP", "lat": 40.60, "lng": 125.43, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "yang-mills-theory",
+    "title": "Yang–Mills gauge theory",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "physics",
+    "summary": "Chen-Ning Yang and Robert Mills extended gauge symmetry to non-commuting (non-abelian) symmetry groups; Yang–Mills theory became the mathematical framework of the Standard Model's strong and electroweak forces.",
+    "location": { "place": "Brookhaven National Laboratory, Upton, New York", "country": "United States", "iso2": "US", "lat": 40.87, "lng": -72.88 },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Chen-Ning Yang",
+        "born": 1922, "died": 2025,
+        "birthplace": { "place": "Hefei, Anhui", "country": "China", "iso2": "CN", "lat": 31.82, "lng": 117.23 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Hefei, Anhui", "country": "China", "iso2": "CN", "lat": 31.82, "lng": 117.23, "precision": "city" }
+      },
+      {
+        "name": "Robert Mills",
+        "born": 1927, "died": 1999,
+        "birthplace": { "place": "Englewood, New Jersey", "country": "United States", "iso2": "US", "lat": 40.89, "lng": -73.97 },
+        "ethnicity": "American (English descent)",
+        "heritage": { "place": "England", "country": "United Kingdom", "iso2": "GB", "lat": 52.36, "lng": -1.17, "precision": "country" },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "toyota-production-system",
+    "title": "Toyota Production System (just-in-time and kanban)",
+    "year": 1950,
+    "yearLabel": "1950s",
+    "category": "engineering",
+    "summary": "Taiichi Ohno developed at Toyota a manufacturing system of just-in-time production, kanban cards and stopping the line at any defect; it cut waste and inventory and spread worldwide as 'lean manufacturing'.",
+    "location": { "place": "Toyota Motor, Koromo (now Toyota City), Aichi", "country": "Japan", "iso2": "JP", "lat": 35.08, "lng": 137.16 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Taiichi Ohno",
+        "born": 1912, "died": 1990,
+        "birthplace": { "place": "Dalian", "country": "China", "iso2": "CN", "lat": 38.91, "lng": 121.60 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Japan", "country": "Japan", "iso2": "JP", "lat": 36.20, "lng": 138.25, "precision": "country" },
+        "heritageNote": "Born to Japanese parents in Japanese-leased Dalian, Manchuria; family's home prefecture not documented."
+      }
+    ]
+  },
+  {
+    "id": "tunnel-diode",
+    "title": "Tunnel diode",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "physics",
+    "summary": "At Tokyo Tsushin Kogyo (now Sony), Leo Esaki made heavily doped germanium junctions that showed negative resistance caused by quantum tunnelling of electrons, the first solid-state tunnelling device, later used in fast oscillators and switches.",
+    "location": { "place": "Tokyo Tsushin Kogyo (Sony), Shinagawa, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.62, "lng": 139.73 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leo Esaki",
+        "born": 1925, "died": null,
+        "birthplace": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Osaka", "country": "Japan", "iso2": "JP", "lat": 34.69, "lng": 135.50, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "hanyu-pinyin",
+    "title": "Hanyu Pinyin romanisation",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "communication",
+    "summary": "A committee led by economist-linguist Zhou Youguang created Hanyu Pinyin, the Latin-alphabet spelling of Standard Chinese adopted in 1958; it became an ISO standard and the basis of most Chinese text input on computers and phones.",
+    "location": { "place": "Beijing", "country": "China", "iso2": "CN", "lat": 39.90, "lng": 116.41 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zhou Youguang",
+        "born": 1906, "died": 2017,
+        "birthplace": { "place": "Changzhou, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.81, "lng": 119.97 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Changzhou, Jiangsu", "country": "China", "iso2": "CN", "lat": 31.81, "lng": 119.97, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "mammalian-ivf-rabbits",
+    "title": "In vitro fertilisation of a mammal (rabbits)",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "biology",
+    "summary": "Min Chueh Chang fertilised black rabbit eggs with sperm in a dish and transferred the embryos into a white doe, which gave birth to black young, the first unambiguous in vitro fertilisation of a mammal and a foundation for human IVF.",
+    "location": { "place": "Worcester Foundation for Experimental Biology, Shrewsbury, Massachusetts", "country": "United States", "iso2": "US", "lat": 42.30, "lng": -71.71 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Min Chueh Chang",
+        "born": 1908, "died": 1991,
+        "birthplace": { "place": "Taiyuan", "country": "China", "iso2": "CN", "lat": 37.87, "lng": 112.55 },
+        "ethnicity": "Han Chinese",
+        "heritage": { "place": "Taiyuan", "country": "China", "iso2": "CN", "lat": 37.87, "lng": 112.55, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "saruhashi-seawater-carbonate-table",
+    "title": "Saruhashi's Table for carbonic acid in seawater",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "chemistry",
+    "summary": "Geochemist Katsuko Saruhashi published a table for calculating carbonic acid concentrations in seawater from temperature, pH and chlorinity, a standard tool for ocean carbon studies; she also traced radioactive fallout from Pacific nuclear tests across the ocean.",
+    "location": { "place": "Meteorological Research Institute, Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.70, "lng": 139.65 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Katsuko Saruhashi",
+        "born": 1920, "died": 2007,
+        "birthplace": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69 },
+        "ethnicity": "Japanese",
+        "heritage": { "place": "Tokyo", "country": "Japan", "iso2": "JP", "lat": 35.69, "lng": 139.69, "precision": "city" }
+      }
+    ]
+  },
+  {
+    "id": "human-growth-hormone-isolation",
+    "title": "Isolation of human growth hormone",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "biology",
+    "summary": "Choh Hao Li isolated human growth hormone from pituitary glands in 1956 and reported its amino-acid sequence in 1966, work that underpinned treatment of children with growth-hormone deficiency.",
+    "location": { "place": "University of California, Berkeley", "country": "United States", "iso2": "US", "lat": 37.87, "lng": -122.26 },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Choh Hao Li",
+        "born": 1913, "died": 1987,
+        "birthplace": { "place": "Guangzhou", "country": "China", "iso2": "CN", "lat": 23.13, "lng": 113.26 },
+        "ethnicity": "Han Chinese (Cantonese)",
+        "heritage": { "place": "Guangzhou", "country": "China", "iso2": "CN", "lat": 23.13, "lng": 113.26, "precision": "city" }
+      }
+    ]
+  }
+]
