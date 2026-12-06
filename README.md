@@ -33,6 +33,14 @@ npm install
 npm run dev          # http://localhost:3000
 ```
 
+## Deploy
+
+The site is a static export (`output: "export"`), so any static host works.
+
+- **Vercel**: import the GitHub repository at vercel.com/new. The defaults are right: framework Next.js,
+  build command `npm run build`, nothing else to configure. Every push to the production branch redeploys.
+- **Anywhere else**: `npm run build` writes the site to `out/`; upload that folder.
+
 ## Data pipeline
 
 | Step | Command | Output |
