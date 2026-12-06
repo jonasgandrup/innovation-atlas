@@ -4,8 +4,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence } from "motion/react";
 import { loadAtlas, type AtlasData } from "@/lib/data";
 import type { Dot, Innovation, Mode } from "@/lib/types";
-import { CATEGORIES, GROUPS, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
+import { awardMatches, fmtYearShort } from "@/lib/utils";
 import { usePalette } from "@/hooks/use-palette";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { MapCanvas, type Insets, type MapHandle } from "./map-canvas";
@@ -17,6 +18,7 @@ import { ListPanel } from "./list-panel";
 import { HoverCard } from "./hover-card";
 import { SearchDialog } from "./search-dialog";
 import { AboutDialog } from "./about-dialog";
+import { InsightsDialog } from "./insights-dialog";
 import { MapControls } from "./map-controls";
 import { LoadingScreen } from "./loading-screen";
 import { Hint } from "./hint";
@@ -43,12 +45,14 @@ export function Atlas() {
   const [range, setRange] = useState<[number, number]>([MIN_YEAR, MAX_YEAR]);
   const [groups, setGroups] = useState<Set<GroupId>>(() => new Set(ALL_GROUPS));
   const [cats, setCats] = useState<Set<CategoryId>>(() => new Set(ALL_CATS));
+  const [award, setAward] = useState<AwardFilterId>("all");
   const [emphasis, setEmphasis] = useState<GroupId | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [panel, setPanel] = useState<"detail" | "list" | null>(null);
   const [hover, setHover] = useState<{ dot: Dot; x: number; y: number } | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [insightsOpen, setInsightsOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [journeys, setJourneys] = useState(false);
   const mapRef = useRef<MapHandle>(null);
@@ -60,10 +64,20 @@ export function Atlas() {
   const selected: Innovation | null = (selectedId && data?.byId.get(selectedId)) || null;
 
   // ---- filtering ---------------------------------------------------------------------------
+  const awardFamilies = AWARD_FILTERS.find((a) => a.id === award)?.match ?? null;
   const inFilter = useCallback(
-    (inv: Innovation) => inv.year >= range[0] && inv.year <= range[1] && cats.has(inv.category),
-    [range, cats],
+    (inv: Innovation) => inv.year >= range[0] && inv.year <= range[1] && cats.has(inv.category) && awardMatches(inv, awardFamilies),
+    [range, cats, awardFamilies],
   );
+
+  // innovations carrying each kind of prize (whole dataset), shown in the awards filter
+  const inFilterNoTime = useCallback((inv: Innovation) => cats.has(inv.category) && awardMatches(inv, awardFamilies), [cats, awardFamilies]);
+
+  const awardCounts = useMemo(() => {
+    const out = Object.fromEntries(AWARD_FILTERS.map((a) => [a.id, 0])) as Record<AwardFilterId, number>;
+    for (const inv of data?.innovations ?? []) for (const a of AWARD_FILTERS) if (awardMatches(inv, a.match)) out[a.id]++;
+    return out;
+  }, [data]);
 
   const visible = useMemo(() => {
     if (!data) return new Uint8Array(0);
@@ -110,13 +124,14 @@ export function Atlas() {
       if (opts.ensureVisible) {
         if (inv.year < range[0] || inv.year > range[1]) setRange([MIN_YEAR, MAX_YEAR]);
         if (!cats.has(inv.category)) setCats(new Set(ALL_CATS));
+        if (!awardMatches(inv, awardFamilies)) setAward("all");
         if (!inv.people.some((p) => groups.has(p.group))) setGroups(new Set(ALL_GROUPS));
       }
       setPanel("detail");
       try { history.replaceState(null, "", "#" + id); } catch {}
       if (opts.fly) requestAnimationFrame(() => mapRef.current?.flyToInnovation(inv));
     },
-    [data, range, cats, groups],
+    [data, range, cats, groups, awardFamilies],
   );
 
   // deep link: #innovation-id
@@ -142,6 +157,13 @@ export function Atlas() {
     [selected, visibleInnovations, select],
   );
 
+  // jump to a random innovation in the current view
+  const surprise = useCallback(() => {
+    const pool = visibleInnovations.filter((i) => i.id !== selectedId);
+    if (!pool.length) return;
+    select(pool[Math.floor(Math.random() * pool.length)].id, { fly: true });
+  }, [visibleInnovations, selectedId, select]);
+
   // keyboard shortcuts
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -151,7 +173,7 @@ export function Atlas() {
         setSearchOpen((o) => !o);
         return;
       }
-      if (typing || searchOpen || aboutOpen) return;
+      if (typing || searchOpen || aboutOpen || insightsOpen) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (e.key === "Escape") { if (selectedId) select(null); else if (panel) setPanel(null); }
       else if (e.key === "ArrowRight" && selectedId) step(1);
@@ -160,10 +182,12 @@ export function Atlas() {
       else if (e.key === "2") setMode("birthplace");
       else if (e.key === "3") setMode("location");
       else if (e.key.toLowerCase() === "j") setJourneys((j) => !j);
+      else if (e.key.toLowerCase() === "r" && !e.metaKey && !e.ctrlKey) surprise();
+      else if (e.key.toLowerCase() === "i" && !e.metaKey && !e.ctrlKey) setInsightsOpen(true);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [searchOpen, aboutOpen, selectedId, panel, select, step]);
+  }, [searchOpen, aboutOpen, insightsOpen, selectedId, panel, select, step, surprise]);
 
   // ---- play through time ---------------------------------------------------------------------
   const rangeRef = useRef(range);
@@ -215,9 +239,10 @@ export function Atlas() {
     setGroups(new Set(ALL_GROUPS));
     setCats(new Set(ALL_CATS));
     setRange([MIN_YEAR, MAX_YEAR]);
+    setAward("all");
   }, []);
 
-  const filtersActive = groups.size !== ALL_GROUPS.length || cats.size !== ALL_CATS.length || range[0] !== MIN_YEAR || range[1] !== MAX_YEAR;
+  const filtersActive = groups.size !== ALL_GROUPS.length || cats.size !== ALL_CATS.length || award !== "all" || range[0] !== MIN_YEAR || range[1] !== MAX_YEAR;
 
   if (error) return <LoadingScreen error={error} bytes={bytes} />;
   if (!data || !palette) return <LoadingScreen bytes={bytes} />;
@@ -251,10 +276,12 @@ export function Atlas() {
           onList={() => setPanel((p) => (p === "list" ? null : "list"))}
           listOpen={panel === "list"}
           onAbout={() => setAboutOpen(true)}
+          onInsights={() => setInsightsOpen(true)}
+          onSurprise={surprise}
         />
 
         {isMobile ? (
-          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} filtersActive={filtersActive} onReset={resetFilters} />
+          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} award={award} onAward={setAward} awardCounts={awardCounts} filtersActive={filtersActive} onReset={resetFilters} />
         ) : (
           <LegendPanel
             groups={groups}
@@ -264,6 +291,9 @@ export function Atlas() {
             onToggle={toggleGroup}
             cats={cats}
             onCats={setCats}
+            award={award}
+            onAward={setAward}
+            awardCounts={awardCounts}
             filtersActive={filtersActive}
             onReset={resetFilters}
           />
@@ -276,12 +306,13 @@ export function Atlas() {
           onReset={() => mapRef.current?.reset()}
           journeys={journeys}
           onJourneys={() => setJourneys((j) => !j)}
+          onSurprise={isMobile ? surprise : undefined}
         />
 
         <Timeline
           dots={data.dots}
           groups={groups}
-          cats={cats}
+          match={inFilterNoTime}
           range={range}
           onRange={(r) => { setPlaying(false); setRange(r); }}
           playing={playing}
@@ -325,11 +356,19 @@ export function Atlas() {
 
         {playing && (
           <div className="pointer-events-none absolute inset-x-0 top-[18%] z-10 text-center font-semibold tracking-tight text-foreground/[0.08] tabular" style={{ fontSize: "clamp(72px, 14vw, 200px)", lineHeight: 1 }}>
-            {range[1] < 0 ? `${Math.abs(range[1])} BCE` : range[1]}
+            {fmtYearShort(range[1])}
           </div>
         )}
 
         <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} innovations={data.innovations} onSelect={(id) => { setSearchOpen(false); select(id, { fly: true, ensureVisible: true }); }} />
+        <InsightsDialog
+          open={insightsOpen}
+          onOpenChange={setInsightsOpen}
+          dots={data.dots}
+          visible={visible}
+          filtersActive={filtersActive}
+          onSelect={(id) => { setInsightsOpen(false); select(id, { fly: true, ensureVisible: true }); }}
+        />
         <AboutDialog open={aboutOpen} onOpenChange={setAboutOpen} total={data.innovations.length} people={data.dots.length} />
       </main>
     </TooltipProvider>

@@ -1,5 +1,7 @@
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import type { Innovation } from "./types";
+import { PRIZE_BY_ID } from "./taxonomy";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -7,10 +9,30 @@ export function cn(...inputs: ClassValue[]) {
 
 export const fmtInt = (n: number) => n.toLocaleString("en-US");
 
+/** Deep time reads in years ago (counted from 2000); history in BCE/CE. */
 export function fmtYear(y: number) {
+  if (y < -10000) return yearsAgo(y, false);
   if (y < 0) return `${Math.abs(y).toLocaleString("en-US")} BCE`;
   if (y < 1000) return `${y} CE`;
   return String(y);
+}
+
+/** Compact form for axis ticks, table cells and readouts. */
+export function fmtYearShort(y: number) {
+  if (y < -10000) return yearsAgo(y, true);
+  if (y < 0) return `${Math.abs(y).toLocaleString("en-US")} BCE`;
+  return String(y);
+}
+
+function yearsAgo(y: number, short: boolean) {
+  const ago = 2000 - y;
+  if (ago >= 1e6) {
+    const m = ago / 1e6;
+    const s = m >= 10 ? m.toFixed(0) : m.toFixed(1).replace(/\.0$/, "");
+    return short ? `${s}M yrs ago` : `${s} million years ago`;
+  }
+  const k = Math.round(ago / 1000);
+  return short ? `${k}k yrs ago` : `${(k * 1000).toLocaleString("en-US")} years ago`;
 }
 
 /** Great-circle distance in km. */
@@ -21,4 +43,14 @@ export function haversineKm(a: { lat: number; lng: number }, b: { lat: number; l
   const dLng = toRad(b.lng - a.lng);
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+/** Awards won by one person for this innovation (matched by name in the laureate list). */
+export function personAwards(inv: Innovation, name: string) {
+  return (inv.awards ?? []).filter((a) => a.laureates?.includes(name));
+}
+
+export function awardMatches(inv: Innovation, families: readonly string[] | null) {
+  if (!families) return true;
+  return (inv.awards ?? []).some((a) => families.includes(PRIZE_BY_ID[a.prize]?.family));
 }

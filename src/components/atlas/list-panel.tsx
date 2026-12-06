@@ -1,13 +1,13 @@
 "use client";
 import { useEffect, useMemo, useRef } from "react";
 import { motion } from "motion/react";
-import { X } from "lucide-react";
+import { Award, X } from "lucide-react";
 import type { Innovation } from "@/lib/types";
 import { ERAS, CATEGORY_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
-const yearCell = (y: number) => (y < 0 ? `${Math.abs(y).toLocaleString("en-US")} BCE` : String(y));
+const yearCell = fmtYearShort;
 
 export function ListPanel({
   items, isMobile, selectedId, onClose, onSelect,
@@ -74,6 +74,7 @@ export function ListPanel({
                         <span className="flex items-center gap-1.5 text-[14px] leading-snug font-medium">
                           {Icon && <Icon className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />}
                           <span className="truncate">{inv.title}</span>
+                          {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
                         </span>
                         <span className="mt-0.5 flex items-center gap-1.5 text-[12px] text-muted-foreground">
                           <span className="flex shrink-0 -space-x-0.5">

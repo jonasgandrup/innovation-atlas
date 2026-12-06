@@ -6,6 +6,8 @@ export type AtlasData = {
   geo: GeoData;
   innovations: Innovation[];
   byId: Map<string, Innovation>;
+  /** Named people (not cultures) → every innovation credited to them, oldest first. */
+  byPerson: Map<string, Innovation[]>;
   dots: Dot[];
   project: (lng: number, lat: number) => [number, number];
 };
@@ -57,5 +59,13 @@ export async function loadAtlas(onProgress?: (bytes: number) => void): Promise<A
       dots.push({ index: dots.length, innovation: inv, person, personIndex, group: person.group, groupOrder: GROUP_INDEX[person.group] ?? 0, pos });
     });
   }
-  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), dots, project };
+  const byPerson = new Map<string, Innovation[]>();
+  for (const inv of innovations) {
+    if (inv.attribution === "culture") continue;
+    for (const p of inv.people) {
+      const list = byPerson.get(p.name);
+      if (list) { if (!list.includes(inv)) list.push(inv); } else byPerson.set(p.name, [inv]);
+    }
+  }
+  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), byPerson, dots, project };
 }

@@ -2,11 +2,13 @@
 import { useMemo, useState } from "react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { Innovation } from "@/lib/types";
-import { CATEGORY_BY_ID } from "@/lib/taxonomy";
+import { Award } from "lucide-react";
+import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
+import { fmtYearShort } from "@/lib/utils";
 
-const yearCell = (y: number) => (y < 0 ? `${Math.abs(y).toLocaleString("en-US")} BCE` : String(y));
+const yearCell = fmtYearShort;
 
 export function SearchDialog({
   open, onOpenChange, innovations, onSelect,
@@ -21,7 +23,7 @@ export function SearchDialog({
     () =>
       innovations.map((inv) => ({
         inv,
-        hay: [inv.title, inv.category, inv.location.place, inv.location.country, ...inv.people.flatMap((p) => [p.name, p.ethnicity, p.heritage.country, p.heritage.place, p.birthplace?.place ?? "", p.birthplace?.country ?? ""])]
+        hay: [inv.title, inv.category, inv.location.place, inv.location.country, ...inv.people.flatMap((p) => [p.name, p.ethnicity, p.heritage.country, p.heritage.place, p.birthplace?.place ?? "", p.birthplace?.country ?? ""]), ...(inv.awards ?? []).flatMap((a) => [PRIZE_BY_ID[a.prize]?.label ?? "", `prize ${a.year}`])]
           .join(" ")
           .toLowerCase(),
       })),
@@ -46,7 +48,7 @@ export function SearchDialog({
         <DialogTitle className="sr-only">Search innovations</DialogTitle>
         <DialogPrimitive.Description className="sr-only">Search by innovation, person, ethnicity or place</DialogPrimitive.Description>
         <Command shouldFilter={false} loop>
-          <CommandInput value={q} onValueChange={setQ} placeholder="Search inventions, people, heritage, places…" autoFocus />
+          <CommandInput value={q} onValueChange={setQ} placeholder="Search inventions, people, heritage, places, prizes…" autoFocus />
           <CommandList>
             <CommandEmpty>No matches for “{q}”.</CommandEmpty>
             <CommandGroup heading={q ? (results.length === 80 ? "80+ results" : results.length === 1 ? "1 result" : `${results.length} results`) : "Most recent"}>
@@ -56,7 +58,10 @@ export function SearchDialog({
                   <CommandItem key={inv.id} value={inv.id} onSelect={() => onSelect(inv.id)}>
                     <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-[var(--fill)]">{Icon && <Icon className="size-4 text-muted-foreground" />}</span>
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate font-medium">{inv.title}</span>
+                      <span className="flex items-center gap-1.5 truncate font-medium">
+                        <span className="truncate">{inv.title}</span>
+                        {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+                      </span>
                       <span className="flex items-center gap-1.5 truncate text-[13px] text-muted-foreground">
                         <span className="flex shrink-0 -space-x-0.5">
                           {inv.people.slice(0, 3).map((p, i) => (

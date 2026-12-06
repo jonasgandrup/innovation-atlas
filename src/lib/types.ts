@@ -1,4 +1,4 @@
-import type { CategoryId, GroupId } from "./taxonomy";
+import type { CategoryId, GroupId, PrizeId } from "./taxonomy";
 
 export type Place = {
   place: string;
@@ -21,6 +21,8 @@ export type Person = {
   group: GroupId;
 };
 
+export type Award = { prize: PrizeId; year: number; laureates?: string[] };
+
 export type Innovation = {
   id: string;
   title: string;
@@ -31,6 +33,7 @@ export type Innovation = {
   attribution: "individual" | "team" | "culture";
   location: Place;
   people: Person[];
+  awards?: Award[];
 };
 
 export type Mode = "heritage" | "birthplace" | "location";

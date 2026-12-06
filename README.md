@@ -1,6 +1,7 @@
 # Innovation Atlas
 
-An interactive world map of human inventions and scientific discoveries, from early agriculture to today's AI.
+An interactive world map of human inventions and scientific discoveries, from the first stone tools 3.3 million years ago to
+today's AI, including the work behind the Nobel Prizes in the sciences, the Turing Award, the Fields Medal and the Abel Prize.
 Each dot is one person (or culture) credited with an innovation. It is coloured by heritage and placed by one of three views:
 
 - **Heritage**: their ancestral homeland. A US-born physicist whose parents emigrated from Germany is placed in Germany.
@@ -9,6 +10,14 @@ Each dot is one person (or culture) credited with an innovation. It is coloured 
 
 Switching views animates every dot to its new position. Click a dot to see the innovation, the people behind it,
 their ethnicity, and an arc that traces heritage → birthplace → work.
+
+Also:
+- **Timeline** from 3.3 million years ago (deep time compressed), with era presets and a play button.
+- **Prizes**: medals on prize-winning work and laureates, and a filter for Nobel, Turing, Fields and Abel.
+- **Insights**: who was credited in each era, who worked away from their heritage country, where the work happened,
+  the longest journeys and prize winners by heritage. All charts follow the current filters.
+- **Surprise me** opens a random innovation; each person card links to their other work in the atlas, and every
+  innovation links to Wikipedia.
 
 Built with Next.js 16 (App Router, static export), React 19, Tailwind CSS 4, shadcn-style components (Radix UI and cmdk),
 Motion and d3-geo / d3-zoom, with the map rendered on a canvas.
@@ -28,7 +37,8 @@ npm run dev          # http://localhost:3000
 | Merge research files, assign heritage colour groups, drop duplicates | `npm run data` | `public/data/innovations.json` |
 | Static build plus a self-contained folder that works from any sub-path | `npm run artifact` | `out/`, `artifact/` |
 
-Research records live in `data/raw/*.json`, one array per file. The schema and the heritage rules are documented in
+Research records live in `data/raw/*.json`, one array per file. Prize tags for records that already exist live in
+`data/awards/*.json` (`{ id, prize, year, laureates }`) and are merged in by `npm run data`. The schema and the heritage rules are documented in
 `data/BRIEF.md`, and `npm run check` validates every record. `npm run data` also re-validates records after applying corrections.
 
 `npm run audit` checks the merged data for what the schema can't see: heritage in a settler country for someone who
@@ -71,4 +81,5 @@ fix a record in `data/raw`, or add a correction entry.
 
 ## Keyboard
 
-`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `←` `→` previous or next · `Esc` close · ⌥-click a legend row to show only that group.
+`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `←` `→` previous or next · `Esc` close ·
+⌥-click a legend row to show only that group.

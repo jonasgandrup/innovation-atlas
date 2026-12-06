@@ -10,7 +10,7 @@ export function AboutDialog({ open, onOpenChange, total, people }: { open: boole
       <DialogContent className="thin-scroll max-h-[86vh] max-w-2xl overflow-y-auto p-7 sm:p-8">
         <DialogTitle className="pr-10 font-display text-[28px] leading-tight tracking-[-0.025em]">Where human ingenuity comes from</DialogTitle>
         <DialogDescription className="mt-2 text-[15px] leading-relaxed">
-          {fmtInt(total)} inventions and discoveries, from the first farms to large language models, and the {fmtInt(people)} people and cultures credited with them.
+          {fmtInt(total)} inventions and discoveries, from the first stone tools 3.3 million years ago to large language models, and the {fmtInt(people)} people and cultures credited with them.
           Each dot is one person. Its colour is their heritage.
         </DialogDescription>
 
@@ -35,6 +35,16 @@ export function AboutDialog({ open, onOpenChange, total, people }: { open: boole
               <li>Jewish diaspora: labelled as such, placed at the family’s homeland before migration.</li>
               <li>African Americans without a documented specific origin: a regional West and Central Africa point.</li>
               <li>Ancient and medieval work with no named inventor is credited to the culture, placed at its heartland.</li>
+              <li>Prehistoric finds are credited to the population that made them (for example Neanderthals or early Homo sapiens), placed at the site.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 className="mb-1.5 text-[15px] font-semibold">Time, prizes and insights</h3>
+            <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
+              <li>The timeline runs from 3.3 million years ago to today. Deep time is compressed so recent centuries get room. Before 10,000 BCE dates read in years ago.</li>
+              <li>Work recognised with a Nobel Prize in physics, chemistry or medicine, the Turing Award, the Fields Medal or the Abel Prize carries a medal. The prize filter beside “All fields” shows only that work.</li>
+              <li>Insights charts who was credited in each era, who worked away from their heritage country, where the work happened and the longest journeys. They follow your filters.</li>
             </ul>
           </section>
 
@@ -74,6 +84,8 @@ export function AboutDialog({ open, onOpenChange, total, people }: { open: boole
               <span><Kbd>⌘K</Kbd> or <Kbd>/</Kbd> search</span>
               <span><Kbd>1</Kbd> <Kbd>2</Kbd> <Kbd>3</Kbd> switch view</span>
               <span><Kbd>←</Kbd> <Kbd>→</Kbd> previous or next</span>
+              <span><Kbd>J</Kbd> journeys · <Kbd>I</Kbd> insights</span>
+              <span><Kbd>R</Kbd> surprise me</span>
               <span><Kbd>⌥</Kbd>-click a colour to show only that group</span>
             </div>
           </section>

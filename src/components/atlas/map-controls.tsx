@@ -1,11 +1,16 @@
 "use client";
-import { Minus, Plus, Maximize2, Waypoints } from "lucide-react";
+import { Minus, Plus, Maximize2, Shuffle, Waypoints } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-export function MapControls({ className, onZoomIn, onZoomOut, onReset, journeys, onJourneys }: { className?: string; onZoomIn: () => void; onZoomOut: () => void; onReset: () => void; journeys: boolean; onJourneys: () => void }) {
+export function MapControls({ className, onZoomIn, onZoomOut, onReset, journeys, onJourneys, onSurprise }: { className?: string; onZoomIn: () => void; onZoomOut: () => void; onReset: () => void; journeys: boolean; onJourneys: () => void; onSurprise?: () => void }) {
   const btn = "grid size-10 place-items-center text-foreground/80 transition-colors hover:bg-[var(--glass-hover)] hover:text-foreground outline-none focus-visible:bg-[var(--glass-hover)]";
   return (
     <div className={cn("absolute z-10 flex flex-col gap-2 transition-[right] duration-300", className)}>
+    {onSurprise && (
+      <button onClick={onSurprise} aria-label="Surprise me: open a random innovation" title="Surprise me" className="glass grid size-10 place-items-center rounded-2xl text-foreground/80 outline-none hover:bg-[var(--glass-hover)] hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50">
+        <Shuffle className="size-4" />
+      </button>
+    )}
     <button
       onClick={onJourneys}
       aria-pressed={journeys}

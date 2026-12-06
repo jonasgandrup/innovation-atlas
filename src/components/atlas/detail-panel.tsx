@@ -1,11 +1,11 @@
 "use client";
 import { useMemo } from "react";
 import { motion } from "motion/react";
-import { ChevronLeft, ChevronRight, List, MapPin, Sprout, Baby, X, Hammer } from "lucide-react";
+import { ArrowUpRight, Award as AwardIcon, ChevronLeft, ChevronRight, List, MapPin, Sprout, Baby, X, Hammer } from "lucide-react";
 import type { AtlasData } from "@/lib/data";
 import type { Innovation, Person } from "@/lib/types";
-import { CATEGORY_BY_ID, GROUP_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt, fmtYear, haversineKm } from "@/lib/utils";
+import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
+import { cn, fmtInt, fmtYear, fmtYearShort, haversineKm, personAwards } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
 function lifespan(p: Person) {
@@ -51,9 +51,11 @@ function Journey({ person, inv }: { person: Person; inv: Innovation }) {
   );
 }
 
-function PersonCard({ person, inv }: { person: Person; inv: Innovation }) {
+function PersonCard({ person, inv, data, onSelect }: { person: Person; inv: Innovation; data: AtlasData; onSelect: (id: string) => void }) {
   const g = GROUP_BY_ID[person.group];
   const life = lifespan(person);
+  const won = personAwards(inv, person.name);
+  const also = inv.attribution === "culture" ? [] : (data.byPerson.get(person.name) ?? []).filter((o) => o.id !== inv.id);
   return (
     <article className="rounded-2xl bg-[var(--fill)] p-4">
       <div className="flex items-start justify-between gap-3">
@@ -69,10 +71,36 @@ function PersonCard({ person, inv }: { person: Person; inv: Innovation }) {
         </span>
         <span className="text-[12px] text-muted-foreground">{g.label}</span>
       </div>
+      {won.length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          {won.map((a) => (
+            <span key={a.prize + a.year} className="inline-flex items-center gap-1 rounded-full bg-foreground px-2.5 py-1 text-[12px] font-medium text-background tabular">
+              <AwardIcon className="size-3" aria-hidden />
+              {PRIZE_BY_ID[a.prize]?.short} {a.year}
+            </span>
+          ))}
+        </div>
+      )}
       <div className="mt-4">
         <Journey person={person} inv={inv} />
       </div>
       {person.heritageNote && <p className="mt-3 border-t border-[var(--hairline)] pt-3 text-[13px] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
+      {also.length > 0 && (
+        <div className="mt-3 border-t border-[var(--hairline)] pt-2.5">
+          <div className="text-[12px] text-muted-foreground">Also in the atlas</div>
+          <ul className="-mx-2 mt-1">
+            {also.slice(0, 6).map((o) => (
+              <li key={o.id}>
+                <button onClick={() => onSelect(o.id)} className="flex w-full items-baseline gap-2.5 rounded-lg px-2 py-1 text-left hover:bg-[var(--fill-strong)]">
+                  <span className="w-12 shrink-0 text-right text-[12px] text-muted-foreground tabular">{fmtYearShort(o.year)}</span>
+                  <span className="min-w-0 flex-1 truncate text-[13px]">{o.title}</span>
+                  {o.awards?.length ? <AwardIcon className="size-3 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </article>
   );
 }
@@ -153,9 +181,37 @@ export function DetailPanel({
         <h2 className="mt-2.5 font-display text-[28px] leading-[1.08] font-semibold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
         <p className="mt-3 text-[15px] leading-relaxed text-foreground/85">{inv.summary}</p>
 
-        <div className="mt-5 flex items-center gap-2 text-[13px] text-muted-foreground">
-          <MapPin className="size-3.5" />
-          <span>{placeLine(inv.location)}</span>
+        {inv.awards && inv.awards.length > 0 && (
+          <ul className="mt-5 space-y-2">
+            {inv.awards.map((a) => (
+              <li key={a.prize + a.year} className="flex gap-3 rounded-2xl bg-[var(--fill)] px-3.5 py-3">
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-foreground text-background">
+                  <AwardIcon className="size-4" aria-hidden />
+                </span>
+                <div className="min-w-0">
+                  <div className="text-[14px] leading-snug font-semibold">
+                    {PRIZE_BY_ID[a.prize]?.label} <span className="font-normal text-muted-foreground tabular">{a.year}</span>
+                  </div>
+                  {a.laureates && a.laureates.length > 0 && <div className="mt-0.5 text-[13px] leading-snug text-muted-foreground">{a.laureates.join(", ")}</div>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-muted-foreground">
+          <span className="flex items-center gap-2">
+            <MapPin className="size-3.5" />
+            <span>{placeLine(inv.location)}</span>
+          </span>
+          <a
+            href={`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(inv.title.replace(/\s*\(.*?\)\s*/g, " ").trim())}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[13px] font-medium text-[var(--accent)] hover:bg-[var(--fill)]"
+          >
+            Read more on Wikipedia <ArrowUpRight className="size-3.5" />
+          </a>
         </div>
 
         <h3 className="mt-6 mb-2.5 text-[13px] font-semibold">
@@ -163,7 +219,7 @@ export function DetailPanel({
         </h3>
         <div className="space-y-3">
           {inv.people.map((p, i) => (
-            <PersonCard key={`${p.name}-${i}`} person={p} inv={inv} />
+            <PersonCard key={`${p.name}-${i}`} person={p} inv={inv} data={data} onSelect={onSelect} />
           ))}
         </div>
 
@@ -174,7 +230,7 @@ export function DetailPanel({
               {related.map((r) => (
                 <li key={r.id}>
                   <button onClick={() => onSelect(r.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
-                    <span className="w-14 shrink-0 text-right text-[12px] text-muted-foreground tabular">{r.year < 0 ? `${Math.abs(r.year)} BCE` : r.year}</span>
+                    <span className="w-14 shrink-0 text-right text-[12px] text-muted-foreground tabular">{fmtYearShort(r.year)}</span>
                     <span className="min-w-0 flex-1 truncate text-[14px]">{r.title}</span>
                     <span className="flex shrink-0 -space-x-1">
                       {r.people.slice(0, 4).map((p, i) => (

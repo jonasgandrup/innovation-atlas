@@ -1,6 +1,8 @@
 "use client";
 import type { Dot, Mode } from "@/lib/types";
-import { GROUP_BY_ID } from "@/lib/taxonomy";
+import { Award } from "lucide-react";
+import { GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
+import { personAwards } from "@/lib/utils";
 
 export function HoverCard({ dot, x, y, mode }: { dot: Dot; x: number; y: number; mode: Mode }) {
   const { innovation: inv, person: p } = dot;
@@ -24,6 +26,17 @@ export function HoverCard({ dot, x, y, mode }: { dot: Dot; x: number; y: number;
         <span className="tabular">{inv.yearLabel}</span> · {p.name}
       </div>
       <div className="mt-1.5 text-[12px] text-muted-foreground">{where}</div>
+      {(() => {
+        const won = personAwards(inv, p.name);
+        const a = won[0] ?? inv.awards?.[0];
+        if (!a) return null;
+        return (
+          <div className="mt-1.5 flex items-center gap-1.5 text-[12px] font-medium">
+            <Award className="size-3.5" aria-hidden />
+            {won.length ? "" : "Work recognised with the "}{PRIZE_BY_ID[a.prize]?.label} {a.year}
+          </div>
+        );
+      })()}
     </div>
   );
 }

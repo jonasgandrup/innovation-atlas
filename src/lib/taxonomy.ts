@@ -2,6 +2,7 @@ import {
   Atom, Cog, Cpu, Dna, FlaskConical, HeartPulse, House, Plane, Radio, Sigma, Telescope, Wheat, Zap,
   type LucideIcon,
 } from "lucide-react";
+import { MAX_YEAR, MIN_YEAR } from "@/lib/timescale";
 
 /**
  * Heritage colour groups. Eight hues from a validated categorical palette, assigned so that
@@ -44,6 +45,27 @@ export type CategoryId =
   | "communication" | "transport" | "energy" | "engineering" | "agriculture" | "everyday";
 export const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((c) => [c.id, c])) as Record<CategoryId, (typeof CATEGORIES)[number]>;
 
+export const PRIZES = [
+  { id: "nobel-physics", label: "Nobel Prize in Physics", short: "Nobel · Physics", family: "nobel" },
+  { id: "nobel-chemistry", label: "Nobel Prize in Chemistry", short: "Nobel · Chemistry", family: "nobel" },
+  { id: "nobel-medicine", label: "Nobel Prize in Physiology or Medicine", short: "Nobel · Medicine", family: "nobel" },
+  { id: "turing", label: "Turing Award", short: "Turing Award", family: "turing" },
+  { id: "fields", label: "Fields Medal", short: "Fields Medal", family: "math" },
+  { id: "abel", label: "Abel Prize", short: "Abel Prize", family: "math" },
+] as const;
+export type PrizeId = (typeof PRIZES)[number]["id"];
+export const PRIZE_BY_ID = Object.fromEntries(PRIZES.map((p) => [p.id, p])) as Record<PrizeId, (typeof PRIZES)[number]>;
+
+/** Award filter: everything, any of the prizes, or one family of prizes. */
+export const AWARD_FILTERS = [
+  { id: "all", label: "All innovations", match: null },
+  { id: "any", label: "Any major prize", match: ["nobel", "turing", "math"] },
+  { id: "nobel", label: "Nobel Prizes", match: ["nobel"] },
+  { id: "turing", label: "Turing Award", match: ["turing"] },
+  { id: "math", label: "Fields Medal & Abel Prize", match: ["math"] },
+] as const;
+export type AwardFilterId = (typeof AWARD_FILTERS)[number]["id"];
+
 export const MODES = [
   { id: "heritage", label: "Heritage", long: "Ancestral origin" },
   { id: "birthplace", label: "Birthplace", long: "Where they were born" },
@@ -51,11 +73,12 @@ export const MODES = [
 ] as const;
 
 export const ERAS = [
-  { id: "all", label: "All time", from: -10000, to: 2026 },
-  { id: "ancient", label: "Ancient", from: -10000, to: 499 },
+  { id: "all", label: "All time", from: MIN_YEAR, to: MAX_YEAR },
+  { id: "prehistory", label: "Prehistory", from: MIN_YEAR, to: -3001 },
+  { id: "ancient", label: "Ancient", from: -3000, to: 499 },
   { id: "medieval", label: "Medieval", from: 500, to: 1449 },
   { id: "early-modern", label: "Early modern", from: 1450, to: 1759 },
   { id: "industrial", label: "Industrial", from: 1760, to: 1899 },
   { id: "modern", label: "20th century", from: 1900, to: 1969 },
-  { id: "digital", label: "Digital age", from: 1970, to: 2026 },
+  { id: "digital", label: "Digital age", from: 1970, to: MAX_YEAR },
 ] as const;

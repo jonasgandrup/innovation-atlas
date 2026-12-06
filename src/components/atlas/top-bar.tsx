@@ -1,8 +1,8 @@
 "use client";
-import { Info, List, Search } from "lucide-react";
+import { ChartNoAxesColumn, Info, List, Search, Shuffle } from "lucide-react";
 import type { Mode } from "@/lib/types";
 import { MODES } from "@/lib/taxonomy";
-import { fmtInt } from "@/lib/utils";
+import { cn, fmtInt } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
@@ -10,7 +10,7 @@ import { Segmented } from "./segmented";
 import type { Stats } from "./atlas";
 
 export function TopBar({
-  mode, onMode, stats, total, isMobile, onSearch, onList, listOpen, onAbout,
+  mode, onMode, stats, total, isMobile, onSearch, onList, listOpen, onAbout, onInsights, onSurprise,
 }: {
   mode: Mode;
   onMode: (m: Mode) => void;
@@ -21,6 +21,8 @@ export function TopBar({
   onList: () => void;
   listOpen: boolean;
   onAbout: () => void;
+  onInsights: () => void;
+  onSurprise: () => void;
 }) {
   const brand = (
     <div className="glass pointer-events-auto min-w-0 justify-self-start rounded-2xl px-3.5 py-1.5 sm:px-4 sm:py-2">
@@ -31,7 +33,7 @@ export function TopBar({
     </div>
   );
   const actions = (
-    <div className="pointer-events-auto flex items-center gap-2">
+    <div className={cn("pointer-events-auto flex shrink-0 items-center", isMobile ? "gap-1.5 [&_button]:size-9" : "gap-2")}>
       {isMobile ? (
         <Button variant="glass" size="icon" onClick={onSearch} aria-label="Search">
           <Search />
@@ -43,6 +45,24 @@ export function TopBar({
           <Kbd className="ml-1">⌘K</Kbd>
         </Button>
       )}
+      {!isMobile && (
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <Button variant="glass" size="icon" onClick={onSurprise} aria-label="Surprise me: open a random innovation">
+              <Shuffle />
+            </Button>
+          </TooltipTrigger>
+          <TooltipContent>Surprise me <Kbd className="ml-1">R</Kbd></TooltipContent>
+        </Tooltip>
+      )}
+      <Tooltip>
+        <TooltipTrigger asChild>
+          <Button variant="glass" size="icon" onClick={onInsights} aria-label="Insights: charts of the data">
+            <ChartNoAxesColumn />
+          </Button>
+        </TooltipTrigger>
+        <TooltipContent>Insights <Kbd className="ml-1">I</Kbd></TooltipContent>
+      </Tooltip>
       <Tooltip>
         <TooltipTrigger asChild>
           <Button variant="glass" size="icon" onClick={onList} aria-label="List view" aria-pressed={listOpen} className={listOpen ? "bg-[var(--fill-strong)]" : ""}>

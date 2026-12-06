@@ -1,6 +1,6 @@
 "use client";
-import { Check, ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
-import { CATEGORIES, GROUPS, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import { Award, Check, ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
+import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { cn, fmtInt } from "@/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Button } from "@/components/ui/button";
@@ -12,6 +12,9 @@ type Common = {
   onToggle: (g: GroupId, solo: boolean) => void;
   cats: Set<CategoryId>;
   onCats: (c: Set<CategoryId>) => void;
+  award: AwardFilterId;
+  onAward: (a: AwardFilterId) => void;
+  awardCounts: Record<AwardFilterId, number>;
   filtersActive: boolean;
   onReset: () => void;
 };
@@ -23,9 +26,9 @@ export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>;
     <Popover>
       <PopoverTrigger asChild>
         <Button variant={compact ? "glass" : "subtle"} size="sm" className={cn("justify-between gap-1.5", compact ? "h-9" : "w-full")}>
-          <span className="flex items-center gap-2">
-            <SlidersHorizontal className="size-3.5 text-muted-foreground" />
-            {label}
+          <span className="flex min-w-0 items-center gap-2">
+            <SlidersHorizontal className="size-3.5 shrink-0 text-muted-foreground" />
+            <span className="truncate">{label}</span>
           </span>
           <ChevronDown className="size-3.5 text-muted-foreground" />
         </Button>
@@ -63,6 +66,46 @@ export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>;
           );
         })}
         <p className="px-3 pt-2 pb-1 text-[12px] text-muted-foreground">Pick one to focus; pick more to combine.</p>
+      </PopoverContent>
+    </Popover>
+  );
+}
+
+export function AwardsFilter({ award, onAward, counts, compact }: { award: AwardFilterId; onAward: (a: AwardFilterId) => void; counts: Record<AwardFilterId, number>; compact?: boolean }) {
+  const current = AWARD_FILTERS.find((a) => a.id === award)!;
+  const on = award !== "all";
+  return (
+    <Popover>
+      <PopoverTrigger asChild>
+        <Button
+          variant={on ? "default" : compact ? "glass" : "subtle"}
+          size="sm"
+          aria-label={`Awards: ${current.label}`}
+          className={cn("gap-1.5", compact && "h-9")}
+          title="Show only prize-winning work"
+        >
+          <Award className={cn("size-3.5", !on && "text-muted-foreground")} />
+          {compact || on ? (on ? (award === "any" ? "Prizes" : current.label.replace(" & Abel Prize", " & Abel")) : "Prizes") : null}
+          {compact && <ChevronDown className="size-3.5 opacity-60" />}
+        </Button>
+      </PopoverTrigger>
+      <PopoverContent className="w-72" align="start" side={compact ? "bottom" : "right"}>
+        <p className="px-3 pt-1 pb-2 text-[12px] text-muted-foreground">Work recognised with a Nobel Prize in the sciences, the Turing Award, the Fields Medal or the Abel Prize.</p>
+        {AWARD_FILTERS.map((a, i) => (
+          <div key={a.id}>
+            {i === 1 && <div className="my-1 h-px bg-[var(--hairline)]" />}
+            <button
+              role="menuitemradio"
+              aria-checked={award === a.id}
+              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[14px] hover:bg-[var(--fill)]"
+              onClick={() => onAward(a.id)}
+            >
+              <span className="flex-1">{a.label}</span>
+              <span className="text-[12px] text-muted-foreground tabular">{fmtInt(counts[a.id])}</span>
+              <Check className={cn("size-4", award !== a.id && "invisible")} />
+            </button>
+          </div>
+        ))}
       </PopoverContent>
     </Popover>
   );
@@ -110,9 +153,10 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
         })}
       </ul>
       <div className="mt-1.5 flex items-center gap-1.5 border-t border-[var(--hairline)] px-1 pt-2">
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <FieldsFilter cats={p.cats} onCats={p.onCats} />
         </div>
+        <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} />
         {p.filtersActive && (
           <Button variant="ghost" size="icon-sm" onClick={p.onReset} aria-label="Reset filters" title="Reset filters">
             <RotateCcw className="size-3.5" />
@@ -127,6 +171,7 @@ export function LegendChips(p: Common) {
   return (
     <div className="absolute inset-x-0 top-[max(136px,calc(env(safe-area-inset-top)+124px))] z-10 flex gap-1.5 overflow-x-auto px-3 pb-2 scrollbar-none" aria-label="Heritage filters">
       <FieldsFilter cats={p.cats} onCats={p.onCats} compact />
+      <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} compact />
       {GROUPS.map((g) => {
         const on = p.groups.has(g.id);
         return (

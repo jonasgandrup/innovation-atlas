@@ -1,27 +1,24 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
-import type { Dot } from "@/lib/types";
-import { ERAS, GROUPS, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import type { Dot, Innovation } from "@/lib/types";
+import { ERAS, GROUPS, type GroupId } from "@/lib/taxonomy";
 import { AXIS_TICKS, MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
-import { cn, fmtInt } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort as yearShort } from "@/lib/utils";
 import { Slider } from "@/components/ui/slider";
 import { Button } from "@/components/ui/button";
 import type { Stats } from "./atlas";
 
 const BINS = 110;
 
-function yearShort(y: number) {
-  if (y < 0) return `${Math.abs(y).toLocaleString("en-US")} BCE`;
-  return String(y);
-}
 
 export function Timeline({
-  dots, groups, cats, range, onRange, playing, onPlay, stats, rightInset, isMobile,
+  dots, groups, match, range, onRange, playing, onPlay, stats, rightInset, isMobile,
 }: {
   dots: Dot[];
   groups: Set<GroupId>;
-  cats: Set<CategoryId>;
+  /** Every filter except time (fields, awards). */
+  match: (inv: Innovation) => boolean;
   range: [number, number];
   onRange: (r: [number, number]) => void;
   playing: boolean;
@@ -34,14 +31,14 @@ export function Timeline({
   const { bins, max } = useMemo(() => {
     const bins = Array.from({ length: BINS }, () => new Array<number>(GROUPS.length).fill(0));
     for (const d of dots) {
-      if (!cats.has(d.innovation.category) || !groups.has(d.group)) continue;
+      if (!groups.has(d.group) || !match(d.innovation)) continue;
       const b = Math.min(BINS - 1, Math.floor(yearToT(d.innovation.year) * BINS));
       bins[b][d.groupOrder]++;
     }
     let max = 1;
     for (const b of bins) max = Math.max(max, b.reduce((a, c) => a + c, 0));
     return { bins, max };
-  }, [dots, groups, cats]);
+  }, [dots, groups, match]);
 
   const axisRef = useRef<HTMLDivElement>(null);
   const [axisW, setAxisW] = useState(800);
@@ -54,15 +51,16 @@ export function Timeline({
   }, []);
   // keep only ticks whose labels don't collide (≈6.2px per character at 11px)
   const ticks = useMemo(() => {
-    const out: { y: number; label: string; left: number }[] = [];
+    const out: { y: number; label: string; left: number; edge: boolean }[] = [];
     let prevRight = -Infinity;
     for (const y of AXIS_TICKS) {
-      const label = y === MIN_YEAR ? "10,000 BCE" : yearShort(y);
+      const label = yearShort(y);
       const w = label.length * 6.2;
       const x = yearToT(y) * axisW;
-      const left = y === MIN_YEAR ? x : x - w / 2;
-      if (left - prevRight < 10) continue;
-      out.push({ y, label, left: yearToT(y) });
+      const edge = x - w / 2 < 0; // too close to the start to centre: align left instead
+      const left = edge ? x : x - w / 2;
+      if (left - prevRight < 10 || left + w > axisW) continue;
+      out.push({ y, label, left: yearToT(y), edge });
       prevRight = left + w;
     }
     return out;
@@ -134,7 +132,7 @@ export function Timeline({
         />
         <div ref={axisRef} className="relative mt-1.5 h-4 text-[11px] text-muted-foreground tabular">
           {ticks.map((t) => (
-            <span key={t.y} className={cn("absolute whitespace-nowrap", t.y !== MIN_YEAR && "-translate-x-1/2")} style={{ left: `${t.left * 100}%` }}>
+            <span key={t.y} className={cn("absolute whitespace-nowrap", !t.edge && "-translate-x-1/2")} style={{ left: `${t.left * 100}%` }}>
               {t.label}
             </span>
           ))}
