@@ -1,0 +1,2098 @@
+[
+  {
+    "id": "ahlfors-covering-surfaces",
+    "title": "Ahlfors theory of covering surfaces",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "mathematics",
+    "summary": "Lars Ahlfors recast Rolf Nevanlinna's theory of how often a meromorphic function takes each value in geometric terms, using covering surfaces; it became a cornerstone of value-distribution theory.",
+    "location": {
+      "place": "Helsinki",
+      "country": "Finland",
+      "iso2": "FI",
+      "lat": 60.17,
+      "lng": 24.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lars Ahlfors",
+        "born": 1907,
+        "died": 1996,
+        "birthplace": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94
+        },
+        "ethnicity": "Finnish",
+        "heritage": {
+          "place": "Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.17,
+          "lng": 24.94,
+          "precision": "city"
+        },
+        "heritageNote": "Finnish; moved to Harvard in 1946."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1936,
+        "laureates": [
+          "Lars Ahlfors"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plateau-problem-solution",
+    "title": "Solution of Plateau's problem",
+    "year": 1931,
+    "yearLabel": "1930–31",
+    "category": "mathematics",
+    "summary": "Jesse Douglas, and independently Tibor Radó, proved that every closed curve in space bounds a surface of least area, solving the soap-film problem raised by Lagrange and studied experimentally by Joseph Plateau.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jesse Douglas",
+        "born": 1897,
+        "died": 1965,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Tibor Radó",
+        "born": 1895,
+        "died": 1965,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian; emigrated to the US in 1929."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1936,
+        "laureates": [
+          "Jesse Douglas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "theory-of-distributions",
+    "title": "Theory of distributions (generalised functions)",
+    "year": 1945,
+    "yearLabel": "1945–50",
+    "category": "mathematics",
+    "summary": "Laurent Schwartz built a rigorous theory of distributions, generalised functions such as Dirac's delta that can always be differentiated, giving analysis and physics a common language; Sergei Sobolev had introduced related ideas in 1935.",
+    "location": {
+      "place": "Grenoble",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.19,
+      "lng": 5.72
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Laurent Schwartz",
+        "born": 1915,
+        "died": 2002,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French Jewish",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Sergei Sobolev",
+        "born": 1908,
+        "died": 1989,
+        "birthplace": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Saint Petersburg",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1950,
+        "laureates": [
+          "Laurent Schwartz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elementary-proof-prime-number-theorem",
+    "title": "Elementary proof of the prime number theorem",
+    "year": 1949,
+    "yearLabel": "1948–49",
+    "category": "mathematics",
+    "summary": "Atle Selberg and Paul Erdős proved the prime number theorem with real-variable 'elementary' methods, which many had thought impossible; Selberg's asymptotic formula was the key step, and the two disputed credit for the proof.",
+    "location": {
+      "place": "Institute for Advanced Study, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.33,
+      "lng": -74.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Atle Selberg",
+        "born": 1917,
+        "died": 2007,
+        "birthplace": {
+          "place": "Langesund",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59,
+          "lng": 9.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Langesund",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59,
+          "lng": 9.75,
+          "precision": "city"
+        },
+        "heritageNote": "Norwegian; moved to the Institute for Advanced Study in 1947."
+      },
+      {
+        "name": "Paul Erdős",
+        "born": 1913,
+        "died": 1996,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1950,
+        "laureates": [
+          "Atle Selberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kodaira-vanishing-embedding-theorems",
+    "title": "Kodaira vanishing and embedding theorems",
+    "year": 1954,
+    "yearLabel": "1953–54",
+    "category": "mathematics",
+    "summary": "Kunihiko Kodaira used harmonic integrals to prove that certain cohomology groups vanish and to characterise which compact complex manifolds are projective algebraic varieties, tying complex analysis to algebraic geometry.",
+    "location": {
+      "place": "Institute for Advanced Study, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.33,
+      "lng": -74.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kunihiko Kodaira",
+        "born": 1915,
+        "died": 1997,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1954,
+        "laureates": [
+          "Kunihiko Kodaira"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serre-homotopy-groups-of-spheres",
+    "title": "Homotopy groups of spheres via spectral sequences",
+    "year": 1951,
+    "yearLabel": "1951",
+    "category": "mathematics",
+    "summary": "In his thesis Jean-Pierre Serre adapted Leray's spectral sequence to fibre spaces and showed that the homotopy groups of spheres are finitely generated and almost all finite, opening their systematic computation.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean-Pierre Serre",
+        "born": 1926,
+        "died": null,
+        "birthplace": {
+          "place": "Bages, Pyrénées-Orientales",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 42.61,
+          "lng": 2.89
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bages, Pyrénées-Orientales",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 42.61,
+          "lng": 2.89,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1954,
+        "laureates": [
+          "Jean-Pierre Serre"
+        ]
+      },
+      {
+        "prize": "abel",
+        "year": 2003,
+        "laureates": [
+          "Jean-Pierre Serre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roth-theorem-diophantine-approximation",
+    "title": "Roth's theorem on Diophantine approximation",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "mathematics",
+    "summary": "Klaus Roth proved that an algebraic irrational number has only finitely many rational approximations p/q closer than 1/q^(2+ε), for any ε > 0, the sharp end point of earlier work by Thue, Siegel and Dyson.",
+    "location": {
+      "place": "University College London, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Klaus Roth",
+        "born": 1925,
+        "died": 2015,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Breslau; emigrated to England in 1933."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1958,
+        "laureates": [
+          "Klaus Roth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cobordism-theory",
+    "title": "Cobordism theory",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "mathematics",
+    "summary": "René Thom classified manifolds up to cobordism (two manifolds are cobordant if together they bound a manifold one dimension higher) by reducing it to the homotopy of Thom spaces; it became a basic tool of differential topology.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "René Thom",
+        "born": 1923,
+        "died": 2002,
+        "birthplace": {
+          "place": "Montbéliard",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.51,
+          "lng": 6.8
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Montbéliard",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.51,
+          "lng": 6.8,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1958,
+        "laureates": [
+          "René Thom"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hormander-linear-pde-theory",
+    "title": "General theory of linear partial differential operators",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "mathematics",
+    "summary": "Lars Hörmander's thesis applied functional analysis to linear partial differential equations, starting a systematic theory of when they have solutions and how smooth these are, later set out in his four-volume treatise.",
+    "location": {
+      "place": "Lund",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 55.7,
+      "lng": 13.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lars Hörmander",
+        "born": 1931,
+        "died": 2012,
+        "birthplace": {
+          "place": "Mjällby, Blekinge",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.04,
+          "lng": 14.67
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Mjällby, Blekinge",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.04,
+          "lng": 14.67,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1962,
+        "laureates": [
+          "Lars Hörmander"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exotic-spheres",
+    "title": "Exotic spheres",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "mathematics",
+    "summary": "John Milnor found 7-dimensional manifolds that are topologically spheres but not smoothly equivalent to the standard sphere, showing that smoothness carries extra structure and launching differential topology as a field.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Milnor",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Orange, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.77,
+          "lng": -74.23
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1962,
+        "laureates": [
+          "John Milnor"
+        ]
+      },
+      {
+        "prize": "abel",
+        "year": 2011,
+        "laureates": [
+          "John Milnor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forcing-continuum-hypothesis-independence",
+    "title": "Forcing and the independence of the continuum hypothesis",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "mathematics",
+    "summary": "Paul Cohen invented the method of forcing and used it to show that the continuum hypothesis cannot be proved from the standard ZFC axioms of set theory; with Gödel's 1940 result this made it independent of them.",
+    "location": {
+      "place": "Stanford University, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Cohen",
+        "born": 1934,
+        "died": 2007,
+        "birthplace": {
+          "place": "Long Branch, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.3,
+          "lng": -73.99
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from what is now Poland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1966,
+        "laureates": [
+          "Paul Cohen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scheme-theory-grothendieck",
+    "title": "Scheme theory (Éléments de géométrie algébrique)",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "mathematics",
+    "summary": "Alexander Grothendieck rebuilt algebraic geometry on the notion of a scheme, treating geometry and number theory in one framework; with Jean Dieudonné he set it out in the Éléments de géométrie algébrique from 1960.",
+    "location": {
+      "place": "IHÉS, Bures-sur-Yvette",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Grothendieck",
+        "born": 1928,
+        "died": 2014,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German-born (Russian-Jewish father, German mother)",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Berlin to a Russian-Jewish father and a German mother; settled in France, long stateless."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1966,
+        "laureates": [
+          "Alexander Grothendieck"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "generalized-poincare-conjecture-smale",
+    "title": "Poincaré conjecture in dimensions five and above",
+    "year": 1961,
+    "yearLabel": "1960–61",
+    "category": "mathematics",
+    "summary": "Stephen Smale proved the generalised Poincaré conjecture for spheres of dimension five and higher using handle decompositions, work he did largely while visiting IMPA in Rio de Janeiro; it led to his h-cobordism theorem.",
+    "location": {
+      "place": "IMPA, Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.91,
+      "lng": -43.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stephen Smale",
+        "born": 1930,
+        "died": null,
+        "birthplace": {
+          "place": "Flint, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.01,
+          "lng": -83.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1966,
+        "laureates": [
+          "Stephen Smale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baker-linear-forms-in-logarithms",
+    "title": "Linear forms in logarithms (Baker's theorem)",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "mathematics",
+    "summary": "Alan Baker gave effective lower bounds for linear forms in logarithms of algebraic numbers, extending the Gelfond–Schneider theorem and allowing many Diophantine equations to be solved by explicit computation.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alan Baker",
+        "born": 1939,
+        "died": 2018,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1970,
+        "laureates": [
+          "Alan Baker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resolution-of-singularities",
+    "title": "Resolution of singularities in characteristic zero",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "mathematics",
+    "summary": "Heisuke Hironaka proved that every algebraic variety over a field of characteristic zero can be made smooth by a sequence of blow-ups, a fundamental tool throughout algebraic and complex geometry.",
+    "location": {
+      "place": "Brandeis University, Waltham, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heisuke Hironaka",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Yuu, Yamaguchi (now part of Iwakuni)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.06,
+          "lng": 132.19
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Yuu, Yamaguchi (now part of Iwakuni)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.06,
+          "lng": 132.19,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1970,
+        "laureates": [
+          "Heisuke Hironaka"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "topological-invariance-pontryagin-classes",
+    "title": "Topological invariance of rational Pontryagin classes",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "mathematics",
+    "summary": "Sergei Novikov proved that the rational Pontryagin classes of a smooth manifold depend only on its topology and not on its smooth structure, a central result linking topological and smooth manifolds.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sergei Novikov",
+        "born": 1938,
+        "died": 2024,
+        "birthplace": {
+          "place": "Gorky (now Nizhny Novgorod)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Gorky (now Nizhny Novgorod)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.33,
+          "lng": 44,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1970,
+        "laureates": [
+          "Sergei Novikov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feit-thompson-odd-order-theorem",
+    "title": "Feit–Thompson odd order theorem",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "mathematics",
+    "summary": "Walter Feit and John G. Thompson proved that every finite group of odd order is solvable, in a 255-page paper that opened the way to the classification of finite simple groups.",
+    "location": {
+      "place": "University of Chicago, Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John G. Thompson",
+        "born": 1932,
+        "died": null,
+        "birthplace": {
+          "place": "Ottawa, Kansas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.62,
+          "lng": -95.27
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Walter Feit",
+        "born": 1930,
+        "died": 2004,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish (Austrian)",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Left Vienna on a Kindertransport to England in 1939; moved to the US in 1946."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1970,
+        "laureates": [
+          "John G. Thompson"
+        ]
+      },
+      {
+        "prize": "abel",
+        "year": 2008,
+        "laureates": [
+          "John G. Thompson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bernstein-problem-minimal-cones",
+    "title": "Minimal cones and the Bernstein problem",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "mathematics",
+    "summary": "Enrico Bombieri, Ennio De Giorgi and Enrico Giusti showed that Bernstein's theorem fails for minimal graphs over spaces of dimension eight or more by constructing non-flat entire solutions, settling a classical question on minimal surfaces.",
+    "location": {
+      "place": "Pisa",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.72,
+      "lng": 10.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Enrico Bombieri",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ennio De Giorgi",
+        "born": 1928,
+        "died": 1996,
+        "birthplace": {
+          "place": "Lecce",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 40.35,
+          "lng": 18.17
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Lecce",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 40.35,
+          "lng": 18.17,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1974,
+        "laureates": [
+          "Enrico Bombieri"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geometric-invariant-theory",
+    "title": "Geometric invariant theory",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "mathematics",
+    "summary": "David Mumford developed geometric invariant theory to form well-behaved quotients of varieties by group actions, and used it to construct moduli spaces such as the space of all algebraic curves of a given genus.",
+    "location": {
+      "place": "Harvard University, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Mumford",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Worth, West Sussex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.11,
+          "lng": -0.14
+        },
+        "ethnicity": "English (American mother)",
+        "heritage": {
+          "place": "Worth, West Sussex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.11,
+          "lng": -0.14,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Sussex to an English father and an American mother."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1974,
+        "laureates": [
+          "David Mumford"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weil-conjectures-proof",
+    "title": "Proof of the Weil conjectures",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "mathematics",
+    "summary": "Pierre Deligne proved the last and hardest of André Weil's conjectures, the analogue of the Riemann hypothesis for varieties over finite fields, using Grothendieck's étale cohomology; it gives sharp bounds on counts of solutions.",
+    "location": {
+      "place": "IHÉS, Bures-sur-Yvette",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre Deligne",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Etterbeek, Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.83,
+          "lng": 4.39
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Etterbeek, Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.83,
+          "lng": 4.39,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1978,
+        "laureates": [
+          "Pierre Deligne"
+        ]
+      },
+      {
+        "prize": "abel",
+        "year": 2013,
+        "laureates": [
+          "Pierre Deligne"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hardy-space-bmo-duality",
+    "title": "Duality of the Hardy space H¹ and BMO",
+    "year": 1972,
+    "yearLabel": "1971–72",
+    "category": "mathematics",
+    "summary": "Charles Fefferman showed that functions of bounded mean oscillation form the dual of the Hardy space H¹, and with Elias Stein developed real-variable Hardy space theory in several dimensions, reshaping harmonic analysis.",
+    "location": {
+      "place": "University of Chicago, Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Fefferman",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Elias Stein",
+        "born": 1931,
+        "died": 2018,
+        "birthplace": {
+          "place": "Antwerp",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 4.4
+        },
+        "ethnicity": "Ashkenazi Jewish (Belgian)",
+        "heritage": {
+          "place": "Antwerp",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 4.4,
+          "precision": "city"
+        },
+        "heritageNote": "Jewish family of Antwerp; fled Belgium in 1940 and settled in the US."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1978,
+        "laureates": [
+          "Charles Fefferman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "margulis-superrigidity-arithmeticity",
+    "title": "Margulis superrigidity and arithmeticity",
+    "year": 1974,
+    "yearLabel": "1974–75",
+    "category": "mathematics",
+    "summary": "Grigory Margulis proved that lattices in higher-rank semisimple Lie groups are superrigid and arithmetic, essentially built from matrices with integer entries, settling a conjecture of Atle Selberg.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Grigory Margulis",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1978,
+        "laureates": [
+          "Grigory Margulis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "higher-algebraic-k-theory",
+    "title": "Higher algebraic K-theory",
+    "year": 1973,
+    "yearLabel": "1972–73",
+    "category": "mathematics",
+    "summary": "Daniel Quillen defined algebraic K-groups in all degrees using homotopy theory, giving algebra and number theory a powerful family of invariants; in 1976 he and Andrei Suslin independently solved Serre's problem on projective modules.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Quillen",
+        "born": 1940,
+        "died": 2011,
+        "birthplace": {
+          "place": "Orange, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.77,
+          "lng": -74.23
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1978,
+        "laureates": [
+          "Daniel Quillen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classification-type-iii-factors",
+    "title": "Classification of type III factors",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "mathematics",
+    "summary": "Alain Connes classified the type III factors, the least understood class of von Neumann operator algebras, using Tomita–Takesaki modular theory; this work grew into his noncommutative geometry.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alain Connes",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Draguignan",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.54,
+          "lng": 6.46
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Draguignan",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.54,
+          "lng": 6.46,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1982,
+        "laureates": [
+          "Alain Connes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thurston-geometrization",
+    "title": "Thurston's geometrization of three-manifolds",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "mathematics",
+    "summary": "William Thurston showed that a large class of three-dimensional manifolds carry hyperbolic geometry and conjectured that every 3-manifold divides into pieces with one of eight geometries, as Grigori Perelman later proved.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Thurston",
+        "born": 1946,
+        "died": 2012,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.91,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1982,
+        "laureates": [
+          "William Thurston"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calabi-conjecture-proof",
+    "title": "Proof of the Calabi conjecture",
+    "year": 1977,
+    "yearLabel": "1976–77",
+    "category": "mathematics",
+    "summary": "Shing-Tung Yau solved a complex Monge–Ampère equation to prove Eugenio Calabi's conjecture that certain Kähler manifolds carry Ricci-flat metrics; these Calabi–Yau manifolds became central to string theory.",
+    "location": {
+      "place": "Stanford University, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shing-Tung Yau",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Shantou, Guangdong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.35,
+          "lng": 116.68
+        },
+        "ethnicity": "Hakka Chinese",
+        "heritage": {
+          "place": "Shantou, Guangdong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 23.35,
+          "lng": 116.68,
+          "precision": "city"
+        },
+        "heritageNote": "Hakka family from Jiaoling, Guangdong; grew up in Hong Kong."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1982,
+        "laureates": [
+          "Shing-Tung Yau"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "donaldson-four-manifolds",
+    "title": "Donaldson's theorem on four-manifolds",
+    "year": 1983,
+    "yearLabel": "1983",
+    "category": "mathematics",
+    "summary": "Simon Donaldson used solutions of the Yang–Mills equations to show that many four-dimensional topological manifolds have no smooth structure, revealing how unusual dimension four is and bringing gauge theory into topology.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Simon Donaldson",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1986,
+        "laureates": [
+          "Simon Donaldson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mordell-conjecture-proof",
+    "title": "Proof of the Mordell conjecture",
+    "year": 1983,
+    "yearLabel": "1983",
+    "category": "mathematics",
+    "summary": "Gerd Faltings proved that a curve of genus greater than one over the rational numbers has only finitely many rational points, settling Mordell's 1922 conjecture and proving the Tate and Shafarevich conjectures along the way.",
+    "location": {
+      "place": "Wuppertal",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.26,
+      "lng": 7.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerd Faltings",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Gelsenkirchen-Buer",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.58,
+          "lng": 7.05
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Gelsenkirchen-Buer",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.58,
+          "lng": 7.05,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1986,
+        "laureates": [
+          "Gerd Faltings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "four-dimensional-poincare-conjecture",
+    "title": "Topological four-dimensional Poincaré conjecture",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "mathematics",
+    "summary": "Michael Freedman classified simply connected closed topological four-manifolds and so proved the four-dimensional Poincaré conjecture, leaving only dimension three open.",
+    "location": {
+      "place": "University of California, San Diego, La Jolla",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.88,
+      "lng": -117.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michael Freedman",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Romania",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 45.94,
+          "lng": 24.97,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandfather was a Jewish immigrant to the US from Romania."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1986,
+        "laureates": [
+          "Michael Freedman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantum-groups",
+    "title": "Quantum groups",
+    "year": 1986,
+    "yearLabel": "1985–86",
+    "category": "mathematics",
+    "summary": "Vladimir Drinfeld, and independently Michio Jimbo, introduced quantum groups, deformations of Lie algebra symmetries that grew out of the quantum inverse scattering method and link representation theory, knot invariants and integrable systems.",
+    "location": {
+      "place": "Kharkiv",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.99,
+      "lng": 36.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Drinfeld",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Kharkiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.99,
+          "lng": 36.23
+        },
+        "ethnicity": "Ukrainian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Kharkiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.99,
+          "lng": 36.23,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1990,
+        "laureates": [
+          "Vladimir Drinfeld"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jones-polynomial",
+    "title": "Jones polynomial",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "mathematics",
+    "summary": "While studying von Neumann algebras, Vaughan Jones found a new polynomial invariant of knots and links that tells apart many knots the older Alexander polynomial cannot, starting the field of quantum topology.",
+    "location": {
+      "place": "University of Pennsylvania, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vaughan Jones",
+        "born": 1952,
+        "died": 2020,
+        "birthplace": {
+          "place": "Gisborne",
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "lat": -38.66,
+          "lng": 178.02
+        },
+        "ethnicity": "New Zealander",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1990,
+        "laureates": [
+          "Vaughan Jones"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minimal-models-of-threefolds",
+    "title": "Minimal models of algebraic threefolds",
+    "year": 1988,
+    "yearLabel": "1988",
+    "category": "mathematics",
+    "summary": "Shigefumi Mori proved that flips exist and hence that minimal models exist for three-dimensional algebraic varieties, building on his cone theorem and 'bend and break' method and extending birational classification beyond surfaces.",
+    "location": {
+      "place": "Nagoya University, Nagoya",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.15,
+      "lng": 136.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Shigefumi Mori",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Nagoya",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.18,
+          "lng": 136.91
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nagoya",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.18,
+          "lng": 136.91,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1990,
+        "laureates": [
+          "Shigefumi Mori"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chern-simons-topological-quantum-field-theory",
+    "title": "Topological quantum field theory and knot invariants",
+    "year": 1989,
+    "yearLabel": "1988–89",
+    "category": "physics",
+    "summary": "Edward Witten showed that Chern–Simons gauge theory, a topological quantum field theory, explains the Jones polynomial and yields new invariants of three-manifolds, one of several results in which physics led to new mathematics.",
+    "location": {
+      "place": "Institute for Advanced Study, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.33,
+      "lng": -74.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward Witten",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.61
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1990,
+        "laureates": [
+          "Edward Witten"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fourier-restriction-norm-method",
+    "title": "Fourier restriction norm method for dispersive equations",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "mathematics",
+    "summary": "Jean Bourgain introduced function spaces adapted to dispersive waves (Bourgain spaces) and used them to solve nonlinear Schrödinger and Korteweg–de Vries equations with rough initial data, now a standard tool in nonlinear PDE.",
+    "location": {
+      "place": "IHÉS, Bures-sur-Yvette",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean Bourgain",
+        "born": 1954,
+        "died": 2018,
+        "birthplace": {
+          "place": "Ostend",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 2.93
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Ostend",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.22,
+          "lng": 2.93,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1994,
+        "laureates": [
+          "Jean Bourgain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "viscosity-solutions",
+    "title": "Viscosity solutions of nonlinear PDEs",
+    "year": 1983,
+    "yearLabel": "1983",
+    "category": "mathematics",
+    "summary": "Pierre-Louis Lions and Michael Crandall introduced viscosity solutions, a notion of weak solution for nonlinear equations such as Hamilton–Jacobi equations, now widely used in optimal control, differential games and finance.",
+    "location": {
+      "place": "Université Paris-Dauphine, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.87,
+      "lng": 2.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre-Louis Lions",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Grasse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.66,
+          "lng": 6.92
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Grasse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.66,
+          "lng": 6.92,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1994,
+        "laureates": [
+          "Pierre-Louis Lions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yoccoz-brjuno-linearisation",
+    "title": "Optimal condition for linearising quadratic maps",
+    "year": 1988,
+    "yearLabel": "1988",
+    "category": "mathematics",
+    "summary": "Jean-Christophe Yoccoz proved that the Brjuno condition on the rotation number is exactly what is needed for a quadratic polynomial to be linearisable near a fixed point, an optimal answer to a small-divisor problem studied by Siegel.",
+    "location": {
+      "place": "Université Paris-Sud, Orsay",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean-Christophe Yoccoz",
+        "born": 1957,
+        "died": 2016,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1994,
+        "laureates": [
+          "Jean-Christophe Yoccoz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "restricted-burnside-problem",
+    "title": "Solution of the restricted Burnside problem",
+    "year": 1990,
+    "yearLabel": "1990–91",
+    "category": "mathematics",
+    "summary": "Efim Zelmanov proved that finite groups with a given number of generators in which every element satisfies x^n = 1 have bounded size, solving the restricted Burnside problem through new theorems on Engel Lie algebras.",
+    "location": {
+      "place": "Akademgorodok, Novosibirsk",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.85,
+      "lng": 83.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Efim Zelmanov",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Khabarovsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 48.48,
+          "lng": 135.08
+        },
+        "ethnicity": "Russian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Khabarovsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 48.48,
+          "lng": 135.08,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1994,
+        "laureates": [
+          "Efim Zelmanov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monstrous-moonshine-proof",
+    "title": "Proof of monstrous moonshine",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "mathematics",
+    "summary": "Richard Borcherds proved the Conway–Norton moonshine conjecture linking the Monster, the largest sporadic simple group, to modular functions, using vertex algebras and the generalised Kac–Moody algebras he introduced.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Borcherds",
+        "born": 1959,
+        "died": null,
+        "birthplace": {
+          "place": "Cape Town",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -33.92,
+          "lng": 18.42
+        },
+        "ethnicity": "British (South African-born)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Cape Town to a white South African family that moved to England when he was an infant; ancestry inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1998,
+        "laureates": [
+          "Richard Borcherds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gowers-norms-szemeredi",
+    "title": "Gowers norms and a quantitative Szemerédi theorem",
+    "year": 2001,
+    "yearLabel": "1998–2001",
+    "category": "mathematics",
+    "summary": "Timothy Gowers gave a new proof of Szemerédi's theorem with explicit bounds, introducing the Gowers uniformity norms of higher-order Fourier analysis; he had earlier solved several of Banach's problems on Banach spaces.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Timothy Gowers",
+        "born": 1963,
+        "died": null,
+        "birthplace": {
+          "place": "Marlborough, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -1.73
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Marlborough, Wiltshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -1.73,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1998,
+        "laureates": [
+          "Timothy Gowers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "witten-conjecture-proof",
+    "title": "Proof of Witten's conjecture on moduli of curves",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "mathematics",
+    "summary": "Maxim Kontsevich proved Edward Witten's conjecture that intersection numbers on moduli spaces of curves obey the KdV hierarchy, using a matrix model whose terms are counted by ribbon graphs.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maxim Kontsevich",
+        "born": 1964,
+        "died": null,
+        "birthplace": {
+          "place": "Khimki",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.89,
+          "lng": 37.44
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Khimki",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.89,
+          "lng": 37.44,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 1998,
+        "laureates": [
+          "Maxim Kontsevich"
+        ]
+      }
+    ]
+  }
+]

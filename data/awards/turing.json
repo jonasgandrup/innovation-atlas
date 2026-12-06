@@ -1,0 +1,17 @@
+[
+  { "id": "edsac", "prize": "turing", "year": 1967, "laureates": ["Maurice Wilkes"] },
+  { "id": "fortran", "prize": "turing", "year": 1977, "laureates": ["John Backus"] },
+  { "id": "relational-database-model", "prize": "turing", "year": 1981, "laureates": ["Edgar F. Codd"] },
+  { "id": "unix", "prize": "turing", "year": 1983, "laureates": ["Ken Thompson", "Dennis Ritchie"] },
+  { "id": "temporal-logic-of-programs", "prize": "turing", "year": 1996, "laureates": ["Amir Pnueli"] },
+  { "id": "computer-mouse", "prize": "turing", "year": 1997, "laureates": ["Douglas Engelbart"] },
+  { "id": "rsa-cryptosystem", "prize": "turing", "year": 2002, "laureates": ["Ron Rivest", "Adi Shamir", "Leonard Adleman"] },
+  { "id": "tcp-ip", "prize": "turing", "year": 2004, "laureates": ["Vint Cerf", "Robert Kahn"] },
+  { "id": "control-flow-analysis-allen", "prize": "turing", "year": 2006, "laureates": ["Frances E. Allen"] },
+  { "id": "clu-abstract-data-types", "prize": "turing", "year": 2008, "laureates": ["Barbara Liskov"] },
+  { "id": "bayesian-networks", "prize": "turing", "year": 2011, "laureates": ["Judea Pearl"] },
+  { "id": "world-wide-web", "prize": "turing", "year": 2016, "laureates": ["Tim Berners-Lee"] },
+  { "id": "backpropagation", "prize": "turing", "year": 2018, "laureates": ["Yoshua Bengio", "Geoffrey Hinton", "Yann LeCun"] },
+  { "id": "convolutional-neural-network", "prize": "turing", "year": 2018, "laureates": ["Yoshua Bengio", "Geoffrey Hinton", "Yann LeCun"] },
+  { "id": "ethernet", "prize": "turing", "year": 2022, "laureates": ["Robert Metcalfe"] }
+]

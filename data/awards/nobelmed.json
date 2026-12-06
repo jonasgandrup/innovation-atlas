@@ -1,0 +1,522 @@
+[
+  {
+    "id": "serum-antitoxin-therapy",
+    "prize": "nobel-medicine",
+    "year": 1901,
+    "laureates": [
+      "Emil von Behring"
+    ]
+  },
+  {
+    "id": "malaria-mosquito-transmission",
+    "prize": "nobel-medicine",
+    "year": 1902,
+    "laureates": [
+      "Ronald Ross"
+    ]
+  },
+  {
+    "id": "tuberculosis-bacterium",
+    "prize": "nobel-medicine",
+    "year": 1905,
+    "laureates": [
+      "Robert Koch"
+    ]
+  },
+  {
+    "id": "neuron-doctrine",
+    "prize": "nobel-medicine",
+    "year": 1906,
+    "laureates": [
+      "Santiago Ramón y Cajal"
+    ]
+  },
+  {
+    "id": "malaria-parasite",
+    "prize": "nobel-medicine",
+    "year": 1907,
+    "laureates": [
+      "Alphonse Laveran"
+    ]
+  },
+  {
+    "id": "insulin",
+    "prize": "nobel-medicine",
+    "year": 1923,
+    "laureates": [
+      "Frederick Banting",
+      "John James Rickard Macleod"
+    ]
+  },
+  {
+    "id": "electrocardiograph",
+    "prize": "nobel-medicine",
+    "year": 1924,
+    "laureates": [
+      "Willem Einthoven"
+    ]
+  },
+  {
+    "id": "beriberi-dietary-cause",
+    "prize": "nobel-medicine",
+    "year": 1929,
+    "laureates": [
+      "Christiaan Eijkman"
+    ]
+  },
+  {
+    "id": "vitamins",
+    "prize": "nobel-medicine",
+    "year": 1929,
+    "laureates": [
+      "Frederick Gowland Hopkins"
+    ]
+  },
+  {
+    "id": "abo-blood-groups",
+    "prize": "nobel-medicine",
+    "year": 1930,
+    "laureates": [
+      "Karl Landsteiner"
+    ]
+  },
+  {
+    "id": "sex-linked-inheritance",
+    "prize": "nobel-medicine",
+    "year": 1933,
+    "laureates": [
+      "Thomas Hunt Morgan"
+    ]
+  },
+  {
+    "id": "spemann-mangold-organizer",
+    "prize": "nobel-medicine",
+    "year": 1935,
+    "laureates": [
+      "Hans Spemann"
+    ]
+  },
+  {
+    "id": "chemical-neurotransmission",
+    "prize": "nobel-medicine",
+    "year": 1936,
+    "laureates": [
+      "Henry Dale",
+      "Otto Loewi"
+    ]
+  },
+  {
+    "id": "sulfonamides",
+    "prize": "nobel-medicine",
+    "year": 1939,
+    "laureates": [
+      "Gerhard Domagk"
+    ]
+  },
+  {
+    "id": "penicillin",
+    "prize": "nobel-medicine",
+    "year": 1945,
+    "laureates": [
+      "Alexander Fleming"
+    ]
+  },
+  {
+    "id": "penicillin-therapy",
+    "prize": "nobel-medicine",
+    "year": 1945,
+    "laureates": [
+      "Ernst Chain",
+      "Howard Florey"
+    ]
+  },
+  {
+    "id": "cori-cycle",
+    "prize": "nobel-medicine",
+    "year": 1947,
+    "laureates": [
+      "Carl Ferdinand Cori",
+      "Gerty Cori"
+    ]
+  },
+  {
+    "id": "pituitary-sugar-metabolism",
+    "prize": "nobel-medicine",
+    "year": 1947,
+    "laureates": [
+      "Bernardo Houssay"
+    ]
+  },
+  {
+    "id": "ddt-insecticide",
+    "prize": "nobel-medicine",
+    "year": 1948,
+    "laureates": [
+      "Paul Hermann Müller"
+    ]
+  },
+  {
+    "id": "yellow-fever-vaccine",
+    "prize": "nobel-medicine",
+    "year": 1951,
+    "laureates": [
+      "Max Theiler"
+    ]
+  },
+  {
+    "id": "streptomycin",
+    "prize": "nobel-medicine",
+    "year": 1952,
+    "laureates": [
+      "Selman Waksman"
+    ]
+  },
+  {
+    "id": "krebs-cycle",
+    "prize": "nobel-medicine",
+    "year": 1953,
+    "laureates": [
+      "Hans Krebs"
+    ]
+  },
+  {
+    "id": "cardiac-catheterization",
+    "prize": "nobel-medicine",
+    "year": 1956,
+    "laureates": [
+      "André Cournand",
+      "Werner Forssmann",
+      "Dickinson W. Richards"
+    ]
+  },
+  {
+    "id": "acquired-immunological-tolerance",
+    "prize": "nobel-medicine",
+    "year": 1960,
+    "laureates": [
+      "Frank Macfarlane Burnet",
+      "Peter Medawar"
+    ]
+  },
+  {
+    "id": "dna-double-helix",
+    "prize": "nobel-medicine",
+    "year": 1962,
+    "laureates": [
+      "Francis Crick",
+      "James D. Watson",
+      "Maurice Wilkins"
+    ]
+  },
+  {
+    "id": "hodgkin-huxley-nerve-impulse",
+    "prize": "nobel-medicine",
+    "year": 1963,
+    "laureates": [
+      "Alan Hodgkin",
+      "Andrew Huxley"
+    ]
+  },
+  {
+    "id": "lac-operon",
+    "prize": "nobel-medicine",
+    "year": 1965,
+    "laureates": [
+      "François Jacob",
+      "André Lwoff",
+      "Jacques Monod"
+    ]
+  },
+  {
+    "id": "genetic-code",
+    "prize": "nobel-medicine",
+    "year": 1968,
+    "laureates": [
+      "Har Gobind Khorana",
+      "Marshall Nirenberg"
+    ]
+  },
+  {
+    "id": "reverse-transcriptase",
+    "prize": "nobel-medicine",
+    "year": 1975,
+    "laureates": [
+      "David Baltimore",
+      "Howard Temin"
+    ]
+  },
+  {
+    "id": "hepatitis-b-virus",
+    "prize": "nobel-medicine",
+    "year": 1976,
+    "laureates": [
+      "Baruch Blumberg"
+    ]
+  },
+  {
+    "id": "radioimmunoassay",
+    "prize": "nobel-medicine",
+    "year": 1977,
+    "laureates": [
+      "Rosalyn Yalow"
+    ]
+  },
+  {
+    "id": "restriction-enzymes",
+    "prize": "nobel-medicine",
+    "year": 1978,
+    "laureates": [
+      "Werner Arber",
+      "Daniel Nathans",
+      "Hamilton O. Smith"
+    ]
+  },
+  {
+    "id": "ct-scanner",
+    "prize": "nobel-medicine",
+    "year": 1979,
+    "laureates": [
+      "Allan Cormack",
+      "Godfrey Hounsfield"
+    ]
+  },
+  {
+    "id": "immune-response-genes",
+    "prize": "nobel-medicine",
+    "year": 1980,
+    "laureates": [
+      "Baruj Benacerraf"
+    ]
+  },
+  {
+    "id": "transposons",
+    "prize": "nobel-medicine",
+    "year": 1983,
+    "laureates": [
+      "Barbara McClintock"
+    ]
+  },
+  {
+    "id": "monoclonal-antibodies",
+    "prize": "nobel-medicine",
+    "year": 1984,
+    "laureates": [
+      "Georges Köhler",
+      "César Milstein"
+    ]
+  },
+  {
+    "id": "nerve-growth-factor",
+    "prize": "nobel-medicine",
+    "year": 1986,
+    "laureates": [
+      "Stanley Cohen",
+      "Rita Levi-Montalcini"
+    ]
+  },
+  {
+    "id": "antibody-gene-rearrangement",
+    "prize": "nobel-medicine",
+    "year": 1987,
+    "laureates": [
+      "Susumu Tonegawa"
+    ]
+  },
+  {
+    "id": "propranolol",
+    "prize": "nobel-medicine",
+    "year": 1988,
+    "laureates": [
+      "James Black"
+    ]
+  },
+  {
+    "id": "mercaptopurine",
+    "prize": "nobel-medicine",
+    "year": 1988,
+    "laureates": [
+      "Gertrude B. Elion",
+      "George H. Hitchings"
+    ]
+  },
+  {
+    "id": "kidney-transplant",
+    "prize": "nobel-medicine",
+    "year": 1990,
+    "laureates": [
+      "Joseph Murray"
+    ]
+  },
+  {
+    "id": "drosophila-development-genes",
+    "prize": "nobel-medicine",
+    "year": 1995,
+    "laureates": [
+      "Christiane Nüsslein-Volhard",
+      "Eric Wieschaus"
+    ]
+  },
+  {
+    "id": "mri",
+    "prize": "nobel-medicine",
+    "year": 2003,
+    "laureates": [
+      "Paul Lauterbur",
+      "Peter Mansfield"
+    ]
+  },
+  {
+    "id": "odorant-receptor-genes",
+    "prize": "nobel-medicine",
+    "year": 2004,
+    "laureates": [
+      "Richard Axel",
+      "Linda Buck"
+    ]
+  },
+  {
+    "id": "helicobacter-pylori",
+    "prize": "nobel-medicine",
+    "year": 2005,
+    "laureates": [
+      "Barry Marshall",
+      "Robin Warren"
+    ]
+  },
+  {
+    "id": "rna-interference",
+    "prize": "nobel-medicine",
+    "year": 2006,
+    "laureates": [
+      "Andrew Fire",
+      "Craig Mello"
+    ]
+  },
+  {
+    "id": "hpv-cervical-cancer",
+    "prize": "nobel-medicine",
+    "year": 2008,
+    "laureates": [
+      "Harald zur Hausen"
+    ]
+  },
+  {
+    "id": "hiv-discovery",
+    "prize": "nobel-medicine",
+    "year": 2008,
+    "laureates": [
+      "Françoise Barré-Sinoussi",
+      "Luc Montagnier"
+    ]
+  },
+  {
+    "id": "telomerase",
+    "prize": "nobel-medicine",
+    "year": 2009,
+    "laureates": [
+      "Elizabeth Blackburn",
+      "Carol Greider",
+      "Jack W. Szostak"
+    ]
+  },
+  {
+    "id": "ivf",
+    "prize": "nobel-medicine",
+    "year": 2010,
+    "laureates": [
+      "Robert Edwards"
+    ]
+  },
+  {
+    "id": "frog-nuclear-transfer",
+    "prize": "nobel-medicine",
+    "year": 2012,
+    "laureates": [
+      "John Gurdon"
+    ]
+  },
+  {
+    "id": "induced-pluripotent-stem-cells",
+    "prize": "nobel-medicine",
+    "year": 2012,
+    "laureates": [
+      "Shinya Yamanaka"
+    ]
+  },
+  {
+    "id": "place-cells",
+    "prize": "nobel-medicine",
+    "year": 2014,
+    "laureates": [
+      "John O'Keefe"
+    ]
+  },
+  {
+    "id": "grid-cells",
+    "prize": "nobel-medicine",
+    "year": 2014,
+    "laureates": [
+      "May-Britt Moser",
+      "Edvard Moser"
+    ]
+  },
+  {
+    "id": "avermectin",
+    "prize": "nobel-medicine",
+    "year": 2015,
+    "laureates": [
+      "William C. Campbell",
+      "Satoshi Ōmura"
+    ]
+  },
+  {
+    "id": "artemisinin",
+    "prize": "nobel-medicine",
+    "year": 2015,
+    "laureates": [
+      "Tu Youyou"
+    ]
+  },
+  {
+    "id": "autophagy-genes",
+    "prize": "nobel-medicine",
+    "year": 2016,
+    "laureates": [
+      "Yoshinori Ohsumi"
+    ]
+  },
+  {
+    "id": "immune-checkpoint-inhibitors",
+    "prize": "nobel-medicine",
+    "year": 2018,
+    "laureates": [
+      "James P. Allison",
+      "Tasuku Honjo"
+    ]
+  },
+  {
+    "id": "piezo-mechanosensitive-channels",
+    "prize": "nobel-medicine",
+    "year": 2021,
+    "laureates": [
+      "Ardem Patapoutian"
+    ]
+  },
+  {
+    "id": "neanderthal-genome",
+    "prize": "nobel-medicine",
+    "year": 2022,
+    "laureates": [
+      "Svante Pääbo"
+    ]
+  },
+  {
+    "id": "modified-nucleoside-mrna",
+    "prize": "nobel-medicine",
+    "year": 2023,
+    "laureates": [
+      "Katalin Karikó",
+      "Drew Weissman"
+    ]
+  }
+]

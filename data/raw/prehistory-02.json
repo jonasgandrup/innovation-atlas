@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "apollo-11-painted-slabs",
+    "title": "Painted stone slabs (Apollo 11 Cave)",
+    "year": -28000,
+    "yearLabel": "c. 30,000 years ago",
+    "category": "communication",
+    "summary": "Seven stone slabs painted with animals in charcoal, ochre and white, including a feline-like figure with human legs, from Apollo 11 Cave in southern Namibia are the oldest known figurative art in Africa, about 30,000 years old.",
+    "location": {
+      "place": "Apollo 11 Cave, Huns Mountains, ǁKaras Region",
+      "country": "Namibia",
+      "iso2": "NA",
+      "lat": -27.75,
+      "lng": 17.1
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Later Stone Age people of southern Namibia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Later Stone Age)",
+        "heritage": {
+          "place": "Huns Mountains, southern Namibia",
+          "country": "Namibia",
+          "iso2": "NA",
+          "lat": -27.75,
+          "lng": 17.1,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hatsunegahara-trap-pits",
+    "title": "Pitfall traps",
+    "year": -28000,
+    "yearLabel": "c. 30,000 years ago",
+    "category": "engineering",
+    "summary": "Dozens of pits about 1.5 m deep, laid out in rows at Hatsunegahara near Mishima and sealed below volcanic ash that fell around 30,000 years ago, are among the oldest known hunting traps, probably for deer and boar; similar pits occur elsewhere in Japan.",
+    "location": {
+      "place": "Hatsunegahara, Mishima, Shizuoka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.13,
+      "lng": 138.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Upper Palaeolithic people of the Japanese archipelago",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic East Asian)",
+        "heritage": {
+          "place": "Hakone foothills, Shizuoka",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.13,
+          "lng": 138.97,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sakitari-shell-fishhooks",
+    "title": "Fishhooks",
+    "year": -21000,
+    "yearLabel": "c. 23,000 years ago",
+    "category": "engineering",
+    "summary": "A fishhook and a hook blank ground from sea-snail shell at Sakitari Cave on Okinawa, about 23,000 years old, are the oldest known fishhooks; a shell hook from Jerimalai in East Timor is of similar age. They show island foragers turning to marine resources.",
+    "location": {
+      "place": "Sakitari Cave, Nanjō, Okinawa",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 26.14,
+      "lng": 127.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Palaeolithic islanders of the Ryukyus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic East Asian)",
+        "heritage": {
+          "place": "Southern Okinawa",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 26.14,
+          "lng": 127.75,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ohalo-ii-wild-cereal-cultivation",
+    "title": "Trial cultivation and grinding of wild cereals",
+    "year": -21000,
+    "yearLabel": "c. 23,000 years ago",
+    "category": "agriculture",
+    "summary": "At Ohalo II on the Sea of Galilee, a camp of brush huts preserved wild barley, wheat and oats, weeds typical of tilled fields, sickle blades and a grinding slab with starch grains: small-scale cultivation and flour-making some 11,000 years before farming.",
+    "location": {
+      "place": "Ohalo II, Sea of Galilee",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.72,
+      "lng": 35.57
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Epipalaeolithic foragers of the Jordan Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Epipalaeolithic Levantine)",
+        "heritage": {
+          "place": "Sea of Galilee basin",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.72,
+          "lng": 35.57,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lascaux-lamp-lit-cave-painting",
+    "title": "Lamp-lit polychrome cave painting (Lascaux)",
+    "year": -19000,
+    "yearLabel": "c. 21,000 years ago",
+    "category": "communication",
+    "summary": "Hundreds of painted and engraved horses, aurochs, deer and signs fill Lascaux, painted in mineral pigments by the light of fat-burning lamps, including a carved sandstone lamp found in the Shaft. Dates range from about 23,500 to 18,000 years ago.",
+    "location": {
+      "place": "Lascaux Cave, Vézère valley, Dordogne",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.05,
+      "lng": 1.17
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Upper Palaeolithic people of the Vézère valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Solutrean–Magdalenian)",
+        "heritage": {
+          "place": "Vézère valley, Dordogne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.05,
+          "lng": 1.17,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ishango-bone",
+    "title": "Ishango bone",
+    "year": -18000,
+    "yearLabel": "c. 20,000 years ago",
+    "category": "mathematics",
+    "summary": "A baboon-bone tool handle from Ishango, by Lake Edward, with a quartz tip and three columns of grouped notches, about 20,000 years old. It is usually read as a tally; claims that it records arithmetic, prime numbers or a lunar calendar are debated.",
+    "location": {
+      "place": "Ishango, Lake Edward",
+      "country": "DR Congo",
+      "iso2": "CD",
+      "lat": -0.12,
+      "lng": 29.6
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Later Stone Age people of the Lake Edward basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Later Stone Age)",
+        "heritage": {
+          "place": "Lake Edward basin, Albertine Rift",
+          "country": "DR Congo",
+          "iso2": "CD",
+          "lat": -0.12,
+          "lng": 29.6,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xianrendong-earliest-pottery",
+    "title": "Earliest pottery",
+    "year": -18000,
+    "yearLabel": "c. 20,000 years ago",
+    "category": "engineering",
+    "summary": "Sherds of coarse fired-clay vessels with scorch marks from cooking, from Xianrendong Cave in Jiangxi, date to about 20,000–19,000 years ago: the oldest known pottery, made by Ice Age hunter-gatherers some 10,000 years before farming.",
+    "location": {
+      "place": "Xianrendong Cave, Wannian, Jiangxi",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 28.73,
+      "lng": 117.08
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Late Pleistocene hunter-gatherers of south China",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic East Asian)",
+        "heritage": {
+          "place": "Middle Yangtze region, Jiangxi",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 28.73,
+          "lng": 117.08,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kimberley-kangaroo-rock-painting",
+    "title": "Oldest dated rock painting in Australia",
+    "year": -15300,
+    "yearLabel": "c. 17,300 years ago",
+    "category": "communication",
+    "summary": "A 2-metre naturalistic painting of a kangaroo on a rock-shelter ceiling in the Kimberley, dated by mud-wasp nests beneath and over it to 17,500–17,100 years ago, is the oldest known in situ painting in Australia.",
+    "location": {
+      "place": "Balanggarra country, north Kimberley",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -14.8,
+      "lng": 126.9
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aboriginal Australians of the Kimberley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aboriginal Australian (Pleistocene)",
+        "heritage": {
+          "place": "North Kimberley",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -14.8,
+          "lng": 126.9,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "coopers-ferry-stemmed-points",
+    "title": "Stemmed projectile points (Cooper's Ferry)",
+    "year": -13800,
+    "yearLabel": "c. 15,800 years ago",
+    "category": "engineering",
+    "summary": "More than a dozen stemmed stone points from Cooper's Ferry in western Idaho, about 15,800 years old, are the oldest known projectile points in the Americas, nearly 3,000 years older than Clovis. They resemble Upper Palaeolithic points from Japan, hinting at a Pacific Rim origin.",
+    "location": {
+      "place": "Cooper's Ferry, lower Salmon River, Idaho",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 45.8,
+      "lng": -116.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Paleo-Indians of the Columbia Plateau",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Paleo-Indian (Indigenous North American)",
+        "heritage": {
+          "place": "Lower Salmon River canyon, Idaho",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.8,
+          "lng": -116.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mezhyrich-mammoth-bone-dwellings",
+    "title": "Mammoth-bone dwellings",
+    "year": -13000,
+    "yearLabel": "c. 15,000 years ago",
+    "category": "engineering",
+    "summary": "At Mezhyrich near the Dnieper, Ice Age hunter-gatherers built round dwellings several metres across from interlocking mammoth jaws, skulls and long bones, probably covered with hides, on open steppe where timber was scarce.",
+    "location": {
+      "place": "Mezhyrich, Cherkasy Oblast",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.67,
+      "lng": 31.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Epigravettian hunter-gatherers of the Dnieper basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Epigravettian)",
+        "heritage": {
+          "place": "Middle Dnieper basin",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.67,
+          "lng": 31.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shubayqa-bread",
+    "title": "Bread",
+    "year": -12400,
+    "yearLabel": "c. 14,400 years ago",
+    "category": "everyday",
+    "summary": "Charred crumbs in fireplaces at Shubayqa 1 in north-east Jordan are the remains of unleavened flatbread made from wild cereals and club-rush tubers by Natufian hunter-gatherers about 14,400 years ago, some 4,000 years before farming.",
+    "location": {
+      "place": "Shubayqa 1, Black Desert",
+      "country": "Jordan",
+      "iso2": "JO",
+      "lat": 32.35,
+      "lng": 37.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Natufian hunter-gatherers of the Black Desert",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Natufian (Epipalaeolithic Levantine)",
+        "heritage": {
+          "place": "Black Desert, north-east Jordan",
+          "country": "Jordan",
+          "iso2": "JO",
+          "lat": 32.35,
+          "lng": 37.3,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "monte-verde-medicinal-seaweed",
+    "title": "Medicinal plants and seaweed (Monte Verde)",
+    "year": -12200,
+    "yearLabel": "c. 14,200 years ago",
+    "category": "medicine",
+    "summary": "At Monte Verde in southern Chile, people living in timber-framed, hide-covered houses carried seaweeds from the coast, some chewed into quids, and plants such as boldo that are still used as medicine. It is the oldest widely accepted settlement in South America.",
+    "location": {
+      "place": "Monte Verde, Los Lagos",
+      "country": "Chile",
+      "iso2": "CL",
+      "lat": -41.5,
+      "lng": -73.2
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Late Pleistocene people of southern Chile",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Paleo-Indian (Indigenous South American)",
+        "heritage": {
+          "place": "Maullín River basin, southern Chile",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -41.5,
+          "lng": -73.2,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "oberkassel-domestic-dog",
+    "title": "Domestic dog",
+    "year": -12200,
+    "yearLabel": "c. 14,200 years ago",
+    "category": "agriculture",
+    "summary": "A young dog buried with a man and a woman at Bonn-Oberkassel had survived severe canine distemper only through weeks of human care, about 14,200 years ago: the oldest undisputed domestic dog. Genetic studies suggest wolves were domesticated earlier, perhaps in Siberia.",
+    "location": {
+      "place": "Oberkassel, Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.72,
+      "lng": 7.17
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Late Upper Palaeolithic hunter-gatherers of the Rhineland",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Late Upper Palaeolithic)",
+        "heritage": {
+          "place": "Middle Rhine valley",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.72,
+          "lng": 7.17,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "clovis-fluted-points",
+    "title": "Clovis fluted points",
+    "year": -11050,
+    "yearLabel": "c. 13,050 years ago",
+    "category": "engineering",
+    "summary": "Clovis points are lance-shaped stone spear tips thinned by removing a long 'flute' flake from each face to ease hafting. Made across North America from about 13,050 to 12,750 years ago, fluting is a distinctively American invention.",
+    "location": {
+      "place": "Blackwater Draw, near Clovis, New Mexico",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.28,
+      "lng": -103.33
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Clovis culture (Paleo-Indians)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Paleo-Indian (Indigenous North American)",
+        "heritage": {
+          "place": "Southern High Plains",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.28,
+          "lng": -103.33,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jericho-mudbrick",
+    "title": "Sun-dried mudbrick",
+    "year": -9000,
+    "yearLabel": "c. 9500–8500 BCE",
+    "category": "engineering",
+    "summary": "Pre-Pottery Neolithic A villagers at Jericho built round houses of hand-shaped, plano-convex bricks of sun-dried mud, among the earliest known; later Jericho bricks bore thumb-pressed grooves to grip mortar. Mudbrick became the main building material of the Near East.",
+    "location": {
+      "place": "Jericho (Tell es-Sultan)",
+      "country": "Palestine",
+      "iso2": "PS",
+      "lat": 31.87,
+      "lng": 35.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic A people of Jericho",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Levantine)",
+        "heritage": {
+          "place": "Jordan Valley (Jericho)",
+          "country": "Palestine",
+          "iso2": "PS",
+          "lat": 31.87,
+          "lng": 35.44,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sheep-domestication",
+    "title": "Domestication of sheep",
+    "year": -8500,
+    "yearLabel": "c. 8500 BCE",
+    "category": "agriculture",
+    "summary": "Wild Asiatic mouflon were domesticated into sheep in south-eastern Anatolia and the northern Zagros around 8500 BCE, first for meat and hides; breeds with spinnable wool came thousands of years later. Sheep spread with farming across Eurasia and into Africa.",
+    "location": {
+      "place": "Upper Euphrates and Tigris basins, south-eastern Anatolia",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 37.9,
+      "lng": 39.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic B farmers of Upper Mesopotamia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Upper Mesopotamian)",
+        "heritage": {
+          "place": "Upper Euphrates and Tigris valleys",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.22,
+          "lng": 39.73,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pig-domestication",
+    "title": "Domestication of the pig",
+    "year": -8500,
+    "yearLabel": "c. 8500–7000 BCE",
+    "category": "agriculture",
+    "summary": "Animal bones from Çayönü in south-eastern Anatolia show wild boar gradually turning into domestic pigs over more than a thousand years from about 8500 BCE. Pigs were also domesticated independently in China, by about 6000 BCE.",
+    "location": {
+      "place": "Çayönü, Diyarbakır Province",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 38.22,
+      "lng": 39.73
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pre-Pottery Neolithic B farmers of Upper Mesopotamia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Pre-Pottery Neolithic (Upper Mesopotamian)",
+        "heritage": {
+          "place": "Upper Euphrates and Tigris valleys",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 38.22,
+          "lng": 39.73,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "antrea-fishing-net",
+    "title": "Fishing net (Antrea net)",
+    "year": -8300,
+    "yearLabel": "c. 8300 BCE",
+    "category": "engineering",
+    "summary": "A knotted seine net of willow bast about 30 metres long, with pine-bark floats and stone sinkers, preserved in clay at Antrea on the Karelian Isthmus, is radiocarbon-dated to about 8300 BCE. It is the oldest known fishing net.",
+    "location": {
+      "place": "Korpilahti, Antrea (now Kamennogorsk), Karelian Isthmus",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 60.95,
+      "lng": 29.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mesolithic hunter-fishers of the Karelian Isthmus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesolithic north-eastern European",
+        "heritage": {
+          "place": "Karelian Isthmus",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 60.95,
+          "lng": 29.13,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fort-rock-sandals",
+    "title": "Woven sandals (Fort Rock)",
+    "year": -8400,
+    "yearLabel": "c. 8400–7300 BCE",
+    "category": "everyday",
+    "summary": "Dozens of sandals twined from shredded sagebrush bark, found beneath Mount Mazama ash in Fort Rock Cave, Oregon, and at nearby caves, are directly radiocarbon-dated to about 10,400–9,300 years ago: the oldest known footwear.",
+    "location": {
+      "place": "Fort Rock Cave, Oregon",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.37,
+      "lng": -121.05
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Paleo-Indians of the northern Great Basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Paleo-Indian (Indigenous North American)",
+        "heritage": {
+          "place": "Northern Great Basin, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.37,
+          "lng": -121.05,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "clay-counting-tokens",
+    "title": "Clay counting tokens",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "mathematics",
+    "summary": "Small clay cones, spheres and discs found at early farming villages from the Euphrates to the Zagros, such as Tell Mureybet and Ganj Dareh, are thought to have been counters for goods. Later sealed in clay envelopes, they are widely seen as a forerunner of numerals and writing.",
+    "location": {
+      "place": "Tell Mureybet, Middle Euphrates",
+      "country": "Syria",
+      "iso2": "SY",
+      "lat": 36.04,
+      "lng": 38.13
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Neolithic villagers of the Fertile Crescent",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Near Eastern",
+        "heritage": {
+          "place": "Middle Euphrates valley",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 36.04,
+          "lng": 38.13,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "warren-field-lunar-calendar",
+    "title": "Lunar calendar pits (Warren Field)",
+    "year": -8000,
+    "yearLabel": "c. 8000 BCE",
+    "category": "astronomy",
+    "summary": "An arc of twelve pits at Warren Field, Aberdeenshire, about 10,000 years old, has been interpreted as a calendar tracking lunar months and aligned on the midwinter sunrise. If correct, it is the oldest known calendar monument; the interpretation is debated.",
+    "location": {
+      "place": "Warren Field, Crathes, Aberdeenshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 57.06,
+      "lng": -2.44
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mesolithic hunter-gatherers of north-east Scotland",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesolithic British",
+        "heritage": {
+          "place": "Dee valley, Aberdeenshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.06,
+          "lng": -2.44,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhokhov-dog-sledges",
+    "title": "Dog sledges",
+    "year": -7000,
+    "yearLabel": "c. 7000 BCE",
+    "category": "transport",
+    "summary": "On Zhokhov Island in the high Arctic, Mesolithic people left sledge runners and the bones of dogs about 9,000 years ago; genomes show the dogs belong to the lineage of modern sled dogs. It is the oldest evidence of dog-drawn sledging.",
+    "location": {
+      "place": "Zhokhov Island, New Siberian Islands",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 76.15,
+      "lng": 152.83
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Sumnagin-culture people of the Siberian Arctic",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesolithic Siberian (Sumnagin culture)",
+        "heritage": {
+          "place": "New Siberian Islands",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 76.15,
+          "lng": 152.83,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jiahu-bone-flutes",
+    "title": "Tuned bone flutes (Jiahu)",
+    "year": -7000,
+    "yearLabel": "c. 7000–5700 BCE",
+    "category": "everyday",
+    "summary": "Dozens of flutes made from crane wing bones, most with seven finger holes, from Jiahu in Henan are the oldest known playable multi-note instruments; one still sounds a recognisable scale, and a small extra hole on another appears to correct its pitch.",
+    "location": {
+      "place": "Jiahu, Wuyang County, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 33.61,
+      "lng": 113.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Peiligang-culture people of Jiahu",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Central Chinese",
+        "heritage": {
+          "place": "Huai River basin, Henan",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 33.61,
+          "lng": 113.67,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dairying-anatolia",
+    "title": "Dairying",
+    "year": -6500,
+    "yearLabel": "c. 6500 BCE",
+    "category": "agriculture",
+    "summary": "Milk fats absorbed into potsherds from farming villages around the Sea of Marmara show that milk was being processed by about 6500 BCE, likely into lower-lactose foods such as cheese and yoghurt. Perforated cheese strainers appear in Poland by about 5200 BCE.",
+    "location": {
+      "place": "Marmara region, north-west Anatolia",
+      "country": "Turkey",
+      "iso2": "TR",
+      "lat": 40.2,
+      "lng": 29.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neolithic farmers of north-west Anatolia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Anatolian",
+        "heritage": {
+          "place": "Marmara region",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 40.2,
+          "lng": 29.3,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lunca-salt-production",
+    "title": "Salt production from brine",
+    "year": -6050,
+    "yearLabel": "c. 6050–5500 BCE",
+    "category": "chemistry",
+    "summary": "At the Poiana Slatinei salt spring at Lunca, early Neolithic farmers evaporated spring brine over fires to make cakes of salt from about 6000 BCE, the earliest known salt production; the spring's brine is still used locally today.",
+    "location": {
+      "place": "Poiana Slatinei, Lunca, Neamț County",
+      "country": "Romania",
+      "iso2": "RO",
+      "lat": 47.2,
+      "lng": 26.27
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Starčevo–Criș culture farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Balkan (Starčevo–Criș)",
+        "heritage": {
+          "place": "Eastern Carpathian foothills, Moldavia",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.2,
+          "lng": 26.27,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nanchoc-coca-chewing",
+    "title": "Coca chewing with lime",
+    "year": -6000,
+    "yearLabel": "c. 6000 BCE",
+    "category": "medicine",
+    "summary": "Coca leaves and lumps of burned calcium-rich stone, a source of lime, buried under house floors in the Ñanchoc Valley of northern Peru show that people chewed coca with an alkaline activator at least 8,000 years ago, a practice still central to Andean life.",
+    "location": {
+      "place": "Ñanchoc Valley, Cajamarca",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -6.97,
+      "lng": -79.24
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Preceramic farmers of the Ñanchoc Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Andean (preceramic northern Peru)",
+        "heritage": {
+          "place": "Western Andean slopes, northern Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -6.97,
+          "lng": -79.24,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "as-sabiyah-reed-boats-and-sail",
+    "title": "Seagoing reed boats and sail (As-Sabiyah)",
+    "year": -5300,
+    "yearLabel": "c. 5500–5000 BCE",
+    "category": "transport",
+    "summary": "At the Ubaid-period site H3 in Kuwait, bitumen with reed impressions and barnacles from reed-bundle boats, a clay boat model and a painted disc showing a two-legged mast give the earliest known evidence of seagoing boats and possibly of sails.",
+    "location": {
+      "place": "H3, As-Sabiyah",
+      "country": "Kuwait",
+      "iso2": "KW",
+      "lat": 29.57,
+      "lng": 47.82
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ubaid-period people of the Gulf",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ubaid (Chalcolithic Mesopotamian)",
+        "heritage": {
+          "place": "Kuwait Bay, northern Gulf",
+          "country": "Kuwait",
+          "iso2": "KW",
+          "lat": 29.57,
+          "lng": 47.82,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "linear-pottery-timber-wells",
+    "title": "Timber-lined water wells",
+    "year": -5200,
+    "yearLabel": "c. 5200–5100 BCE",
+    "category": "engineering",
+    "summary": "Linear Pottery farmers lined wells several metres deep with split-oak planks in carefully jointed box frames. Waterlogged examples near Leipzig are tree-ring dated to about 5200–5100 BCE and are among the oldest dated timber constructions in the world.",
+    "location": {
+      "place": "Altscherbitz, near Leipzig",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.4,
+      "lng": 12.23
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Linear Pottery culture farmers of central Germany",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic central European",
+        "heritage": {
+          "place": "Leipzig lowland, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.4,
+          "lng": 12.23,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sion-ard-ploughing",
+    "title": "Ard ploughing",
+    "year": -4900,
+    "yearLabel": "c. 5100–4700 BCE",
+    "category": "agriculture",
+    "summary": "Furrows cut by an ard, a scratch plough, with hoofprints of cattle beside them, were buried by stream sediment at Sion in the Swiss Rhône valley and dated to about 5100–4700 BCE: the oldest known plough marks, implying ox-drawn tillage in early European farming.",
+    "location": {
+      "place": "Anciens Arsenaux, Sion, Valais",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.23,
+      "lng": 7.36
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Neolithic farmers of the Valais",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Alpine",
+        "heritage": {
+          "place": "Upper Rhône valley, Valais",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.23,
+          "lng": 7.36,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hemudu-mortise-and-tenon-joinery",
+    "title": "Mortise-and-tenon timber joinery",
+    "year": -5000,
+    "yearLabel": "c. 5000–4500 BCE",
+    "category": "engineering",
+    "summary": "Waterlogged remains of raised wooden houses at Hemudu near Hangzhou Bay include timbers joined with mortise-and-tenon and tongue-and-groove joints, the earliest known in China and a foundation of its tradition of nail-free timber building.",
+    "location": {
+      "place": "Hemudu, Yuyao, Zhejiang",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 29.96,
+      "lng": 121.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hemudu culture people",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic Lower Yangtze (Hemudu)",
+        "heritage": {
+          "place": "Ningshao plain, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 29.96,
+          "lng": 121.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "donkey-domestication",
+    "title": "Domestication of the donkey",
+    "year": -5000,
+    "yearLabel": "c. 5000 BCE",
+    "category": "agriculture",
+    "summary": "Genomes of over 200 modern and ancient donkeys point to a single domestication from the African wild ass around 5000 BCE, most likely in East Africa, as the Sahara dried out. Donkeys then spread across Africa and Eurasia as pack animals.",
+    "location": {
+      "place": "East Africa (Horn of Africa and Kenya)",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 3,
+      "lng": 38
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pastoralists of East Africa",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neolithic East African herders",
+        "heritage": {
+          "place": "Horn of Africa and northern Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": 3,
+          "lng": 38,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "varna-gold-metalworking",
+    "title": "Gold metalworking (Varna)",
+    "year": -4500,
+    "yearLabel": "c. 4550–4450 BCE",
+    "category": "engineering",
+    "summary": "Graves in the Varna cemetery near the Black Sea held more than 3,000 gold objects, including sceptre mounts, bracelets and appliqués, dated to about 4550–4450 BCE: the oldest worked gold on this scale, buried alongside copper tools in markedly unequal graves.",
+    "location": {
+      "place": "Varna Necropolis",
+      "country": "Bulgaria",
+      "iso2": "BG",
+      "lat": 43.21,
+      "lng": 27.88
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Varna culture (Copper Age)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chalcolithic Balkan (Varna culture)",
+        "heritage": {
+          "place": "Western Black Sea coast",
+          "country": "Bulgaria",
+          "iso2": "BG",
+          "lat": 43.21,
+          "lng": 27.88,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "badari-horizontal-loom",
+    "title": "Horizontal ground loom",
+    "year": -3600,
+    "yearLabel": "c. 3600 BCE",
+    "category": "engineering",
+    "summary": "A painted dish from a grave at Badari in Upper Egypt shows a horizontal loom pegged to the ground, the oldest known picture of a loom. Linen cloth woven in Egypt is older still, from the Faiyum Neolithic of the 5th millennium BCE.",
+    "location": {
+      "place": "Badari, Upper Egypt",
+      "country": "Egypt",
+      "iso2": "EG",
+      "lat": 27,
+      "lng": 31.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Naqada-period (Predynastic) Egyptians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Predynastic Egyptian",
+        "heritage": {
+          "place": "Middle Egypt (Badari region)",
+          "country": "Egypt",
+          "iso2": "EG",
+          "lat": 27,
+          "lng": 31.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "otzi-tattoos",
+    "title": "Tattooing",
+    "year": -3250,
+    "yearLabel": "c. 3350–3100 BCE",
+    "category": "medicine",
+    "summary": "Ötzi, the Iceman found in the Ötztal Alps, bears 61 tattoos of lines and crosses made with soot pushed into the skin, mostly over joints and the lower back where he had wear-related ailments, suggesting therapy. They are among the oldest preserved tattoos.",
+    "location": {
+      "place": "Tisenjoch, Ötztal Alps",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 46.78,
+      "lng": 10.84
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Copper Age people of the Alps",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chalcolithic Alpine",
+        "heritage": {
+          "place": "Ötztal Alps",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.78,
+          "lng": 10.84,
+          "precision": "region"
+        }
+      }
+    ]
+  }
+]

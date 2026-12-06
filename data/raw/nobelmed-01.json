@@ -1,0 +1,2113 @@
+[
+  {
+    "id": "finsen-light-therapy",
+    "title": "Light therapy for lupus vulgaris",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "medicine",
+    "summary": "Finsen treated lupus vulgaris, a disfiguring tuberculosis of the skin, with concentrated ultraviolet-rich light from arc lamps, curing many patients at his Copenhagen light institute and founding modern phototherapy.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Niels Ryberg Finsen",
+        "born": 1860,
+        "died": 1904,
+        "birthplace": {
+          "place": "Tórshavn",
+          "country": "Faroe Islands",
+          "iso2": "FO",
+          "lat": 62.01,
+          "lng": -6.77
+        },
+        "ethnicity": "Icelandic (Faroese-born)",
+        "heritage": {
+          "place": "Iceland",
+          "country": "Iceland",
+          "iso2": "IS",
+          "lat": 64.96,
+          "lng": -19.02,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Tórshavn, Faroe Islands, into an Icelandic family; his father was an Icelandic official."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1903,
+        "laureates": [
+          "Niels Ryberg Finsen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pavlov-digestive-glands",
+    "title": "Nervous control of the digestive glands",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "biology",
+    "summary": "Using dogs fitted with surgical pouches and fistulas, Pavlov showed how nerves, chiefly the vagus, control the secretions of the stomach and pancreas, summed up in his 1897 Lectures on the Work of the Principal Digestive Glands.",
+    "location": {
+      "place": "Institute of Experimental Medicine, St Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.97,
+      "lng": 30.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ivan Pavlov",
+        "born": 1849,
+        "died": 1936,
+        "birthplace": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Ryazan",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.63,
+          "lng": 39.74,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1904,
+        "laureates": [
+          "Ivan Pavlov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "golgi-black-reaction",
+    "title": "Black reaction (Golgi silver stain)",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "biology",
+    "summary": "Working in a makeshift hospital lab, Golgi found that hardening nerve tissue in potassium dichromate and soaking it in silver nitrate stains a few whole neurons black, showing their full branching shape for the first time.",
+    "location": {
+      "place": "Abbiategrasso, Lombardy",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.4,
+      "lng": 8.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Camillo Golgi",
+        "born": 1843,
+        "died": 1926,
+        "birthplace": {
+          "place": "Corteno (now Corteno Golgi), Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.17,
+          "lng": 10.24
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Corteno (now Corteno Golgi), Lombardy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 46.17,
+          "lng": 10.24,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1906,
+        "laureates": [
+          "Camillo Golgi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phagocytosis",
+    "title": "Phagocytosis",
+    "year": 1882,
+    "yearLabel": "1882",
+    "category": "biology",
+    "summary": "Watching transparent starfish larvae pierced with rose thorns, Mechnikov saw mobile cells gather and engulf the intruders. He named them phagocytes and argued that cell eating is a central defence of the body, founding cellular immunology.",
+    "location": {
+      "place": "Messina, Sicily",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 38.19,
+      "lng": 15.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ilya Mechnikov",
+        "born": 1845,
+        "died": 1916,
+        "birthplace": {
+          "place": "Ivanovka (now Mechnykove), Kharkiv Oblast",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.85,
+          "lng": 37.68
+        },
+        "ethnicity": "Russian (Moldavian and Jewish descent)",
+        "heritage": {
+          "place": "Ivanovka (now Mechnykove), Kharkiv Oblast",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.85,
+          "lng": 37.68,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ukraine; father from a Russian noble family of Moldavian origin, mother of Jewish descent."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1908,
+        "laureates": [
+          "Ilya Mechnikov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "side-chain-theory",
+    "title": "Side-chain theory of antibody formation",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "medicine",
+    "summary": "While standardising diphtheria antitoxin, Ehrlich proposed that cells carry specific receptor 'side chains' that bind toxins and, when made in excess, are shed into the blood as antitoxins: an early receptor theory of antibodies.",
+    "location": {
+      "place": "Institute for Serum Research, Steglitz, Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.46,
+      "lng": 13.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Ehrlich",
+        "born": 1854,
+        "died": 1915,
+        "birthplace": {
+          "place": "Strehlen (now Strzelin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.78,
+          "lng": 17.07
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Strehlen (now Strzelin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.78,
+          "lng": 17.07,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Silesia (now Poland)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1908,
+        "laureates": [
+          "Paul Ehrlich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thyroid-surgery-kocher",
+    "title": "Safe thyroid surgery and the role of the thyroid",
+    "year": 1883,
+    "yearLabel": "1883",
+    "category": "medicine",
+    "summary": "Kocher made goitre surgery safe through careful technique, eventually with a death rate below 1%, and in 1883 showed that removing the whole thyroid causes a wasting state, proving the gland is vital to the body.",
+    "location": {
+      "place": "Bern",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.95,
+      "lng": 7.45
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emil Theodor Kocher",
+        "born": 1841,
+        "died": 1917,
+        "birthplace": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Bern",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.95,
+          "lng": 7.45,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1909,
+        "laureates": [
+          "Emil Theodor Kocher"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nucleobases-kossel",
+    "title": "Bases of the nucleic acids",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "biology",
+    "summary": "Breaking down nuclein, Kossel and his co-workers isolated adenine (1885), thymine and cytosine (1893–94), showing with guanine and, later, uracil what nucleic acids are built from.",
+    "location": {
+      "place": "University of Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albrecht Kossel",
+        "born": 1853,
+        "died": 1927,
+        "birthplace": {
+          "place": "Rostock",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.09,
+          "lng": 12.1
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Rostock",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 54.09,
+          "lng": 12.1,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1910,
+        "laureates": [
+          "Albrecht Kossel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dioptrics-of-the-eye",
+    "title": "Dioptrics of the eye",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "medicine",
+    "summary": "Gullstrand worked out how the eye's cornea and layered lens form images, including their aberrations and the mechanism of focusing, and built a detailed schematic model eye still used in vision science.",
+    "location": {
+      "place": "Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Allvar Gullstrand",
+        "born": 1862,
+        "died": 1930,
+        "birthplace": {
+          "place": "Landskrona",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.87,
+          "lng": 12.83
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Landskrona",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.87,
+          "lng": 12.83,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1911,
+        "laureates": [
+          "Allvar Gullstrand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vascular-anastomosis",
+    "title": "Vascular suture (joining blood vessels)",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "medicine",
+    "summary": "Carrel devised a way to join blood vessels end to end, holding them open with three stay sutures and sewing them with very fine needles, which made organ transplantation and much of vascular surgery possible.",
+    "location": {
+      "place": "Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexis Carrel",
+        "born": 1873,
+        "died": 1944,
+        "birthplace": {
+          "place": "Sainte-Foy-lès-Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.73,
+          "lng": 4.79
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Sainte-Foy-lès-Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.73,
+          "lng": 4.79,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1912,
+        "laureates": [
+          "Alexis Carrel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anaphylaxis",
+    "title": "Anaphylaxis",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "medicine",
+    "summary": "Richet and Paul Portier found that dogs given a second small dose of sea-anemone toxin weeks after the first collapsed and died within minutes. They named this harmful hypersensitivity anaphylaxis, a foundation of allergy research.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Charles Richet",
+        "born": 1850,
+        "died": 1935,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Paul Portier",
+        "born": 1866,
+        "died": 1962,
+        "birthplace": {
+          "place": "Bar-sur-Seine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.11,
+          "lng": 4.37
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bar-sur-Seine",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.11,
+          "lng": 4.37,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1913,
+        "laureates": [
+          "Charles Richet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "caloric-vestibular-test",
+    "title": "Caloric test of the balance organ",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "medicine",
+    "summary": "Bárány noticed that syringing a patient's ear with warm or cold water made the eyes flick in opposite directions, explained it by currents in the fluid of the semicircular canals, and turned it into a test of the vestibular apparatus.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Bárány",
+        "born": 1876,
+        "died": 1936,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian (Hungarian-Jewish father)",
+        "heritage": {
+          "place": "Hungary",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.16,
+          "lng": 19.5,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Vienna; father of Hungarian-Jewish origin, mother the daughter of a Prague scientist."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1914,
+        "laureates": [
+          "Robert Bárány"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "complement-bordet",
+    "title": "Complement in immune killing of bacteria",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "medicine",
+    "summary": "Bordet showed that serum kills bacteria through two components: heat-stable specific antibodies and a heat-sensitive factor, later called complement. The finding led to complement-fixation tests such as the Wassermann test for syphilis.",
+    "location": {
+      "place": "Pasteur Institute, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jules Bordet",
+        "born": 1870,
+        "died": 1961,
+        "birthplace": {
+          "place": "Soignies",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.58,
+          "lng": 4.07
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Soignies",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.58,
+          "lng": 4.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1919,
+        "laureates": [
+          "Jules Bordet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "capillary-regulation-krogh",
+    "title": "Regulation of blood flow in capillaries",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "biology",
+    "summary": "Krogh showed that in resting muscle most capillaries are closed and that they open as the muscle works, so that oxygen delivery matches demand; this capillary mechanism explained how working tissues get more blood.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "August Krogh",
+        "born": 1874,
+        "died": 1949,
+        "birthplace": {
+          "place": "Grenaa",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.42,
+          "lng": 10.88
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Grenaa",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.42,
+          "lng": 10.88,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1920,
+        "laureates": [
+          "August Krogh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "muscle-heat-production",
+    "title": "Heat production in muscle",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "biology",
+    "summary": "Measuring tiny temperature changes with sensitive thermopiles, Hill showed that muscle gives off heat in an initial burst during contraction and in a later recovery phase that needs oxygen, opening the study of muscle energetics.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "A. V. Hill",
+        "born": 1886,
+        "died": 1977,
+        "birthplace": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1922,
+        "laureates": [
+          "A. V. Hill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "muscle-lactic-acid-oxygen",
+    "title": "Lactic acid and oxygen use in muscle",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "biology",
+    "summary": "Meyerhof showed that working muscle turns glycogen into lactic acid and that, during recovery with oxygen, only part of the lactic acid is burned while the rest is rebuilt into glycogen, a fixed link between oxygen use and lactic acid.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Meyerhof",
+        "born": 1884,
+        "died": 1951,
+        "birthplace": {
+          "place": "Hannover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hannover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.37,
+          "lng": 9.73,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family; fled Nazi Europe and settled in the US in 1940."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1922,
+        "laureates": [
+          "Otto Meyerhof"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spiroptera-carcinoma",
+    "title": "Spiroptera carcinoma (worm-induced tumours in rats)",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "medicine",
+    "summary": "Fibiger reported that a parasitic worm caused stomach cancer in rats, the first claimed experimental induction of cancer. The claim was later shown to be wrong: the growths were mostly not true cancers and were linked to vitamin A deficiency.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Fibiger",
+        "born": 1867,
+        "died": 1928,
+        "birthplace": {
+          "place": "Silkeborg",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.17,
+          "lng": 9.55
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Silkeborg",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.17,
+          "lng": 9.55,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1926,
+        "laureates": [
+          "Johannes Fibiger"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "malariotherapy",
+    "title": "Malaria fever therapy for neurosyphilis",
+    "year": 1917,
+    "yearLabel": "1917",
+    "category": "medicine",
+    "summary": "Wagner-Jauregg deliberately infected patients with general paresis, a fatal late stage of syphilis, with malaria; the high fevers halted the disease in many. It was the main treatment until penicillin replaced it in the 1940s.",
+    "location": {
+      "place": "Vienna",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Julius Wagner-Jauregg",
+        "born": 1857,
+        "died": 1940,
+        "birthplace": {
+          "place": "Wels",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.16,
+          "lng": 14.03
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Wels",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.16,
+          "lng": 14.03,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1927,
+        "laureates": [
+          "Julius Wagner-Jauregg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "typhus-louse-transmission",
+    "title": "Body lice transmit typhus",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "medicine",
+    "summary": "Nicolle noticed that typhus spread outside his hospital but not inside once patients were bathed and given clean clothes. Experiments with monkeys proved that the body louse carries epidemic typhus, guiding delousing campaigns.",
+    "location": {
+      "place": "Pasteur Institute of Tunis",
+      "country": "Tunisia",
+      "iso2": "TN",
+      "lat": 36.81,
+      "lng": 10.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Nicolle",
+        "born": 1866,
+        "died": 1936,
+        "birthplace": {
+          "place": "Rouen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.44,
+          "lng": 1.1
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Rouen",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.44,
+          "lng": 1.1,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1928,
+        "laureates": [
+          "Charles Nicolle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "respiratory-enzyme-warburg",
+    "title": "Respiratory enzyme (Warburg's Atmungsferment)",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "biology",
+    "summary": "Using carbon monoxide, which blocks cell respiration in the dark but not in light, Warburg measured which light wavelengths undo the block and showed the respiratory enzyme is an iron-haem protein, now called cytochrome c oxidase.",
+    "location": {
+      "place": "Kaiser Wilhelm Institute, Berlin-Dahlem",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.45,
+      "lng": 13.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Warburg",
+        "born": 1883,
+        "died": 1970,
+        "birthplace": {
+          "place": "Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.99,
+          "lng": 7.85
+        },
+        "ethnicity": "German (Jewish father)",
+        "heritage": {
+          "place": "Freiburg im Breisgau",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 47.99,
+          "lng": 7.85,
+          "precision": "city"
+        },
+        "heritageNote": "Father, the physicist Emil Warburg, was of Jewish descent; his mother was Protestant."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1931,
+        "laureates": [
+          "Otto Warburg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "integrative-action-nervous-system",
+    "title": "Integrative action of the nervous system",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "biology",
+    "summary": "Sherrington's studies of spinal reflexes showed how neurons connect at junctions he named synapses, and how excitation and inhibition combine so the nervous system acts as a whole, set out in his 1906 book.",
+    "location": {
+      "place": "University of Liverpool",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.41,
+      "lng": -2.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Sherrington",
+        "born": 1857,
+        "died": 1952,
+        "birthplace": {
+          "place": "Islington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Islington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.54,
+          "lng": -0.1,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1932,
+        "laureates": [
+          "Charles Sherrington"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nerve-impulse-frequency-code",
+    "title": "Frequency coding in single nerve fibres",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "biology",
+    "summary": "Amplifying signals from single sensory nerve fibres, Adrian, with Yngve Zotterman, showed that nerve impulses are all the same size and that the strength of a stimulus is signalled by how often they fire.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edgar Adrian",
+        "born": 1889,
+        "died": 1977,
+        "birthplace": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1932,
+        "laureates": [
+          "Edgar Adrian"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "liver-therapy-pernicious-anaemia",
+    "title": "Liver therapy for pernicious anaemia",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "medicine",
+    "summary": "Building on Whipple's finding that liver restored blood in anaemic dogs, Minot and Murphy fed patients with fatal pernicious anaemia large amounts of liver, and they recovered. The active factor was later identified as vitamin B12.",
+    "location": {
+      "place": "Boston, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George Whipple",
+        "born": 1878,
+        "died": 1976,
+        "birthplace": {
+          "place": "Ashland, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.7,
+          "lng": -71.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "George Minot",
+        "born": 1885,
+        "died": 1950,
+        "birthplace": {
+          "place": "Boston, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "William P. Murphy",
+        "born": 1892,
+        "died": 1987,
+        "birthplace": {
+          "place": "Stoughton, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.92,
+          "lng": -89.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1934,
+        "laureates": [
+          "George Whipple",
+          "George Minot",
+          "William P. Murphy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-c-isolation",
+    "title": "Isolation of vitamin C",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "medicine",
+    "summary": "Szent-Györgyi isolated 'hexuronic acid' from adrenal glands in 1928 and in 1932 at Szeged, with Joseph Svirbely, showed it was vitamin C, then extracted it in bulk from paprika. Charles Glen King identified it independently the same year.",
+    "location": {
+      "place": "Szeged",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 46.25,
+      "lng": 20.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Szent-Györgyi",
+        "born": 1893,
+        "died": 1986,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1937,
+        "laureates": [
+          "Albert Szent-Györgyi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carotid-sinus-reflexes",
+    "title": "Carotid and aortic reflexes controlling breathing",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "biology",
+    "summary": "Using cross-circulation experiments between dogs, Heymans showed that sensors in the carotid sinus and aortic arch detect blood pressure and blood oxygen and carbon dioxide, and reflexly adjust breathing and circulation.",
+    "location": {
+      "place": "Ghent",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 51.05,
+      "lng": 3.72
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Corneille Heymans",
+        "born": 1892,
+        "died": 1968,
+        "birthplace": {
+          "place": "Ghent",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.05,
+          "lng": 3.72
+        },
+        "ethnicity": "Belgian (Flemish)",
+        "heritage": {
+          "place": "Ghent",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 51.05,
+          "lng": 3.72,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1938,
+        "laureates": [
+          "Corneille Heymans"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-k",
+    "title": "Vitamin K",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "medicine",
+    "summary": "Dam found that chicks on fat-free diets bled abnormally and traced this to a missing fat-soluble factor he named vitamin K, for 'Koagulation'. Doisy later isolated its two natural forms, K1 and K2, and determined their structures.",
+    "location": {
+      "place": "Copenhagen",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.68,
+      "lng": 12.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Henrik Dam",
+        "born": 1895,
+        "died": 1976,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Edward Doisy",
+        "born": 1893,
+        "died": 1986,
+        "birthplace": {
+          "place": "Hume, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.8,
+          "lng": -87.87
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1943,
+        "laureates": [
+          "Henrik Dam",
+          "Edward Doisy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nerve-fibre-conduction",
+    "title": "Differentiated functions of single nerve fibres",
+    "year": 1922,
+    "yearLabel": "1922",
+    "category": "biology",
+    "summary": "Using a cathode-ray oscilloscope to record nerve signals, Erlanger and Gasser showed that a nerve's compound action potential comes from fibres of different diameters, with thicker fibres conducting faster and serving different functions.",
+    "location": {
+      "place": "Washington University, St. Louis, Missouri",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.65,
+      "lng": -90.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joseph Erlanger",
+        "born": 1874,
+        "died": 1965,
+        "birthplace": {
+          "place": "San Francisco, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.77,
+          "lng": -122.42
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Buchau am Federsee (now Bad Buchau), Württemberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.06,
+          "lng": 9.61,
+          "precision": "city"
+        },
+        "heritageNote": "Parents were Jewish immigrants from Württemberg; his father came from Buchau am Federsee."
+      },
+      {
+        "name": "Herbert Spencer Gasser",
+        "born": 1888,
+        "died": 1963,
+        "birthplace": {
+          "place": "Platteville, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.73,
+          "lng": -90.48
+        },
+        "ethnicity": "American (Austrian father)",
+        "heritage": {
+          "place": "Tyrol",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.25,
+          "lng": 11.4,
+          "precision": "region"
+        },
+        "heritageNote": "Father Herman Gasser emigrated from the Tyrol (some sources say Dornbirn, Vorarlberg)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1944,
+        "laureates": [
+          "Joseph Erlanger",
+          "Herbert Spencer Gasser"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x-ray-mutagenesis",
+    "title": "Mutations induced by X-rays",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "biology",
+    "summary": "Muller showed that X-rays greatly raise the rate of mutations in fruit flies, proving that mutations can be caused artificially and warning the world of the genetic dangers of radiation.",
+    "location": {
+      "place": "University of Texas, Austin",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 30.29,
+      "lng": -97.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann J. Muller",
+        "born": 1890,
+        "died": 1967,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Koblenz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.36,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal ancestors emigrated from Koblenz to the United States in the 1840s."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1946,
+        "laureates": [
+          "Hermann J. Muller"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hess-diencephalon-stimulation",
+    "title": "Brain stimulation mapping of the diencephalon",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "biology",
+    "summary": "Implanting fine electrodes in the brains of awake cats, Hess showed that stimulating spots in the diencephalon (interbrain) triggers coordinated responses such as rage, sleep or changes in heart rate, mapping how it governs internal organs.",
+    "location": {
+      "place": "University of Zurich",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Rudolf Hess",
+        "born": 1881,
+        "died": 1973,
+        "birthplace": {
+          "place": "Frauenfeld",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 8.9
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Frauenfeld",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 8.9,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1949,
+        "laureates": [
+          "Walter Rudolf Hess"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prefrontal-leucotomy",
+    "title": "Prefrontal leucotomy",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "medicine",
+    "summary": "Egas Moniz had neurosurgeon Almeida Lima destroy nerve fibres in the frontal lobes of psychiatric patients. Spread worldwide as lobotomy, it left many patients gravely harmed and was abandoned once antipsychotic drugs arrived in the 1950s.",
+    "location": {
+      "place": "Lisbon",
+      "country": "Portugal",
+      "iso2": "PT",
+      "lat": 38.72,
+      "lng": -9.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "António Egas Moniz",
+        "born": 1874,
+        "died": 1955,
+        "birthplace": {
+          "place": "Avanca",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.8,
+          "lng": -8.57
+        },
+        "ethnicity": "Portuguese",
+        "heritage": {
+          "place": "Avanca",
+          "country": "Portugal",
+          "iso2": "PT",
+          "lat": 40.8,
+          "lng": -8.57,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1949,
+        "laureates": [
+          "António Egas Moniz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cortisone-therapy",
+    "title": "Cortisone and the adrenal cortex hormones",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "medicine",
+    "summary": "Kendall and Reichstein independently isolated and characterised hormones of the adrenal cortex in the 1930s; in 1948 Hench gave one, cortisone, to a crippled arthritis patient, who improved dramatically, launching steroid therapy.",
+    "location": {
+      "place": "Mayo Clinic, Rochester, Minnesota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.02,
+      "lng": -92.47
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Edward Kendall",
+        "born": 1886,
+        "died": 1972,
+        "birthplace": {
+          "place": "South Norwalk, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.1,
+          "lng": -73.42
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Tadeus Reichstein",
+        "born": 1897,
+        "died": 1996,
+        "birthplace": {
+          "place": "Włocławek",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.65,
+          "lng": 19.07
+        },
+        "ethnicity": "Polish-Jewish (Swiss)",
+        "heritage": {
+          "place": "Włocławek",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.65,
+          "lng": 19.07,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Włocławek; raised in Zurich from childhood."
+      },
+      {
+        "name": "Philip Hench",
+        "born": 1896,
+        "died": 1965,
+        "birthplace": {
+          "place": "Pittsburgh, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -80
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1950,
+        "laureates": [
+          "Edward Kendall",
+          "Tadeus Reichstein",
+          "Philip Hench"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coenzyme-a",
+    "title": "Coenzyme A",
+    "year": 1945,
+    "yearLabel": "1945",
+    "category": "biology",
+    "summary": "Lipmann discovered coenzyme A, the carrier that activates acetate for the citric acid cycle and for building fats, having earlier introduced the idea of energy-rich phosphate bonds as the cell's energy currency.",
+    "location": {
+      "place": "Massachusetts General Hospital, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fritz Lipmann",
+        "born": 1899,
+        "died": 1986,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Königsberg; left Germany in 1932 and settled in the US in 1939."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1953,
+        "laureates": [
+          "Fritz Lipmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poliovirus-tissue-culture",
+    "title": "Growing poliovirus in tissue culture",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "medicine",
+    "summary": "Enders, Weller and Robbins grew poliovirus in cultures of human tissue other than nerve cells, showing it could be produced in quantity in the lab. This made the Salk and Sabin polio vaccines possible.",
+    "location": {
+      "place": "Children's Hospital, Boston",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.34,
+      "lng": -71.11
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Enders",
+        "born": 1897,
+        "died": 1985,
+        "birthplace": {
+          "place": "West Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Thomas Weller",
+        "born": 1915,
+        "died": 2008,
+        "birthplace": {
+          "place": "Ann Arbor, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.28,
+          "lng": -83.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Frederick Robbins",
+        "born": 1916,
+        "died": 2003,
+        "birthplace": {
+          "place": "Auburn, Alabama",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.61,
+          "lng": -85.48
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1954,
+        "laureates": [
+          "John Enders",
+          "Thomas Weller",
+          "Frederick Robbins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "old-yellow-enzyme-coenzyme",
+    "title": "Coenzyme and protein of the 'old yellow enzyme'",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "biology",
+    "summary": "Theorell split Warburg's yellow oxidation enzyme into a protein and a flavin coenzyme and reunited them to restore activity, showing how oxidation enzymes work; he went on to study peroxidases and alcohol dehydrogenase.",
+    "location": {
+      "place": "Kaiser Wilhelm Institute, Berlin-Dahlem",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.45,
+      "lng": 13.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hugo Theorell",
+        "born": 1903,
+        "died": 1982,
+        "birthplace": {
+          "place": "Linköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.41,
+          "lng": 15.62
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Linköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.41,
+          "lng": 15.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1955,
+        "laureates": [
+          "Hugo Theorell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antihistamines",
+    "title": "Antihistamines",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "medicine",
+    "summary": "At the Pasteur Institute, Bovet and Anne-Marie Staub found the first compounds that block histamine, leading to antihistamine drugs for allergies; Bovet later also developed synthetic curare-like muscle relaxants for surgery.",
+    "location": {
+      "place": "Pasteur Institute, Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Daniel Bovet",
+        "born": 1907,
+        "died": 1992,
+        "birthplace": {
+          "place": "Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.99,
+          "lng": 6.93
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.99,
+          "lng": 6.93,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1957,
+        "laureates": [
+          "Daniel Bovet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "one-gene-one-enzyme",
+    "title": "One gene–one enzyme hypothesis",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "biology",
+    "summary": "By X-raying the bread mould Neurospora and finding mutants unable to make single nutrients, Beadle and Tatum showed that each gene controls one enzyme, linking genetics to biochemistry.",
+    "location": {
+      "place": "Stanford University, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George Beadle",
+        "born": 1903,
+        "died": 1989,
+        "birthplace": {
+          "place": "Wahoo, Nebraska",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.21,
+          "lng": -96.62
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Edward Tatum",
+        "born": 1909,
+        "died": 1975,
+        "birthplace": {
+          "place": "Boulder, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.01,
+          "lng": -105.27
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1958,
+        "laureates": [
+          "George Beadle",
+          "Edward Tatum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bacterial-conjugation",
+    "title": "Bacterial conjugation (gene exchange in bacteria)",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "biology",
+    "summary": "Mixing E. coli strains that each lacked the ability to make different nutrients, Lederberg and Tatum obtained bacteria able to make them all, proving that bacteria exchange genes and opening bacterial genetics.",
+    "location": {
+      "place": "Yale University, New Haven, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.31,
+      "lng": -72.92
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Joshua Lederberg",
+        "born": 1925,
+        "died": 2008,
+        "birthplace": {
+          "place": "Montclair, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.82,
+          "lng": -74.21
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Parents, a rabbi and his wife, emigrated from Palestine in 1924; the family's earlier homeland is not documented."
+      },
+      {
+        "name": "Edward Tatum",
+        "born": 1909,
+        "died": 1975,
+        "birthplace": {
+          "place": "Boulder, Colorado",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.01,
+          "lng": -105.27
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1958,
+        "laureates": [
+          "Joshua Lederberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dna-polymerase",
+    "title": "DNA polymerase",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "biology",
+    "summary": "Kornberg isolated from E. coli the first enzyme that builds DNA, DNA polymerase I, and showed that it copies a template strand, revealing how DNA is replicated and giving molecular biology a key tool.",
+    "location": {
+      "place": "Washington University, St. Louis, Missouri",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.65,
+      "lng": -90.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur Kornberg",
+        "born": 1918,
+        "died": 2007,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Parents were Jewish immigrants from Austrian Galicia, now part of Poland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1959,
+        "laureates": [
+          "Arthur Kornberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "polynucleotide-phosphorylase",
+    "title": "Polynucleotide phosphorylase and the first synthetic RNA",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "biology",
+    "summary": "In Ochoa's lab Marianne Grunberg-Manago discovered an enzyme that strings nucleotides into RNA chains. Though not the cell's RNA-copying enzyme, it made the synthetic RNAs used to crack the genetic code.",
+    "location": {
+      "place": "New York University",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.74,
+      "lng": -73.97
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Severo Ochoa",
+        "born": 1905,
+        "died": 1993,
+        "birthplace": {
+          "place": "Luarca, Asturias",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.54,
+          "lng": -6.54
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Luarca, Asturias",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.54,
+          "lng": -6.54,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Marianne Grunberg-Manago",
+        "born": 1921,
+        "died": 2013,
+        "birthplace": {
+          "place": "Petrograd (now St Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Russian-born French",
+        "heritage": {
+          "place": "Petrograd (now St Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Petrograd; her family of artists emigrated to France when she was an infant."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1959,
+        "laureates": [
+          "Severo Ochoa"
+        ]
+      }
+    ]
+  }
+]

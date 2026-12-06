@@ -1,0 +1,710 @@
+[
+  {
+    "id": "nori-conchocelis-cultivation",
+    "title": "Conchocelis phase and nori farming",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "agriculture",
+    "summary": "Drew-Baker discovered that the seaweed Porphyra spends part of its life as a tiny shell-boring stage called conchocelis. Japanese scientists used her finding to seed nori nets artificially, rescuing a failing harvest; she is honoured yearly in Uto, Kumamoto.",
+    "location": {
+      "place": "Manchester",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.48,
+      "lng": -2.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kathleen Drew-Baker",
+        "born": 1901,
+        "died": 1957,
+        "birthplace": {
+          "place": "Leigh, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.5,
+          "lng": -2.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Leigh, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.5,
+          "lng": -2.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "prokopovych-frame-hive",
+    "title": "Frame beehive",
+    "year": 1814,
+    "yearLabel": "1814",
+    "category": "agriculture",
+    "summary": "Prokopovych built a hive with removable wooden frames in which bees built their combs, so honey could be taken without destroying the colony. He later founded a school of beekeeping; frame hives became the basis of modern apiculture.",
+    "location": {
+      "place": "Near Baturyn, Chernihiv Governorate",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 51.34,
+      "lng": 32.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Petro Prokopovych",
+        "born": 1775,
+        "died": 1850,
+        "birthplace": {
+          "place": "Mytchenky, near Baturyn",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 51.33,
+          "lng": 32.9
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Mytchenky, near Baturyn",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 51.33,
+          "lng": 32.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rotary-winnowing-fan",
+    "title": "Rotary winnowing fan",
+    "year": -100,
+    "yearLabel": "Western Han (c. 1st century BCE)",
+    "category": "agriculture",
+    "summary": "A hand-cranked fan inside a wooden casing blows chaff and husks away from grain falling through a hopper. Shown in pottery tomb models from Western Han Luoyang and named in the Jijiupian primer, it was used in China many centuries before similar machines appeared in Europe in the 18th century.",
+    "location": {
+      "place": "Luoyang, Henan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Han dynasty Chinese farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Central Plain (Yellow River valley), China",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 34.62,
+          "lng": 112.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shaduf",
+    "title": "Shaduf (counterweighted water lift)",
+    "year": -2200,
+    "yearLabel": "c. 2200 BCE",
+    "category": "agriculture",
+    "summary": "A pivoting pole with a bucket at one end and a counterweight at the other that lets one person lift water from a river or canal into fields. First shown on Akkadian-period cylinder seals of the late 3rd millennium BCE, it reached Egypt by the 2nd millennium BCE and is still used today.",
+    "location": {
+      "place": "Central Mesopotamia",
+      "country": "Iraq",
+      "iso2": "IQ",
+      "lat": 32.54,
+      "lng": 44.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Akkadian-period Mesopotamians",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesopotamian (Akkadian period)",
+        "heritage": {
+          "place": "Central Mesopotamia",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 32.54,
+          "lng": 44.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jiangdong-curved-plough",
+    "title": "Curved-beam (Jiangdong) plough",
+    "year": 880,
+    "yearLabel": "c. 880",
+    "category": "agriculture",
+    "summary": "A light iron plough with a curved beam and an adjustable share depth that one ox could turn easily in small paddy fields. Described part by part in Lu Guimeng's Classic of the Plough, it became the standard plough of southern Chinese rice farming.",
+    "location": {
+      "place": "Jiangnan (lower Yangtze)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 31.3,
+      "lng": 120.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tang dynasty farmers of Jiangdong",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jiangnan (lower Yangtze region)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.3,
+          "lng": 120.62,
+          "precision": "region"
+        },
+        "heritageNote": "Developed by farmers of the lower Yangtze; documented by the poet Lu Guimeng."
+      }
+    ]
+  },
+  {
+    "id": "laryngoscope-garcia",
+    "title": "Mirror laryngoscopy",
+    "year": 1854,
+    "yearLabel": "1854",
+    "category": "medicine",
+    "summary": "The singing teacher García placed a small dental mirror at the back of his throat and lit it with sunlight from a hand mirror, becoming the first to watch living vocal cords at work. His 1855 paper launched laryngoscopy, the examination of the larynx.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Manuel García",
+        "born": 1805,
+        "died": 1906,
+        "birthplace": {
+          "place": "Madrid",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.42,
+          "lng": -3.7
+        },
+        "ethnicity": "Spanish",
+        "heritage": {
+          "place": "Madrid",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 40.42,
+          "lng": -3.7,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Madrid (a biographer claimed Zafra); taught singing in London from 1848."
+      }
+    ]
+  },
+  {
+    "id": "bozzini-lichtleiter",
+    "title": "Lichtleiter (first endoscope)",
+    "year": 1806,
+    "yearLabel": "1806",
+    "category": "medicine",
+    "summary": "A candle-lit housing with mirrors and interchangeable specula that let a doctor look into the ear, throat, rectum, bladder and vagina. Rejected by the Vienna medical faculty, Bozzini's Lichtleiter is regarded as the first endoscope.",
+    "location": {
+      "place": "Frankfurt am Main",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.11,
+      "lng": 8.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Philipp Bozzini",
+        "born": 1773,
+        "died": 1809,
+        "birthplace": {
+          "place": "Mainz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50,
+          "lng": 8.27
+        },
+        "ethnicity": "German (Italian descent)",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "His father's family emigrated from Italy to Mainz around 1760."
+      }
+    ]
+  },
+  {
+    "id": "tarnier-infant-incubator",
+    "title": "Incubator for premature babies",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "medicine",
+    "summary": "After seeing poultry incubators at the Paris zoo, Tarnier had its instrument maker Odile Martin build a warmed box for premature infants at the Paris Maternité. Deaths among the smallest babies fell sharply, and incubators spread to hospitals worldwide.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stéphane Tarnier",
+        "born": 1828,
+        "died": 1897,
+        "birthplace": {
+          "place": "Aiserey, Côte-d'Or",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.17,
+          "lng": 5.16
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Aiserey, Côte-d'Or",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.17,
+          "lng": 5.16,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electroconvulsive-therapy",
+    "title": "Electroconvulsive therapy",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "medicine",
+    "summary": "Cerletti and Bini induced therapeutic seizures with a brief electric current across the head, first treating a patient in Rome in April 1938. Now given under anaesthesia and muscle relaxants, ECT remains an effective treatment for severe depression.",
+    "location": {
+      "place": "Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ugo Cerletti",
+        "born": 1877,
+        "died": 1963,
+        "birthplace": {
+          "place": "Conegliano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.89,
+          "lng": 12.3
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Conegliano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.89,
+          "lng": 12.3,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Lucio Bini",
+        "born": 1908,
+        "died": 1964,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plaster-of-paris-cast",
+    "title": "Plaster of Paris bandage cast",
+    "year": 1851,
+    "yearLabel": "1851",
+    "category": "medicine",
+    "summary": "Mathijsen rubbed dry plaster of Paris into coarse cotton bandages, which set hard after wetting and moulding around a broken limb. Quick to apply even in the field, plaster casts became the standard way to immobilise fractures.",
+    "location": {
+      "place": "Haarlem",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.38,
+      "lng": 4.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antonius Mathijsen",
+        "born": 1805,
+        "died": 1878,
+        "birthplace": {
+          "place": "Budel, North Brabant",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.27,
+          "lng": 5.57
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Budel, North Brabant",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.27,
+          "lng": 5.57,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chamberland-autoclave",
+    "title": "Autoclave (steam sterilizer)",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "medicine",
+    "summary": "Working in Pasteur's laboratory, Chamberland built a pressure vessel that heats instruments and culture media with steam to about 120 °C, killing even heat-resistant bacterial spores. Autoclaves became standard in hospitals and laboratories.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Chamberland",
+        "born": 1851,
+        "died": 1908,
+        "birthplace": {
+          "place": "Chilly-le-Vignoble, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.65,
+          "lng": 5.5
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Chilly-le-Vignoble, Jura",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.65,
+          "lng": 5.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "procaine",
+    "title": "Procaine (Novocain)",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "medicine",
+    "summary": "Einhorn synthesised procaine as a safer, non-addictive substitute for cocaine in local anaesthesia. Sold as Novocain, it became the standard anaesthetic in dentistry and minor surgery for half a century.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Einhorn",
+        "born": 1856,
+        "died": 1917,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "intraocular-lens",
+    "title": "Intraocular lens implant",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "medicine",
+    "summary": "Noticing that splinters of Perspex canopy in wounded pilots' eyes caused no reaction, Ridley implanted the first artificial lens after cataract removal at St Thomas' Hospital in November 1949. Lens implants are now among the most common operations worldwide.",
+    "location": {
+      "place": "St Thomas' Hospital, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.5,
+      "lng": -0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harold Ridley",
+        "born": 1906,
+        "died": 2001,
+        "birthplace": {
+          "place": "Kibworth Harcourt, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.54,
+          "lng": -0.99
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kibworth Harcourt, Leicestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.54,
+          "lng": -0.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "larrey-flying-ambulance",
+    "title": "Flying ambulances and battlefield triage",
+    "year": 1793,
+    "yearLabel": "1793",
+    "category": "medicine",
+    "summary": "Larrey organised light, sprung horse-drawn carriages to collect wounded soldiers during battle rather than after it, and treated casualties by severity of injury rather than rank. His system laid the foundations of military emergency care and triage.",
+    "location": {
+      "place": "Rhineland (Army of the Rhine)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50,
+      "lng": 8.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dominique-Jean Larrey",
+        "born": 1766,
+        "died": 1842,
+        "birthplace": {
+          "place": "Beaudéan, Hautes-Pyrénées",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.03,
+          "lng": 0.16
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaudéan, Hautes-Pyrénées",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.03,
+          "lng": 0.16,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "allbutt-clinical-thermometer",
+    "title": "Short clinical thermometer",
+    "year": 1867,
+    "yearLabel": "1867",
+    "category": "medicine",
+    "summary": "Allbutt designed a pocket clinical thermometer about 15 cm long that took a patient's temperature in five minutes, instead of the foot-long instruments that needed twenty. It made routine temperature charts part of everyday medicine.",
+    "location": {
+      "place": "Leeds",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.8,
+      "lng": -1.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Clifford Allbutt",
+        "born": 1836,
+        "died": 1925,
+        "birthplace": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "thomas-splint",
+    "title": "Thomas splint",
+    "year": 1875,
+    "yearLabel": "1875",
+    "category": "medicine",
+    "summary": "A padded ring at the hip with two side bars that holds a broken thigh in traction. Introduced on the Western Front in 1916 by Thomas's nephew Robert Jones, it cut deaths from open femur fractures from about 80% to around 20%.",
+    "location": {
+      "place": "Liverpool",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.41,
+      "lng": -2.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hugh Owen Thomas",
+        "born": 1834,
+        "died": 1891,
+        "birthplace": {
+          "place": "Bodedern, Anglesey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.29,
+          "lng": -4.5
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Bodedern, Anglesey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.29,
+          "lng": -4.5,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hutchinson-spirometer",
+    "title": "Spirometer and vital capacity",
+    "year": 1846,
+    "yearLabel": "1846",
+    "category": "medicine",
+    "summary": "Hutchinson's water spirometer measured the largest volume of air a person can breathe out, which he named the vital capacity, and from thousands of subjects he showed that it falls in lung disease. Spirometry remains a basic test of lung function.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Hutchinson",
+        "born": 1811,
+        "died": 1861,
+        "birthplace": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "marey-sphygmograph",
+    "title": "Portable sphygmograph",
+    "year": 1860,
+    "yearLabel": "1860",
+    "category": "medicine",
+    "summary": "Marey's wrist-mounted instrument traced the pulse wave onto a moving strip of smoked paper, the first practical bedside recording of the pulse. He went on to pioneer graphic recording of physiology and chronophotography.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Étienne-Jules Marey",
+        "born": 1830,
+        "died": 1904,
+        "birthplace": {
+          "place": "Beaune",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.02,
+          "lng": 4.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaune",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.02,
+          "lng": 4.84,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

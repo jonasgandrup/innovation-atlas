@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "langlands-correspondence-function-fields",
+    "title": "Langlands correspondence for function fields",
+    "year": 2002,
+    "yearLabel": "2002",
+    "category": "mathematics",
+    "summary": "Laurent Lafforgue proved the global Langlands correspondence for GL(n) over function fields, extending Vladimir Drinfeld's work for GL(2), using moduli spaces of shtukas.",
+    "location": {
+      "place": "Université Paris-Sud, Orsay",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Laurent Lafforgue",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Antony",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.75,
+          "lng": 2.3
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Antony",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.75,
+          "lng": 2.3,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2002,
+        "laureates": [
+          "Laurent Lafforgue"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milnor-conjecture-motivic-cohomology",
+    "title": "Motivic cohomology and the Milnor conjecture",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "mathematics",
+    "summary": "Vladimir Voevodsky built motivic cohomology and a homotopy theory for algebraic varieties and used them to prove Milnor's conjecture relating Milnor K-theory to Galois cohomology.",
+    "location": {
+      "place": "Harvard University, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Voevodsky",
+        "born": 1966,
+        "died": 2017,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2002,
+        "laureates": [
+          "Vladimir Voevodsky"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gromov-witten-hurwitz-correspondence",
+    "title": "Gromov–Witten theory of curves via Hurwitz numbers",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "mathematics",
+    "summary": "Andrei Okounkov and Rahul Pandharipande computed the Gromov–Witten invariants of curves through a correspondence with Hurwitz numbers and random partitions, part of Okounkov's work bridging probability, representation theory and geometry.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrei Okounkov",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2006,
+        "laureates": [
+          "Andrei Okounkov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "green-tao-theorem",
+    "title": "Green–Tao theorem",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "mathematics",
+    "summary": "Ben Green and Terence Tao proved that the prime numbers contain arithmetic progressions of every finite length, combining Szemerédi's theorem with a new transference principle.",
+    "location": {
+      "place": "University of California, Los Angeles",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Terence Tao",
+        "born": 1975,
+        "died": null,
+        "birthplace": {
+          "place": "Adelaide",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -34.93,
+          "lng": 138.6
+        },
+        "ethnicity": "Chinese (Hong Kong)",
+        "heritage": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.32,
+          "lng": 114.17,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Adelaide to Chinese immigrant parents from Hong Kong."
+      },
+      {
+        "name": "Ben Green",
+        "born": 1977,
+        "died": null,
+        "birthplace": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bristol",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.45,
+          "lng": -2.59,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2006,
+        "laureates": [
+          "Terence Tao"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brownian-intersection-exponents-sle",
+    "title": "Brownian intersection exponents via SLE",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "mathematics",
+    "summary": "Using Oded Schramm's SLE random curves, Wendelin Werner with Gregory Lawler and Schramm computed the intersection exponents of planar Brownian motion and proved Mandelbrot's conjecture that its outer boundary has dimension 4/3.",
+    "location": {
+      "place": "Université Paris-Sud, Orsay",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wendelin Werner",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "French (German-born)",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Cologne; his family moved to France when he was an infant and he became French in 1977."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2006,
+        "laureates": [
+          "Wendelin Werner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arithmetic-quantum-unique-ergodicity",
+    "title": "Arithmetic quantum unique ergodicity",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "mathematics",
+    "summary": "Elon Lindenstrauss used measure rigidity for diagonal group actions to prove that high-energy eigenfunctions on arithmetic hyperbolic surfaces become evenly spread, the arithmetic case of the Rudnick–Sarnak conjecture.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Elon Lindenstrauss",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Jerusalem",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.78,
+          "lng": 35.22
+        },
+        "ethnicity": "Israeli",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli; the family's homeland before migrating to Israel is not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2010,
+        "laureates": [
+          "Elon Lindenstrauss"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conformal-invariance-critical-percolation",
+    "title": "Conformal invariance of critical percolation",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "mathematics",
+    "summary": "Stanislav Smirnov proved Cardy's formula for critical site percolation on the triangular lattice, showing that its scaling limit is conformally invariant; he later proved the same for the planar Ising model.",
+    "location": {
+      "place": "KTH Royal Institute of Technology, Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stanislav Smirnov",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Leningrad (now Saint Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Leningrad (now Saint Petersburg)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.93,
+          "lng": 30.34,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2010,
+        "laureates": [
+          "Stanislav Smirnov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nonlinear-landau-damping",
+    "title": "Nonlinear Landau damping",
+    "year": 2011,
+    "yearLabel": "2009–11",
+    "category": "physics",
+    "summary": "Cédric Villani and Clément Mouhot proved that small disturbances of a plasma governed by the nonlinear Vlasov equation die out without collisions, a rigorous form of the damping Lev Landau predicted in 1946.",
+    "location": {
+      "place": "École normale supérieure de Lyon, Lyon",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.73,
+      "lng": 4.83
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cédric Villani",
+        "born": 1973,
+        "died": null,
+        "birthplace": {
+          "place": "Brive-la-Gaillarde",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.16,
+          "lng": 1.53
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Brive-la-Gaillarde",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.16,
+          "lng": 1.53,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2010,
+        "laureates": [
+          "Cédric Villani"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regular-or-stochastic-unimodal-maps",
+    "title": "Regular or stochastic dynamics of unimodal maps",
+    "year": 2003,
+    "yearLabel": "2003",
+    "category": "mathematics",
+    "summary": "Artur Avila, Mikhail Lyubich and Welington de Melo showed that in typical analytic families of one-humped maps almost every map is either regular or stochastic, using the renormalization methods central to Avila's work.",
+    "location": {
+      "place": "IMPA, Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.96,
+      "lng": -43.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Artur Avila",
+        "born": 1979,
+        "died": null,
+        "birthplace": {
+          "place": "Rio de Janeiro",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -22.91,
+          "lng": -43.17
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Brazilian; father from Amazonas state, mother from Rio de Janeiro state; wider ancestry not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2014,
+        "laureates": [
+          "Artur Avila"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regularity-structures",
+    "title": "Theory of regularity structures",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "mathematics",
+    "summary": "Martin Hairer created regularity structures, a framework that gives meaning to and solves singular stochastic partial differential equations such as the KPZ equation and the dynamical Φ⁴₃ model.",
+    "location": {
+      "place": "University of Warwick, Coventry",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.38,
+      "lng": -1.56
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Martin Hairer",
+        "born": 1975,
+        "died": null,
+        "birthplace": {
+          "place": "Geneva",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.2,
+          "lng": 6.14
+        },
+        "ethnicity": "Austrian (Swiss-born)",
+        "heritage": {
+          "place": "Austria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.52,
+          "lng": 14.55,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Geneva to an Austrian family; his father is the mathematician Ernst Hairer."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2014,
+        "laureates": [
+          "Martin Hairer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monge-ampere-sobolev-regularity",
+    "title": "Sobolev regularity for the Monge–Ampère equation",
+    "year": 2013,
+    "yearLabel": "2013",
+    "category": "mathematics",
+    "summary": "Alessio Figalli and Guido De Philippis proved W^{2,1} regularity for solutions of the Monge–Ampère equation, part of Figalli's work using optimal transport in partial differential equations, geometry and probability.",
+    "location": {
+      "place": "University of Texas at Austin, Austin",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 30.28,
+      "lng": -97.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alessio Figalli",
+        "born": 1984,
+        "died": null,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2018,
+        "laureates": [
+          "Alessio Figalli"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "perfectoid-spaces",
+    "title": "Perfectoid spaces",
+    "year": 2012,
+    "yearLabel": "2012",
+    "category": "mathematics",
+    "summary": "Peter Scholze introduced perfectoid spaces, which transfer problems between mixed and positive characteristic, and used them to prove cases of Deligne's weight-monodromy conjecture; they are now a central tool of arithmetic geometry.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Scholze",
+        "born": 1987,
+        "died": null,
+        "birthplace": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2018,
+        "laureates": [
+          "Peter Scholze"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subconvexity-gl2-l-functions",
+    "title": "Subconvexity for GL(2) L-functions",
+    "year": 2010,
+    "yearLabel": "2010",
+    "category": "mathematics",
+    "summary": "Philippe Michel and Akshay Venkatesh proved subconvex bounds for all GL(2) automorphic L-functions using periods and equidistribution, part of Venkatesh's synthesis of number theory, dynamics and representation theory.",
+    "location": {
+      "place": "Stanford University, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Akshay Venkatesh",
+        "born": 1981,
+        "died": null,
+        "birthplace": {
+          "place": "New Delhi",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 28.61,
+          "lng": 77.21
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "New Delhi",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 28.61,
+          "lng": 77.21,
+          "precision": "city"
+        },
+        "heritageNote": "Born in New Delhi; moved to Perth, Australia, as a small child."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2018,
+        "laureates": [
+          "Akshay Venkatesh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ising-3d-continuous-phase-transition",
+    "title": "Continuity of the 3D Ising phase transition",
+    "year": 2015,
+    "yearLabel": "2015",
+    "category": "mathematics",
+    "summary": "Hugo Duminil-Copin, with Michael Aizenman and Vladas Sidoravicius, proved that the magnetisation of the three-dimensional Ising model vanishes continuously at the critical temperature, part of his work on phase transitions.",
+    "location": {
+      "place": "University of Geneva, Geneva",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.2,
+      "lng": 6.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hugo Duminil-Copin",
+        "born": 1985,
+        "died": null,
+        "birthplace": {
+          "place": "Châtenay-Malabry",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.77,
+          "lng": 2.27
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Châtenay-Malabry",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.77,
+          "lng": 2.27,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2022,
+        "laureates": [
+          "Hugo Duminil-Copin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "read-conjecture-log-concavity",
+    "title": "Log-concavity of chromatic polynomials",
+    "year": 2012,
+    "yearLabel": "2012",
+    "category": "mathematics",
+    "summary": "June Huh used singularity theory to prove Read's conjecture that the coefficients of a graph's chromatic polynomial are unimodal (indeed log-concave); with Karim Adiprasito and Eric Katz he later extended this to all matroids.",
+    "location": {
+      "place": "University of Michigan, Ann Arbor",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "June Huh",
+        "born": 1983,
+        "died": null,
+        "birthplace": {
+          "place": "Stanford, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.42,
+          "lng": -122.17
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "South Korea",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.91,
+          "lng": 127.77,
+          "precision": "country"
+        },
+        "heritageNote": "Born in California to Korean parents studying there; raised in Seoul."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2022,
+        "laureates": [
+          "June Huh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sphere-packing-dimension-8",
+    "title": "Densest sphere packings in dimensions 8 and 24",
+    "year": 2016,
+    "yearLabel": "2016",
+    "category": "mathematics",
+    "summary": "Maryna Viazovska used modular forms to prove that the E8 lattice is the densest packing of spheres in eight dimensions, and with Cohn, Kumar, Miller and Radchenko settled dimension 24 with the Leech lattice.",
+    "location": {
+      "place": "Humboldt University of Berlin, Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maryna Viazovska",
+        "born": 1984,
+        "died": null,
+        "birthplace": {
+          "place": "Kyiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Kyiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.45,
+          "lng": 30.52,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "fields",
+        "year": 2022,
+        "laureates": [
+          "Maryna Viazovska"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hyperbolic-conservation-laws-lax",
+    "title": "Theory of hyperbolic conservation laws and shock waves",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "mathematics",
+    "summary": "Peter Lax developed the theory of shock waves in systems of conservation laws, including entropy conditions, and with Burton Wendroff designed numerical schemes for them (1960) that are widely used in computational fluid dynamics.",
+    "location": {
+      "place": "Courant Institute, New York University, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Lax",
+        "born": 1926,
+        "died": 2025,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest; emigrated to the US in 1941."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2005,
+        "laureates": [
+          "Peter Lax"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carleson-theorem-fourier-series",
+    "title": "Carleson's theorem on Fourier series",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "mathematics",
+    "summary": "Lennart Carleson proved that the Fourier series of every square-integrable function converges almost everywhere, confirming Lusin's 1915 conjecture, which many experts had expected to be false.",
+    "location": {
+      "place": "Uppsala University, Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lennart Carleson",
+        "born": 1928,
+        "died": null,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2006,
+        "laureates": [
+          "Lennart Carleson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "large-deviations-varadhan",
+    "title": "Large deviations theory",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "mathematics",
+    "summary": "S. R. Srinivasa Varadhan gave a unified theory of large deviations, estimating the probabilities of rare events, and extended it with Monroe Donsker to Markov processes; it is used in statistical physics, finance and queueing.",
+    "location": {
+      "place": "Courant Institute, New York University, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "S. R. Srinivasa Varadhan",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Madras (now Chennai)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 13.08,
+          "lng": 80.27
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Madras (now Chennai)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 13.08,
+          "lng": 80.27,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2007,
+        "laureates": [
+          "S. R. Srinivasa Varadhan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tits-buildings",
+    "title": "Buildings and BN-pairs",
+    "year": 1962,
+    "yearLabel": "c. 1962",
+    "category": "mathematics",
+    "summary": "Jacques Tits introduced buildings, geometric structures attached to groups of Lie type, and BN-pairs, giving a uniform geometric language for simple algebraic and finite groups; his 1974 monograph set out the full theory.",
+    "location": {
+      "place": "Free University of Brussels, Brussels",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.81,
+      "lng": 4.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacques Tits",
+        "born": 1930,
+        "died": 2021,
+        "birthplace": {
+          "place": "Uccle, Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.8,
+          "lng": 4.34
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Uccle, Brussels",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.8,
+          "lng": 4.34,
+          "precision": "city"
+        },
+        "heritageNote": "Belgian; became a French citizen in 1974."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2008,
+        "laureates": [
+          "Jacques Tits"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pseudoholomorphic-curves",
+    "title": "Pseudoholomorphic curves in symplectic geometry",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "mathematics",
+    "summary": "Mikhail Gromov introduced pseudoholomorphic curves into symplectic geometry and proved the non-squeezing theorem, founding modern symplectic topology; the method led to Floer homology and Gromov–Witten invariants.",
+    "location": {
+      "place": "IHÉS, Bures-sur-Yvette",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikhail Gromov",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Boksitogorsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.47,
+          "lng": 33.85
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Boksitogorsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.47,
+          "lng": 33.85,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2009,
+        "laureates": [
+          "Mikhail Gromov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tates-thesis",
+    "title": "Tate's thesis: Fourier analysis on number fields",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "mathematics",
+    "summary": "John Tate reworked Hecke's L-functions using harmonic analysis on adeles and ideles, giving a clean proof of their analytic continuation and functional equation and a model for the later Langlands program.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Tate",
+        "born": 1925,
+        "died": 2019,
+        "birthplace": {
+          "place": "Minneapolis, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.98,
+          "lng": -93.27
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2010,
+        "laureates": [
+          "John Tate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "szemeredi-theorem",
+    "title": "Szemerédi's theorem on arithmetic progressions",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "mathematics",
+    "summary": "Endre Szemerédi proved that every set of integers of positive density contains arithmetic progressions of every length, settling an Erdős–Turán conjecture; his regularity lemma became a basic tool of graph theory.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Endre Szemerédi",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2012,
+        "laureates": [
+          "Endre Szemerédi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kolmogorov-sinai-entropy",
+    "title": "Kolmogorov–Sinai entropy",
+    "year": 1959,
+    "yearLabel": "1958–59",
+    "category": "mathematics",
+    "summary": "Andrey Kolmogorov and Yakov Sinai defined the entropy of a measure-preserving dynamical system, an invariant measuring its unpredictability; it showed, for example, that Bernoulli shifts with different entropies are not isomorphic.",
+    "location": {
+      "place": "Moscow State University, Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.7,
+      "lng": 37.53
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Andrey Kolmogorov",
+        "born": 1903,
+        "died": 1987,
+        "birthplace": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Yakov Sinai",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2014,
+        "laureates": [
+          "Yakov Sinai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nash-embedding-theorem",
+    "title": "Nash embedding theorem",
+    "year": 1956,
+    "yearLabel": "1954–56",
+    "category": "mathematics",
+    "summary": "John Nash proved that every Riemannian manifold can be isometrically embedded in a Euclidean space of high enough dimension, introducing an iteration method that became a powerful tool for nonlinear PDE.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Forbes Nash Jr.",
+        "born": 1928,
+        "died": 2015,
+        "birthplace": {
+          "place": "Bluefield, West Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.27,
+          "lng": -81.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2015,
+        "laureates": [
+          "John Forbes Nash Jr."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "navier-stokes-partial-regularity",
+    "title": "Partial regularity of the Navier–Stokes equations",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "mathematics",
+    "summary": "Luis Caffarelli, Robert Kohn and Louis Nirenberg proved that the possible singularities of suitable weak solutions of the 3D Navier–Stokes equations form a set of one-dimensional Hausdorff measure zero.",
+    "location": {
+      "place": "Courant Institute, New York University, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -74
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Louis Nirenberg",
+        "born": 1925,
+        "died": 2020,
+        "birthplace": {
+          "place": "Hamilton, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 43.26,
+          "lng": -79.87
+        },
+        "ethnicity": "Ashkenazi Jewish (Canadian-American)",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Canada to Ukrainian Jewish immigrants."
+      },
+      {
+        "name": "Luis Caffarelli",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2015,
+        "laureates": [
+          "Louis Nirenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meyer-orthonormal-wavelets",
+    "title": "Smooth orthonormal wavelet bases",
+    "year": 1986,
+    "yearLabel": "1985–86",
+    "category": "mathematics",
+    "summary": "Yves Meyer constructed smooth orthonormal wavelet bases, and with Stéphane Mallat framed them as multiresolution analysis, the basis of the wavelet transforms later used in signal processing and image compression.",
+    "location": {
+      "place": "École polytechnique, Palaiseau",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.71,
+      "lng": 2.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Yves Meyer",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Paris; grew up in Tunis."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2017,
+        "laureates": [
+          "Yves Meyer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "langlands-program",
+    "title": "Langlands program",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "mathematics",
+    "summary": "In a letter to André Weil, Robert Langlands proposed far-reaching conjectures relating automorphic forms to Galois representations, linking number theory, representation theory and harmonic analysis.",
+    "location": {
+      "place": "Princeton University, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.34,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Langlands",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "New Westminster, British Columbia",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 49.21,
+          "lng": -122.91
+        },
+        "ethnicity": "Canadian (British & Irish descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal family of British origin with ties to England; mother from an Irish-Canadian family."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2018,
+        "laureates": [
+          "Robert Langlands"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uhlenbeck-gauge-theory-compactness",
+    "title": "Uhlenbeck compactness for gauge fields",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "mathematics",
+    "summary": "Karen Uhlenbeck proved removable-singularity and compactness theorems for Yang–Mills connections, analytic foundations of gauge theory used in Donaldson's four-manifold work; earlier, with Jonathan Sacks, she analysed bubbling of harmonic maps.",
+    "location": {
+      "place": "University of Illinois at Chicago, Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.87,
+      "lng": -87.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karen Uhlenbeck",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "American (Estonian & German descent)",
+        "heritage": {
+          "place": "Estonia",
+          "country": "Estonia",
+          "iso2": "EE",
+          "lat": 58.6,
+          "lng": 25.01,
+          "precision": "country"
+        },
+        "heritageNote": "Her paternal grandfather was Estonian (born in Riga); her paternal grandmother was German."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2019,
+        "laureates": [
+          "Karen Uhlenbeck"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "furstenberg-multiple-recurrence",
+    "title": "Ergodic proof of Szemerédi's theorem",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "mathematics",
+    "summary": "Hillel Furstenberg proved Szemerédi's theorem through a multiple recurrence theorem in ergodic theory, founding ergodic Ramsey theory and a lasting link between dynamics and combinatorics.",
+    "location": {
+      "place": "Hebrew University of Jerusalem, Jerusalem",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.79,
+      "lng": 35.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hillel Furstenberg",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family; fled to the US in 1939 and later settled in Israel."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2020,
+        "laureates": [
+          "Hillel Furstenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oppenheim-conjecture-proof",
+    "title": "Proof of the Oppenheim conjecture",
+    "year": 1987,
+    "yearLabel": "1986–87",
+    "category": "mathematics",
+    "summary": "Grigory Margulis used unipotent flows on homogeneous spaces to prove Oppenheim's 1929 conjecture that an indefinite irrational quadratic form in three or more variables takes values arbitrarily close to zero at integer points.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Grigory Margulis",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2020,
+        "laureates": [
+          "Grigory Margulis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lll-lattice-basis-reduction",
+    "title": "LLL lattice basis reduction",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "mathematics",
+    "summary": "Arjen Lenstra, Hendrik Lenstra and László Lovász gave a polynomial-time algorithm for finding a short, nearly orthogonal lattice basis, first used to factor polynomials; it became a basic tool of cryptanalysis and computational number theory.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "László Lovász",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2021,
+        "laureates": [
+          "László Lovász"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rational-homotopy-theory-sullivan",
+    "title": "Sullivan minimal models in rational homotopy theory",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "mathematics",
+    "summary": "Dennis Sullivan showed how to capture the rational homotopy type of a space in a commutative algebra of differential forms, its minimal model, making many topological questions computable; Daniel Quillen had given another approach in 1969.",
+    "location": {
+      "place": "IHÉS, Bures-sur-Yvette",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dennis Sullivan",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Port Huron, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.98,
+          "lng": -82.42
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2022,
+        "laureates": [
+          "Dennis Sullivan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free-boundary-regularity",
+    "title": "Regularity of free boundaries",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "mathematics",
+    "summary": "Luis Caffarelli proved that the free boundary in the obstacle problem, where a membrane meets an obstacle, is smooth away from a small singular set, founding the regularity theory of free-boundary problems such as melting ice.",
+    "location": {
+      "place": "University of Minnesota, Minneapolis",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.97,
+      "lng": -93.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Luis Caffarelli",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2023,
+        "laureates": [
+          "Luis Caffarelli"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parisi-formula-proof",
+    "title": "Proof of the Parisi formula for spin glasses",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "mathematics",
+    "summary": "Michel Talagrand rigorously proved Giorgio Parisi's formula for the free energy of the Sherrington–Kirkpatrick spin-glass model, building on Francesco Guerra's bounds and his own work on concentration of measure.",
+    "location": {
+      "place": "Paris (Jussieu campus)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michel Talagrand",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Béziers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.34,
+          "lng": 3.22
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Béziers",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.34,
+          "lng": 3.22,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2024,
+        "laureates": [
+          "Michel Talagrand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d-modules-riemann-hilbert-correspondence",
+    "title": "D-modules and the Riemann–Hilbert correspondence",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "mathematics",
+    "summary": "Masaki Kashiwara developed the theory of D-modules, which treats systems of linear differential equations algebraically, and proved the Riemann–Hilbert correspondence for regular holonomic systems, independently of Zoghman Mebkhout.",
+    "location": {
+      "place": "RIMS, Kyoto University, Kyoto",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.03,
+      "lng": 135.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Masaki Kashiwara",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Yūki, Ibaraki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.31,
+          "lng": 139.88
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Yūki, Ibaraki",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.31,
+          "lng": 139.88,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "abel",
+        "year": 2025,
+        "laureates": [
+          "Masaki Kashiwara"
+        ]
+      }
+    ]
+  }
+]

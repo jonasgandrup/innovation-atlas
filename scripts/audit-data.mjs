@@ -15,8 +15,16 @@ for (const r of data)
     if (SETTLER.has(p.heritage.iso2) && p.group !== "americas-oceania" && !INDIGENOUS.test(p.ethnicity)) violations.push(`${r.id} / ${p.name}: "${p.ethnicity}" heritage ${p.heritage.iso2}`);
 
 // near-duplicates: shared significant title words, or a shared person plus overlapping words, within 40 years
-const STOP = new Set(["theory", "first", "discovery", "invention", "method", "machine", "early", "system", "process", "modern", "ancient", "with", "from", "early", "development"]);
+const STOP = new Set(["theory", "first", "discovery", "invention", "method", "machine", "early", "system", "process", "modern", "ancient", "with", "from", "early", "development", "programming", "language", "codes", "effect", "frameworks", "home", "magnet", "steel"]);
 const words = (s) => new Set(s.toLowerCase().replace(/\(.*?\)/g, " ").split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !STOP.has(w)));
+// pairs a person has checked and found to be separate innovations
+const REVIEWED = new Set([
+  "toyoda-power-loom|toyoda-automatic-loom", "telegraphone|magnetic-tape", "hamming-codes|bch-codes", "instant-noodles|cup-noodles",
+  "mammalian-ivf-rabbits|ivf", "home-video-game-console|channel-f-cartridge-console", "quantum-hall-effect|fractional-quantum-hall-effect",
+  "vitamin-a-structure|vitamin-b12-structure", "vitamin-c-structure-synthesis|vitamin-b12-structure", "tobacco-mosaic-virus-crystallisation|tobacco-mosaic-virus-structure",
+  "molecular-orbital-theory|frontier-orbital-theory", "protein-3d-structure|protein-nmr-structure", "hepatitis-b-virus|hepatitis-c-virus", "palm-microscopy|storm-microscopy",
+  "four-stroke-engine|two-stroke-engine", "superfluidity|superfluid-helium-3", "neutrino-detection-cowan-reines|solar-neutrinos-homestake",
+]);
 const dupes = [];
 for (let i = 0; i < data.length; i++) {
   const a = data[i], wa = words(a.title), pa = new Set(a.people.map((p) => p.name));
@@ -27,6 +35,7 @@ for (let i = 0; i < data.length; i++) {
     const inter = [...wa].filter((w) => wb.has(w)).length;
     const jac = inter / Math.max(1, new Set([...wa, ...wb]).size);
     const shared = a.attribution !== "culture" && b.people.some((p) => pa.has(p.name));
+    if (REVIEWED.has(`${a.id}|${b.id}`) || REVIEWED.has(`${b.id}|${a.id}`)) continue;
     if (jac >= 0.6 || (shared && jac >= 0.34)) dupes.push(`${a.year} ${a.id} "${a.title}"  ~  ${b.year} ${b.id} "${b.title}"`);
   }
 }

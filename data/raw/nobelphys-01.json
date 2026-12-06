@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "van-der-waals-equation",
+    "title": "Van der Waals equation of state",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "physics",
+    "summary": "In his doctoral thesis van der Waals modified the ideal-gas law to allow for the size of molecules and the attraction between them, explaining the continuity of the gas and liquid states and the critical point.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Diderik van der Waals",
+        "born": 1837,
+        "died": 1923,
+        "birthplace": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Leiden",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.16,
+          "lng": 4.49,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1910,
+        "laureates": [
+          "Johannes Diderik van der Waals"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lippmann-colour-photography",
+    "title": "Interference colour photography (Lippmann plate)",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "physics",
+    "summary": "Lippmann recorded colours directly on a photographic plate backed by a mercury mirror: standing light waves left layered silver deposits that reflect back the original colours, the first colour photographs based on interference.",
+    "location": {
+      "place": "Paris (Sorbonne)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gabriel Lippmann",
+        "born": 1845,
+        "died": 1921,
+        "birthplace": {
+          "place": "Bonnevoie, Luxembourg City",
+          "country": "Luxembourg",
+          "iso2": "LU",
+          "lat": 49.6,
+          "lng": 6.14
+        },
+        "ethnicity": "Ashkenazi Jewish (French)",
+        "heritage": {
+          "place": "Ennery, near Metz",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.23,
+          "lng": 6.22,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Luxembourg to French-Jewish parents; his father came from Ennery near Metz. The family moved to Paris in 1848."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1908,
+        "laureates": [
+          "Gabriel Lippmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wien-displacement-law",
+    "title": "Wien's displacement law",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "physics",
+    "summary": "Wien showed that the wavelength at which a hot body radiates most strongly is inversely proportional to its temperature; with his 1896 radiation formula it set the stage for Planck's quantum hypothesis.",
+    "location": {
+      "place": "Berlin-Charlottenburg (Physikalisch-Technische Reichsanstalt)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wilhelm Wien",
+        "born": 1864,
+        "died": 1928,
+        "birthplace": {
+          "place": "Gaffken, near Fischhausen, East Prussia (now Kaliningrad Oblast)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.73,
+          "lng": 19.99
+        },
+        "ethnicity": "German (East Prussian)",
+        "heritage": {
+          "place": "Gaffken, near Fischhausen, East Prussia (now Kaliningrad Oblast)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.73,
+          "lng": 19.99,
+          "precision": "city"
+        },
+        "heritageNote": "East Prussian farming family; the area is now Kaliningrad Oblast, Russia."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1911,
+        "laureates": [
+          "Wilhelm Wien"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lenard-window-cathode-rays",
+    "title": "Cathode rays outside the tube (Lenard window)",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "physics",
+    "summary": "Lenard fitted a discharge tube with a thin aluminium window that let cathode rays escape into air, showing that they penetrate thin matter and could be studied outside the vacuum; the work helped lead to the discoveries of X-rays and the electron.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Philipp Lenard",
+        "born": 1862,
+        "died": 1947,
+        "birthplace": {
+          "place": "Pressburg (now Bratislava)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.15,
+          "lng": 17.11
+        },
+        "ethnicity": "German (Carpathian German)",
+        "heritage": {
+          "place": "Pressburg (now Bratislava)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.15,
+          "lng": 17.11,
+          "precision": "city"
+        },
+        "heritageNote": "German-speaking family of Pressburg, then Kingdom of Hungary (now Bratislava, Slovakia)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1905,
+        "laureates": [
+          "Philipp Lenard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invar-alloy",
+    "title": "Invar alloy",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "engineering",
+    "summary": "Guillaume found that an iron–nickel alloy with about 36% nickel barely expands when heated. Invar made precise measuring standards, pendulum clocks and instruments far more stable.",
+    "location": {
+      "place": "Sèvres (International Bureau of Weights and Measures)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.83,
+      "lng": 2.22
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Édouard Guillaume",
+        "born": 1861,
+        "died": 1938,
+        "birthplace": {
+          "place": "Fleurier, Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.9,
+          "lng": 6.58
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Fleurier, Neuchâtel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.9,
+          "lng": 6.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1920,
+        "laureates": [
+          "Charles Édouard Guillaume"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zeeman-effect",
+    "title": "Zeeman effect",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "physics",
+    "summary": "Zeeman saw spectral lines broaden and split when the light source sat in a strong magnetic field; Lorentz explained it by vibrating charged particles in atoms, an early clue to the electron and later a tool for measuring magnetic fields on the Sun.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pieter Zeeman",
+        "born": 1865,
+        "died": 1943,
+        "birthplace": {
+          "place": "Zonnemaire, Zeeland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.71,
+          "lng": 3.96
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Zonnemaire, Zeeland",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.71,
+          "lng": 3.96,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hendrik Lorentz",
+        "born": 1853,
+        "died": 1928,
+        "birthplace": {
+          "place": "Arnhem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.98,
+          "lng": 5.91
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Arnhem",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.98,
+          "lng": 5.91,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1902,
+        "laureates": [
+          "Hendrik Lorentz",
+          "Pieter Zeeman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thermionic-emission-richardson",
+    "title": "Richardson's law of thermionic emission",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "physics",
+    "summary": "Richardson showed that hot metals emit electrons at a rate rising steeply with temperature and gave the law governing it; the work explained the physics behind vacuum tubes.",
+    "location": {
+      "place": "Cavendish Laboratory, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Owen Willans Richardson",
+        "born": 1879,
+        "died": 1959,
+        "birthplace": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Dewsbury, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.69,
+          "lng": -1.63,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1928,
+        "laureates": [
+          "Owen Willans Richardson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "characteristic-x-rays",
+    "title": "Characteristic X-rays of the elements",
+    "year": 1906,
+    "yearLabel": "1906–1911",
+    "category": "physics",
+    "summary": "Barkla showed that each element struck by X-rays re-emits secondary X-rays of its own characteristic penetrating power, in two groups he named K and L, revealing inner structure of atoms and later used to order the elements.",
+    "location": {
+      "place": "Liverpool",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.41,
+      "lng": -2.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Glover Barkla",
+        "born": 1877,
+        "died": 1944,
+        "birthplace": {
+          "place": "Widnes, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.36,
+          "lng": -2.73
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Widnes, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.36,
+          "lng": -2.73,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1917,
+        "laureates": [
+          "Charles Glover Barkla"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dalen-sun-valve",
+    "title": "Sun valve for automatic lighthouses",
+    "year": 1907,
+    "yearLabel": "1907",
+    "category": "engineering",
+    "summary": "Dalén's sun valve switched a lighthouse's gas flame on at dusk and off at dawn using the differing heat absorption of black and gilded rods; with his flashing regulator it let beacons and buoys run unattended for months.",
+    "location": {
+      "place": "Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.33,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gustaf Dalén",
+        "born": 1869,
+        "died": 1937,
+        "birthplace": {
+          "place": "Stenstorp, Västergötland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.27,
+          "lng": 13.71
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stenstorp, Västergötland",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.27,
+          "lng": 13.71,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1912,
+        "laureates": [
+          "Gustaf Dalén"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "perrin-brownian-motion-atoms",
+    "title": "Experimental proof of atoms (Brownian motion)",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "physics",
+    "summary": "Perrin measured how tiny resin grains settle and jiggle in water, confirming Einstein's theory of Brownian motion and obtaining Avogadro's number. The results convinced most remaining sceptics that atoms and molecules are real.",
+    "location": {
+      "place": "Paris (Sorbonne)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.85,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean Perrin",
+        "born": 1870,
+        "died": 1942,
+        "birthplace": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 50.63,
+          "lng": 3.06,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1926,
+        "laureates": [
+          "Jean Perrin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "helium-liquefaction",
+    "title": "Liquefaction of helium",
+    "year": 1908,
+    "yearLabel": "1908",
+    "category": "physics",
+    "summary": "Kamerlingh Onnes's Leiden laboratory liquefied helium for the first time, reaching about 4 K. Access to such low temperatures led to the discovery of superconductivity in 1911 and founded low-temperature physics.",
+    "location": {
+      "place": "Leiden",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.16,
+      "lng": 4.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heike Kamerlingh Onnes",
+        "born": 1853,
+        "died": 1926,
+        "birthplace": {
+          "place": "Groningen",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.22,
+          "lng": 6.57
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Groningen",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 53.22,
+          "lng": 6.57,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1913,
+        "laureates": [
+          "Heike Kamerlingh Onnes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bridgman-high-pressure",
+    "title": "High-pressure apparatus (Bridgman seal)",
+    "year": 1909,
+    "yearLabel": "c. 1909",
+    "category": "physics",
+    "summary": "Bridgman invented a self-tightening seal in which the pressure itself squeezes the packing, so vessels no longer leaked. It let him reach tens of thousands of atmospheres and found high-pressure physics.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Percy W. Bridgman",
+        "born": 1882,
+        "died": 1961,
+        "birthplace": {
+          "place": "Cambridge, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.37,
+          "lng": -71.11
+        },
+        "ethnicity": "American (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Both parents came of old New England (English colonial) stock."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1946,
+        "laureates": [
+          "Percy W. Bridgman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "millikan-oil-drop",
+    "title": "Oil-drop measurement of the electron's charge",
+    "year": 1909,
+    "yearLabel": "1909",
+    "category": "physics",
+    "summary": "Millikan, with his student Harvey Fletcher, timed charged oil droplets moving between electric plates and showed that charge comes in whole multiples of one elementary charge, which he measured precisely.",
+    "location": {
+      "place": "Chicago (University of Chicago)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert A. Millikan",
+        "born": 1868,
+        "died": 1953,
+        "birthplace": {
+          "place": "Morrison, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.81,
+          "lng": -89.96
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1923,
+        "laureates": [
+          "Robert A. Millikan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloud-chamber",
+    "title": "Cloud chamber",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "physics",
+    "summary": "Wilson's chamber of supersaturated vapour makes droplets condense along the ionised trail of a charged particle, so individual particle tracks can be seen and photographed; it became a key instrument of nuclear and cosmic-ray physics.",
+    "location": {
+      "place": "Cavendish Laboratory, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "C. T. R. Wilson",
+        "born": 1869,
+        "died": 1959,
+        "birthplace": {
+          "place": "Glencorse, Midlothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -3.2
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glencorse, Midlothian",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -3.2,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1927,
+        "laureates": [
+          "C. T. R. Wilson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stark-effect",
+    "title": "Stark effect",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "physics",
+    "summary": "Stark found that a strong electric field splits atomic spectral lines, the electric counterpart of the Zeeman effect; it was found independently by Antonino Lo Surdo and became a test of quantum theory.",
+    "location": {
+      "place": "Aachen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.78,
+      "lng": 6.08
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Johannes Stark",
+        "born": 1874,
+        "died": 1957,
+        "birthplace": {
+          "place": "Schickenhof (Freihung), Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.62,
+          "lng": 11.91
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schickenhof (Freihung), Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.62,
+          "lng": 11.91,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1919,
+        "laureates": [
+          "Johannes Stark"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "franck-hertz-experiment",
+    "title": "Franck–Hertz experiment",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "physics",
+    "summary": "Firing electrons through mercury vapour, Franck and Hertz found that the atoms absorb energy only in fixed amounts, direct proof of the discrete energy levels proposed in Bohr's atomic model.",
+    "location": {
+      "place": "Berlin (University of Berlin)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.39
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Franck",
+        "born": 1882,
+        "died": 1964,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Hamburg; emigrated to the United States in 1935."
+      },
+      {
+        "name": "Gustav Hertz",
+        "born": 1887,
+        "died": 1975,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German (paternal Jewish ancestry)",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "Nephew of Heinrich Hertz, of the same Hamburg family."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1925,
+        "laureates": [
+          "James Franck",
+          "Gustav Hertz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "siegbahn-x-ray-spectroscopy",
+    "title": "Precision X-ray spectroscopy",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "physics",
+    "summary": "At Lund, Siegbahn built X-ray spectrographs of much higher precision, discovered the M series of X-ray lines and mapped the inner electron shells of the elements; his notation for X-ray lines is still in use.",
+    "location": {
+      "place": "Lund",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 55.7,
+      "lng": 13.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Manne Siegbahn",
+        "born": 1886,
+        "died": 1978,
+        "birthplace": {
+          "place": "Örebro",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.27,
+          "lng": 15.21
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Örebro",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.27,
+          "lng": 15.21,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1924,
+        "laureates": [
+          "Manne Siegbahn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compton-effect",
+    "title": "Compton effect",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "physics",
+    "summary": "Compton found that X-rays scattered by electrons lose energy and lengthen in wavelength exactly as if they were particles colliding, convincing physicists that light quanta (photons) carry momentum.",
+    "location": {
+      "place": "St. Louis, Missouri (Washington University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.65,
+      "lng": -90.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur H. Compton",
+        "born": 1892,
+        "died": 1962,
+        "birthplace": {
+          "place": "Wooster, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.81,
+          "lng": -81.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1927,
+        "laureates": [
+          "Arthur H. Compton"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coincidence-method",
+    "title": "Coincidence method for particle detection",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "physics",
+    "summary": "Bothe recorded only events registered by two counters at the same instant; with Hans Geiger he used it to show energy is conserved in single Compton scattering events, and later to show that cosmic rays are charged particles.",
+    "location": {
+      "place": "Berlin-Charlottenburg (Physikalisch-Technische Reichsanstalt)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walther Bothe",
+        "born": 1891,
+        "died": 1957,
+        "birthplace": {
+          "place": "Oranienburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.75,
+          "lng": 13.24
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Oranienburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.75,
+          "lng": 13.24,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1954,
+        "laureates": [
+          "Walther Bothe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appleton-layer",
+    "title": "Ionosphere and the Appleton layer",
+    "year": 1926,
+    "yearLabel": "1924–1927",
+    "category": "physics",
+    "summary": "Appleton proved in 1924 that radio waves reflect from an ionised upper-atmosphere layer, and in 1926–27 found a higher, stronger layer (the F or Appleton layer) that makes long-distance shortwave radio possible.",
+    "location": {
+      "place": "King's College London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward Appleton",
+        "born": 1892,
+        "died": 1965,
+        "birthplace": {
+          "place": "Bradford, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.75
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Bradford, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.75,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1947,
+        "laureates": [
+          "Edward Appleton"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "born-rule",
+    "title": "Statistical interpretation of the wave function (Born rule)",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "physics",
+    "summary": "Born proposed that the square of a particle's wave function gives the probability of finding it at a given place, making quantum mechanics a theory of probabilities rather than certainties.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Max Born",
+        "born": 1882,
+        "died": 1970,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Breslau; emigrated to Britain in 1933."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1954,
+        "laureates": [
+          "Max Born"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electron-diffraction",
+    "title": "Electron diffraction",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "physics",
+    "summary": "Davisson and Lester Germer in New York saw electrons reflected from a nickel crystal form a diffraction pattern, and G. P. Thomson in Aberdeen saw electrons diffract through thin films, confirming de Broglie's matter waves.",
+    "location": {
+      "place": "New York City (Bell Telephone Laboratories)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.74,
+      "lng": -74.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Clinton Davisson",
+        "born": 1881,
+        "died": 1958,
+        "birthplace": {
+          "place": "Bloomington, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.48,
+          "lng": -88.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "George Paget Thomson",
+        "born": 1892,
+        "died": 1975,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1937,
+        "laureates": [
+          "Clinton Davisson",
+          "George Paget Thomson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "symmetry-principles-wigner",
+    "title": "Symmetry principles in quantum mechanics",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "physics",
+    "summary": "Wigner applied group theory to quantum mechanics, showing how symmetries determine conserved quantities and the structure of spectra; he introduced parity in 1927 and later used symmetry to classify nuclear states and particles.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugene Wigner",
+        "born": 1902,
+        "died": 1995,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Budapest; moved to the United States in 1930."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1963,
+        "laureates": [
+          "Eugene Wigner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "counter-controlled-cloud-chamber",
+    "title": "Counter-controlled cloud chamber",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "Blackett and Occhialini made Geiger counters trigger a cloud chamber only when a cosmic ray passed, capturing far more tracks; in 1933 their photographs confirmed the positron and showed electron–positron pair creation.",
+    "location": {
+      "place": "Cavendish Laboratory, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Patrick Blackett",
+        "born": 1897,
+        "died": 1974,
+        "birthplace": {
+          "place": "Kensington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -0.19
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Kensington, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.5,
+          "lng": -0.19,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Giuseppe Occhialini",
+        "born": 1907,
+        "died": 1993,
+        "birthplace": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Fossombrone",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.69,
+          "lng": 12.81,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1948,
+        "laureates": [
+          "Patrick Blackett"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phase-contrast-microscope",
+    "title": "Phase-contrast microscope",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "Zernike found a way to turn invisible differences in how light is delayed by transparent specimens into differences in brightness, so living cells could be seen without staining.",
+    "location": {
+      "place": "Groningen",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 53.22,
+      "lng": 6.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frits Zernike",
+        "born": 1888,
+        "died": 1966,
+        "birthplace": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Amsterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.37,
+          "lng": 4.9,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1953,
+        "laureates": [
+          "Frits Zernike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "van-vleck-magnetism",
+    "title": "Quantum theory of magnetic susceptibility",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "physics",
+    "summary": "Van Vleck used quantum mechanics to explain the magnetic properties of atoms, ions and solids, including temperature-independent (Van Vleck) paramagnetism and the crystal-field effects of surrounding atoms, founding modern magnetism theory.",
+    "location": {
+      "place": "Madison, Wisconsin (University of Wisconsin)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.07,
+      "lng": -89.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John H. Van Vleck",
+        "born": 1899,
+        "died": 1980,
+        "birthplace": {
+          "place": "Middletown, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.56,
+          "lng": -72.65
+        },
+        "ethnicity": "American (Dutch descent)",
+        "heritage": {
+          "place": "Netherlands",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.13,
+          "lng": 5.29,
+          "precision": "country"
+        },
+        "heritageNote": "Descended from a Dutch family of colonial New Netherland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1977,
+        "laureates": [
+          "John H. Van Vleck"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "proton-magnetic-moment",
+    "title": "Magnetic moment of the proton",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "physics",
+    "summary": "Using his molecular-beam method, Stern measured the proton's magnetic moment and found it about 2.5 times larger than predicted, the first sign that the proton has internal structure.",
+    "location": {
+      "place": "Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.57,
+      "lng": 9.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Stern",
+        "born": 1888,
+        "died": 1969,
+        "birthplace": {
+          "place": "Sohrau, Upper Silesia (now Żory)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.05,
+          "lng": 18.7
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Sohrau, Upper Silesia (now Żory)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.05,
+          "lng": 18.7,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Upper Silesia; Sohrau is now Żory, Poland. Emigrated to the US in 1933."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1943,
+        "laureates": [
+          "Otto Stern"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slow-neutron-reactions",
+    "title": "Neutron-induced radioactivity and slow neutrons",
+    "year": 1934,
+    "yearLabel": "1934",
+    "category": "physics",
+    "summary": "Fermi's group in Rome made dozens of new radioactive isotopes by neutron bombardment and found that neutrons slowed down by water or paraffin are far more effective, the basis of later nuclear reactors.",
+    "location": {
+      "place": "Rome (Via Panisperna institute)",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Enrico Fermi",
+        "born": 1901,
+        "died": 1954,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1938,
+        "laureates": [
+          "Enrico Fermi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antiferromagnetism",
+    "title": "Antiferromagnetism",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "physics",
+    "summary": "Néel proposed that in some materials neighbouring atomic magnets line up in opposite directions and cancel out, a hidden magnetic order now called antiferromagnetism; he later explained ferrimagnetism in ferrites.",
+    "location": {
+      "place": "Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Louis Néel",
+        "born": 1904,
+        "died": 2000,
+        "birthplace": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1970,
+        "laureates": [
+          "Louis Néel"
+        ]
+      }
+    ]
+  }
+]

@@ -217,7 +217,7 @@ export function InsightsDialog({
                 <Section title="Prize winners by heritage" note={`${fmtInt(s.prizeTotal)} laureates in view: Nobel Prizes in the sciences, Turing Award, Fields Medal and Abel Prize.`}>
                   <div className="space-y-2.5">
                     {GROUPS.map((g, i) => (
-                      <div key={g.id} className="grid grid-cols-[108px_1fr_40px] items-center gap-3">
+                      <div key={g.id} className="grid grid-cols-[132px_1fr_40px] items-center gap-3">
                         <span className="truncate text-[13px]" title={g.label}>{g.short}</span>
                         <div className="h-3">
                           <div

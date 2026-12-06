@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "lomekwi-stone-tools",
+    "title": "Earliest known stone tools (Lomekwian)",
+    "year": -3298000,
+    "yearLabel": "c. 3.3 million years ago",
+    "category": "engineering",
+    "summary": "Large flakes, cores and anvils knapped from lava blocks at Lomekwi 3, west of Lake Turkana, are the oldest known stone tools, about 700,000 years older than the Oldowan. Their maker is unknown, and some researchers question the dating and context of the finds.",
+    "location": {
+      "place": "Lomekwi 3, West Turkana",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 3.91,
+      "lng": 35.85
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Pliocene hominins of West Turkana (Lomekwian toolmakers)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Unidentified Pliocene hominin (possibly Kenyanthropus or Australopithecus)",
+        "heritage": {
+          "place": "West Turkana, northern Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": 3.91,
+          "lng": 35.85,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "oldowan-stone-tools",
+    "title": "Oldowan stone tools",
+    "year": -2598000,
+    "yearLabel": "c. 2.6 million years ago",
+    "category": "engineering",
+    "summary": "Sharp flakes struck from river cobbles at Gona and Ledi-Geraru in Ethiopia's Afar region begin the Oldowan, the first long-lasting stone-tool tradition, used for butchery and plant processing. Early Homo is usually credited, but Paranthropus may also have made such tools.",
+    "location": {
+      "place": "Gona, Afar Region",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 11.1,
+      "lng": 40.4
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo (Oldowan toolmakers)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Early Homo (possibly also Paranthropus)",
+        "heritage": {
+          "place": "Afar Rift, north-eastern Ethiopia",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 11.1,
+          "lng": 40.4,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "acheulean-hand-axe",
+    "title": "Acheulean hand axe",
+    "year": -1758000,
+    "yearLabel": "c. 1.76 million years ago",
+    "category": "engineering",
+    "summary": "Large bifacial hand axes and picks, shaped on both faces to a planned symmetrical form, appear at Kokiselei near Lake Turkana about 1.76 million years ago. The Acheulean tradition spread across Africa, Europe and Asia and lasted more than 1.5 million years.",
+    "location": {
+      "place": "Kokiselei, West Turkana",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 4.2,
+      "lng": 35.8
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo (Acheulean toolmakers)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo erectus (H. ergaster)",
+        "heritage": {
+          "place": "West Turkana, northern Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": 4.2,
+          "lng": 35.8,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "olduvai-shaped-bone-tools",
+    "title": "Shaped bone tools",
+    "year": -1498000,
+    "yearLabel": "c. 1.5 million years ago",
+    "category": "engineering",
+    "summary": "Twenty-seven tools knapped from hippo and elephant limb bones at Olduvai Gorge show hominins shaping bone to standard forms about 1.5 million years ago, over a million years before systematic bone-tool making was previously known.",
+    "location": {
+      "place": "Olduvai Gorge (T69 Complex)",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "lat": -2.99,
+      "lng": 35.35
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo (Acheulean toolmakers of Olduvai)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo erectus (probable)",
+        "heritage": {
+          "place": "Olduvai Gorge, northern Tanzania",
+          "country": "Tanzania",
+          "iso2": "TZ",
+          "lat": -2.99,
+          "lng": 35.35,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wonderwerk-controlled-fire",
+    "title": "Controlled use of fire",
+    "year": -998000,
+    "yearLabel": "c. 1 million years ago",
+    "category": "energy",
+    "summary": "Burned bone and plant ash preserved in place deep inside Wonderwerk Cave, with Acheulean tools, is the earliest secure evidence of hominins using fire. Older open-air traces in East Africa, up to 1.5 million years old, are debated.",
+    "location": {
+      "place": "Wonderwerk Cave, Northern Cape",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -27.85,
+      "lng": 23.55
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Homo erectus (Acheulean people of Wonderwerk)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo erectus",
+        "heritage": {
+          "place": "Ghaap Plateau, Northern Cape",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -27.85,
+          "lng": 23.55,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gesher-benot-yaaqov-cooking",
+    "title": "Cooking with fire",
+    "year": -778000,
+    "yearLabel": "c. 780,000 years ago",
+    "category": "everyday",
+    "summary": "Clusters of burned flint and seeds at Gesher Benot Ya'aqov by the Jordan River show fire kept in fixed spots over many visits, and heat-altered enamel in carp teeth shows fish were cooked at moderate temperatures: the oldest known evidence of cooking.",
+    "location": {
+      "place": "Gesher Benot Ya'aqov, Upper Jordan Valley",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 33.01,
+      "lng": 35.63
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Acheulean hominins of the Jordan Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo erectus (or related archaic Homo)",
+        "heritage": {
+          "place": "Hula Valley, Upper Jordan",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 33.01,
+          "lng": 35.63,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trinil-shell-engraving",
+    "title": "Oldest known engraving",
+    "year": -498000,
+    "yearLabel": "c. 430,000–540,000 years ago",
+    "category": "communication",
+    "summary": "A freshwater mussel shell from Trinil on Java bears a deliberately incised zigzag, the oldest known geometric engraving; other shells at the site were used as tools. It predates other known engravings by more than 300,000 years.",
+    "location": {
+      "place": "Trinil, Solo River, East Java",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "lat": -7.37,
+      "lng": 111.36
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Homo erectus of Java",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo erectus",
+        "heritage": {
+          "place": "Solo River valley, Java",
+          "country": "Indonesia",
+          "iso2": "ID",
+          "lat": -7.37,
+          "lng": 111.36,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kapthurin-stone-blades",
+    "title": "Stone blades",
+    "year": -498000,
+    "yearLabel": "more than 500,000 years ago",
+    "category": "engineering",
+    "summary": "Long, thin blades struck from prepared cores in the Kapthurin Formation near Lake Baringo, more than 500,000 years old, show that blade-making, long linked with modern humans, began among Middle Pleistocene hominins and then appeared only sporadically.",
+    "location": {
+      "place": "Kapthurin Formation, Lake Baringo",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 0.6,
+      "lng": 35.98
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Pleistocene hominins of the Baringo Basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Archaic Homo (possibly Homo heidelbergensis)",
+        "heritage": {
+          "place": "Baringo Basin, Kenyan Rift",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": 0.6,
+          "lng": 35.98,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kathu-pan-hafted-spear-points",
+    "title": "Hafted stone spear tips",
+    "year": -498000,
+    "yearLabel": "c. 500,000 years ago",
+    "category": "engineering",
+    "summary": "Stone points from Kathu Pan 1 have impact fractures and thinned bases consistent with being hafted onto wooden spears, the earliest proposed evidence of hafting. The interpretation is debated; firm evidence of hafted points is common from about 300,000 years ago.",
+    "location": {
+      "place": "Kathu Pan 1, Northern Cape",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -27.66,
+      "lng": 23.03
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Pleistocene hominins of the southern Kalahari",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Archaic Homo (possibly Homo heidelbergensis)",
+        "heritage": {
+          "place": "Southern Kalahari, Northern Cape",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -27.66,
+          "lng": 23.03,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kalambo-falls-wooden-structure",
+    "title": "Earliest wooden construction",
+    "year": -474000,
+    "yearLabel": "at least 476,000 years ago",
+    "category": "engineering",
+    "summary": "Two logs joined crosswise through a deliberately cut notch, preserved in waterlogged sands at Kalambo Falls, form the oldest known wooden structure, perhaps the base of a platform or walkway. Worked wood there also includes a digging stick and a wedge.",
+    "location": {
+      "place": "Kalambo Falls, Kalambo River",
+      "country": "Zambia",
+      "iso2": "ZM",
+      "lat": -8.6,
+      "lng": 31.24
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Pleistocene hominins of the Kalambo valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Archaic Homo (species unknown)",
+        "heritage": {
+          "place": "Kalambo valley, Zambia–Tanzania border",
+          "country": "Zambia",
+          "iso2": "ZM",
+          "lat": -8.6,
+          "lng": 31.24,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "barnham-fire-making",
+    "title": "Fire-making",
+    "year": -398000,
+    "yearLabel": "c. 400,000 years ago",
+    "category": "energy",
+    "summary": "At Barnham in Suffolk, a repeatedly used hearth with heated clay, fire-cracked flint hand axes and two pieces of iron pyrite, carried in to strike sparks from flint, shows fire being made, not just kept, about 350,000 years earlier than previous evidence.",
+    "location": {
+      "place": "Barnham, Suffolk",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.38,
+      "lng": 0.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Neanderthals of Barnham",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Early Neanderthal (inferred; no fossils at the site)",
+        "heritage": {
+          "place": "East Anglia, England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.38,
+          "lng": 0.75,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "levallois-prepared-core-technique",
+    "title": "Levallois prepared-core technique",
+    "year": -383000,
+    "yearLabel": "c. 385,000 years ago",
+    "category": "engineering",
+    "summary": "In the Levallois method a stone core is shaped first so that a flake of planned size and shape can be struck from it. At Attirampakkam in south India it appears about 385,000 years ago (±64,000); similar methods arose at roughly the same time in Africa and the Caucasus.",
+    "location": {
+      "place": "Attirampakkam, Tamil Nadu",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 13.23,
+      "lng": 79.88
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Palaeolithic hominins of south India",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Unidentified archaic hominin",
+        "heritage": {
+          "place": "Kortallayar valley, Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 13.23,
+          "lng": 79.88,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "schoningen-wooden-spears",
+    "title": "Wooden hunting spears (Schöningen)",
+    "year": -198000,
+    "yearLabel": "c. 200,000 years ago",
+    "category": "engineering",
+    "summary": "About ten finely shaped spruce and pine spears, found with butchered horses by a former lakeshore at Schöningen, are the oldest complete hunting weapons known. Long dated to 300,000–400,000 years, they were redated in 2025 to about 200,000 years, a figure not all researchers accept.",
+    "location": {
+      "place": "Schöningen, Lower Saxony",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.14,
+      "lng": 10.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Neanderthals of Schöningen",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neanderthal (early; attribution debated)",
+        "heritage": {
+          "place": "Northern Harz foreland, Lower Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.14,
+          "lng": 10.97,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "border-cave-grass-bedding",
+    "title": "Grass bedding",
+    "year": -198000,
+    "yearLabel": "c. 200,000 years ago",
+    "category": "everyday",
+    "summary": "Layers of grass laid on beds of ash at Border Cave are the oldest known bedding; the ash may have kept crawling insects away, and old bedding was burned to clean the cave. Bedding at Sibudu 77,000 years ago used insect-repelling leaves.",
+    "location": {
+      "place": "Border Cave, Lebombo Mountains",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -27.02,
+      "lng": 31.99
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo sapiens of the Lebombo Mountains",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Lebombo Mountains, KwaZulu-Natal",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -27.02,
+          "lng": 31.99,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "campitello-birch-tar-adhesive",
+    "title": "Birch-tar adhesive",
+    "year": -198000,
+    "yearLabel": "c. 200,000 years ago",
+    "category": "chemistry",
+    "summary": "Flint flakes from Campitello Quarry in Tuscany were hafted with tar made by heating birch bark with little oxygen, the oldest known synthetic material. Making it required controlled heat; later Neanderthal birch-tar hafts come from Königsaue in Germany.",
+    "location": {
+      "place": "Campitello Quarry, Upper Valdarno, Tuscany",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 43.48,
+      "lng": 11.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neanderthals of the Valdarno",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neanderthal (early)",
+        "heritage": {
+          "place": "Upper Valdarno, Tuscany",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.48,
+          "lng": 11.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bruniquel-cave-structures",
+    "title": "Stalagmite structures (Bruniquel Cave)",
+    "year": -174500,
+    "yearLabel": "c. 176,500 years ago",
+    "category": "engineering",
+    "summary": "More than 300 metres inside Bruniquel Cave, about 400 broken stalagmites were arranged into two rings and several stacks, with traces of fire. Made by early Neanderthals about 176,500 years ago, they are among the oldest known human-built constructions.",
+    "location": {
+      "place": "Bruniquel Cave, Tarn-et-Garonne",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.06,
+      "lng": 1.67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Neanderthals of south-west France",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neanderthal",
+        "heritage": {
+          "place": "Aveyron gorges, south-west France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.06,
+          "lng": 1.67,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pinnacle-point-heat-treatment",
+    "title": "Heat treatment of stone",
+    "year": -162000,
+    "yearLabel": "c. 164,000 years ago",
+    "category": "engineering",
+    "summary": "At Pinnacle Point on the southern Cape coast, people heated silcrete in fire to make it easier to flake into sharp tools, a deliberate transformation of a material. Traces go back about 164,000 years, and the practice was routine by 72,000 years ago.",
+    "location": {
+      "place": "Pinnacle Point, Mossel Bay",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -34.2,
+      "lng": 22.09
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the southern Cape",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Southern Cape coast",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -34.2,
+          "lng": 22.09,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bizmoune-shell-beads",
+    "title": "Shell beads",
+    "year": -140000,
+    "yearLabel": "at least 142,000 years ago",
+    "category": "everyday",
+    "summary": "Thirty-three perforated sea-snail shells, some coated with ochre, from Bizmoune Cave near Essaouira are the oldest known beads, at least 142,000 years old. Such ornaments probably signalled personal or group identity.",
+    "location": {
+      "place": "Bizmoune Cave, near Essaouira",
+      "country": "Morocco",
+      "iso2": "MA",
+      "lat": 31.45,
+      "lng": -9.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of north-west Africa",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Atlantic Morocco",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 31.45,
+          "lng": -9.65,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "krapina-eagle-talon-jewellery",
+    "title": "Eagle-talon jewellery",
+    "year": -128000,
+    "yearLabel": "c. 130,000 years ago",
+    "category": "everyday",
+    "summary": "Eight white-tailed eagle talons from Krapina carry cut marks, polish and wear facets showing they were strung or mounted together, perhaps as a necklace, about 130,000 years ago: Neanderthal ornaments made long before modern humans reached Europe.",
+    "location": {
+      "place": "Krapina, Hrvatsko Zagorje",
+      "country": "Croatia",
+      "iso2": "HR",
+      "lat": 46.16,
+      "lng": 15.87
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neanderthals of Krapina",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neanderthal",
+        "heritage": {
+          "place": "Hrvatsko Zagorje, northern Croatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 46.16,
+          "lng": 15.87,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "contrebandiers-fur-and-hide-clothing",
+    "title": "Fur and hide working for clothing",
+    "year": -118000,
+    "yearLabel": "c. 120,000–90,000 years ago",
+    "category": "everyday",
+    "summary": "Specialised bone tools for scraping hides, and cut-marked bones of sand foxes, jackals and wildcats skinned for their fur, at Contrebandiers Cave are among the earliest evidence of making clothing from skins and furs.",
+    "location": {
+      "place": "Contrebandiers Cave, Témara",
+      "country": "Morocco",
+      "iso2": "MA",
+      "lat": 33.95,
+      "lng": -6.92
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the Moroccan Atlantic coast",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Atlantic Morocco (Rabat–Témara)",
+          "country": "Morocco",
+          "iso2": "MA",
+          "lat": 33.95,
+          "lng": -6.92,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "qafzeh-intentional-burial",
+    "title": "Intentional burial with grave goods",
+    "year": -98000,
+    "yearLabel": "c. 100,000 years ago",
+    "category": "everyday",
+    "summary": "At Qafzeh and Skhul caves, early modern humans buried their dead in dug graves about 90,000–120,000 years ago, one young person with deer antlers placed on the chest, often with ochre nearby. They are the oldest widely accepted burials; older claims are disputed.",
+    "location": {
+      "place": "Qafzeh Cave, near Nazareth",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 32.68,
+      "lng": 35.31
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo sapiens of the Levant",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (early, Middle Palaeolithic)",
+        "heritage": {
+          "place": "Lower Galilee and Mount Carmel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.68,
+          "lng": 35.31,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blombos-ochre-workshop",
+    "title": "Ochre-processing workshop",
+    "year": -98000,
+    "yearLabel": "c. 100,000 years ago",
+    "category": "chemistry",
+    "summary": "Two abalone shells at Blombos Cave held a liquefied mix of ground ochre, crushed bone, charcoal and quartz grit, with grinding stones beside them: a 100,000-year-old toolkit for making and storing a pigment compound.",
+    "location": {
+      "place": "Blombos Cave, southern Cape",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -34.41,
+      "lng": 21.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the southern Cape",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Southern Cape coast",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -34.41,
+          "lng": 21.22,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "katanda-barbed-bone-points",
+    "title": "Barbed bone harpoon points",
+    "year": -88000,
+    "yearLabel": "c. 90,000 years ago",
+    "category": "engineering",
+    "summary": "Finely carved barbed bone points from Katanda on the Semliki River, found with remains of large catfish, show specialised fishing gear about 90,000 years ago. Their age, far older than similar points elsewhere, is still debated.",
+    "location": {
+      "place": "Katanda, Semliki River",
+      "country": "DR Congo",
+      "iso2": "CD",
+      "lat": 0.03,
+      "lng": 29.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the Semliki valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Upper Semliki valley",
+          "country": "DR Congo",
+          "iso2": "CD",
+          "lat": 0.03,
+          "lng": 29.62,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blombos-ochre-crayon-drawing",
+    "title": "Oldest known drawing",
+    "year": -71000,
+    "yearLabel": "c. 73,000 years ago",
+    "category": "communication",
+    "summary": "A silcrete flake from Blombos Cave carries a cross-hatched pattern of nine lines drawn with an ochre crayon, the oldest known drawing. Pieces of ochre engraved with similar patterns from the same cave are up to 100,000 years old.",
+    "location": {
+      "place": "Blombos Cave, southern Cape",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -34.41,
+      "lng": 21.22
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the southern Cape",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Southern Cape coast",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -34.41,
+          "lng": 21.22,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pinnacle-point-microliths",
+    "title": "Microlithic composite tools",
+    "year": -69000,
+    "yearLabel": "c. 71,000 years ago",
+    "category": "engineering",
+    "summary": "Small heat-treated silcrete bladelets, blunted on one edge for mounting in rows on hafts, appear at Pinnacle Point about 71,000 years ago: microlithic technology for composite projectiles, tens of thousands of years before it became common elsewhere.",
+    "location": {
+      "place": "Pinnacle Point 5-6, Mossel Bay",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -34.2,
+      "lng": 22.09
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the southern Cape",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Southern Cape coast",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -34.2,
+          "lng": 22.09,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "muna-hand-stencil-rock-art",
+    "title": "Oldest known rock art (hand stencil)",
+    "year": -65800,
+    "yearLabel": "at least 67,800 years ago",
+    "category": "communication",
+    "summary": "A hand stencil, made by spraying pigment around a hand on the wall of Liang Metanduno cave on Muna Island, is dated by uranium-series to at least 67,800 years ago, the oldest known rock art. Its makers were probably among the ancestors of the first Australians.",
+    "location": {
+      "place": "Liang Metanduno, Muna Island, Southeast Sulawesi",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "lat": -4.84,
+      "lng": 122.72
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo sapiens of Wallacea",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (early Island Southeast Asian)",
+        "heritage": {
+          "place": "Muna Island, Wallacea",
+          "country": "Indonesia",
+          "iso2": "ID",
+          "lat": -4.84,
+          "lng": 122.72,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sahul-seafaring",
+    "title": "Sea crossing to Sahul (Australia–New Guinea)",
+    "year": -63000,
+    "yearLabel": "c. 65,000 years ago",
+    "category": "transport",
+    "summary": "Reaching Sahul from Asia meant a chain of sea crossings between islands, some tens of kilometres wide, by groups large enough to found a population. Madjedbebe in Arnhem Land holds the oldest evidence of people in Australia, about 65,000 years old; some argue for nearer 50,000.",
+    "location": {
+      "place": "Madjedbebe, Arnhem Land, Northern Territory",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -12.5,
+      "lng": 132.89
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "First Australians (ancestors of Aboriginal Australians)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (ancestral Aboriginal Australian)",
+        "heritage": {
+          "place": "Western Arnhem Land",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -12.5,
+          "lng": 132.89,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sibudu-bow-and-arrow",
+    "title": "Bow and arrow",
+    "year": -62000,
+    "yearLabel": "c. 64,000 years ago",
+    "category": "engineering",
+    "summary": "Small quartz points from Sibudu Cave carry impact fractures and traces of glue, blood and bone consistent with use as arrowheads, and a 61,000-year-old bone point there resembles later San arrow points: the oldest evidence of bow hunting, though no bows survive.",
+    "location": {
+      "place": "Sibudu Cave, KwaZulu-Natal",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -29.52,
+      "lng": 31.09
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of KwaZulu-Natal",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Tongati valley, KwaZulu-Natal",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -29.52,
+          "lng": 31.09,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "diepkloof-engraved-eggshell-containers",
+    "title": "Engraved ostrich-eggshell water containers",
+    "year": -58000,
+    "yearLabel": "c. 60,000 years ago",
+    "category": "everyday",
+    "summary": "Hundreds of ostrich-eggshell fragments engraved with repeated hatched and parallel-line motifs, some from shells with a drilled opening, show that people at Diepkloof used decorated eggshells as water flasks about 60,000 years ago, as San peoples did until recently.",
+    "location": {
+      "place": "Diepkloof Rock Shelter, Western Cape",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -32.39,
+      "lng": 18.45
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Middle Stone Age people of the Western Cape",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Middle Stone Age)",
+        "heritage": {
+          "place": "Verlorenvlei, Western Cape",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -32.39,
+          "lng": 18.45,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sulawesi-narrative-cave-painting",
+    "title": "Figurative painting and narrative scene",
+    "year": -49200,
+    "yearLabel": "at least 51,200 years ago",
+    "category": "communication",
+    "summary": "A red painting in Leang Karampuang cave on Sulawesi shows three human-like figures interacting with a wild pig, dated by uranium-series to at least 51,200 years ago: the oldest known figurative art and the earliest known pictorial storytelling.",
+    "location": {
+      "place": "Leang Karampuang, Maros-Pangkep karst, South Sulawesi",
+      "country": "Indonesia",
+      "iso2": "ID",
+      "lat": -4.9,
+      "lng": 119.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo sapiens of Sulawesi",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (early Island Southeast Asian)",
+        "heritage": {
+          "place": "Maros-Pangkep karst, South Sulawesi",
+          "country": "Indonesia",
+          "iso2": "ID",
+          "lat": -4.9,
+          "lng": 119.65,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "denisova-eyed-needle",
+    "title": "Eyed sewing needle",
+    "year": -43000,
+    "yearLabel": "c. 40,000–50,000 years ago",
+    "category": "everyday",
+    "summary": "Bone needles with drilled eyes from Denisova Cave in the Altai are among the earliest known, from layers dated about 40,000–50,000 years ago; whether Denisovans or early modern humans made them is debated. Eyed needles allowed close-fitting, tailored clothing for cold climates.",
+    "location": {
+      "place": "Denisova Cave, Altai Mountains",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 51.4,
+      "lng": 84.68
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Denisovans or early Homo sapiens of the Altai",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Denisovan or Homo sapiens (debated)",
+        "heritage": {
+          "place": "Altai Mountains, southern Siberia",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.4,
+          "lng": 84.68,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "abri-du-maras-cordage",
+    "title": "Three-ply cord",
+    "year": -45000,
+    "yearLabel": "c. 41,000–52,000 years ago",
+    "category": "engineering",
+    "summary": "A 6 mm fragment stuck to a stone tool at Abri du Maras is made of inner-bark fibres twisted into strands and then plied together, the oldest direct evidence of cordage. It shows Neanderthals could make string, and so perhaps bags, mats and nets.",
+    "location": {
+      "place": "Abri du Maras, Ardèche",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.31,
+      "lng": 4.56
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Neanderthals of the Ardèche valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Neanderthal",
+        "heritage": {
+          "place": "Lower Ardèche valley",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.31,
+          "lng": 4.56,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "carpenters-gap-ground-edge-axe",
+    "title": "Ground-edge stone axe",
+    "year": -45000,
+    "yearLabel": "c. 44,000–49,000 years ago",
+    "category": "engineering",
+    "summary": "A basalt flake with a polished surface from Carpenter's Gap 1 in the Kimberley comes from the oldest known ground-edge axe, made 44,000–49,000 years ago; fragments from Madjedbebe may be older still. Elsewhere, edge-ground axes became common only with farming.",
+    "location": {
+      "place": "Carpenter's Gap 1, Windjana Gorge, Kimberley",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -17.42,
+      "lng": 124.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aboriginal Australians of the Kimberley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Aboriginal Australian (Pleistocene)",
+        "heritage": {
+          "place": "Napier Range, west Kimberley",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -17.42,
+          "lng": 124.97,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lebombo-bone-tally",
+    "title": "Notched tally stick (Lebombo bone)",
+    "year": -41000,
+    "yearLabel": "c. 43,000 years ago",
+    "category": "mathematics",
+    "summary": "A baboon fibula from Border Cave with 29 deliberate notches, about 43,000–44,000 years old, is among the oldest known tally sticks, possibly used to keep count. Notched sticks were still used for counting and calendars by San peoples in recent times.",
+    "location": {
+      "place": "Border Cave, Lebombo Mountains",
+      "country": "South Africa",
+      "iso2": "ZA",
+      "lat": -27.02,
+      "lng": 31.99
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Later Stone Age people of the Lebombo Mountains",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (early Later Stone Age)",
+        "heritage": {
+          "place": "Lebombo Mountains, KwaZulu-Natal",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -27.02,
+          "lng": 31.99,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jerimalai-deep-sea-fishing",
+    "title": "Deep-sea fishing",
+    "year": -40000,
+    "yearLabel": "c. 42,000 years ago",
+    "category": "agriculture",
+    "summary": "Bones of tuna and other open-ocean fish at Jerimalai rock shelter in East Timor show people catching fast pelagic fish by about 42,000 years ago, implying boats and skilled fishing techniques. The site also yielded a shell fishhook about 23,000–16,000 years old.",
+    "location": {
+      "place": "Jerimalai, Tutuala",
+      "country": "Timor-Leste",
+      "iso2": "TL",
+      "lat": -8.39,
+      "lng": 127.25
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Homo sapiens of Timor",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (early Island Southeast Asian)",
+        "heritage": {
+          "place": "Eastern Timor",
+          "country": "Timor-Leste",
+          "iso2": "TL",
+          "lat": -8.39,
+          "lng": 127.25,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "swabian-jura-bone-flutes",
+    "title": "Bone and ivory flutes",
+    "year": -40000,
+    "yearLabel": "c. 42,000 years ago",
+    "category": "everyday",
+    "summary": "Flutes made from a griffon-vulture wing bone, swan bones and mammoth ivory, from Hohle Fels and Geissenklösterle caves in the Swabian Jura, are the oldest known musical instruments, about 40,000–43,000 years old.",
+    "location": {
+      "place": "Hohle Fels and Geissenklösterle, Swabian Jura",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.38,
+      "lng": 9.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aurignacian people of the Swabian Jura",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Aurignacian)",
+        "heritage": {
+          "place": "Ach and Lone valleys, Swabian Jura",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.38,
+          "lng": 9.75,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lowenmensch-figurative-sculpture",
+    "title": "Figurative sculpture (Löwenmensch)",
+    "year": -38000,
+    "yearLabel": "c. 40,000 years ago",
+    "category": "everyday",
+    "summary": "The Lion-man of Hohlenstein-Stadel, a 31 cm figure with a cave lion's head on an upright human body carved from mammoth ivory, is one of the oldest known figurative sculptures; the Venus of Hohle Fels, from the same region, is of similar age.",
+    "location": {
+      "place": "Hohlenstein-Stadel, Lone valley",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.55,
+      "lng": 10.17
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aurignacian people of the Swabian Jura",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Aurignacian)",
+        "heritage": {
+          "place": "Ach and Lone valleys, Swabian Jura",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.55,
+          "lng": 10.17,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chauvet-cave-paintings",
+    "title": "Cave painting (Chauvet Cave)",
+    "year": -34000,
+    "yearLabel": "c. 36,000 years ago",
+    "category": "communication",
+    "summary": "Hundreds of charcoal and ochre images of lions, rhinos, horses and mammoths in Chauvet Cave, using shading and scraped outlines for depth, were made mostly about 37,000–33,500 years ago: the oldest well-dated sophisticated cave paintings in Europe.",
+    "location": {
+      "place": "Chauvet-Pont d'Arc Cave, Ardèche",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.39,
+      "lng": 4.42
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Aurignacian people of the Ardèche",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Aurignacian)",
+        "heritage": {
+          "place": "Ardèche gorges, south-east France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 44.39,
+          "lng": 4.42,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dzudzuana-spun-dyed-fibres",
+    "title": "Spun and dyed plant fibres",
+    "year": -31500,
+    "yearLabel": "c. 36,000–31,000 years ago",
+    "category": "engineering",
+    "summary": "Microscopic wild flax fibres from Dzudzuana Cave in Georgia were spun, knotted and in some cases dyed black, grey, turquoise or pink, showing Upper Palaeolithic people making thread, and probably cords or cloth, more than 30,000 years ago.",
+    "location": {
+      "place": "Dzudzuana Cave, Imereti",
+      "country": "Georgia",
+      "iso2": "GE",
+      "lat": 42.28,
+      "lng": 43.3
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Upper Palaeolithic people of the Caucasus",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic)",
+        "heritage": {
+          "place": "Imereti, western Georgia",
+          "country": "Georgia",
+          "iso2": "GE",
+          "lat": 42.28,
+          "lng": 43.3,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dolni-vestonice-fired-clay-figurines",
+    "title": "Fired-clay figurines",
+    "year": -29000,
+    "yearLabel": "c. 31,000–27,000 years ago",
+    "category": "engineering",
+    "summary": "At Dolní Věstonice and Pavlov, Gravettian people modelled clay into animals and the Venus of Dolní Věstonice and fired them in hearths: the oldest known ceramics, made long before pottery vessels. Clay impressions there also preserve woven textiles and nets.",
+    "location": {
+      "place": "Dolní Věstonice, South Moravia",
+      "country": "Czechia",
+      "iso2": "CZ",
+      "lat": 48.88,
+      "lng": 16.65
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Gravettian people of Moravia",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Homo sapiens (Upper Palaeolithic, Gravettian)",
+        "heritage": {
+          "place": "Pavlov Hills, South Moravia",
+          "country": "Czechia",
+          "iso2": "CZ",
+          "lat": 48.88,
+          "lng": 16.65,
+          "precision": "region"
+        }
+      }
+    ]
+  }
+]

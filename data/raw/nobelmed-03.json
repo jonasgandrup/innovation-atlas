@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "mhc-restriction",
+    "title": "MHC restriction of T cells",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "medicine",
+    "summary": "Doherty and Zinkernagel found that killer T cells recognise virus-infected cells only when the viral antigen is presented together with the body's own MHC molecules, explaining how the immune system spots infected cells.",
+    "location": {
+      "place": "John Curtin School of Medical Research, Canberra",
+      "country": "Australia",
+      "iso2": "AU",
+      "lat": -35.28,
+      "lng": 149.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Peter C. Doherty",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Brisbane",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -27.47,
+          "lng": 153.03
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Rolf M. Zinkernagel",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Riehen",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.58,
+          "lng": 7.65
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Riehen",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.58,
+          "lng": 7.65,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1996,
+        "laureates": [
+          "Peter C. Doherty",
+          "Rolf M. Zinkernagel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prions",
+    "title": "Prions",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "medicine",
+    "summary": "Prusiner proposed that scrapie and related brain diseases are caused by prions, infectious agents made of misfolded protein with no genetic material, a heretical idea later confirmed for BSE and Creutzfeldt–Jakob disease.",
+    "location": {
+      "place": "University of California, San Francisco",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.76,
+      "lng": -122.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Stanley B. Prusiner",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Des Moines, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.59,
+          "lng": -93.62
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1997,
+        "laureates": [
+          "Stanley B. Prusiner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nitric-oxide-signalling",
+    "title": "Nitric oxide as a signalling molecule",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "medicine",
+    "summary": "Furchgott showed that blood vessels relax only if their lining releases a signal; Ignarro, among others, identified it as the gas nitric oxide, and Murad had shown that nitric oxide activates the enzyme that relaxes smooth muscle.",
+    "location": {
+      "place": "SUNY Downstate Medical Center, Brooklyn",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.66,
+      "lng": -73.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert F. Furchgott",
+        "born": 1916,
+        "died": 2009,
+        "birthplace": {
+          "place": "Charleston, South Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.78,
+          "lng": -79.93
+        },
+        "ethnicity": "Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Louis J. Ignarro",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Italian-American",
+        "heritage": {
+          "place": "Torre del Greco, near Naples",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 40.79,
+          "lng": 14.37,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Italian immigrants: his father came from Torre del Greco near Naples, his mother from Sicily."
+      },
+      {
+        "name": "Ferid Murad",
+        "born": 1936,
+        "died": 2023,
+        "birthplace": {
+          "place": "Whiting, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.68,
+          "lng": -87.49
+        },
+        "ethnicity": "Albanian-American",
+        "heritage": {
+          "place": "Gostivar",
+          "country": "North Macedonia",
+          "iso2": "MK",
+          "lat": 41.8,
+          "lng": 20.91,
+          "precision": "city"
+        },
+        "heritageNote": "Father was an ethnic Albanian immigrant from Gostivar (now North Macedonia); mother American-born."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1998,
+        "laureates": [
+          "Robert F. Furchgott",
+          "Louis J. Ignarro",
+          "Ferid Murad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "signal-hypothesis",
+    "title": "Signal hypothesis for protein targeting",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "biology",
+    "summary": "Blobel showed that newly made proteins carry built-in address tags, short signal sequences that guide them across membranes to the right place in the cell, a mechanism found in all living things.",
+    "location": {
+      "place": "Rockefeller University, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Günter Blobel",
+        "born": 1936,
+        "died": 2018,
+        "birthplace": {
+          "place": "Waltersdorf (now Niegosławice), Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.59,
+          "lng": 15.71
+        },
+        "ethnicity": "German (Silesian)",
+        "heritage": {
+          "place": "Waltersdorf (now Niegosławice), Silesia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.59,
+          "lng": 15.71,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Lower Silesia, now in Poland; the family fled west in 1945."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1999,
+        "laureates": [
+          "Günter Blobel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dopamine-neurotransmitter",
+    "title": "Dopamine as a neurotransmitter",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Carlsson showed that dopamine is a brain transmitter in its own right: animals drained of it by the drug reserpine became immobile and recovered on L-DOPA. This led to L-DOPA treatment for Parkinson's disease.",
+    "location": {
+      "place": "Lund University",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 55.7,
+      "lng": 13.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arvid Carlsson",
+        "born": 1923,
+        "died": 2018,
+        "birthplace": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2000,
+        "laureates": [
+          "Arvid Carlsson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slow-synaptic-transmission",
+    "title": "Slow synaptic signalling through protein phosphorylation",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "biology",
+    "summary": "Greengard showed that dopamine and other transmitters act on brain cells through second messengers such as cyclic AMP, which switch on kinases that phosphorylate proteins, a slow form of synaptic signalling.",
+    "location": {
+      "place": "Yale University, New Haven, Connecticut",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.31,
+      "lng": -72.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Greengard",
+        "born": 1925,
+        "died": 2019,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2000,
+        "laureates": [
+          "Paul Greengard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aplysia-memory",
+    "title": "Molecular basis of memory (Aplysia)",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "biology",
+    "summary": "Studying the sea slug Aplysia, Kandel showed that learning changes the strength of synapses: short-term memory involves protein phosphorylation, while long-term memory needs new proteins and new synaptic connections.",
+    "location": {
+      "place": "New York University",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.74,
+      "lng": -73.97
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eric Kandel",
+        "born": 1929,
+        "died": null,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Vienna to a Jewish family from Galicia; fled to the US in 1939."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2000,
+        "laureates": [
+          "Eric Kandel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cell-division-cycle-genes",
+    "title": "Cell division cycle (cdc) genes",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "biology",
+    "summary": "Screening temperature-sensitive mutants of baker's yeast, Hartwell found genes that control each step of the cell cycle, including the START control point, and introduced the idea of checkpoints that guard against errors.",
+    "location": {
+      "place": "University of Washington, Seattle",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.65,
+      "lng": -122.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leland H. Hartwell",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2001,
+        "laureates": [
+          "Leland H. Hartwell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cdc2-cyclin-dependent-kinase",
+    "title": "Cyclin-dependent kinase (cdc2)",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "biology",
+    "summary": "Working with fission yeast, Nurse identified cdc2, a master gene for the step into cell division, and in 1987 found its human counterpart, CDK1, showing that the cell-cycle engine is shared from yeast to humans.",
+    "location": {
+      "place": "University of Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Nurse",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Norwich, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Norwich, Norfolk",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.63,
+          "lng": 1.3,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2001,
+        "laureates": [
+          "Paul Nurse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cyclins",
+    "title": "Cyclins",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "biology",
+    "summary": "In sea-urchin eggs at Woods Hole, Hunt discovered proteins that build up during each cell cycle and are destroyed at division, naming them cyclins; they bind and control the cyclin-dependent kinases.",
+    "location": {
+      "place": "Marine Biological Laboratory, Woods Hole, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.53,
+      "lng": -70.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tim Hunt",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Neston, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.29,
+          "lng": -3.06
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Neston, Cheshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.29,
+          "lng": -3.06,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2001,
+        "laureates": [
+          "Tim Hunt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c-elegans-cell-lineage",
+    "title": "C. elegans as a model organism and its cell lineage",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "biology",
+    "summary": "Brenner made the tiny worm C. elegans a model for genetics and development, and Sulston traced the origin of every one of its cells, finding that particular cells are always programmed to die.",
+    "location": {
+      "place": "MRC Laboratory of Molecular Biology, Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.18,
+      "lng": 0.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sydney Brenner",
+        "born": 1927,
+        "died": 2019,
+        "birthplace": {
+          "place": "Germiston",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -26.22,
+          "lng": 28.17
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Born in South Africa to a Jewish father from Lithuania and mother from Latvia."
+      },
+      {
+        "name": "John Sulston",
+        "born": 1942,
+        "died": 2018,
+        "birthplace": {
+          "place": "Fulmer, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.56
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Fulmer, Buckinghamshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.56,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2002,
+        "laureates": [
+          "Sydney Brenner",
+          "John Sulston"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "programmed-cell-death-genes",
+    "title": "Genes for programmed cell death",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "biology",
+    "summary": "Horvitz identified the first 'death genes' in C. elegans, ced-3 and ced-4, and later a gene that protects cells, showing that cell suicide (apoptosis) is genetically controlled; humans have related genes.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "H. Robert Horvitz",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Shchedrin",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 52.88,
+          "lng": 29.55,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal family came from the Jewish village of Shchedrin, now in Belarus."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2002,
+        "laureates": [
+          "H. Robert Horvitz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gene-targeting-mice",
+    "title": "Gene targeting and knockout mice",
+    "year": 1987,
+    "yearLabel": "1987",
+    "category": "biology",
+    "summary": "Capecchi and Smithies showed that genes can be precisely altered by homologous recombination; combined with Evans's embryonic stem cells, this produced 'knockout' mice with chosen genes switched off, a basic tool of biomedicine.",
+    "location": {
+      "place": "University of Utah, Salt Lake City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -111.84
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mario Capecchi",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Verona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.44,
+          "lng": 10.99
+        },
+        "ethnicity": "Italian-American",
+        "heritage": {
+          "place": "Verona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.44,
+          "lng": 10.99,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Verona to an Italian father and an American mother; moved to the US after the Second World War."
+      },
+      {
+        "name": "Martin Evans",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Stroud, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -2.22
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Stroud, Gloucestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.75,
+          "lng": -2.22,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Oliver Smithies",
+        "born": 1925,
+        "died": 2017,
+        "birthplace": {
+          "place": "Halifax, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Halifax, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2007,
+        "laureates": [
+          "Mario Capecchi",
+          "Martin Evans",
+          "Oliver Smithies"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toll-like-receptors",
+    "title": "Toll-like receptors in innate immunity",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "medicine",
+    "summary": "Hoffmann's team found that fruit flies lacking the gene Toll die of fungal infection, and Beutler showed that mice resist bacterial toxin when they lack the related receptor TLR4: sensors that trigger the body's first-line defence.",
+    "location": {
+      "place": "Institute of Molecular and Cellular Biology, Strasbourg",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Bruce A. Beutler",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        },
+        "heritageNote": "Father, the haematologist Ernest Beutler, was born in Berlin and fled Nazi Germany as a child."
+      },
+      {
+        "name": "Jules A. Hoffmann",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Echternach",
+          "country": "Luxembourg",
+          "iso2": "LU",
+          "lat": 49.81,
+          "lng": 6.42
+        },
+        "ethnicity": "Luxembourgish",
+        "heritage": {
+          "place": "Echternach",
+          "country": "Luxembourg",
+          "iso2": "LU",
+          "lat": 49.81,
+          "lng": 6.42,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2011,
+        "laureates": [
+          "Bruce A. Beutler",
+          "Jules A. Hoffmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dendritic-cells",
+    "title": "Dendritic cells",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "medicine",
+    "summary": "Steinman and Zanvil Cohn discovered dendritic cells, which capture invaders and activate T cells to start adaptive immune responses. Steinman died three days before his Nobel Prize was announced.",
+    "location": {
+      "place": "Rockefeller University, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ralph M. Steinman",
+        "born": 1943,
+        "died": 2011,
+        "birthplace": {
+          "place": "Montreal, Quebec",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.57
+        },
+        "ethnicity": "Ashkenazi Jewish (Canadian)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2011,
+        "laureates": [
+          "Ralph M. Steinman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sec-genes-vesicle-traffic",
+    "title": "Genes controlling vesicle traffic (sec genes)",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "biology",
+    "summary": "Schekman screened yeast for mutants that pile up proteins meant for secretion, finding a set of sec genes that control each step in the transport of proteins by vesicles from the endoplasmic reticulum to the cell surface.",
+    "location": {
+      "place": "University of California, Berkeley",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Randy W. Schekman",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "St. Paul, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.95,
+          "lng": -93.09
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2013,
+        "laureates": [
+          "Randy W. Schekman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snare-vesicle-fusion",
+    "title": "SNARE proteins and vesicle fusion",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "biology",
+    "summary": "Rothman found the protein machinery, including NSF, SNAPs and SNAREs, that lets transport vesicles dock and fuse with the correct membrane, with matching SNAREs on vesicle and target zipping together.",
+    "location": {
+      "place": "Memorial Sloan Kettering Cancer Center, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James E. Rothman",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Haverhill, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.78,
+          "lng": -71.08
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2013,
+        "laureates": [
+          "James E. Rothman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "synaptotagmin-calcium-sensor",
+    "title": "Calcium sensor for synaptic vesicle release",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "biology",
+    "summary": "Südhof worked out how nerve cells release transmitters within a millisecond of a calcium signal, identifying synaptotagmin as the calcium sensor that triggers synaptic vesicles to fuse with the cell membrane.",
+    "location": {
+      "place": "University of Texas Southwestern Medical Center, Dallas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.81,
+      "lng": -96.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas C. Südhof",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.53,
+          "lng": 9.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.53,
+          "lng": 9.93,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2013,
+        "laureates": [
+          "Thomas C. Südhof"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circadian-clock-genes",
+    "title": "Molecular circadian clock (period gene)",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "biology",
+    "summary": "Hall and Rosbash at Brandeis and Young at Rockefeller cloned the fruit-fly period gene and showed that its protein builds up at night and shuts down its own gene, a feedback loop that keeps a roughly 24-hour clock.",
+    "location": {
+      "place": "Brandeis University, Waltham, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jeffrey C. Hall",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Michael Rosbash",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Kansas City, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -94.58
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Parents were Jewish refugees who fled Nazi Germany in 1938."
+      },
+      {
+        "name": "Michael W. Young",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Miami, Florida",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 25.76,
+          "lng": -80.19
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2017,
+        "laureates": [
+          "Jeffrey C. Hall",
+          "Michael Rosbash",
+          "Michael W. Young"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hif-oxygen-sensing",
+    "title": "How cells sense oxygen (HIF)",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "medicine",
+    "summary": "Semenza identified HIF-1, a protein that switches on genes such as erythropoietin when oxygen is low; Ratcliffe and Kaelin showed how oxygen marks HIF for destruction through the VHL protein, guiding anaemia and cancer drugs.",
+    "location": {
+      "place": "Johns Hopkins University, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "William G. Kaelin Jr.",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Peter J. Ratcliffe",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Morecambe, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.07,
+          "lng": -2.86
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Morecambe, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.07,
+          "lng": -2.86,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Gregg L. Semenza",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Italy",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.87,
+          "lng": 12.57,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2019,
+        "laureates": [
+          "William G. Kaelin Jr.",
+          "Peter J. Ratcliffe",
+          "Gregg L. Semenza"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hepatitis-c-virus",
+    "title": "Hepatitis C virus",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "medicine",
+    "summary": "Alter showed that much hepatitis after blood transfusion came from an unknown virus; in 1989 Houghton's team at Chiron cloned its genome, and Rice later proved the virus alone causes the disease, enabling blood screening and cures.",
+    "location": {
+      "place": "Chiron Corporation, Emeryville, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.83,
+      "lng": -122.29
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Harvey J. Alter",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Michael Houghton",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "United Kingdom (town not documented)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54,
+          "lng": -2
+        },
+        "ethnicity": "British",
+        "heritage": {
+          "place": "Great Britain",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54,
+          "lng": -2,
+          "precision": "country"
+        },
+        "heritageNote": "British-born; his town of birth is not documented in available sources."
+      },
+      {
+        "name": "Charles M. Rice",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Sacramento, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.58,
+          "lng": -121.49
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2020,
+        "laureates": [
+          "Harvey J. Alter",
+          "Michael Houghton",
+          "Charles M. Rice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trpv1-heat-receptor",
+    "title": "TRPV1 heat and capsaicin receptor",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "biology",
+    "summary": "Julius's lab searched a library of DNA for the gene that makes cells respond to capsaicin, the hot compound in chilli peppers, and found TRPV1, an ion channel switched on by painful heat.",
+    "location": {
+      "place": "University of California, San Francisco",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.76,
+      "lng": -122.46
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Julius",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Brighton Beach, Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.58,
+          "lng": -73.96
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2021,
+        "laureates": [
+          "David Julius"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "microrna",
+    "title": "MicroRNA",
+    "year": 1993,
+    "yearLabel": "1993",
+    "category": "biology",
+    "summary": "Ambros found that the worm gene lin-4 makes not a protein but a tiny RNA, and Ruvkun showed that it silences the gene lin-14 by pairing with its messenger RNA, revealing microRNAs, a whole layer of gene control in animals and plants.",
+    "location": {
+      "place": "Harvard University and Massachusetts General Hospital, Boston area",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.08
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Victor Ambros",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Hanover, New Hampshire",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.7,
+          "lng": -72.29
+        },
+        "ethnicity": "American (Polish father)",
+        "heritage": {
+          "place": "Vilnius region (then Poland)",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.69,
+          "lng": 25.28,
+          "precision": "region"
+        },
+        "heritageNote": "Father Longin Ambros, a Pole from the Vilnius region, emigrated to the US after wartime forced labour in Germany."
+      },
+      {
+        "name": "Gary Ruvkun",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Berkeley, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.87,
+          "lng": -122.27
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2024,
+        "laureates": [
+          "Victor Ambros",
+          "Gary Ruvkun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regulatory-t-cells",
+    "title": "Regulatory T cells and peripheral immune tolerance",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "medicine",
+    "summary": "Sakaguchi identified regulatory T cells carrying CD25 that stop other immune cells attacking the body; in 2001 Brunkow and Ramsdell found that mutations in the Foxp3 gene cause fatal autoimmunity, and Foxp3 proved to control these cells.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Shimon Sakaguchi",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Nagahama, Shiga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.38,
+          "lng": 136.27
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Nagahama, Shiga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.38,
+          "lng": 136.27,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Mary E. Brunkow",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "Portland, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Fred Ramsdell",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Elmhurst, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.9,
+          "lng": -87.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 2025,
+        "laureates": [
+          "Mary E. Brunkow",
+          "Fred Ramsdell",
+          "Shimon Sakaguchi"
+        ]
+      }
+    ]
+  }
+]

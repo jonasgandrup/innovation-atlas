@@ -1,0 +1,434 @@
+[
+  {
+    "id": "sato-hyperfunctions",
+    "title": "Hyperfunctions",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "mathematics",
+    "summary": "Mikio Sato introduced hyperfunctions, generalised functions defined as boundary values of holomorphic functions, and launched the Japanese school of algebraic analysis that led to the theory of D-modules.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mikio Sato",
+        "born": 1928,
+        "died": 2023,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.69,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "erdos-renyi-random-graphs",
+    "title": "Erdős–Rényi random graphs",
+    "year": 1959,
+    "yearLabel": "1959–60",
+    "category": "mathematics",
+    "summary": "Paul Erdős and Alfréd Rényi founded the theory of random graphs, showing that properties such as connectivity appear abruptly as edges are added at random, including the sudden emergence of a giant component.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Paul Erdős",
+        "born": 1913,
+        "died": 1996,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest."
+      },
+      {
+        "name": "Alfréd Rényi",
+        "born": 1921,
+        "died": 1970,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest."
+      }
+    ]
+  },
+  {
+    "id": "lorenz-chaos-butterfly-effect",
+    "title": "Deterministic chaos in a weather model (Lorenz attractor)",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "mathematics",
+    "summary": "Edward Lorenz found that a simple deterministic model of convection never settles into a repeating pattern and is extremely sensitive to initial conditions, the 'butterfly effect' that made chaos theory widely known.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward Lorenz",
+        "born": 1917,
+        "died": 2008,
+        "birthplace": {
+          "place": "West Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "narasimhan-seshadri-theorem",
+    "title": "Narasimhan–Seshadri theorem",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "mathematics",
+    "summary": "M. S. Narasimhan and C. S. Seshadri proved that stable vector bundles on a compact Riemann surface correspond to irreducible unitary representations of its fundamental group, a cornerstone of moduli theory.",
+    "location": {
+      "place": "Tata Institute of Fundamental Research, Bombay (now Mumbai)",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 18.91,
+      "lng": 72.81
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "M. S. Narasimhan",
+        "born": 1932,
+        "died": 2021,
+        "birthplace": null,
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Tamil Nadu",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 11.13,
+          "lng": 78.66,
+          "precision": "region"
+        },
+        "heritageNote": "Born in a village in Tamil Nadu."
+      },
+      {
+        "name": "C. S. Seshadri",
+        "born": 1932,
+        "died": 2020,
+        "birthplace": {
+          "place": "Kanchipuram",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 12.83,
+          "lng": 79.7
+        },
+        "ethnicity": "Tamil",
+        "heritage": {
+          "place": "Kanchipuram",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 12.83,
+          "lng": 79.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "harish-chandra-discrete-series",
+    "title": "Harmonic analysis on semisimple Lie groups",
+    "year": 1966,
+    "yearLabel": "1965–66",
+    "category": "mathematics",
+    "summary": "Harish-Chandra constructed the discrete series representations of semisimple Lie groups and developed their harmonic analysis, culminating in the Plancherel formula; his work is a foundation of the Langlands program.",
+    "location": {
+      "place": "Institute for Advanced Study, Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.33,
+      "lng": -74.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harish-Chandra",
+        "born": 1923,
+        "died": 1983,
+        "birthplace": {
+          "place": "Kanpur",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 26.45,
+          "lng": 80.33
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Kanpur",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 26.45,
+          "lng": 80.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "game-of-life",
+    "title": "Conway's Game of Life",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "mathematics",
+    "summary": "John Horton Conway devised the Game of Life, a cellular automaton whose few simple rules produce complex and even computation-universal behaviour; popularised by Martin Gardner, it inspired research on emergence.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Horton Conway",
+        "born": 1937,
+        "died": 2020,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "penrose-tiling",
+    "title": "Penrose tilings",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "mathematics",
+    "summary": "Roger Penrose found small sets of tiles that can cover the plane but only in patterns that never repeat, with fivefold symmetry; such aperiodic order was later found in real quasicrystals.",
+    "location": {
+      "place": "Oxford",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.75,
+      "lng": -1.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roger Penrose",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Colchester, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Colchester, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "feigenbaum-constants",
+    "title": "Feigenbaum constants (universality in chaos)",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "mathematics",
+    "summary": "Mitchell Feigenbaum discovered that period-doubling cascades leading to chaos share universal constants, such as δ ≈ 4.669, explaining why very different systems approach chaos in the same way.",
+    "location": {
+      "place": "Los Alamos, New Mexico",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.88,
+      "lng": -106.3
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Mitchell Feigenbaum",
+        "born": 1944,
+        "died": 2019,
+        "birthplace": {
+          "place": "Philadelphia, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Polish and Ukrainian Jewish immigrants; the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ]
+  },
+  {
+    "id": "symplectic-algorithms-feng-kang",
+    "title": "Symplectic algorithms for Hamiltonian systems",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "mathematics",
+    "summary": "Feng Kang proposed difference schemes that preserve the symplectic structure of Hamiltonian systems, founding structure-preserving numerical integration; in 1965 he had independently developed the finite element method in China.",
+    "location": {
+      "place": "Computing Center, Chinese Academy of Sciences, Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.99,
+      "lng": 116.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Feng Kang",
+        "born": 1920,
+        "died": 1993,
+        "birthplace": {
+          "place": "Nanjing",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.06,
+          "lng": 118.8
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Nanjing",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 32.06,
+          "lng": 118.8,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kepler-conjecture-proof",
+    "title": "Proof of the Kepler conjecture",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "mathematics",
+    "summary": "Thomas Hales, with Samuel Ferguson, proved Kepler's 1611 conjecture that no packing of equal spheres is denser than the familiar cannonball stacking, a computer-assisted proof formally verified in 2014.",
+    "location": {
+      "place": "University of Michigan, Ann Arbor",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Hales",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "San Antonio, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 29.42,
+          "lng": -98.49
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  }
+]

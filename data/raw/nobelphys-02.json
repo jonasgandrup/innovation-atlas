@@ -1,0 +1,1618 @@
+[
+  {
+    "id": "superfluidity",
+    "title": "Superfluidity of liquid helium",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "physics",
+    "summary": "Kapitsa found that helium cooled below 2.17 K flows through narrow gaps with no measurable viscosity; John Allen and Don Misener in Cambridge independently reported the same effect.",
+    "location": {
+      "place": "Moscow (Institute for Physical Problems)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.7,
+      "lng": 37.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pyotr Kapitsa",
+        "born": 1894,
+        "died": 1984,
+        "birthplace": {
+          "place": "Kronstadt",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.99,
+          "lng": 29.77
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kronstadt",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 59.99,
+          "lng": 29.77,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1978,
+        "laureates": [
+          "Pyotr Kapitsa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "molecular-beam-magnetic-resonance",
+    "title": "Molecular-beam magnetic resonance",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "physics",
+    "summary": "Rabi passed a beam of molecules through magnetic fields and flipped the nuclear spins with radio waves at a sharp resonance, measuring nuclear magnetic moments precisely; it led to NMR, MRI and atomic clocks.",
+    "location": {
+      "place": "New York City (Columbia University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Isidor Isaac Rabi",
+        "born": 1898,
+        "died": 1988,
+        "birthplace": {
+          "place": "Rymanów, Galicia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 49.58,
+          "lng": 21.87
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Rymanów, Galicia",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 49.58,
+          "lng": 21.87,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Galicia (then Austria-Hungary, now Poland); brought to New York as an infant."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1944,
+        "laureates": [
+          "Isidor Isaac Rabi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stellar-energy-fusion-cycles",
+    "title": "Nuclear fusion as the energy source of stars",
+    "year": 1938,
+    "yearLabel": "1938",
+    "category": "astronomy",
+    "summary": "Bethe worked out the nuclear reactions that power stars: the proton–proton chain (with Charles Critchfield) and the carbon–nitrogen–oxygen cycle, also found by Carl Friedrich von Weizsäcker.",
+    "location": {
+      "place": "Ithaca, New York (Cornell University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Bethe",
+        "born": 1906,
+        "died": 2005,
+        "birthplace": {
+          "place": "Strasbourg (then Germany)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.57,
+          "lng": 7.75
+        },
+        "ethnicity": "German (Jewish maternal ancestry)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Strasbourg, then Germany, to a Protestant father and a mother of Jewish descent; emigrated in 1933."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1967,
+        "laureates": [
+          "Hans Bethe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "landau-superfluidity-theory",
+    "title": "Theory of superfluid helium",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "physics",
+    "summary": "Landau explained superfluidity by treating liquid helium as a quantum fluid whose excitations (phonons and rotons) cannot slow a slow flow; the theory became a model for condensed-matter physics.",
+    "location": {
+      "place": "Moscow (Institute for Physical Problems)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.7,
+      "lng": 37.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lev Landau",
+        "born": 1908,
+        "died": 1968,
+        "birthplace": {
+          "place": "Baku",
+          "country": "Azerbaijan",
+          "iso2": "AZ",
+          "lat": 40.41,
+          "lng": 49.87
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Baku",
+          "country": "Azerbaijan",
+          "iso2": "AZ",
+          "lat": 40.41,
+          "lng": 49.87,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Baku (then Russian Empire, now Azerbaijan); worked in Kharkiv and Moscow."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1962,
+        "laureates": [
+          "Lev Landau"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alfven-waves-magnetohydrodynamics",
+    "title": "Magnetohydrodynamics and Alfvén waves",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "physics",
+    "summary": "Alfvén showed that electrically conducting fluids and magnetic fields move together and predicted waves travelling along magnetic field lines, founding magnetohydrodynamics, the physics of plasmas in stars and space.",
+    "location": {
+      "place": "Stockholm (Royal Institute of Technology)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.07
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hannes Alfvén",
+        "born": 1908,
+        "died": 1995,
+        "birthplace": {
+          "place": "Norrköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.59,
+          "lng": 16.18
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Norrköping",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 58.59,
+          "lng": 16.18,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1970,
+        "laureates": [
+          "Hannes Alfvén"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neutron-diffraction",
+    "title": "Neutron diffraction",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "physics",
+    "summary": "Shull and Ernest Wollan used neutrons from a wartime reactor to determine where atoms sit in crystals, including hydrogen atoms and magnetic moments that X-rays cannot easily see.",
+    "location": {
+      "place": "Oak Ridge, Tennessee (Clinton Laboratories)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 35.93,
+      "lng": -84.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Clifford G. Shull",
+        "born": 1915,
+        "died": 2001,
+        "birthplace": {
+          "place": "Pittsburgh",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.44,
+          "lng": -80
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1994,
+        "laureates": [
+          "Clifford G. Shull"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nuclear-magnetic-resonance",
+    "title": "Nuclear magnetic resonance in matter",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "physics",
+    "summary": "Purcell's group at Harvard and Bloch's at Stanford independently detected radio-frequency resonance of atomic nuclei in ordinary solids and liquids, the basis of NMR spectroscopy and MRI.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Felix Bloch",
+        "born": 1905,
+        "died": 1983,
+        "birthplace": {
+          "place": "Zurich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54
+        },
+        "ethnicity": "Swiss Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Zurich",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.37,
+          "lng": 8.54,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Zurich; emigrated to the United States in 1934."
+      },
+      {
+        "name": "Edward Mills Purcell",
+        "born": 1912,
+        "died": 1997,
+        "birthplace": {
+          "place": "Taylorville, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.55,
+          "lng": -89.29
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1952,
+        "laureates": [
+          "Felix Bloch",
+          "Edward Mills Purcell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electron-anomalous-magnetic-moment",
+    "title": "Anomalous magnetic moment of the electron",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "physics",
+    "summary": "Kusch and Henry Foley measured the electron's magnetic moment and found it slightly larger than Dirac's theory predicted, a result soon explained by quantum electrodynamics.",
+    "location": {
+      "place": "New York City (Columbia University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Polykarp Kusch",
+        "born": 1911,
+        "died": 1993,
+        "birthplace": {
+          "place": "Blankenburg (Harz)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.79,
+          "lng": 10.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Blankenburg (Harz)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.79,
+          "lng": 10.96,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Germany; brought to the United States as an infant in 1912."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1955,
+        "laureates": [
+          "Polykarp Kusch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lamb-shift",
+    "title": "Lamb shift",
+    "year": 1947,
+    "yearLabel": "1947",
+    "category": "physics",
+    "summary": "Lamb and his student Robert Retherford found a tiny energy difference between two hydrogen levels that Dirac's theory said should be equal; explaining it drove the development of modern quantum electrodynamics.",
+    "location": {
+      "place": "New York City (Columbia University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Willis Lamb",
+        "born": 1913,
+        "died": 2008,
+        "birthplace": {
+          "place": "Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1955,
+        "laureates": [
+          "Willis Lamb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ramsey-separated-oscillatory-fields",
+    "title": "Separated oscillatory fields method",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "physics",
+    "summary": "Ramsey improved Rabi's resonance method by probing atoms with two separate radio pulses, giving much sharper resonances; the technique underlies caesium atomic clocks and his hydrogen maser.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Norman F. Ramsey",
+        "born": 1915,
+        "died": 2011,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1989,
+        "laureates": [
+          "Norman F. Ramsey"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ginzburg-landau-theory",
+    "title": "Ginzburg–Landau theory of superconductivity",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "physics",
+    "summary": "Ginzburg and Landau described superconductors with a single wave-like order parameter, a phenomenological theory that later proved equivalent to BCS theory near the transition and underpins work on vortices.",
+    "location": {
+      "place": "Moscow (Lebedev Physical Institute)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.7,
+      "lng": 37.58
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Vitaly Ginzburg",
+        "born": 1916,
+        "died": 2009,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Moscow."
+      },
+      {
+        "name": "Lev Landau",
+        "born": 1908,
+        "died": 1968,
+        "birthplace": {
+          "place": "Baku",
+          "country": "Azerbaijan",
+          "iso2": "AZ",
+          "lat": 40.41,
+          "lng": 49.87
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Baku",
+          "country": "Azerbaijan",
+          "iso2": "AZ",
+          "lat": 40.41,
+          "lng": 49.87,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Baku (then Russian Empire, now Azerbaijan); worked in Kharkiv and Moscow."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2003,
+        "laureates": [
+          "Vitaly Ginzburg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "optical-pumping",
+    "title": "Optical pumping",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "physics",
+    "summary": "Kastler, with Jean Brossel, showed how polarised light can push atoms into chosen quantum states, allowing radio-frequency resonances to be detected optically; it led to atomic magnetometers, clocks and lasers.",
+    "location": {
+      "place": "Paris (École normale supérieure)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Kastler",
+        "born": 1902,
+        "died": 1984,
+        "birthplace": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21
+        },
+        "ethnicity": "French (Alsatian)",
+        "heritage": {
+          "place": "Guebwiller, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.91,
+          "lng": 7.21,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1966,
+        "laureates": [
+          "Alfred Kastler"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bubble-chamber",
+    "title": "Bubble chamber",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "physics",
+    "summary": "Glaser found that charged particles leave trails of tiny bubbles in a superheated liquid; large liquid-hydrogen bubble chambers became the main detectors of particle physics in the 1960s.",
+    "location": {
+      "place": "Ann Arbor, Michigan (University of Michigan)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.28,
+      "lng": -83.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Donald A. Glaser",
+        "born": 1926,
+        "died": 2013,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Russian-Jewish immigrants."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1960,
+        "laureates": [
+          "Donald A. Glaser"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collective-model-nucleus",
+    "title": "Collective model of the atomic nucleus",
+    "year": 1953,
+    "yearLabel": "1950–1953",
+    "category": "physics",
+    "summary": "Rainwater suggested that nuclei can be permanently deformed, and Aage Bohr and Mottelson developed a model joining individual nucleon motion with collective rotation and vibration of the whole nucleus.",
+    "location": {
+      "place": "Copenhagen (Niels Bohr Institute)",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 55.7,
+      "lng": 12.57
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Aage Bohr",
+        "born": 1922,
+        "died": 2009,
+        "birthplace": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Copenhagen",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 55.68,
+          "lng": 12.57,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ben Mottelson",
+        "born": 1926,
+        "died": 2022,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "American-born Jewish family, origin before migration not documented; became a Danish citizen in 1971."
+      },
+      {
+        "name": "James Rainwater",
+        "born": 1917,
+        "died": 1986,
+        "birthplace": {
+          "place": "Council, Idaho",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.73,
+          "lng": -116.44
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1975,
+        "laureates": [
+          "Aage Bohr",
+          "Ben Mottelson",
+          "James Rainwater"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paul-ion-trap",
+    "title": "Paul ion trap",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "physics",
+    "summary": "Paul confined charged particles with rapidly oscillating electric fields, inventing the quadrupole ion trap and mass filter; they became standard tools in mass spectrometry, atomic clocks and quantum computing.",
+    "location": {
+      "place": "Bonn",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wolfgang Paul",
+        "born": 1913,
+        "died": 1993,
+        "birthplace": {
+          "place": "Lorenzkirch, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.35,
+          "lng": 13.25
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lorenzkirch, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.35,
+          "lng": 13.25,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1989,
+        "laureates": [
+          "Wolfgang Paul"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antiproton",
+    "title": "Antiproton",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "physics",
+    "summary": "Using Berkeley's new Bevatron accelerator, Chamberlain and Segrè's team identified the antiproton, the antimatter partner of the proton, confirming that every particle has an antiparticle.",
+    "location": {
+      "place": "Berkeley, California (Radiation Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.88,
+      "lng": -122.25
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Emilio Segrè",
+        "born": 1905,
+        "died": 1989,
+        "birthplace": {
+          "place": "Tivoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.96,
+          "lng": 12.8
+        },
+        "ethnicity": "Italian Jewish",
+        "heritage": {
+          "place": "Tivoli",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.96,
+          "lng": 12.8,
+          "precision": "city"
+        },
+        "heritageNote": "Italian-Jewish family; emigrated to the US in 1938."
+      },
+      {
+        "name": "Owen Chamberlain",
+        "born": 1920,
+        "died": 2006,
+        "birthplace": {
+          "place": "San Francisco",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.77,
+          "lng": -122.42
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1959,
+        "laureates": [
+          "Emilio Segrè",
+          "Owen Chamberlain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neutrino-detection-cowan-reines",
+    "title": "Detection of the neutrino",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "physics",
+    "summary": "Next to a nuclear reactor, Reines and Cowan detected antineutrinos via flashes from their reactions in water and scintillator, proving that the elusive particle predicted by Pauli exists.",
+    "location": {
+      "place": "Savannah River Plant, South Carolina",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 33.34,
+      "lng": -81.74
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Frederick Reines",
+        "born": 1918,
+        "died": 1998,
+        "birthplace": {
+          "place": "Paterson, New Jersey",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.92,
+          "lng": -74.17
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Russian-Jewish immigrants."
+      },
+      {
+        "name": "Clyde Cowan",
+        "born": 1919,
+        "died": 1974,
+        "birthplace": {
+          "place": "Detroit",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.33,
+          "lng": -83.05
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1995,
+        "laureates": [
+          "Frederick Reines"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nucleon-structure-electron-scattering",
+    "title": "Size and structure of the proton and neutron",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "physics",
+    "summary": "Hofstadter fired high-energy electrons at nuclei at Stanford's linear accelerator and measured the charge distribution of nuclei and the finite size of the proton and neutron.",
+    "location": {
+      "place": "Stanford, California (Stanford University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Hofstadter",
+        "born": 1915,
+        "died": 1990,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born to a Jewish family in New York; origin before migration not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1961,
+        "laureates": [
+          "Robert Hofstadter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neutron-spectroscopy-triple-axis",
+    "title": "Triple-axis neutron spectrometer",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "physics",
+    "summary": "Brockhouse's spectrometer measured how neutrons lose or gain energy when scattered by crystals and liquids, mapping atomic vibrations (phonons) and magnetic excitations in materials.",
+    "location": {
+      "place": "Chalk River Laboratories, Ontario",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 46.05,
+      "lng": -77.36
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bertram N. Brockhouse",
+        "born": 1918,
+        "died": 2003,
+        "birthplace": {
+          "place": "Lethbridge, Alberta",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 49.69,
+          "lng": -112.84
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1994,
+        "laureates": [
+          "Bertram N. Brockhouse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bcs-theory",
+    "title": "BCS theory of superconductivity",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "physics",
+    "summary": "Bardeen, Cooper and Schrieffer explained superconductivity: electrons pair up through vibrations of the crystal lattice and the pairs move together without resistance.",
+    "location": {
+      "place": "Urbana, Illinois (University of Illinois)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.11,
+      "lng": -88.23
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Bardeen",
+        "born": 1908,
+        "died": 1991,
+        "birthplace": {
+          "place": "Madison, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.07,
+          "lng": -89.4
+        },
+        "ethnicity": "American (English & Dutch descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Family of mainly English colonial descent."
+      },
+      {
+        "name": "Leon N. Cooper",
+        "born": 1930,
+        "died": 2024,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Belarus",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53.71,
+          "lng": 27.95,
+          "precision": "country"
+        },
+        "heritageNote": "Son of an immigrant from Belarus (family name Kupchik) and a Polish-born mother."
+      },
+      {
+        "name": "J. Robert Schrieffer",
+        "born": 1931,
+        "died": 2019,
+        "birthplace": {
+          "place": "Oak Park, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.89,
+          "lng": -87.79
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1972,
+        "laureates": [
+          "John Bardeen",
+          "Leon N. Cooper",
+          "J. Robert Schrieffer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esca-photoelectron-spectroscopy",
+    "title": "Electron spectroscopy for chemical analysis (ESCA)",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "physics",
+    "summary": "Kai Siegbahn's group built electron spectrometers precise enough to read the sharp energies of electrons knocked out of inner shells by X-rays, revealing which elements are present and how they are bonded.",
+    "location": {
+      "place": "Uppsala",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kai Siegbahn",
+        "born": 1918,
+        "died": 2007,
+        "birthplace": {
+          "place": "Lund",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.7,
+          "lng": 13.19
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Lund",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 55.7,
+          "lng": 13.19,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1981,
+        "laureates": [
+          "Kai Siegbahn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abrikosov-vortex-lattice",
+    "title": "Type-II superconductors and vortex lattices",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "physics",
+    "summary": "Using Ginzburg–Landau theory, Abrikosov predicted a second class of superconductors that let magnetic field in through a lattice of quantised vortices, explaining the materials used in MRI magnets.",
+    "location": {
+      "place": "Moscow (Institute for Physical Problems)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.7,
+      "lng": 37.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexei Abrikosov",
+        "born": 1928,
+        "died": 2017,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian (Jewish maternal ancestry)",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2003,
+        "laureates": [
+          "Alexei Abrikosov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anderson-localization",
+    "title": "Anderson localization",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "physics",
+    "summary": "Anderson showed that enough disorder in a solid can trap electron waves so they no longer conduct; Mott extended the idea to amorphous and disordered materials, explaining their electronic behaviour.",
+    "location": {
+      "place": "Murray Hill, New Jersey (Bell Labs)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Philip W. Anderson",
+        "born": 1923,
+        "died": 2020,
+        "birthplace": {
+          "place": "Indianapolis",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.77,
+          "lng": -86.16
+        },
+        "ethnicity": "American (Scottish & Irish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Colonial-era family of Scottish and Irish descent; paternal line taken as Scottish."
+      },
+      {
+        "name": "Nevill Mott",
+        "born": 1905,
+        "died": 1996,
+        "birthplace": {
+          "place": "Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.55
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Leeds",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.8,
+          "lng": -1.55,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1977,
+        "laureates": [
+          "Philip W. Anderson",
+          "Nevill Mott"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mossbauer-effect",
+    "title": "Mössbauer effect",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "physics",
+    "summary": "Mössbauer found that nuclei bound in a crystal can emit and absorb gamma rays without recoil, giving extremely sharp resonances used to measure tiny energy shifts in chemistry, geology and tests of relativity.",
+    "location": {
+      "place": "Heidelberg (Max Planck Institute for Medical Research)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.4,
+      "lng": 8.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf Mössbauer",
+        "born": 1929,
+        "died": 2011,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1961,
+        "laureates": [
+          "Rudolf Mössbauer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superconducting-tunnelling-giaever",
+    "title": "Electron tunnelling in superconductors",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "physics",
+    "summary": "Giaever measured electrons tunnelling through a thin oxide layer into a superconductor and directly observed the superconducting energy gap predicted by BCS theory.",
+    "location": {
+      "place": "Schenectady, New York (General Electric Research Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.81,
+      "lng": -73.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ivar Giaever",
+        "born": 1929,
+        "died": 2025,
+        "birthplace": {
+          "place": "Bergen",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.39,
+          "lng": 5.32
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Bergen",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.39,
+          "lng": 5.32,
+          "precision": "city"
+        },
+        "heritageNote": "Emigrated from Norway to North America in 1954."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1973,
+        "laureates": [
+          "Ivar Giaever"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hadron-resonances-bubble-chamber",
+    "title": "Hadron resonances found with the hydrogen bubble chamber",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "physics",
+    "summary": "Alvarez's group built large liquid-hydrogen bubble chambers and automated track analysis, discovering many short-lived resonance particles whose patterns guided the quark model.",
+    "location": {
+      "place": "Berkeley, California (Radiation Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.88,
+      "lng": -122.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Luis W. Alvarez",
+        "born": 1911,
+        "died": 1988,
+        "birthplace": {
+          "place": "San Francisco",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.77,
+          "lng": -122.42
+        },
+        "ethnicity": "American (Spanish descent)",
+        "heritage": {
+          "place": "Asturias",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.36,
+          "lng": -5.85,
+          "precision": "region"
+        },
+        "heritageNote": "Paternal grandfather Luis F. Álvarez emigrated from Asturias, Spain."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1968,
+        "laureates": [
+          "Luis W. Alvarez"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eightfold-way",
+    "title": "Eightfold Way classification of hadrons",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "physics",
+    "summary": "Gell-Mann, and independently Yuval Ne'eman, grouped hadrons into families of eight and ten using SU(3) symmetry; the scheme predicted the omega-minus particle, found in 1964.",
+    "location": {
+      "place": "Pasadena, California (Caltech)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Murray Gell-Mann",
+        "born": 1929,
+        "died": 2019,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Czernowitz (now Chernivtsi)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.29,
+          "lng": 25.94,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Jewish immigrants from Czernowitz (Austria-Hungary, now Chernivtsi, Ukraine)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1969,
+        "laureates": [
+          "Murray Gell-Mann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aperture-synthesis",
+    "title": "Aperture synthesis radio astronomy",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "astronomy",
+    "summary": "Ryle combined signals from pairs of radio dishes at many spacings, letting the Earth's rotation sweep their orientation, to mimic one enormous telescope; Cambridge's One-Mile Telescope (1964) was the first built this way.",
+    "location": {
+      "place": "Mullard Radio Astronomy Observatory, near Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.17,
+      "lng": 0.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Martin Ryle",
+        "born": 1918,
+        "died": 1984,
+        "birthplace": {
+          "place": "Brighton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.82,
+          "lng": -0.14
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Brighton",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.82,
+          "lng": -0.14,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1974,
+        "laureates": [
+          "Martin Ryle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "josephson-effect",
+    "title": "Josephson effect",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "physics",
+    "summary": "As a 22-year-old student, Josephson predicted that a supercurrent can tunnel between two superconductors through a thin barrier; Josephson junctions became the basis of SQUID magnetometers and the volt standard.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brian D. Josephson",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Cardiff",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -3.18
+        },
+        "ethnicity": "Ashkenazi Jewish (Welsh-born)",
+        "heritage": {
+          "place": "Cardiff",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.48,
+          "lng": -3.18,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Cardiff; earlier family origin not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1973,
+        "laureates": [
+          "Brian D. Josephson"
+        ]
+      }
+    ]
+  }
+]

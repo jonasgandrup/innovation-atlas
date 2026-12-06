@@ -1,0 +1,1715 @@
+[
+  {
+    "id": "orthogonal-latin-squares-choe",
+    "title": "Orthogonal Latin squares (Gusuryak)",
+    "year": 1700,
+    "yearLabel": "c. 1700",
+    "category": "mathematics",
+    "summary": "In his treatise Gusuryak, the Korean scholar-official Choe Seok-jeong built a pair of orthogonal Latin squares of order 9 to make a magic square, the earliest known such construction, decades before Euler studied them.",
+    "location": {
+      "place": "Hanseong (now Seoul)",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Choe Seok-jeong",
+        "born": 1646,
+        "died": 1715,
+        "birthplace": null,
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Korea",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.91,
+          "lng": 127.77,
+          "precision": "country"
+        },
+        "heritageNote": "Joseon scholar-official who served as chief state councillor; birthplace not documented."
+      }
+    ]
+  },
+  {
+    "id": "fermats-little-theorem",
+    "title": "Fermat's little theorem",
+    "year": 1640,
+    "yearLabel": "1640",
+    "category": "mathematics",
+    "summary": "In a letter to Frénicle de Bessy, Pierre de Fermat stated that a^p − a is divisible by every prime p; first proved in print by Euler in 1736, the result now underlies primality tests and public-key cryptography.",
+    "location": {
+      "place": "Toulouse",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.6,
+      "lng": 1.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre de Fermat",
+        "born": 1601,
+        "died": 1665,
+        "birthplace": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beaumont-de-Lomagne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.88,
+          "lng": 0.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "projective-geometry-desargues",
+    "title": "Projective geometry (Desargues)",
+    "year": 1639,
+    "yearLabel": "1639",
+    "category": "mathematics",
+    "summary": "Girard Desargues treated conic sections by projection, introducing points at infinity and the theorem on perspective triangles that bears his name; his methods were neglected until projective geometry revived in the 19th century.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Girard Desargues",
+        "born": 1591,
+        "died": 1661,
+        "birthplace": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Lyon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 45.76,
+          "lng": 4.84,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cavalieri-indivisibles",
+    "title": "Method of indivisibles (Cavalieri's principle)",
+    "year": 1635,
+    "yearLabel": "1635",
+    "category": "mathematics",
+    "summary": "Bonaventura Cavalieri computed areas and volumes by comparing their parallel slices, including the principle that solids with equal cross-sections have equal volumes, an important step toward integral calculus.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bonaventura Cavalieri",
+        "born": 1598,
+        "died": 1647,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "law-of-large-numbers",
+    "title": "Law of large numbers",
+    "year": 1713,
+    "yearLabel": "1713",
+    "category": "mathematics",
+    "summary": "Jacob Bernoulli's Ars Conjectandi, published after his death, proved the first law of large numbers: over many trials, observed frequencies approach the underlying probability, a foundation of statistics.",
+    "location": {
+      "place": "Basel",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.56,
+      "lng": 7.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacob Bernoulli",
+        "born": 1655,
+        "died": 1705,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        },
+        "heritageNote": "Basel family of Flemish Protestant origin."
+      }
+    ]
+  },
+  {
+    "id": "taylor-series",
+    "title": "Taylor series",
+    "year": 1715,
+    "yearLabel": "1715",
+    "category": "mathematics",
+    "summary": "Brook Taylor's Methodus incrementorum gave the expansion of a function as an infinite power series built from its derivatives; Taylor series became a basic tool of analysis, physics and numerical computation.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Brook Taylor",
+        "born": 1685,
+        "died": 1731,
+        "birthplace": {
+          "place": "Edmonton, Middlesex (now London)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -0.06
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Edmonton, Middlesex (now London)",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -0.06,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "basel-problem-euler",
+    "title": "Solution of the Basel problem",
+    "year": 1735,
+    "yearLabel": "1734–35",
+    "category": "mathematics",
+    "summary": "Leonhard Euler showed that the sum of the reciprocals of the squares equals π²/6, solving the Basel problem, and soon linked such sums to products over the primes, the seed of the zeta function.",
+    "location": {
+      "place": "Saint Petersburg",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leonhard Euler",
+        "born": 1707,
+        "died": 1783,
+        "birthplace": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Basel",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.56,
+          "lng": 7.59,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lagrange-four-square-theorem",
+    "title": "Lagrange's four-square theorem",
+    "year": 1770,
+    "yearLabel": "1770",
+    "category": "mathematics",
+    "summary": "Joseph-Louis Lagrange proved that every positive integer is a sum of four squares, a statement recorded by Bachet that Fermat had claimed and Euler had long attempted.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph-Louis Lagrange",
+        "born": 1736,
+        "died": 1813,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Italian (Piedmontese)",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        },
+        "heritageNote": "Turin-born, with French ancestry on his father's side; worked in Berlin and Paris."
+      }
+    ]
+  },
+  {
+    "id": "abel-ruffini-theorem",
+    "title": "Abel–Ruffini theorem",
+    "year": 1824,
+    "yearLabel": "1799–1824",
+    "category": "mathematics",
+    "summary": "Paolo Ruffini (1799) and Niels Henrik Abel (1824) showed that general polynomial equations of degree five or higher cannot be solved by radicals, ending a centuries-old search; Abel's proof was the first complete one.",
+    "location": {
+      "place": "Christiania (now Oslo)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Niels Henrik Abel",
+        "born": 1802,
+        "died": 1829,
+        "birthplace": {
+          "place": "Nedstrand, Rogaland",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.35,
+          "lng": 5.86
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Nedstrand, Rogaland",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.35,
+          "lng": 5.86,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Paolo Ruffini",
+        "born": 1765,
+        "died": 1822,
+        "birthplace": {
+          "place": "Valentano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 42.57,
+          "lng": 11.82
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Valentano",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 42.57,
+          "lng": 11.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cauchy-integral-theorem",
+    "title": "Cauchy's integral theorem",
+    "year": 1825,
+    "yearLabel": "1825",
+    "category": "mathematics",
+    "summary": "Augustin-Louis Cauchy showed that the integral of a complex-differentiable function around a closed path is zero and went on to derive his integral formula, founding complex analysis.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Augustin-Louis Cauchy",
+        "born": 1789,
+        "died": 1857,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "theorema-egregium",
+    "title": "Gauss's Theorema Egregium",
+    "year": 1827,
+    "yearLabel": "1827",
+    "category": "mathematics",
+    "summary": "Carl Friedrich Gauss proved that the curvature of a surface can be found purely from distances measured within it, his 'remarkable theorem', founding the intrinsic differential geometry that Riemann generalised.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Carl Friedrich Gauss",
+        "born": 1777,
+        "died": 1855,
+        "birthplace": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dirichlet-primes-arithmetic-progressions",
+    "title": "Dirichlet's theorem on primes in arithmetic progressions",
+    "year": 1837,
+    "yearLabel": "1837",
+    "category": "mathematics",
+    "summary": "Peter Gustav Lejeune Dirichlet proved that every arithmetic progression a, a + q, a + 2q, … with a and q coprime contains infinitely many primes, introducing L-functions and founding analytic number theory.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Gustav Lejeune Dirichlet",
+        "born": 1805,
+        "died": 1859,
+        "birthplace": {
+          "place": "Düren",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.8,
+          "lng": 6.48
+        },
+        "ethnicity": "German (Walloon descent)",
+        "heritage": {
+          "place": "Belgium",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.5,
+          "lng": 4.47,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Düren; the family came from Richelette near Liège (now Belgium)."
+      }
+    ]
+  },
+  {
+    "id": "grassmann-exterior-algebra",
+    "title": "Grassmann's theory of extension (exterior algebra)",
+    "year": 1844,
+    "yearLabel": "1844",
+    "category": "mathematics",
+    "summary": "Hermann Grassmann's Ausdehnungslehre introduced vector spaces of any dimension, linear independence and the exterior product; largely ignored at first, these ideas became central to linear algebra and geometry.",
+    "location": {
+      "place": "Stettin (now Szczecin)",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 53.43,
+      "lng": 14.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Grassmann",
+        "born": 1809,
+        "died": 1877,
+        "birthplace": {
+          "place": "Stettin (now Szczecin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.43,
+          "lng": 14.55
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stettin (now Szczecin)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.43,
+          "lng": 14.55,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mobius-strip",
+    "title": "Möbius strip",
+    "year": 1858,
+    "yearLabel": "1858",
+    "category": "mathematics",
+    "summary": "August Ferdinand Möbius and, independently, Johann Benedict Listing described the one-sided surface now called the Möbius strip, a basic example of a non-orientable surface in topology.",
+    "location": {
+      "place": "Leipzig",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.34,
+      "lng": 12.37
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "August Ferdinand Möbius",
+        "born": 1790,
+        "died": 1868,
+        "birthplace": {
+          "place": "Schulpforta, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.14,
+          "lng": 11.71
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Schulpforta, Saxony",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.14,
+          "lng": 11.71,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Johann Benedict Listing",
+        "born": 1808,
+        "died": 1882,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "riemann-hypothesis",
+    "title": "Riemann zeta function and the Riemann hypothesis",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "mathematics",
+    "summary": "In his only paper on number theory, Bernhard Riemann tied the distribution of primes to the zeros of the zeta function and conjectured that all non-trivial zeros lie on one line, the still-unproven Riemann hypothesis.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernhard Riemann",
+        "born": 1826,
+        "died": 1866,
+        "birthplace": {
+          "place": "Breselenz, Kingdom of Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 11.06
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Breselenz, Kingdom of Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 11.06,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dedekind-cuts",
+    "title": "Dedekind cuts and the real numbers",
+    "year": 1872,
+    "yearLabel": "1872",
+    "category": "mathematics",
+    "summary": "Richard Dedekind constructed the real numbers from the rationals by means of cuts, giving the continuum a rigorous foundation; he later introduced ideals into algebraic number theory.",
+    "location": {
+      "place": "Braunschweig",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.27,
+      "lng": 10.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Dedekind",
+        "born": 1831,
+        "died": 1916,
+        "birthplace": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Braunschweig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.27,
+          "lng": 10.52,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lie-groups",
+    "title": "Lie groups and Lie algebras",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "mathematics",
+    "summary": "Sophus Lie developed the theory of continuous transformation groups, now Lie groups and Lie algebras, to study the symmetries of differential equations; they became the language of symmetry in geometry and physics.",
+    "location": {
+      "place": "Christiania (now Oslo)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Sophus Lie",
+        "born": 1842,
+        "died": 1899,
+        "birthplace": {
+          "place": "Nordfjordeid",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 61.91,
+          "lng": 5.99
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Nordfjordeid",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 61.91,
+          "lng": 5.99,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "peano-axioms",
+    "title": "Peano axioms for arithmetic",
+    "year": 1889,
+    "yearLabel": "1889",
+    "category": "mathematics",
+    "summary": "Giuseppe Peano stated axioms for the natural numbers, including the principle of induction, in a precise symbolic notation, giving arithmetic the standard axiomatic foundation still used in logic.",
+    "location": {
+      "place": "Turin",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.07,
+      "lng": 7.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giuseppe Peano",
+        "born": 1858,
+        "died": 1932,
+        "birthplace": {
+          "place": "Spinetta, Cuneo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.37,
+          "lng": 7.58
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Spinetta, Cuneo",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.37,
+          "lng": 7.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lyapunov-stability-theory",
+    "title": "Lyapunov stability theory",
+    "year": 1892,
+    "yearLabel": "1892",
+    "category": "mathematics",
+    "summary": "Aleksandr Lyapunov's thesis on the stability of motion introduced Lyapunov functions and exponents for deciding whether a dynamical system returns to equilibrium, a foundation of control theory and the study of chaos.",
+    "location": {
+      "place": "Kharkov (now Kharkiv)",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 50,
+      "lng": 36.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aleksandr Lyapunov",
+        "born": 1857,
+        "died": 1918,
+        "birthplace": {
+          "place": "Yaroslavl",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 57.63,
+          "lng": 39.87
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Yaroslavl",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 57.63,
+          "lng": 39.87,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "analysis-situs-poincare",
+    "title": "Analysis Situs (algebraic topology)",
+    "year": 1895,
+    "yearLabel": "1895",
+    "category": "mathematics",
+    "summary": "Henri Poincaré's Analysis Situs founded algebraic topology, introducing the fundamental group and homology to classify spaces, and raised the question that became the Poincaré conjecture.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Poincaré",
+        "born": 1854,
+        "died": 1912,
+        "birthplace": {
+          "place": "Nancy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 6.18
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Nancy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.69,
+          "lng": 6.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "prime-number-theorem",
+    "title": "Prime number theorem",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "mathematics",
+    "summary": "Jacques Hadamard and Charles-Jean de la Vallée Poussin independently proved that the number of primes up to x is asymptotic to x/log x, using Riemann's zeta function and the absence of its zeros on the line Re s = 1.",
+    "location": {
+      "place": "Bordeaux",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 44.84,
+      "lng": -0.58
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jacques Hadamard",
+        "born": 1865,
+        "died": 1963,
+        "birthplace": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13
+        },
+        "ethnicity": "French Jewish",
+        "heritage": {
+          "place": "Versailles",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.8,
+          "lng": 2.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Charles-Jean de la Vallée Poussin",
+        "born": 1866,
+        "died": 1962,
+        "birthplace": {
+          "place": "Leuven",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.88,
+          "lng": 4.7
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Leuven",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.88,
+          "lng": 4.7,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geometry-of-numbers",
+    "title": "Geometry of numbers",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "mathematics",
+    "summary": "Hermann Minkowski used convex bodies and lattices to attack problems in number theory; his convex body theorem gives, for example, bounds on the discriminants of number fields.",
+    "location": {
+      "place": "Königsberg (now Kaliningrad)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 54.71,
+      "lng": 20.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Minkowski",
+        "born": 1864,
+        "died": 1909,
+        "birthplace": {
+          "place": "Aleksotas, Kaunas",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.88,
+          "lng": 23.92
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Aleksotas, Kaunas",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.88,
+          "lng": 23.92,
+          "precision": "city"
+        },
+        "heritageNote": "Jewish family of Kaunas; moved to Königsberg in 1872."
+      }
+    ]
+  },
+  {
+    "id": "group-character-theory",
+    "title": "Character theory of finite groups",
+    "year": 1896,
+    "yearLabel": "1896",
+    "category": "mathematics",
+    "summary": "Ferdinand Georg Frobenius created the theory of group characters, the start of the representation theory of finite groups, which became essential in quantum mechanics and chemistry.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ferdinand Georg Frobenius",
+        "born": 1849,
+        "died": 1917,
+        "birthplace": {
+          "place": "Charlottenburg, Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.3
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Charlottenburg, Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.3,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lebesgue-integral",
+    "title": "Lebesgue measure and integral",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "mathematics",
+    "summary": "Henri Lebesgue's theory of measure and integration handles far more functions than Riemann's integral and behaves well under limits, giving modern analysis, Fourier theory and probability their foundation.",
+    "location": {
+      "place": "Nancy",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.69,
+      "lng": 6.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Lebesgue",
+        "born": 1875,
+        "died": 1941,
+        "birthplace": {
+          "place": "Beauvais",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.43,
+          "lng": 2.08
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Beauvais",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.43,
+          "lng": 2.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "brouwer-fixed-point-theorem",
+    "title": "Brouwer fixed-point theorem",
+    "year": 1912,
+    "yearLabel": "1910–12",
+    "category": "mathematics",
+    "summary": "L. E. J. Brouwer proved that every continuous map of a ball into itself has a fixed point, introducing the degree of a map; the theorem later underpinned proofs of equilibria in economics and game theory.",
+    "location": {
+      "place": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "L. E. J. Brouwer",
+        "born": 1881,
+        "died": 1966,
+        "birthplace": {
+          "place": "Overschie, Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.94,
+          "lng": 4.43
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Overschie, Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.94,
+          "lng": 4.43,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "topological-spaces-hausdorff",
+    "title": "Topological spaces (Hausdorff)",
+    "year": 1914,
+    "yearLabel": "1914",
+    "category": "mathematics",
+    "summary": "In Grundzüge der Mengenlehre, Felix Hausdorff defined topological spaces by axioms for neighbourhoods and developed metric spaces, giving general topology its modern foundation.",
+    "location": {
+      "place": "Greifswald",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.09,
+      "lng": 13.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Felix Hausdorff",
+        "born": 1868,
+        "died": 1942,
+        "birthplace": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.11,
+          "lng": 17.03,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Breslau; grew up in Leipzig."
+      }
+    ]
+  },
+  {
+    "id": "wiener-process",
+    "title": "Wiener process (mathematical Brownian motion)",
+    "year": 1923,
+    "yearLabel": "1923",
+    "category": "mathematics",
+    "summary": "Norbert Wiener gave the first rigorous construction of Brownian motion as a probability measure on continuous paths, the Wiener process, the basis of stochastic calculus and many models in physics and finance.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Norbert Wiener",
+        "born": 1894,
+        "died": 1964,
+        "birthplace": {
+          "place": "Columbia, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.95,
+          "lng": -92.33
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Białystok",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.13,
+          "lng": 23.16,
+          "precision": "city"
+        },
+        "heritageNote": "Father, the linguist Leo Wiener, was born in Białystok (then Russian Empire) and emigrated to the US."
+      }
+    ]
+  },
+  {
+    "id": "ramsey-theorem",
+    "title": "Ramsey's theorem",
+    "year": 1930,
+    "yearLabel": "1930",
+    "category": "mathematics",
+    "summary": "In a paper on a problem in logic, Frank Ramsey proved that any large enough structure, coloured in finitely many ways, contains a large uniformly coloured part, the seed of Ramsey theory in combinatorics.",
+    "location": {
+      "place": "Cambridge",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Ramsey",
+        "born": 1903,
+        "died": 1930,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tarski-truth-undefinability",
+    "title": "Tarski's definition of truth and undefinability theorem",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "mathematics",
+    "summary": "Alfred Tarski gave a rigorous definition of truth for formal languages and proved that truth for arithmetic cannot be defined within arithmetic itself, founding model-theoretic semantics.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Tarski",
+        "born": 1901,
+        "died": 1983,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Polish Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        },
+        "heritageNote": "Born Alfred Teitelbaum to a Jewish family of Warsaw; emigrated to the US in 1939."
+      }
+    ]
+  },
+  {
+    "id": "haar-measure",
+    "title": "Haar measure",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "mathematics",
+    "summary": "Alfréd Haar proved that every locally compact separable group carries an invariant measure, allowing integration and Fourier analysis on groups; in 1909 he had introduced the Haar system, the first wavelet.",
+    "location": {
+      "place": "Szeged",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 46.25,
+      "lng": 20.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfréd Haar",
+        "born": 1885,
+        "died": 1933,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian-Jewish family of Budapest."
+      }
+    ]
+  },
+  {
+    "id": "neyman-pearson-lemma",
+    "title": "Neyman–Pearson lemma and hypothesis testing",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "mathematics",
+    "summary": "Jerzy Neyman and Egon Pearson showed how to build the most powerful statistical test at a given significance level, founding the theory of hypothesis testing with its two types of error.",
+    "location": {
+      "place": "University College London, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jerzy Neyman",
+        "born": 1894,
+        "died": 1981,
+        "birthplace": {
+          "place": "Bendery (now Bender)",
+          "country": "Moldova",
+          "iso2": "MD",
+          "lat": 46.83,
+          "lng": 29.48
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Bessarabia (Russian Empire) to a Polish family; moved to Poland in 1921."
+      },
+      {
+        "name": "Egon Pearson",
+        "born": 1895,
+        "died": 1980,
+        "birthplace": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Hampstead, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.56,
+          "lng": -0.18,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hasse-arf-theorem",
+    "title": "Hasse–Arf theorem",
+    "year": 1939,
+    "yearLabel": "1939",
+    "category": "mathematics",
+    "summary": "Working in Helmut Hasse's school, Cahit Arf proved that the jumps in the ramification filtration of an abelian extension of local fields occur at integers, the Hasse–Arf theorem of algebraic number theory.",
+    "location": {
+      "place": "Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Cahit Arf",
+        "born": 1910,
+        "died": 1997,
+        "birthplace": {
+          "place": "Salonica (now Thessaloniki)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Salonica (now Thessaloniki)",
+          "country": "Greece",
+          "iso2": "GR",
+          "lat": 40.64,
+          "lng": 22.94,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Ottoman Salonica to a Turkish family that later settled in Turkey."
+      }
+    ]
+  },
+  {
+    "id": "kosambi-karhunen-loeve-expansion",
+    "title": "Kosambi–Karhunen–Loève expansion",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "mathematics",
+    "summary": "D. D. Kosambi showed how to expand a random process into uncorrelated components, an idea found independently by Kari Karhunen and Michel Loève and closely related to principal component analysis.",
+    "location": {
+      "place": "Fergusson College, Pune",
+      "country": "India",
+      "iso2": "IN",
+      "lat": 18.52,
+      "lng": 73.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "D. D. Kosambi",
+        "born": 1907,
+        "died": 1966,
+        "birthplace": {
+          "place": "Kosben, Goa (Portuguese India)",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.3,
+          "lng": 74.12
+        },
+        "ethnicity": "Konkani (Goan)",
+        "heritage": {
+          "place": "Goa",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 15.3,
+          "lng": 74.12,
+          "precision": "region"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gelfand-naimark-theorem",
+    "title": "Gelfand–Naimark theorem",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "mathematics",
+    "summary": "Israel Gelfand and Mark Naimark showed that abstract C*-algebras are exactly algebras of operators on Hilbert space, and commutative ones algebras of continuous functions, founding the theory of operator algebras.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Israel Gelfand",
+        "born": 1913,
+        "died": 2009,
+        "birthplace": {
+          "place": "Okny (now Okny, Odesa Oblast)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 47.54,
+          "lng": 29.46
+        },
+        "ethnicity": "Ukrainian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Okny (now Okny, Odesa Oblast)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 47.54,
+          "lng": 29.46,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "additive-theory-of-primes-hua",
+    "title": "Additive theory of prime numbers (Hua)",
+    "year": 1947,
+    "yearLabel": "1940–47",
+    "category": "mathematics",
+    "summary": "Hua Luogeng's monograph on the additive theory of primes, written in wartime Kunming and published in 1947, refined the Hardy–Littlewood–Vinogradov methods for Waring–Goldbach problems, including Hua's lemma.",
+    "location": {
+      "place": "Kunming",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 25.04,
+      "lng": 102.71
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hua Luogeng",
+        "born": 1910,
+        "died": 1985,
+        "birthplace": {
+          "place": "Jintan, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.74,
+          "lng": 119.56
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Jintan, Jiangsu",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.74,
+          "lng": 119.56,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kam-theorem",
+    "title": "Kolmogorov–Arnold–Moser (KAM) theorem",
+    "year": 1954,
+    "yearLabel": "1954–63",
+    "category": "mathematics",
+    "summary": "Andrey Kolmogorov (1954), Vladimir Arnold and Jürgen Moser showed that most quasi-periodic motions of a nearly integrable Hamiltonian system survive small perturbations, explaining the long-term stability of many orbits.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Andrey Kolmogorov",
+        "born": 1903,
+        "died": 1987,
+        "birthplace": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tambov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 52.72,
+          "lng": 41.45,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Vladimir Arnold",
+        "born": 1937,
+        "died": 2010,
+        "birthplace": {
+          "place": "Odessa (now Odesa)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Odessa (now Odesa)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Jürgen Moser",
+        "born": 1928,
+        "died": 1999,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "taniyama-shimura-conjecture",
+    "title": "Taniyama–Shimura conjecture",
+    "year": 1955,
+    "yearLabel": "1955–57",
+    "category": "mathematics",
+    "summary": "Yutaka Taniyama posed, and Goro Shimura refined, the conjecture that every elliptic curve over the rational numbers is modular; Wiles's 1994 proof of the semistable case settled Fermat's Last Theorem.",
+    "location": {
+      "place": "University of Tokyo, Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.71,
+      "lng": 139.76
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Yutaka Taniyama",
+        "born": 1927,
+        "died": 1958,
+        "birthplace": {
+          "place": "Kisai, Saitama",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.1,
+          "lng": 139.56
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kisai, Saitama",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.1,
+          "lng": 139.56,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Goro Shimura",
+        "born": 1930,
+        "died": 2019,
+        "birthplace": {
+          "place": "Hamamatsu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.71,
+          "lng": 137.73
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Hamamatsu",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.71,
+          "lng": 137.73,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blackwell-approachability-theorem",
+    "title": "Approachability in games with vector payoffs",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "mathematics",
+    "summary": "David Blackwell extended von Neumann's minimax theorem to repeated games with vector payoffs, characterising which target sets a player can force average payoffs toward; it later underpinned online learning theory.",
+    "location": {
+      "place": "University of California, Berkeley",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Blackwell",
+        "born": 1919,
+        "died": 2010,
+        "birthplace": {
+          "place": "Centralia, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.53,
+          "lng": -89.13
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8,
+          "lng": 0,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Centralia, Illinois; specific African origin not documented."
+      }
+    ]
+  },
+  {
+    "id": "pontryagin-maximum-principle",
+    "title": "Pontryagin maximum principle",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "mathematics",
+    "summary": "Lev Pontryagin, with Vladimir Boltyansky and Revaz Gamkrelidze, formulated the maximum principle, a necessary condition for optimal control of dynamical systems, used for spacecraft trajectories and in economics.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lev Pontryagin",
+        "born": 1908,
+        "died": 1988,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iwasawa-theory",
+    "title": "Iwasawa theory",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "mathematics",
+    "summary": "Kenkichi Iwasawa studied how class groups grow along towers of number fields, founding Iwasawa theory, whose main conjecture ties these growth rates to p-adic L-functions.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kenkichi Iwasawa",
+        "born": 1917,
+        "died": 1998,
+        "birthplace": {
+          "place": "Shinshuku-mura, near Kiryū, Gunma",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.41,
+          "lng": 139.33
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Shinshuku-mura, near Kiryū, Gunma",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 36.41,
+          "lng": 139.33,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

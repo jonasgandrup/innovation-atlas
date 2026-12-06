@@ -1,0 +1,873 @@
+[
+  {
+    "id": "asymmetric-hydrogenation-knowles",
+    "title": "Catalytic asymmetric hydrogenation (L-DOPA)",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "chemistry",
+    "summary": "William Knowles at Monsanto used a rhodium catalyst with chiral phosphine ligands to add hydrogen selectively to one face of a molecule, leading by 1974 to the first industrial asymmetric catalytic synthesis, of the Parkinson's drug L-DOPA.",
+    "location": {
+      "place": "St. Louis, Missouri (Monsanto)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.63,
+      "lng": -90.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William S. Knowles",
+        "born": 1917,
+        "died": 2012,
+        "birthplace": {
+          "place": "Taunton, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.9,
+          "lng": -71.09
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2001,
+        "laureates": [
+          "William S. Knowles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sharpless-asymmetric-epoxidation",
+    "title": "Sharpless asymmetric epoxidation",
+    "year": 1980,
+    "yearLabel": "1980",
+    "category": "chemistry",
+    "summary": "K. Barry Sharpless and Tsutomu Katsuki found that a titanium catalyst combined with tartrate esters converts allylic alcohols into epoxides of one chosen handedness, a dependable route to chiral building blocks for drugs.",
+    "location": {
+      "place": "Stanford, California (Stanford University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "K. Barry Sharpless",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2001,
+        "laureates": [
+          "K. Barry Sharpless"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electrospray-ionisation",
+    "title": "Electrospray ionisation mass spectrometry",
+    "year": 1988,
+    "yearLabel": "1988",
+    "category": "chemistry",
+    "summary": "John Fenn showed that spraying a solution from a charged needle produces multiply charged ions of intact proteins, so that large biomolecules can be weighed by mass spectrometry; it became a standard method of protein analysis.",
+    "location": {
+      "place": "New Haven, Connecticut (Yale University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.31,
+      "lng": -72.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John B. Fenn",
+        "born": 1917,
+        "died": 2010,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2002,
+        "laureates": [
+          "John B. Fenn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-nmr-structure",
+    "title": "Protein structures by NMR",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "chemistry",
+    "summary": "Kurt Wüthrich developed a way to assign NMR signals to individual amino acids and convert measured distances between atoms into a three-dimensional structure, determining the first protein structure in solution in 1985.",
+    "location": {
+      "place": "Zurich (ETH Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kurt Wüthrich",
+        "born": 1938,
+        "died": null,
+        "birthplace": {
+          "place": "Aarberg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.04,
+          "lng": 7.28
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Aarberg",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.04,
+          "lng": 7.28,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2002,
+        "laureates": [
+          "Kurt Wüthrich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aquaporins",
+    "title": "Aquaporin water channels",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "biology",
+    "summary": "Peter Agre identified the first water-channel protein, aquaporin-1, showing that frog eggs carrying it swell rapidly in water, which explained how water crosses cell membranes in the kidneys and other tissues.",
+    "location": {
+      "place": "Baltimore (Johns Hopkins University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Agre",
+        "born": 1949,
+        "died": null,
+        "birthplace": {
+          "place": "Northfield, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.46,
+          "lng": -93.16
+        },
+        "ethnicity": "Norwegian-American",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Of Norwegian descent through his father's family."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2003,
+        "laureates": [
+          "Peter Agre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "potassium-channel-structure",
+    "title": "Structure of the potassium channel",
+    "year": 1998,
+    "yearLabel": "1998",
+    "category": "biology",
+    "summary": "Roderick MacKinnon determined the atomic structure of a bacterial potassium channel, revealing the selectivity filter that lets potassium ions pass while excluding the smaller sodium ions.",
+    "location": {
+      "place": "New York (Rockefeller University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roderick MacKinnon",
+        "born": 1956,
+        "died": null,
+        "birthplace": {
+          "place": "Burlington, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.5,
+          "lng": -71.2
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2003,
+        "laureates": [
+          "Roderick MacKinnon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rna-polymerase-ii-structure",
+    "title": "Structure of RNA polymerase II",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "biology",
+    "summary": "Roger Kornberg's group determined the atomic structure of RNA polymerase II, the enzyme that copies genes into messenger RNA in cells with nuclei, capturing it in the act of transcription and showing how genetic information is read.",
+    "location": {
+      "place": "Stanford, California (Stanford University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roger D. Kornberg",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "St. Louis, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.63,
+          "lng": -90.2
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Grandparents were Jewish immigrants from Austrian Galicia, now part of Poland; town not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2006,
+        "laureates": [
+          "Roger D. Kornberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "surface-reaction-mechanisms",
+    "title": "Mechanisms of reactions on solid surfaces",
+    "year": 1980,
+    "yearLabel": "c. 1980",
+    "category": "chemistry",
+    "summary": "Gerhard Ertl used ultra-high-vacuum surface methods to follow catalytic reactions step by step on clean metal surfaces, showing that splitting nitrogen molecules on iron is the slow step of Haber–Bosch ammonia synthesis.",
+    "location": {
+      "place": "Munich (University of Munich)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.15,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerhard Ertl",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2007,
+        "laureates": [
+          "Gerhard Ertl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-protein-coupled-receptors",
+    "title": "G-protein-coupled receptors",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "biology",
+    "summary": "Robert Lefkowitz's group, including Brian Kobilka, cloned the gene for the beta-adrenergic receptor and found it resembles the light receptor rhodopsin, revealing a large family of seven-helix receptors that are the targets of many drugs.",
+    "location": {
+      "place": "Durham, North Carolina (Duke University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36,
+      "lng": -78.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert J. Lefkowitz",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Częstochowa",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.81,
+          "lng": 19.12,
+          "precision": "city"
+        },
+        "heritageNote": "Paternal grandparents were Jewish immigrants from the Częstochowa area of Poland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2012,
+        "laureates": [
+          "Robert J. Lefkowitz",
+          "Brian K. Kobilka"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "multiscale-qm-mm-modelling",
+    "title": "Multiscale (QM/MM) modelling of chemical systems",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "chemistry",
+    "summary": "Arieh Warshel and Michael Levitt modelled an enzyme reaction by treating its reacting core with quantum mechanics and the surrounding protein with classical mechanics, building on Warshel's earlier work with Martin Karplus.",
+    "location": {
+      "place": "Cambridge (MRC Laboratory of Molecular Biology)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.18,
+      "lng": 0.14
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Martin Karplus",
+        "born": 1930,
+        "died": 2024,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Ashkenazi Jewish (Austrian)",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        },
+        "heritageNote": "Jewish family of Vienna; fled Austria in 1938."
+      },
+      {
+        "name": "Michael Levitt",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Pretoria",
+          "country": "South Africa",
+          "iso2": "ZA",
+          "lat": -25.75,
+          "lng": 28.19
+        },
+        "ethnicity": "Ashkenazi Jewish (South African)",
+        "heritage": {
+          "place": "Lithuania",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.17,
+          "lng": 23.88,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Pretoria to a Jewish family from Lithuania; specific town not documented."
+      },
+      {
+        "name": "Arieh Warshel",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Kibbutz Sde Nahum",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.53,
+          "lng": 35.49
+        },
+        "ethnicity": "Israeli",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Born on Kibbutz Sde Nahum; the family's homeland before migrating to Israel is not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2013,
+        "laureates": [
+          "Martin Karplus",
+          "Michael Levitt",
+          "Arieh Warshel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "palm-microscopy",
+    "title": "PALM super-resolution microscopy",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "chemistry",
+    "summary": "Eric Betzig and Harald Hess imaged cells by switching on sparse subsets of photoactivatable fluorescent proteins and pinpointing each molecule, building pictures with resolution far below the diffraction limit of light.",
+    "location": {
+      "place": "Bethesda, Maryland (National Institutes of Health)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eric Betzig",
+        "born": 1960,
+        "died": null,
+        "birthplace": {
+          "place": "Ann Arbor, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.28,
+          "lng": -83.74
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2014,
+        "laureates": [
+          "Eric Betzig"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "single-molecule-spectroscopy",
+    "title": "Optical detection of single molecules",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "chemistry",
+    "summary": "W. E. Moerner and Lothar Kador recorded the absorption spectrum of a single molecule inside a crystal; Moerner later found that single GFP molecules can be switched on and off, a basis of single-molecule super-resolution microscopy.",
+    "location": {
+      "place": "San Jose, California (IBM Almaden Research Center)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.21,
+      "lng": -121.81
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "W. E. Moerner",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Pleasanton, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.66,
+          "lng": -121.87
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal family were German-speaking settlers of the Texas Hill Country."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2014,
+        "laureates": [
+          "W. E. Moerner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "base-excision-repair",
+    "title": "Base excision repair of DNA",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "biology",
+    "summary": "Tomas Lindahl showed that DNA decays spontaneously at a significant rate and discovered uracil-DNA glycosylase, the first enzyme of the base excision repair pathway that removes damaged bases and keeps the genome intact.",
+    "location": {
+      "place": "Stockholm (Karolinska Institute)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tomas Lindahl",
+        "born": 1938,
+        "died": null,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2015,
+        "laureates": [
+          "Tomas Lindahl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dna-mismatch-repair",
+    "title": "DNA mismatch repair",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "biology",
+    "summary": "Paul Modrich rebuilt in the test tube the bacterial system that corrects mismatched bases left by DNA replication, showing how methyl marks identify the original strand; defects in human mismatch repair cause a hereditary colon cancer.",
+    "location": {
+      "place": "Durham, North Carolina (Duke University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 36,
+      "lng": -78.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Modrich",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Raton, New Mexico",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.9,
+          "lng": -104.44
+        },
+        "ethnicity": "American (Croatian descent)",
+        "heritage": {
+          "place": "Croatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.1,
+          "lng": 15.2,
+          "precision": "country"
+        },
+        "heritageNote": "Of Croatian descent through his paternal line; ancestral town not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2015,
+        "laureates": [
+          "Paul Modrich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phage-display",
+    "title": "Phage display",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "biology",
+    "summary": "George Smith showed that foreign peptides can be displayed on the coat of a bacteriophage carrying their gene, so huge libraries can be screened; Gregory Winter adapted it to evolve human antibodies used as drugs such as adalimumab.",
+    "location": {
+      "place": "Columbia, Missouri (University of Missouri)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.94,
+      "lng": -92.33
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "George P. Smith",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Norwalk, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.12,
+          "lng": -73.41
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Gregory Winter",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Leicester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.64,
+          "lng": -1.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2018,
+        "laureates": [
+          "George P. Smith",
+          "Gregory Winter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asymmetric-organocatalysis",
+    "title": "Asymmetric organocatalysis",
+    "year": 2000,
+    "yearLabel": "2000",
+    "category": "chemistry",
+    "summary": "Benjamin List and David MacMillan independently showed in 2000 that small organic molecules, such as the amino acid proline, can catalyse reactions that yield one mirror-image form, a cheap, metal-free alternative to enzymes and metal catalysts.",
+    "location": {
+      "place": "La Jolla, California (Scripps Research)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.9,
+      "lng": -117.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Benjamin List",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "David MacMillan",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Bellshill",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.82,
+          "lng": -4.02
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Bellshill",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.82,
+          "lng": -4.02,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 2021,
+        "laureates": [
+          "Benjamin List",
+          "David MacMillan"
+        ]
+      }
+    ]
+  }
+]

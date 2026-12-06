@@ -1,0 +1,1830 @@
+[
+  {
+    "id": "muon-neutrino",
+    "title": "Muon neutrino and the neutrino beam",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "physics",
+    "summary": "Lederman, Schwartz and Steinberger made the first accelerator neutrino beam at Brookhaven and showed that neutrinos produced with muons are a distinct kind from those produced with electrons.",
+    "location": {
+      "place": "Upton, New York (Brookhaven National Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.87,
+      "lng": -72.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Leon M. Lederman",
+        "born": 1922,
+        "died": 2018,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Ukrainian-Jewish immigrants from Kyiv and Odesa."
+      },
+      {
+        "name": "Melvin Schwartz",
+        "born": 1932,
+        "died": 2006,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Russian-Jewish immigrants."
+      },
+      {
+        "name": "Jack Steinberger",
+        "born": 1921,
+        "died": 2020,
+        "birthplace": {
+          "place": "Bad Kissingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.2,
+          "lng": 10.08
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Bad Kissingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.2,
+          "lng": 10.08,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Bad Kissingen; came to the United States as a refugee in 1934."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1988,
+        "laureates": [
+          "Leon M. Lederman",
+          "Melvin Schwartz",
+          "Jack Steinberger"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nonlinear-optics-theory",
+    "title": "Theory of nonlinear optics",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "physics",
+    "summary": "Bloembergen and colleagues worked out how intense laser light interacts with matter to generate new frequencies, the foundation of nonlinear optics and of much of laser spectroscopy.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Nicolaas Bloembergen",
+        "born": 1920,
+        "died": 2017,
+        "birthplace": {
+          "place": "Dordrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.81,
+          "lng": 4.67
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Dordrecht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.81,
+          "lng": 4.67,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1981,
+        "laureates": [
+          "Nicolaas Bloembergen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantum-optical-coherence",
+    "title": "Quantum theory of optical coherence",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "physics",
+    "summary": "Glauber described light and its detection with quantum field theory, showing how laser light, thermal light and single photons differ in their statistics; the work founded quantum optics.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roy J. Glauber",
+        "born": 1925,
+        "died": 2018,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2005,
+        "laureates": [
+          "Roy J. Glauber"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp-violation-discovery",
+    "title": "Discovery of CP violation",
+    "year": 1964,
+    "yearLabel": "1964",
+    "category": "physics",
+    "summary": "Cronin and Fitch found that long-lived neutral kaons occasionally decay into two pions, showing that nature distinguishes matter from antimatter in a way thought impossible.",
+    "location": {
+      "place": "Upton, New York (Brookhaven National Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.87,
+      "lng": -72.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James Cronin",
+        "born": 1931,
+        "died": 2016,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Ireland",
+          "country": "Ireland",
+          "iso2": "IE",
+          "lat": 53.41,
+          "lng": -8.24,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Val Fitch",
+        "born": 1923,
+        "died": 2015,
+        "birthplace": {
+          "place": "Merriman, Nebraska",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.92,
+          "lng": -101.7
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1980,
+        "laureates": [
+          "James Cronin",
+          "Val Fitch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "penrose-singularity-theorem",
+    "title": "Penrose singularity theorem",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "physics",
+    "summary": "Penrose proved that once a collapsing star forms a trapped surface, general relativity makes a singularity unavoidable, showing that black holes are a robust prediction of Einstein's theory.",
+    "location": {
+      "place": "London (Birkbeck College)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roger Penrose",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Colchester, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Colchester, Essex",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.89,
+          "lng": 0.9,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2020,
+        "laureates": [
+          "Roger Penrose"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manabe-climate-model",
+    "title": "Radiative–convective climate model of CO₂ warming",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "physics",
+    "summary": "Manabe and Richard Wetherald built the first climate model to combine radiation and convection realistically, estimating that doubling CO₂ would warm the surface by about 2 °C.",
+    "location": {
+      "place": "Washington, D.C. (Geophysical Fluid Dynamics Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Syukuro Manabe",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Shingū, Ehime (now Shikokuchūō)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.98,
+          "lng": 133.55
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Shingū, Ehime (now Shikokuchūō)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.98,
+          "lng": 133.55,
+          "precision": "city"
+        },
+        "heritageNote": "Moved to the United States in 1958."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2021,
+        "laureates": [
+          "Syukuro Manabe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deep-inelastic-scattering-quarks",
+    "title": "Deep inelastic scattering: evidence for quarks",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "physics",
+    "summary": "Firing high-energy electrons at protons at SLAC, the MIT–SLAC team found that they bounce off hard point-like constituents inside, the first experimental evidence for quarks.",
+    "location": {
+      "place": "Menlo Park, California (SLAC)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.42,
+      "lng": -122.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jerome I. Friedman",
+        "born": 1930,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Son of Russian-Jewish immigrants."
+      },
+      {
+        "name": "Henry W. Kendall",
+        "born": 1926,
+        "died": 1999,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Richard E. Taylor",
+        "born": 1929,
+        "died": 2018,
+        "birthplace": {
+          "place": "Medicine Hat, Alberta",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 50.04,
+          "lng": -110.68
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1990,
+        "laureates": [
+          "Jerome I. Friedman",
+          "Henry W. Kendall",
+          "Richard E. Taylor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "multiwire-proportional-chamber",
+    "title": "Multiwire proportional chamber",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "physics",
+    "summary": "Charpak's detector of many fine parallel wires, each acting as an amplifier, located particle tracks electronically at high rates, replacing photographs and transforming particle physics and medical imaging.",
+    "location": {
+      "place": "CERN, Meyrin (Geneva)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 46.23,
+      "lng": 6.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georges Charpak",
+        "born": 1924,
+        "died": 2010,
+        "birthplace": {
+          "place": "Dąbrowica (now Dubrovytsia)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 51.57,
+          "lng": 26.57
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Dąbrowica (now Dubrovytsia)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 51.57,
+          "lng": 26.57,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Dąbrowica, then Poland (now Ukraine); moved to France in 1931."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1992,
+        "laureates": [
+          "Georges Charpak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solar-neutrinos-homestake",
+    "title": "Solar neutrino detection (Homestake experiment)",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "astronomy",
+    "summary": "Davis's 615-tonne tank of cleaning fluid deep in a gold mine captured neutrinos from the Sun's core, the first detection of solar neutrinos; finding only a third of the predicted rate began the solar neutrino problem.",
+    "location": {
+      "place": "Homestake Mine, Lead, South Dakota",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.35,
+      "lng": -103.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Raymond Davis Jr.",
+        "born": 1914,
+        "died": 2006,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2002,
+        "laureates": [
+          "Raymond Davis Jr."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doppler-free-laser-spectroscopy",
+    "title": "Doppler-free saturation laser spectroscopy",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "physics",
+    "summary": "Schawlow and Hänsch used two counter-propagating laser beams to pick out only atoms at rest, removing Doppler blurring and resolving spectral lines far more finely than before.",
+    "location": {
+      "place": "Stanford, California (Stanford University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.43,
+      "lng": -122.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arthur L. Schawlow",
+        "born": 1921,
+        "died": 1999,
+        "birthplace": {
+          "place": "Mount Vernon, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.91,
+          "lng": -73.84
+        },
+        "ethnicity": "Latvian-Jewish and Canadian",
+        "heritage": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Jewish immigrant from Riga and a Canadian mother; raised in Toronto."
+      },
+      {
+        "name": "Theodor W. Hänsch",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1981,
+        "laureates": [
+          "Arthur L. Schawlow"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "renormalization-group-critical-phenomena",
+    "title": "Renormalization group for critical phenomena",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "physics",
+    "summary": "Wilson showed how to describe phase transitions by looking at a system at successively coarser scales, explaining why very different substances share the same critical behaviour.",
+    "location": {
+      "place": "Ithaca, New York (Cornell University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kenneth G. Wilson",
+        "born": 1936,
+        "died": 2013,
+        "birthplace": {
+          "place": "Waltham, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.38,
+          "lng": -71.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1982,
+        "laureates": [
+          "Kenneth G. Wilson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "renormalizable-electroweak-theory",
+    "title": "Renormalization of gauge theories",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "physics",
+    "summary": "Veltman and his student 't Hooft proved that gauge theories like the electroweak theory give finite, calculable predictions, turning the Standard Model into a precision tool.",
+    "location": {
+      "place": "Utrecht",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.09,
+      "lng": 5.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gerard 't Hooft",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Den Helder",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.96,
+          "lng": 4.76
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Den Helder",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.96,
+          "lng": 4.76,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Martinus Veltman",
+        "born": 1931,
+        "died": 2021,
+        "birthplace": {
+          "place": "Waalwijk",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.68,
+          "lng": 5.07
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Waalwijk",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.68,
+          "lng": 5.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1999,
+        "laureates": [
+          "Gerard 't Hooft",
+          "Martinus Veltman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "liquid-crystal-polymer-order-theory",
+    "title": "Order-parameter theory of liquid crystals and polymers",
+    "year": 1972,
+    "yearLabel": "1968–1972",
+    "category": "physics",
+    "summary": "De Gennes showed that methods for order in magnets and superconductors also describe liquid crystals and long polymer chains, founding the physics of soft matter behind modern displays and plastics.",
+    "location": {
+      "place": "Orsay (Université Paris-Sud)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.7,
+      "lng": 2.17
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Pierre-Gilles de Gennes",
+        "born": 1932,
+        "died": 2007,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1991,
+        "laureates": [
+          "Pierre-Gilles de Gennes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superfluid-helium-3",
+    "title": "Superfluidity of helium-3",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "physics",
+    "summary": "Cooling helium-3 to about two thousandths of a kelvin, Osheroff, Richardson and Lee found it becomes superfluid as its atoms pair up; Anthony Leggett's theory explained the new phases.",
+    "location": {
+      "place": "Ithaca, New York (Cornell University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David M. Lee",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Rye, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.98,
+          "lng": -73.68
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Grandson of Jewish immigrants from England and Lithuania."
+      },
+      {
+        "name": "Douglas D. Osheroff",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "Aberdeen, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 46.98,
+          "lng": -123.82
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Paternal grandparents were Jewish immigrants from the Russian Empire."
+      },
+      {
+        "name": "Robert C. Richardson",
+        "born": 1937,
+        "died": 2013,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1996,
+        "laureates": [
+          "David M. Lee",
+          "Douglas D. Osheroff",
+          "Robert C. Richardson"
+        ]
+      },
+      {
+        "prize": "nobel-physics",
+        "year": 2003,
+        "laureates": [
+          "Anthony J. Leggett"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "penning-trap-single-electron",
+    "title": "Single electron isolated in a Penning trap",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "physics",
+    "summary": "Dehmelt's group isolated a single electron in a Penning trap of electric and magnetic fields, an 'artificial atom' in which they later measured the electron's magnetic moment to a few parts in a trillion.",
+    "location": {
+      "place": "Seattle (University of Washington)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.66,
+      "lng": -122.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Dehmelt",
+        "born": 1922,
+        "died": 2017,
+        "birthplace": {
+          "place": "Görlitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.15,
+          "lng": 14.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Görlitz",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.15,
+          "lng": 14.99,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1989,
+        "laureates": [
+          "Hans Dehmelt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kosterlitz-thouless-transition",
+    "title": "Topological phase transitions (Kosterlitz–Thouless)",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "physics",
+    "summary": "Kosterlitz and Thouless showed that thin layers can undergo a phase transition driven by vortices binding and unbinding, opening the study of topological phases later extended by Duncan Haldane.",
+    "location": {
+      "place": "Birmingham (University of Birmingham)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.45,
+      "lng": -1.93
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "J. Michael Kosterlitz",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Aberdeen",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 57.15,
+          "lng": -2.09
+        },
+        "ethnicity": "British (German-Jewish father)",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        },
+        "heritageNote": "Son of the German-Jewish biochemist Hans Kosterlitz, who left Berlin for Aberdeen in 1934."
+      },
+      {
+        "name": "David J. Thouless",
+        "born": 1934,
+        "died": 2019,
+        "birthplace": {
+          "place": "Bearsden, Dunbartonshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.92,
+          "lng": -4.33
+        },
+        "ethnicity": "British (English parents)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Scotland to English parents."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2016,
+        "laureates": [
+          "David J. Thouless",
+          "F. Duncan M. Haldane",
+          "J. Michael Kosterlitz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "binary-pulsar",
+    "title": "Binary pulsar (Hulse–Taylor)",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "astronomy",
+    "summary": "Hulse and Taylor found a pulsar orbiting another neutron star; timing its slowly shrinking orbit gave the first evidence that gravitational waves carry away energy as general relativity predicts.",
+    "location": {
+      "place": "Arecibo Observatory",
+      "country": "Puerto Rico",
+      "iso2": "PR",
+      "lat": 18.34,
+      "lng": -66.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Russell A. Hulse",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Joseph H. Taylor Jr.",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.95,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1993,
+        "laureates": [
+          "Russell A. Hulse",
+          "Joseph H. Taylor Jr."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tau-lepton",
+    "title": "Tau lepton",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "physics",
+    "summary": "Perl's team at SLAC found events with an electron and a muon and nothing else, the signature of a new heavy lepton, the tau, and the first sign of a third generation of matter particles.",
+    "location": {
+      "place": "Menlo Park, California (SLAC)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.42,
+      "lng": -122.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Martin L. Perl",
+        "born": 1927,
+        "died": 2014,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from the Polish part of the Russian Empire."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 1995,
+        "laureates": [
+          "Martin L. Perl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stochastic-climate-model",
+    "title": "Stochastic climate models",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "physics",
+    "summary": "Hasselmann showed how fast, random weather can drive slow climate variability, and later devised 'fingerprint' methods to separate human-caused warming from natural variation.",
+    "location": {
+      "place": "Hamburg (Max Planck Institute for Meteorology)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.57,
+      "lng": 9.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Klaus Hasselmann",
+        "born": 1931,
+        "died": null,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "Grew up in England after his family emigrated in 1934; returned to Hamburg in 1949."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2021,
+        "laureates": [
+          "Klaus Hasselmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spin-glass-replica-symmetry-breaking",
+    "title": "Replica symmetry breaking in spin glasses",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "physics",
+    "summary": "Parisi solved the mean-field theory of spin glasses, disordered magnets, by finding a hidden hierarchy of states; the method spread to optimisation, neural networks and other complex systems.",
+    "location": {
+      "place": "Frascati (INFN Frascati National Laboratories)",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.81,
+      "lng": 12.68
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Giorgio Parisi",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Rome",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 41.9,
+          "lng": 12.5,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2021,
+        "laureates": [
+          "Giorgio Parisi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cold-dark-matter-cosmology",
+    "title": "Cold dark matter model of cosmic structure",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "astronomy",
+    "summary": "Peebles showed that slow-moving 'cold' dark matter could let galaxies grow from tiny early fluctuations while keeping the microwave background smooth, a core of today's standard cosmological model.",
+    "location": {
+      "place": "Princeton, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Peebles",
+        "born": 1935,
+        "died": null,
+        "birthplace": {
+          "place": "St. Boniface, Winnipeg, Manitoba",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 49.89,
+          "lng": -97.12
+        },
+        "ethnicity": "Canadian",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2019,
+        "laureates": [
+          "James Peebles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hopfield-network",
+    "title": "Hopfield network",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "computing",
+    "summary": "Hopfield showed that a network of simple connected units can store memories as low-energy states and recall a whole pattern from a fragment, linking neural networks to the physics of magnetic materials.",
+    "location": {
+      "place": "Pasadena, California (Caltech)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John J. Hopfield",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American (Polish descent)",
+        "heritage": {
+          "place": "Płock",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.55,
+          "lng": 19.71,
+          "precision": "city"
+        },
+        "heritageNote": "His father, physicist John J. Hopfield, was born Jan Józef Chmielewski in Płock, Poland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2024,
+        "laureates": [
+          "John J. Hopfield"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boltzmann-machine",
+    "title": "Boltzmann machine",
+    "year": 1985,
+    "yearLabel": "1983–1985",
+    "category": "computing",
+    "summary": "Hinton and Sejnowski built a neural network that learns the statistical patterns in data using methods from statistical physics; it helped revive neural networks and led to deep learning.",
+    "location": {
+      "place": "Pittsburgh (Carnegie Mellon University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -79.94
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Geoffrey Hinton",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Wimbledon, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.21
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wimbledon, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.42,
+          "lng": -0.21,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Terrence Sejnowski",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2024,
+        "laureates": [
+          "Geoffrey Hinton"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macroscopic-quantum-tunnelling-circuit",
+    "title": "Macroscopic quantum tunnelling in an electric circuit",
+    "year": 1985,
+    "yearLabel": "1984–1985",
+    "category": "physics",
+    "summary": "Clarke, Devoret and Martinis showed that a superconducting circuit large enough to hold in the hand tunnels and takes discrete energy levels like a single atom, the basis of superconducting qubits.",
+    "location": {
+      "place": "Berkeley, California (University of California)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Clarke",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Michel H. Devoret",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John M. Martinis",
+        "born": 1958,
+        "died": null,
+        "birthplace": {
+          "place": "San Pedro, Los Angeles",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.74,
+          "lng": -118.29
+        },
+        "ethnicity": "American (Croatian descent)",
+        "heritage": {
+          "place": "Komiža, Vis",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 43.04,
+          "lng": 16.09,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Croatian immigrant from Komiža on the island of Vis."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2025,
+        "laureates": [
+          "John Clarke",
+          "Michel H. Devoret",
+          "John M. Martinis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "optical-tweezers",
+    "title": "Optical tweezers",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "physics",
+    "summary": "Ashkin used a tightly focused laser beam to trap and move tiny particles, and later living bacteria and viruses, without touching them; optical tweezers became a key tool of biophysics.",
+    "location": {
+      "place": "Holmdel, New Jersey (Bell Labs)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.37,
+      "lng": -74.18
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arthur Ashkin",
+        "born": 1922,
+        "died": 2020,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Odessa",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.48,
+          "lng": 30.73,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Jewish immigrant from Odessa and a mother from Galicia."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2018,
+        "laureates": [
+          "Arthur Ashkin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cobe-cmb-spectrum-anisotropy",
+    "title": "Blackbody spectrum and anisotropy of the cosmic microwave background",
+    "year": 1992,
+    "yearLabel": "1990–1992",
+    "category": "astronomy",
+    "summary": "NASA's COBE satellite showed that the microwave background has an almost perfect blackbody spectrum (1990) and tiny temperature ripples (1992), the seeds of galaxies, supporting the Big Bang model.",
+    "location": {
+      "place": "Greenbelt, Maryland (NASA Goddard Space Flight Center)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -76.85
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John C. Mather",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Roanoke, Virginia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.27,
+          "lng": -79.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "George F. Smoot",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "Yukon, Florida",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 30.22,
+          "lng": -81.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2006,
+        "laureates": [
+          "John C. Mather",
+          "George F. Smoot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bose-einstein-condensate",
+    "title": "Bose–Einstein condensate",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "physics",
+    "summary": "Cornell and Wieman cooled rubidium atoms to 170 billionths of a kelvin and made them share a single quantum state, a new form of matter predicted in 1925; Ketterle's sodium condensate followed months later.",
+    "location": {
+      "place": "Boulder, Colorado (JILA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.01,
+      "lng": -105.27
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eric A. Cornell",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "Palo Alto, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.44,
+          "lng": -122.14
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Carl E. Wieman",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Corvallis, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.56,
+          "lng": -123.26
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Wolfgang Ketterle",
+        "born": 1957,
+        "died": null,
+        "birthplace": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2001,
+        "laureates": [
+          "Eric A. Cornell",
+          "Wolfgang Ketterle",
+          "Carl E. Wieman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trapped-ion-quantum-logic",
+    "title": "Trapped-ion quantum logic gate",
+    "year": 1995,
+    "yearLabel": "1995",
+    "category": "physics",
+    "summary": "Wineland's group at NIST used lasers to entangle the internal state and motion of a single trapped beryllium ion, performing the first quantum logic gate; trapped ions later powered optical clocks and quantum computers.",
+    "location": {
+      "place": "Boulder, Colorado (NIST)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.99,
+      "lng": -105.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David J. Wineland",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Wauwatosa, Wisconsin",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.05,
+          "lng": -88.01
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2012,
+        "laureates": [
+          "David J. Wineland"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "optical-frequency-comb",
+    "title": "Optical frequency comb",
+    "year": 1999,
+    "yearLabel": "1999–2000",
+    "category": "physics",
+    "summary": "Hänsch in Garching and Hall in Boulder used mode-locked lasers emitting evenly spaced frequencies as a ruler for light, making it possible to count optical frequencies directly for clocks and precision spectroscopy.",
+    "location": {
+      "place": "Garching (Max Planck Institute of Quantum Optics)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.26,
+      "lng": 11.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Theodor W. Hänsch",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Heidelberg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.4,
+          "lng": 8.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "John L. Hall",
+        "born": 1934,
+        "died": null,
+        "birthplace": {
+          "place": "Denver",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.74,
+          "lng": -104.99
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-physics",
+        "year": 2005,
+        "laureates": [
+          "John L. Hall",
+          "Theodor W. Hänsch"
+        ]
+      }
+    ]
+  }
+]

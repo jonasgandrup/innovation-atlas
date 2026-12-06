@@ -1,0 +1,2190 @@
+[
+  {
+    "id": "cochlear-travelling-wave",
+    "title": "Travelling wave in the cochlea",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "biology",
+    "summary": "Studying cochleas from human cadavers, Békésy found that sound sets up a travelling wave along the basilar membrane that peaks at different places for different pitches, explaining how the inner ear sorts frequencies.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georg von Békésy",
+        "born": 1899,
+        "died": 1972,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1961,
+        "laureates": [
+          "Georg von Békésy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "synaptic-inhibition-ipsp",
+    "title": "Ionic mechanism of synaptic inhibition",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "biology",
+    "summary": "Recording inside spinal motor neurons with fine glass microelectrodes, Eccles and colleagues showed that inhibitory synapses make the cell more negative by opening ion channels, the inhibitory potential that balances excitation.",
+    "location": {
+      "place": "University of Otago, Dunedin",
+      "country": "New Zealand",
+      "iso2": "NZ",
+      "lat": -45.87,
+      "lng": 170.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Eccles",
+        "born": 1903,
+        "died": 1997,
+        "birthplace": {
+          "place": "Melbourne",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -37.81,
+          "lng": 144.96
+        },
+        "ethnicity": "Australian",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1963,
+        "laureates": [
+          "John Eccles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cholesterol-biosynthesis",
+    "title": "Biosynthesis of cholesterol",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "biology",
+    "summary": "Using isotope-labelled acetate, Bloch showed that all the carbon of cholesterol comes from acetate and traced the route via squalene and lanosterol; Lynen identified activated acetate (acetyl-coenzyme A) and key steps of fat and sterol synthesis.",
+    "location": {
+      "place": "Columbia University, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Konrad Bloch",
+        "born": 1912,
+        "died": 2000,
+        "birthplace": {
+          "place": "Neisse (now Nysa)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.47,
+          "lng": 17.33
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Neisse (now Nysa)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.47,
+          "lng": 17.33,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Silesia (now Poland); emigrated to the US in 1936."
+      },
+      {
+        "name": "Feodor Lynen",
+        "born": 1911,
+        "died": 1979,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1964,
+        "laureates": [
+          "Konrad Bloch",
+          "Feodor Lynen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rous-sarcoma-virus",
+    "title": "Rous sarcoma virus (a cancer-causing virus)",
+    "year": 1911,
+    "yearLabel": "1911",
+    "category": "medicine",
+    "summary": "Rous transmitted a chicken sarcoma to healthy birds with a cell-free filtrate, showing that a virus can cause cancer. Long doubted, the finding was honoured 55 years later and led to the discovery of oncogenes.",
+    "location": {
+      "place": "Rockefeller Institute, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peyton Rous",
+        "born": 1879,
+        "died": 1970,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.61
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1966,
+        "laureates": [
+          "Peyton Rous"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hormone-therapy-prostate-cancer",
+    "title": "Hormone therapy for prostate cancer",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "medicine",
+    "summary": "Huggins showed that removing the testes or giving oestrogen shrank advanced prostate cancer, the first proof that a cancer can be controlled by changing the body's hormones and the basis of anti-hormone cancer treatment.",
+    "location": {
+      "place": "University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Charles Huggins",
+        "born": 1901,
+        "died": 1997,
+        "birthplace": {
+          "place": "Halifax, Nova Scotia",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 44.65,
+          "lng": -63.58
+        },
+        "ethnicity": "Canadian-American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1966,
+        "laureates": [
+          "Charles Huggins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-a-visual-pigments",
+    "title": "Vitamin A in the visual pigments",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "biology",
+    "summary": "Wald discovered vitamin A in the retina and later showed that light changes the shape of retinal, the vitamin A part of rhodopsin, as the first step of vision, explaining why vitamin A deficiency causes night blindness.",
+    "location": {
+      "place": "Kaiser Wilhelm Institute, Berlin-Dahlem",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.45,
+      "lng": 13.28
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Wald",
+        "born": 1906,
+        "died": 1997,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Przemyśl",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 49.78,
+          "lng": 22.77,
+          "precision": "city"
+        },
+        "heritageNote": "Father came from a village near Przemyśl in Austrian Poland; mother from a village near Munich."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1967,
+        "laureates": [
+          "George Wald"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retinal-electrophysiology",
+    "title": "Electrical signals of single visual cells",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "biology",
+    "summary": "Hartline recorded impulses from single optic nerve fibres of the horseshoe crab and later found lateral inhibition between neighbouring cells; Granit's recordings showed how retinal cells signal colour and inhibit one another.",
+    "location": {
+      "place": "University of Pennsylvania, Philadelphia",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.95,
+      "lng": -75.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Haldan Keffer Hartline",
+        "born": 1903,
+        "died": 1983,
+        "birthplace": {
+          "place": "Bloomsburg, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41,
+          "lng": -76.45
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Ragnar Granit",
+        "born": 1900,
+        "died": 1991,
+        "birthplace": {
+          "place": "Helsinge parish (now Vantaa), near Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.29,
+          "lng": 25.04
+        },
+        "ethnicity": "Finland-Swedish",
+        "heritage": {
+          "place": "Helsinge parish (now Vantaa), near Helsinki",
+          "country": "Finland",
+          "iso2": "FI",
+          "lat": 60.29,
+          "lng": 25.04,
+          "precision": "city"
+        },
+        "heritageNote": "Swedish-speaking Finn who moved to Sweden in 1940; some sources give Riihimäki or Helsinki as birthplace."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1967,
+        "laureates": [
+          "Ragnar Granit",
+          "Haldan Keffer Hartline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trna-structure",
+    "title": "Structure of transfer RNA",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "biology",
+    "summary": "Holley's team determined the full sequence of a transfer RNA from yeast, the first nucleic acid ever sequenced, revealing the cloverleaf molecule that matches codons to amino acids.",
+    "location": {
+      "place": "Cornell University, Ithaca, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert W. Holley",
+        "born": 1922,
+        "died": 1993,
+        "birthplace": {
+          "place": "Urbana, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.11,
+          "lng": -88.21
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1968,
+        "laureates": [
+          "Robert W. Holley"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "luria-delbruck-fluctuation-test",
+    "title": "Luria–Delbrück fluctuation test",
+    "year": 1943,
+    "yearLabel": "1943",
+    "category": "biology",
+    "summary": "By analysing how the number of phage-resistant bacteria varied between cultures, Luria and Delbrück showed that resistance arises from random mutations before exposure, not in response to it, founding bacterial genetics.",
+    "location": {
+      "place": "Indiana University, Bloomington",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.17,
+      "lng": -86.52
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Salvador Luria",
+        "born": 1912,
+        "died": 1991,
+        "birthplace": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69
+        },
+        "ethnicity": "Sephardi Jewish (Italian)",
+        "heritage": {
+          "place": "Turin",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.07,
+          "lng": 7.69,
+          "precision": "city"
+        },
+        "heritageNote": "Italian-Jewish family of Turin; emigrated to the US in 1940."
+      },
+      {
+        "name": "Max Delbrück",
+        "born": 1906,
+        "died": 1981,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1969,
+        "laureates": [
+          "Max Delbrück",
+          "Salvador Luria"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hershey-chase-experiment",
+    "title": "Hershey–Chase experiment",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "biology",
+    "summary": "Labelling phage protein with radioactive sulphur and DNA with radioactive phosphorus, Hershey and Martha Chase showed that mainly DNA enters bacteria to make new viruses, strong evidence that genes are made of DNA.",
+    "location": {
+      "place": "Cold Spring Harbor, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.86,
+      "lng": -73.47
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alfred Hershey",
+        "born": 1908,
+        "died": 1997,
+        "birthplace": {
+          "place": "Owosso, Michigan",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43,
+          "lng": -84.18
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Martha Chase",
+        "born": 1927,
+        "died": 2003,
+        "birthplace": {
+          "place": "Cleveland Heights, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.52,
+          "lng": -81.56
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1969,
+        "laureates": [
+          "Alfred Hershey"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantal-neurotransmitter-release",
+    "title": "Quantal release of neurotransmitters",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "biology",
+    "summary": "Katz and Paul Fatt found tiny spontaneous signals at the nerve–muscle junction, and with José del Castillo Katz showed that transmitter is released in fixed packets (quanta), later matched to synaptic vesicles.",
+    "location": {
+      "place": "University College London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.52,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bernard Katz",
+        "born": 1911,
+        "died": 2003,
+        "birthplace": {
+          "place": "Leipzig",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.34,
+          "lng": 12.37
+        },
+        "ethnicity": "Ashkenazi Jewish",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born in Leipzig to Russian-Jewish parents; the family's home town in the Russian Empire is not documented."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1970,
+        "laureates": [
+          "Bernard Katz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "noradrenaline-neurotransmitter",
+    "title": "Noradrenaline as a neurotransmitter",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "biology",
+    "summary": "Von Euler identified noradrenaline (norepinephrine), not adrenaline, as the chemical messenger released by sympathetic nerves, and later showed that it is stored in granules in the nerve endings.",
+    "location": {
+      "place": "Karolinska Institute, Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.03
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ulf von Euler",
+        "born": 1905,
+        "died": 1983,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish (German father)",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        },
+        "heritageNote": "Son of the German-born chemist Hans von Euler-Chelpin and the Swedish scientist Astrid Cleve."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1970,
+        "laureates": [
+          "Ulf von Euler"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neurotransmitter-reuptake",
+    "title": "Neurotransmitter reuptake",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "biology",
+    "summary": "Axelrod showed that nerve endings take back the noradrenaline they release, ending its signal and recycling it; many antidepressants work by blocking this reuptake. He also discovered the enzyme COMT that breaks it down.",
+    "location": {
+      "place": "National Institutes of Health, Bethesda, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Julius Axelrod",
+        "born": 1912,
+        "died": 2004,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Jewish immigrants from Poland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1970,
+        "laureates": [
+          "Julius Axelrod"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cyclic-amp-second-messenger",
+    "title": "Cyclic AMP as a second messenger",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "biology",
+    "summary": "Sutherland discovered cyclic AMP and showed that hormones such as adrenaline act by raising its level inside cells, introducing the second-messenger principle of hormone action.",
+    "location": {
+      "place": "Western Reserve University, Cleveland, Ohio",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.5,
+      "lng": -81.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Earl Sutherland",
+        "born": 1915,
+        "died": 1974,
+        "birthplace": {
+          "place": "Burlingame, Kansas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.75,
+          "lng": -95.83
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1971,
+        "laureates": [
+          "Earl Sutherland"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antibody-structure",
+    "title": "Chemical structure of antibodies",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "biology",
+    "summary": "Porter split antibodies with the enzyme papain into antigen-binding and constant fragments, while Edelman showed they are made of heavy and light chains, giving the Y-shaped four-chain model; Edelman's team sequenced a whole antibody in 1969.",
+    "location": {
+      "place": "National Institute for Medical Research, Mill Hill, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.62,
+      "lng": -0.24
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gerald Edelman",
+        "born": 1929,
+        "died": 2014,
+        "birthplace": {
+          "place": "Ozone Park, Queens, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.84
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Rodney Porter",
+        "born": 1917,
+        "died": 1985,
+        "birthplace": {
+          "place": "Newton-le-Willows, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.45,
+          "lng": -2.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newton-le-Willows, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.45,
+          "lng": -2.63,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1972,
+        "laureates": [
+          "Gerald Edelman",
+          "Rodney Porter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honeybee-waggle-dance",
+    "title": "Honeybee waggle dance",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "biology",
+    "summary": "Von Frisch decoded the dances of honeybees, showing that a forager's waggle run tells nestmates the direction of a food source relative to the sun and its distance, a symbolic form of communication in insects.",
+    "location": {
+      "place": "Brunnwinkl, St. Gilgen",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.77,
+      "lng": 13.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl von Frisch",
+        "born": 1886,
+        "died": 1982,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1973,
+        "laureates": [
+          "Karl von Frisch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ethology-fixed-action-patterns",
+    "title": "Instinctive behaviour patterns (classical ethology)",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "biology",
+    "summary": "Lorenz and Tinbergen showed that animals perform fixed, inborn action patterns set off by simple sign stimuli, as in a goose rolling an egg back to its nest; with Lorenz's studies of imprinting this founded ethology.",
+    "location": {
+      "place": "Altenberg, Lower Austria",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 48.34,
+      "lng": 16.23
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Konrad Lorenz",
+        "born": 1903,
+        "died": 1989,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Niko Tinbergen",
+        "born": 1907,
+        "died": 1988,
+        "birthplace": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "The Hague",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 52.08,
+          "lng": 4.3,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1973,
+        "laureates": [
+          "Konrad Lorenz",
+          "Niko Tinbergen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cell-fractionation",
+    "title": "Cell fractionation and electron microscopy of cells",
+    "year": 1946,
+    "yearLabel": "1946",
+    "category": "biology",
+    "summary": "Claude separated the contents of broken cells into fractions by spinning them at increasing speeds and, with Keith Porter and Ernest Fullam, took the first electron micrographs of whole cells, opening the study of organelles.",
+    "location": {
+      "place": "Rockefeller Institute, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Albert Claude",
+        "born": 1899,
+        "died": 1983,
+        "birthplace": {
+          "place": "Longlier",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 49.86,
+          "lng": 5.45
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Longlier",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 49.86,
+          "lng": 5.45,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1974,
+        "laureates": [
+          "Albert Claude"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lysosomes",
+    "title": "Lysosomes",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "biology",
+    "summary": "De Duve's cell-fractionation studies revealed lysosomes, membrane sacs of digestive enzymes that break down material inside cells, and later peroxisomes; defects in lysosomes underlie many inherited storage diseases.",
+    "location": {
+      "place": "Catholic University of Louvain, Leuven",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.88,
+      "lng": 4.7
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christian de Duve",
+        "born": 1917,
+        "died": 2013,
+        "birthplace": {
+          "place": "Thames Ditton, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.39,
+          "lng": -0.33
+        },
+        "ethnicity": "Belgian",
+        "heritage": {
+          "place": "Belgium",
+          "country": "Belgium",
+          "iso2": "BE",
+          "lat": 50.5,
+          "lng": 4.47,
+          "precision": "country"
+        },
+        "heritageNote": "Born in England to Belgian parents who had fled the First World War; raised in Antwerp."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1974,
+        "laureates": [
+          "Christian de Duve"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ribosomes-secretory-pathway",
+    "title": "Ribosomes and the secretory pathway",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "biology",
+    "summary": "With the electron microscope Palade discovered ribosomes, the small particles that make proteins, and traced how proteins made for export pass from the endoplasmic reticulum through the Golgi apparatus and out of the cell.",
+    "location": {
+      "place": "Rockefeller Institute, New York City",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Palade",
+        "born": 1912,
+        "died": 2008,
+        "birthplace": {
+          "place": "Iași",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.16,
+          "lng": 27.59
+        },
+        "ethnicity": "Romanian",
+        "heritage": {
+          "place": "Iași",
+          "country": "Romania",
+          "iso2": "RO",
+          "lat": 47.16,
+          "lng": 27.59,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1974,
+        "laureates": [
+          "George Palade"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tumour-virus-dna-integration",
+    "title": "Tumour-virus DNA integrated into the cell's genome",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "biology",
+    "summary": "Dulbecco's group showed that cancer-causing polyoma and SV40 viruses transform cells and that the viral DNA becomes built into the chromosomes of the transformed cells, passed on each time the cells divide.",
+    "location": {
+      "place": "Salk Institute, La Jolla, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.89,
+      "lng": -117.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Renato Dulbecco",
+        "born": 1914,
+        "died": 2012,
+        "birthplace": {
+          "place": "Catanzaro",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 38.91,
+          "lng": 16.59
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Catanzaro",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 38.91,
+          "lng": 16.59,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1975,
+        "laureates": [
+          "Renato Dulbecco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kuru-transmission",
+    "title": "Transmission of kuru, an infectious brain disease",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "medicine",
+    "summary": "After studying kuru among the Fore people of Papua New Guinea, Gajdusek and colleagues passed it to chimpanzees with patients' brain tissue, proving a degenerative brain disease could be infectious; it is now known as a prion disease.",
+    "location": {
+      "place": "National Institutes of Health, Bethesda, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "D. Carleton Gajdusek",
+        "born": 1923,
+        "died": 2008,
+        "birthplace": {
+          "place": "Yonkers, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.93,
+          "lng": -73.9
+        },
+        "ethnicity": "American (Slovak and Hungarian descent)",
+        "heritage": {
+          "place": "Slovakia",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.67,
+          "lng": 19.7,
+          "precision": "country"
+        },
+        "heritageNote": "Father was a Slovak immigrant; mother's family was Hungarian."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1976,
+        "laureates": [
+          "D. Carleton Gajdusek"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hypothalamic-releasing-hormones",
+    "title": "Hypothalamic releasing hormones",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "medicine",
+    "summary": "In a fierce race, Guillemin's and Schally's teams each isolated, from hundreds of thousands of animal brains, the hormone TRH, proving that the hypothalamus controls the pituitary gland with peptide hormones; GnRH and somatostatin followed.",
+    "location": {
+      "place": "Baylor College of Medicine, Houston, Texas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 29.71,
+      "lng": -95.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Roger Guillemin",
+        "born": 1924,
+        "died": 2024,
+        "birthplace": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Andrew Schally",
+        "born": 1926,
+        "died": 2024,
+        "birthplace": {
+          "place": "Wilno (now Vilnius)",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.69,
+          "lng": 25.28
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Wilno (now Vilnius)",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.69,
+          "lng": 25.28,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Wilno, then in Poland, to a Polish army family; emigrated after the Second World War."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1977,
+        "laureates": [
+          "Roger Guillemin",
+          "Andrew Schally"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h2-histocompatibility-genes",
+    "title": "Histocompatibility genes (H-2) in mice",
+    "year": 1948,
+    "yearLabel": "1948",
+    "category": "biology",
+    "summary": "Breeding special strains of mice, Snell identified the genes that decide whether grafted tissue is accepted or rejected, above all the H-2 complex first detected by Peter Gorer: the mouse major histocompatibility complex.",
+    "location": {
+      "place": "Jackson Laboratory, Bar Harbor, Maine",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.39,
+      "lng": -68.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Snell",
+        "born": 1903,
+        "died": 1996,
+        "birthplace": {
+          "place": "Bradford, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.77,
+          "lng": -71.08
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1980,
+        "laureates": [
+          "George Snell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hla-system",
+    "title": "Human leukocyte antigen (HLA) system",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "medicine",
+    "summary": "Dausset found that patients given many transfusions made antibodies against other people's white blood cells, revealing the first HLA antigen: the human tissue types now matched for organ and bone-marrow transplants.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean Dausset",
+        "born": 1916,
+        "died": 2009,
+        "birthplace": {
+          "place": "Toulouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.6,
+          "lng": 1.44
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Toulouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.6,
+          "lng": 1.44,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1980,
+        "laureates": [
+          "Jean Dausset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "split-brain-hemispheres",
+    "title": "Specialisation of the brain's hemispheres (split-brain studies)",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "biology",
+    "summary": "Testing patients whose corpus callosum had been cut to treat epilepsy, Sperry and Michael Gazzaniga showed that each hemisphere can work on its own with its own skills, the left handling language and the right spatial tasks.",
+    "location": {
+      "place": "California Institute of Technology, Pasadena",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Roger Sperry",
+        "born": 1913,
+        "died": 1994,
+        "birthplace": {
+          "place": "Hartford, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.76,
+          "lng": -72.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1981,
+        "laureates": [
+          "Roger Sperry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visual-cortex-processing",
+    "title": "Information processing in the visual cortex",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "biology",
+    "summary": "Recording from single neurons in the cat's visual cortex, Hubel and Wiesel found cells that respond to edges and lines of a particular orientation, arranged in columns, and showed that early visual experience shapes this wiring.",
+    "location": {
+      "place": "Johns Hopkins University, Baltimore",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.3,
+      "lng": -76.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "David Hubel",
+        "born": 1926,
+        "died": 2013,
+        "birthplace": {
+          "place": "Windsor, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 42.31,
+          "lng": -83.04
+        },
+        "ethnicity": "Canadian-American (German descent)",
+        "heritage": {
+          "place": "Nördlingen, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.85,
+          "lng": 10.49,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Canada to American parents; his paternal grandfather emigrated from Nördlingen, Bavaria."
+      },
+      {
+        "name": "Torsten Wiesel",
+        "born": 1924,
+        "died": null,
+        "birthplace": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.86,
+          "lng": 17.64,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1981,
+        "laureates": [
+          "David Hubel",
+          "Torsten Wiesel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prostaglandins",
+    "title": "Prostaglandins",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "biology",
+    "summary": "Bergström purified the first prostaglandins and with Samuelsson determined their structures and showed they are made from arachidonic acid; Samuelsson later found thromboxane and leukotrienes, lipid signals in inflammation and clotting.",
+    "location": {
+      "place": "Karolinska Institute, Stockholm",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.35,
+      "lng": 18.03
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sune Bergström",
+        "born": 1916,
+        "died": 2004,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Bengt Samuelsson",
+        "born": 1934,
+        "died": 2024,
+        "birthplace": {
+          "place": "Halmstad",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.67,
+          "lng": 12.86
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Halmstad",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 56.67,
+          "lng": 12.86,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1982,
+        "laureates": [
+          "Sune Bergström",
+          "Bengt Samuelsson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aspirin-mechanism",
+    "title": "How aspirin works (blocking prostaglandin synthesis)",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "medicine",
+    "summary": "Vane showed that aspirin and similar drugs work by blocking the enzyme that makes prostaglandins, explaining their pain-relieving, fever-lowering and anti-inflammatory effects; his group later discovered prostacyclin.",
+    "location": {
+      "place": "Royal College of Surgeons, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Vane",
+        "born": 1927,
+        "died": 2004,
+        "birthplace": {
+          "place": "Tardebigge, Worcestershire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.32,
+          "lng": -2
+        },
+        "ethnicity": "English (Russian-Jewish paternal descent)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Father was the son of Jewish immigrants from Russia; mother came from a Worcestershire farming family."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1982,
+        "laureates": [
+          "John Vane"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immune-network-theory",
+    "title": "Network theory of the immune system",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "biology",
+    "summary": "Jerne proposed that antibodies recognise one another's unique regions (idiotypes), forming a self-regulating network; earlier he had put forward a selective theory of antibody formation and devised the plaque assay for antibody-making cells.",
+    "location": {
+      "place": "Basel Institute for Immunology",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.56,
+      "lng": 7.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Niels K. Jerne",
+        "born": 1911,
+        "died": 1994,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Denmark",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.26,
+          "lng": 9.5,
+          "precision": "country"
+        },
+        "heritageNote": "Born in London to Danish parents; grew up in the Netherlands."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1984,
+        "laureates": [
+          "Niels K. Jerne"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ldl-receptor",
+    "title": "LDL receptor and the control of cholesterol",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "medicine",
+    "summary": "Studying cells from children with familial hypercholesterolaemia, Brown and Goldstein discovered the LDL receptor, which pulls cholesterol-carrying particles out of the blood, explaining the disease and how cholesterol levels are controlled.",
+    "location": {
+      "place": "University of Texas Southwestern Medical Center, Dallas",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 32.81,
+      "lng": -96.84
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michael S. Brown",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Brooklyn, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Joseph L. Goldstein",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Kingstree, South Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.67,
+          "lng": -79.83
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1985,
+        "laureates": [
+          "Michael S. Brown",
+          "Joseph L. Goldstein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cellular-oncogenes",
+    "title": "Cellular origin of retroviral oncogenes",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "medicine",
+    "summary": "Bishop, Varmus and their postdoc Dominique Stehelin found that the cancer gene src of Rous sarcoma virus is a captured version of a normal gene in healthy cells, showing cancer can arise from the cell's own genes.",
+    "location": {
+      "place": "University of California, San Francisco",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.76,
+      "lng": -122.46
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "J. Michael Bishop",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "York, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.96,
+          "lng": -76.73
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Harold Varmus",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Oceanside, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.64,
+          "lng": -73.64
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1989,
+        "laureates": [
+          "J. Michael Bishop",
+          "Harold Varmus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bone-marrow-transplantation",
+    "title": "Bone marrow transplantation",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "medicine",
+    "summary": "Thomas began giving bone marrow infusions to leukaemia patients in 1957 and later, in Seattle, made marrow transplants work by matching donors' tissue types and controlling rejection, curing many blood cancers.",
+    "location": {
+      "place": "Mary Imogene Bassett Hospital, Cooperstown, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.7,
+      "lng": -74.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "E. Donnall Thomas",
+        "born": 1920,
+        "died": 2012,
+        "birthplace": {
+          "place": "Mart, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 31.54,
+          "lng": -96.83
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1990,
+        "laureates": [
+          "E. Donnall Thomas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "patch-clamp",
+    "title": "Patch clamp technique",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "biology",
+    "summary": "Neher and Sakmann sealed a fine glass pipette onto a cell membrane and recorded the tiny currents through single ion channels, proving that such channels exist and giving physiology one of its most precise tools.",
+    "location": {
+      "place": "Max Planck Institute for Biophysical Chemistry, Göttingen",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.53,
+      "lng": 9.93
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Erwin Neher",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Landsberg am Lech",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.05,
+          "lng": 10.88
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Landsberg am Lech",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.05,
+          "lng": 10.88,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Bert Sakmann",
+        "born": 1942,
+        "died": null,
+        "birthplace": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Stuttgart",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.78,
+          "lng": 9.18,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1991,
+        "laureates": [
+          "Erwin Neher",
+          "Bert Sakmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reversible-protein-phosphorylation",
+    "title": "Reversible protein phosphorylation",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "biology",
+    "summary": "Fischer and Krebs found that the enzyme glycogen phosphorylase is switched on when a kinase adds a phosphate group and off when it is removed, revealing the most common way cells control the activity of their proteins.",
+    "location": {
+      "place": "University of Washington, Seattle",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 47.65,
+      "lng": -122.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Edmond H. Fischer",
+        "born": 1920,
+        "died": 2021,
+        "birthplace": {
+          "place": "Shanghai",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.23,
+          "lng": 121.47
+        },
+        "ethnicity": "Swiss (Austrian-Jewish father)",
+        "heritage": {
+          "place": "Austria",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 47.52,
+          "lng": 14.55,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Shanghai; father was an Austrian-born Jewish lawyer, mother of French or Swiss origin."
+      },
+      {
+        "name": "Edwin G. Krebs",
+        "born": 1918,
+        "died": 2009,
+        "birthplace": {
+          "place": "Lansing, Iowa",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.36,
+          "lng": -91.22
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1992,
+        "laureates": [
+          "Edmond H. Fischer",
+          "Edwin G. Krebs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "split-genes",
+    "title": "Split genes (introns and RNA splicing)",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "biology",
+    "summary": "Roberts and Sharp independently showed that adenovirus genes are split into pieces, with the intervening stretches cut out of the messenger RNA by splicing; most genes in plants and animals turned out to be built this way.",
+    "location": {
+      "place": "Cold Spring Harbor, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.86,
+      "lng": -73.47
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Richard J. Roberts",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Derby",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.92,
+          "lng": -1.48
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Derby",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.92,
+          "lng": -1.48,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Phillip A. Sharp",
+        "born": 1944,
+        "died": null,
+        "birthplace": {
+          "place": "Falmouth, Kentucky",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.68,
+          "lng": -84.33
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1993,
+        "laureates": [
+          "Richard J. Roberts",
+          "Phillip A. Sharp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-proteins",
+    "title": "G proteins",
+    "year": 1971,
+    "yearLabel": "1971",
+    "category": "biology",
+    "summary": "Rodbell showed that hormone signals need GTP to activate cells, implying a transducer between receptor and enzyme; Gilman later purified this transducer, the G protein, central to signalling by hormones, neurotransmitters, light and smell.",
+    "location": {
+      "place": "National Institutes of Health, Bethesda, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Martin Rodbell",
+        "born": 1925,
+        "died": 1998,
+        "birthplace": {
+          "place": "Baltimore, Maryland",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.29,
+          "lng": -76.61
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Alfred G. Gilman",
+        "born": 1941,
+        "died": 2015,
+        "birthplace": {
+          "place": "New Haven, Connecticut",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.31,
+          "lng": -72.92
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1994,
+        "laureates": [
+          "Alfred G. Gilman",
+          "Martin Rodbell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bithorax-complex",
+    "title": "Homeotic genes of the bithorax complex",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "biology",
+    "summary": "Through decades of fruit-fly genetics, Lewis showed that a cluster of homeotic genes sets the identity of body segments and that the genes lie in the same order as the segments they control, a pattern shared by animals' Hox genes.",
+    "location": {
+      "place": "California Institute of Technology, Pasadena",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edward B. Lewis",
+        "born": 1918,
+        "died": 2004,
+        "birthplace": {
+          "place": "Wilkes-Barre, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.25,
+          "lng": -75.88
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Wales",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.13,
+          "lng": -3.78,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-medicine",
+        "year": 1995,
+        "laureates": [
+          "Edward B. Lewis"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1719 @@
+[
+  {
+    "id": "petri-dish",
+    "title": "Petri dish",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "biology",
+    "summary": "A shallow glass dish with a loose overlapping lid, introduced by Robert Koch's assistant to grow bacteria on gelatin or agar; it made pure cultures easy to keep and became standard laboratory equipment.",
+    "location": {
+      "place": "Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Julius Richard Petri",
+        "born": 1852,
+        "died": 1921,
+        "birthplace": {
+          "place": "Barmen (now Wuppertal)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.27,
+          "lng": 7.2
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Barmen (now Wuppertal)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.27,
+          "lng": 7.2,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "binet-simon-intelligence-scale",
+    "title": "Binet–Simon intelligence scale",
+    "year": 1905,
+    "yearLabel": "1905",
+    "category": "medicine",
+    "summary": "The first practical intelligence test: a graded series of tasks devised to identify Paris schoolchildren who needed extra help. It introduced the idea of mental age and became the basis of later IQ tests.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Alfred Binet",
+        "born": 1857,
+        "died": 1911,
+        "birthplace": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Nice, then part of the Kingdom of Sardinia (annexed to France in 1860)."
+      },
+      {
+        "name": "Théodore Simon",
+        "born": 1873,
+        "died": 1961,
+        "birthplace": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Dijon",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.32,
+          "lng": 5.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "perceptron",
+    "title": "Perceptron",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "computing",
+    "summary": "An artificial neuron that learns to classify inputs by adjusting its weights from examples. Built in hardware as the Mark I Perceptron, it was an early learning machine and a forerunner of today's neural networks.",
+    "location": {
+      "place": "Buffalo, New York (Cornell Aeronautical Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.89,
+      "lng": -78.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Rosenblatt",
+        "born": 1928,
+        "died": 1971,
+        "birthplace": {
+          "place": "New Rochelle, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.91,
+          "lng": -73.78
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Born to a Jewish family in New York; the family's European origin is not documented."
+      }
+    ]
+  },
+  {
+    "id": "kalman-filter",
+    "title": "Kalman filter",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "engineering",
+    "summary": "A recursive algorithm that estimates the state of a changing system from noisy measurements. It guided the Apollo spacecraft and is used in navigation, GPS, robotics and economics.",
+    "location": {
+      "place": "Baltimore, Maryland (RIAS)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.29,
+      "lng": -76.61
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolf E. Kálmán",
+        "born": 1930,
+        "died": 2016,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "frege-predicate-logic",
+    "title": "Predicate logic (Begriffsschrift)",
+    "year": 1879,
+    "yearLabel": "1879",
+    "category": "mathematics",
+    "summary": "Frege's 'concept script' gave the first full formal system of logic with quantifiers and variables, replacing Aristotelian syllogism and laying the foundations of modern logic, set theory and computer science.",
+    "location": {
+      "place": "Jena",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.93,
+      "lng": 11.59
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gottlob Frege",
+        "born": 1848,
+        "died": 1925,
+        "birthplace": {
+          "place": "Wismar",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.89,
+          "lng": 11.47
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Wismar",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.89,
+          "lng": 11.47,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "schwarzschild-solution",
+    "title": "Schwarzschild solution (black-hole metric)",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "astronomy",
+    "summary": "The first exact solution of Einstein's field equations, describing spacetime around a spherical mass. Worked out while Schwarzschild served on the Russian front, it contains the radius later understood as a black hole's event horizon.",
+    "location": {
+      "place": "Berlin (presented to the Prussian Academy)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Karl Schwarzschild",
+        "born": 1873,
+        "died": 1916,
+        "birthplace": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Frankfurt am Main",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.11,
+          "lng": 8.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fresnel-lens",
+    "title": "Fresnel lens",
+    "year": 1822,
+    "yearLabel": "1822",
+    "category": "engineering",
+    "summary": "A lens built from concentric stepped glass rings that focuses light like a thick lens at a fraction of the weight. First fitted at the Cordouan lighthouse in 1823, it made lighthouse beams visible many kilometres out to sea.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Augustin-Jean Fresnel",
+        "born": 1788,
+        "died": 1827,
+        "birthplace": {
+          "place": "Broglie, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.01,
+          "lng": 0.53
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Broglie, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.01,
+          "lng": 0.53,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sturgeon-electromagnet",
+    "title": "Electromagnet",
+    "year": 1825,
+    "yearLabel": "1825",
+    "category": "engineering",
+    "summary": "A varnished iron horseshoe wrapped in a coil of wire that became a strong magnet when current flowed and lifted many times its own weight. It led to electric motors, relays, the telegraph and the electric bell.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Sturgeon",
+        "born": 1783,
+        "died": 1850,
+        "birthplace": {
+          "place": "Whittington, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.18,
+          "lng": -2.62
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Whittington, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.18,
+          "lng": -2.62,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bunsen-burner",
+    "title": "Bunsen burner",
+    "year": 1855,
+    "yearLabel": "1855",
+    "category": "chemistry",
+    "summary": "A gas burner that mixes air with the gas before it burns, giving a hot, clean, nearly invisible flame. Built for Bunsen by the Heidelberg instrument maker Peter Desaga, it became the standard laboratory heat source and aided flame spectroscopy.",
+    "location": {
+      "place": "Heidelberg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.4,
+      "lng": 8.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Bunsen",
+        "born": 1811,
+        "died": 1899,
+        "birthplace": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.54,
+          "lng": 9.93
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Göttingen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.54,
+          "lng": 9.93,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gyrocompass",
+    "title": "Gyrocompass",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "transport",
+    "summary": "A compass that uses a spinning gyroscope to find true north, unaffected by magnetism or a ship's steel hull. Adopted by the German navy after trials in 1908, it became standard on ships and submarines.",
+    "location": {
+      "place": "Kiel",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.32,
+      "lng": 10.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Anschütz-Kaempfe",
+        "born": 1872,
+        "died": 1931,
+        "birthplace": {
+          "place": "Zweibrücken",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.25,
+          "lng": 7.36
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Zweibrücken",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.25,
+          "lng": 7.36,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "electric-tram",
+    "title": "Electric tram",
+    "year": 1881,
+    "yearLabel": "1881",
+    "category": "transport",
+    "summary": "Siemens & Halske opened the first public electric tramway at Gross-Lichterfelde near Berlin in 1881, after Fyodor Pirotsky's trials in St Petersburg in 1880. Electric trams soon replaced horse-drawn cars in cities worldwide.",
+    "location": {
+      "place": "Gross-Lichterfelde, Berlin",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.43,
+      "lng": 13.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Werner von Siemens",
+        "born": 1816,
+        "died": 1892,
+        "birthplace": {
+          "place": "Lenthe, near Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.35,
+          "lng": 9.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lenthe, near Hanover",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.35,
+          "lng": 9.63,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tunnelling-shield",
+    "title": "Tunnelling shield (Thames Tunnel)",
+    "year": 1825,
+    "yearLabel": "1825",
+    "category": "engineering",
+    "summary": "A movable iron frame that protected miners as they dug through soft ground, patented in 1818 and used to build the Thames Tunnel (1825–1843), the first tunnel under a navigable river. Shields are still used for subways.",
+    "location": {
+      "place": "Rotherhithe, London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.5,
+      "lng": -0.05
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Marc Isambard Brunel",
+        "born": 1769,
+        "died": 1849,
+        "birthplace": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Isambard Kingdom Brunel",
+        "born": 1806,
+        "died": 1859,
+        "birthplace": {
+          "place": "Portsea, Portsmouth",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 50.8,
+          "lng": -1.09
+        },
+        "ethnicity": "English-French",
+        "heritage": {
+          "place": "Hacqueville, Normandy",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.33,
+          "lng": 1.55,
+          "precision": "city"
+        },
+        "heritageNote": "Son of French-born engineer Marc Brunel, from Hacqueville, Normandy, and English mother Sophia Kingdom."
+      }
+    ]
+  },
+  {
+    "id": "menai-suspension-bridge",
+    "title": "Menai Suspension Bridge",
+    "year": 1826,
+    "yearLabel": "1826",
+    "category": "engineering",
+    "summary": "Thomas Telford's wrought-iron chain bridge linking Anglesey to mainland Wales; its 176 m main span was the longest of any bridge when it opened, and it showed that suspension bridges could carry heavy traffic.",
+    "location": {
+      "place": "Menai Bridge, Anglesey",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.22,
+      "lng": -4.16
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Thomas Telford",
+        "born": 1757,
+        "died": 1834,
+        "birthplace": {
+          "place": "Glendinning, Westerkirk, Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.27,
+          "lng": -3.08
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glendinning, Westerkirk, Dumfriesshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.27,
+          "lng": -3.08,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kaleidoscope",
+    "title": "Kaleidoscope",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "everyday",
+    "summary": "A tube of angled mirrors that turns loose coloured fragments into symmetrical patterns, invented by Brewster during his research on light polarisation and patented in 1817. It became one of the most popular optical toys ever made.",
+    "location": {
+      "place": "Edinburgh",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.95,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "David Brewster",
+        "born": 1781,
+        "died": 1868,
+        "birthplace": {
+          "place": "Jedburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.48,
+          "lng": -2.55
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Jedburgh",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.48,
+          "lng": -2.55,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meccano",
+    "title": "Meccano",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "everyday",
+    "summary": "A construction set of perforated metal strips, plates, nuts and bolts, patented as 'Mechanics Made Easy' in 1901. It let children build working machine models and taught generations of future engineers.",
+    "location": {
+      "place": "Liverpool",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.41,
+      "lng": -2.98
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frank Hornby",
+        "born": 1863,
+        "died": 1936,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lawn-tennis",
+    "title": "Lawn tennis",
+    "year": 1874,
+    "yearLabel": "1874",
+    "category": "everyday",
+    "summary": "Wingfield patented and sold boxed sets of a game played with rackets on a grass court, which he called sphairistikè. Building on an earlier game by Harry Gem and Augurio Perera, it quickly became modern tennis; Wimbledon began in 1877.",
+    "location": {
+      "place": "London",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Clopton Wingfield",
+        "born": 1833,
+        "died": 1912,
+        "birthplace": {
+          "place": "Ruabon, Denbighshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.99,
+          "lng": -3.04
+        },
+        "ethnicity": "Welsh-born British",
+        "heritage": {
+          "place": "Ruabon, Denbighshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.99,
+          "lng": -3.04,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "margarine",
+    "title": "Margarine",
+    "year": 1869,
+    "yearLabel": "1869",
+    "category": "everyday",
+    "summary": "A cheap butter substitute made from beef fat and milk, devised for a prize offered by Napoleon III for feeding the army and the poor. Later made from vegetable oils, it became one of the world's main table fats.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hippolyte Mège-Mouriès",
+        "born": 1817,
+        "died": 1880,
+        "birthplace": {
+          "place": "Draguignan",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.54,
+          "lng": 6.46
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Draguignan",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.54,
+          "lng": 6.46,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "francis-turbine",
+    "title": "Francis turbine",
+    "year": 1848,
+    "yearLabel": "1848",
+    "category": "energy",
+    "summary": "An inward-flow water turbine refined through careful testing at the textile mills of Lowell. Its efficient design made it the most widely used turbine type in hydroelectric plants today.",
+    "location": {
+      "place": "Lowell, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.63,
+      "lng": -71.32
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James B. Francis",
+        "born": 1815,
+        "died": 1892,
+        "birthplace": {
+          "place": "South Leigh, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.78,
+          "lng": -1.43
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "South Leigh, Oxfordshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.78,
+          "lng": -1.43,
+          "precision": "city"
+        },
+        "heritageNote": "English-born engineer who emigrated to the United States in 1833."
+      }
+    ]
+  },
+  {
+    "id": "stirling-engine",
+    "title": "Stirling engine",
+    "year": 1816,
+    "yearLabel": "1816",
+    "category": "energy",
+    "summary": "A hot-air engine in which a sealed gas is heated and cooled in a cycle, with a 'regenerator' that stores and reuses heat. Patented by a Scottish minister as a safer alternative to steam boilers, it is still used in cryocoolers and solar power.",
+    "location": {
+      "place": "Kilmarnock",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.61,
+      "lng": -4.5
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Stirling",
+        "born": 1790,
+        "died": 1878,
+        "birthplace": {
+          "place": "Cloag, Methven, Perthshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.42,
+          "lng": -3.58
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Cloag, Methven, Perthshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.42,
+          "lng": -3.58,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cragside-hydroelectric-lighting",
+    "title": "Hydroelectric lighting at Cragside",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "energy",
+    "summary": "Armstrong dammed lakes on his estate to drive a turbine and dynamo, lighting Cragside first with an arc lamp in 1878 and later with Swan's incandescent bulbs. It was the first house in the world lit by hydroelectric power.",
+    "location": {
+      "place": "Cragside, Rothbury, Northumberland",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.32,
+      "lng": -1.88
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Armstrong",
+        "born": 1810,
+        "died": 1900,
+        "birthplace": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 54.97,
+          "lng": -1.61,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mouchot-solar-steam-engine",
+    "title": "Solar-powered steam engine",
+    "year": 1866,
+    "yearLabel": "1866",
+    "category": "energy",
+    "summary": "Mouchot used a polished metal mirror to concentrate sunlight on a boiler and run a small steam engine, shown to Napoleon III in 1866. A larger concentrator made ice at the 1878 Paris Exposition.",
+    "location": {
+      "place": "Tours",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 47.39,
+      "lng": 0.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Augustin Mouchot",
+        "born": 1825,
+        "died": 1912,
+        "birthplace": {
+          "place": "Semur-en-Auxois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.49,
+          "lng": 4.33
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Semur-en-Auxois",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.49,
+          "lng": 4.33,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "silicon-solar-cell",
+    "title": "Silicon solar cell",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "energy",
+    "summary": "Bell Labs researchers made the first practical photovoltaic cell from silicon with a diffused p–n junction, converting about 6% of sunlight into electricity. Solar cells first powered satellites and now supply a growing share of the world's power.",
+    "location": {
+      "place": "Murray Hill, New Jersey",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Daryl Chapin",
+        "born": 1906,
+        "died": 1995,
+        "birthplace": {
+          "place": "Ellensburg, Washington",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 47,
+          "lng": -120.55
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Calvin Fuller",
+        "born": 1902,
+        "died": 1994,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Gerald Pearson",
+        "born": 1905,
+        "died": 1987,
+        "birthplace": {
+          "place": "Salem, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.94,
+          "lng": -123.04
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "daniell-cell",
+    "title": "Daniell cell",
+    "year": 1836,
+    "yearLabel": "1836",
+    "category": "energy",
+    "summary": "A battery of copper and zinc in separate solutions of their sulfates that gave a steady voltage without the gas build-up of earlier cells. It powered telegraph networks for decades and served as an early voltage standard.",
+    "location": {
+      "place": "London (King's College)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.51,
+      "lng": -0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Frederic Daniell",
+        "born": 1790,
+        "died": 1845,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "elling-gas-turbine",
+    "title": "Gas turbine with net power output",
+    "year": 1903,
+    "yearLabel": "1903",
+    "category": "energy",
+    "summary": "Elling built the first gas turbine that produced more power than its compressor consumed, about 11 hp, after two decades of work. Gas turbines now drive jet aircraft and many power stations.",
+    "location": {
+      "place": "Kristiania (Oslo)",
+      "country": "Norway",
+      "iso2": "NO",
+      "lat": 59.91,
+      "lng": 10.75
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ægidius Elling",
+        "born": 1861,
+        "died": 1949,
+        "birthplace": {
+          "place": "Kristiania (Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Kristiania (Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "two-stroke-engine",
+    "title": "Two-stroke engine",
+    "year": 1878,
+    "yearLabel": "1878",
+    "category": "energy",
+    "summary": "Clerk designed an internal combustion engine that fires on every revolution, using a separate pump to charge the cylinder; it was patented in 1881. Two-stroke engines became common in motorcycles, outboard motors, chainsaws and large ship diesels.",
+    "location": {
+      "place": "Glasgow",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.86,
+      "lng": -4.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Dugald Clerk",
+        "born": 1854,
+        "died": 1932,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hot-bulb-engine",
+    "title": "Hot-bulb engine",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "energy",
+    "summary": "An oil engine that ignites its fuel in a heated bulb rather than with a spark, patented by Akroyd Stuart and built by Hornsby from 1891. Simple and robust, it was the first engine with pressurised fuel injection and powered farm machinery, pumps and boats.",
+    "location": {
+      "place": "Bletchley, Buckinghamshire",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52,
+      "lng": -0.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Herbert Akroyd Stuart",
+        "born": 1864,
+        "died": 1927,
+        "birthplace": {
+          "place": "Halifax, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Halifax, Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "thermal-cracking",
+    "title": "Thermal cracking of petroleum",
+    "year": 1891,
+    "yearLabel": "1891",
+    "category": "energy",
+    "summary": "Shukhov and Sergei Gavrilov patented a process that breaks heavy oil into lighter fractions using heat and pressure. Cracking greatly raised the yield of fuels from crude oil and became a cornerstone of refining.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Shukhov",
+        "born": 1853,
+        "died": 1939,
+        "birthplace": {
+          "place": "Graivoron, Kursk Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 50.48,
+          "lng": 35.68
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Graivoron, Kursk Governorate",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 50.48,
+          "lng": 35.68,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "houdry-catalytic-cracking",
+    "title": "Catalytic cracking",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "energy",
+    "summary": "Houdry developed a process that splits heavy oil over a clay catalyst to make high-octane petrol, first in France and then with Sun Oil, whose Marcus Hook unit opened in 1937. Catalytic cracking still produces much of the world's gasoline.",
+    "location": {
+      "place": "Marcus Hook, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.82,
+      "lng": -75.42
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugène Houdry",
+        "born": 1892,
+        "died": 1962,
+        "birthplace": {
+          "place": "Domont",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.03,
+          "lng": 2.33
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Domont",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.03,
+          "lng": 2.33,
+          "precision": "city"
+        },
+        "heritageNote": "French-born engineer who moved his work to the United States in 1930."
+      }
+    ]
+  },
+  {
+    "id": "drake-oil-well",
+    "title": "First commercial drilled oil well",
+    "year": 1859,
+    "yearLabel": "1859",
+    "category": "energy",
+    "summary": "Drake used a steam-powered drill and an iron pipe driven to bedrock to strike oil at Titusville, Pennsylvania. The well started the American oil boom and showed that petroleum could be produced in quantity by drilling.",
+    "location": {
+      "place": "Titusville, Pennsylvania",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.63,
+      "lng": -79.67
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin Drake",
+        "born": 1819,
+        "died": 1880,
+        "birthplace": {
+          "place": "Greenville, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.41,
+          "lng": -74.02
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ]
+  },
+  {
+    "id": "high-voltage-magneto-ignition",
+    "title": "High-voltage magneto ignition and spark plug",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "transport",
+    "summary": "Bosch engineer Gottlob Honold designed a magneto that generated a high-voltage current and fired it across a spark plug, replacing unreliable make-and-break contacts. It made petrol engines dependable and fast-running.",
+    "location": {
+      "place": "Stuttgart",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.78,
+      "lng": 9.18
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Gottlob Honold",
+        "born": 1876,
+        "died": 1923,
+        "birthplace": {
+          "place": "Langenau, near Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.5,
+          "lng": 10.12
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Langenau, near Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.5,
+          "lng": 10.12,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Robert Bosch",
+        "born": 1861,
+        "died": 1942,
+        "birthplace": {
+          "place": "Albeck, near Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.5,
+          "lng": 10.03
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Albeck, near Ulm",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.5,
+          "lng": 10.03,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pedal-velocipede",
+    "title": "Pedal velocipede (boneshaker)",
+    "year": 1864,
+    "yearLabel": "1860s",
+    "category": "transport",
+    "summary": "Fitting cranks and pedals directly to the front wheel of a two-wheeler created the first pedal bicycle, built and sold in Paris in the 1860s. Pierre Lallement took out the first US patent in 1866; Michaux's firm made it a craze.",
+    "location": {
+      "place": "Paris",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Pierre Michaux",
+        "born": 1813,
+        "died": 1883,
+        "birthplace": {
+          "place": "Bar-le-Duc",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.77,
+          "lng": 5.16
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Bar-le-Duc",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.77,
+          "lng": 5.16,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Pierre Lallement",
+        "born": 1843,
+        "died": 1891,
+        "birthplace": {
+          "place": "Pont-à-Mousson",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.9,
+          "lng": 6.05
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Pont-à-Mousson",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.9,
+          "lng": 6.05,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cable-car-hallidie",
+    "title": "Cable car",
+    "year": 1873,
+    "yearLabel": "1873",
+    "category": "transport",
+    "summary": "Hallidie's Clay Street Hill Railroad pulled cars up San Francisco's steep streets by gripping a continuously moving underground steel cable. Cable traction spread to many cities before electric trams took over.",
+    "location": {
+      "place": "San Francisco, California",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.79,
+      "lng": -122.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Andrew Smith Hallidie",
+        "born": 1836,
+        "died": 1900,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "British (Scottish father)",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        },
+        "heritageNote": "London-born son of a Scottish wire-rope maker; emigrated to California in 1852."
+      }
+    ]
+  },
+  {
+    "id": "wuppertal-schwebebahn",
+    "title": "Suspended monorail (Wuppertal Schwebebahn)",
+    "year": 1901,
+    "yearLabel": "1901",
+    "category": "transport",
+    "summary": "Cars hang from a single overhead rail on a steel frame above the river Wupper. Based on Eugen Langen's suspension railway system, it opened in 1901 and remains in daily service as the oldest electric elevated railway of its kind.",
+    "location": {
+      "place": "Wuppertal",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.26,
+      "lng": 7.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Eugen Langen",
+        "born": 1833,
+        "died": 1895,
+        "birthplace": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Cologne",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.94,
+          "lng": 6.96,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "disc-brake",
+    "title": "Disc brake",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "transport",
+    "summary": "Lanchester patented a brake that squeezes pads against a disc turning with the wheel. Early linings wore quickly, but disc brakes resist fading under heavy use and became standard on cars, motorcycles, trains and aircraft.",
+    "location": {
+      "place": "Birmingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.48,
+      "lng": -1.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Frederick W. Lanchester",
+        "born": 1868,
+        "died": 1946,
+        "birthplace": {
+          "place": "Lewisham, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.46,
+          "lng": -0.01
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Lewisham, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.46,
+          "lng": -0.01,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tarmac",
+    "title": "Tarmac road surface",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "transport",
+    "summary": "Hooley patented a mix of tar and slag laid over macadam, after noticing that spilt tar covered with slag had made a dust-free surface. Tar-bound roads ended the dust and mud of the early motor age.",
+    "location": {
+      "place": "Nottingham",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.95,
+      "lng": -1.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edgar Purnell Hooley",
+        "born": 1860,
+        "died": 1942,
+        "birthplace": {
+          "place": "Swansea",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -3.94
+        },
+        "ethnicity": "Welsh",
+        "heritage": {
+          "place": "Swansea",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.62,
+          "lng": -3.94,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "junkers-j1",
+    "title": "All-metal aircraft (Junkers J 1)",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "transport",
+    "summary": "The J 1 was the first practical all-metal aeroplane, a cantilever monoplane built of sheet iron and steel with no external bracing. Junkers' metal construction methods shaped later airliners such as the Ju 52.",
+    "location": {
+      "place": "Dessau",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.84,
+      "lng": 12.24
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hugo Junkers",
+        "born": 1859,
+        "died": 1935,
+        "birthplace": {
+          "place": "Rheydt (now Mönchengladbach)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 6.44
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Rheydt (now Mönchengladbach)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 6.44,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fabre-seaplane",
+    "title": "Seaplane",
+    "year": 1910,
+    "yearLabel": "1910",
+    "category": "transport",
+    "summary": "Fabre's Hydravion made the first flight of a powered aircraft taking off from water, on the Étang de Berre near Martigues on 28 March 1910. His float designs were used by early aviation pioneers.",
+    "location": {
+      "place": "Martigues (Étang de Berre)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.4,
+      "lng": 5.05
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Fabre",
+        "born": 1882,
+        "died": 1984,
+        "birthplace": {
+          "place": "Marseille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.37
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Marseille",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.3,
+          "lng": 5.37,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "forlanini-hydrofoil",
+    "title": "Hydrofoil boat",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "transport",
+    "summary": "Forlanini's boat rose out of the water on ladders of underwater wings, reaching about 68 km/h on Lake Maggiore. Hydrofoils lift a hull clear of the waves to cut drag and later carried passengers on fast ferry routes.",
+    "location": {
+      "place": "Lake Maggiore",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 45.95,
+      "lng": 8.65
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Enrico Forlanini",
+        "born": 1848,
+        "died": 1930,
+        "birthplace": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Milan",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 45.46,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "honda-super-cub",
+    "title": "Honda Super Cub",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "transport",
+    "summary": "A light step-through motorcycle with a clean four-stroke engine, automatic clutch and plastic leg shield, easy for anyone to ride. With more than 100 million built, it is the most-produced motor vehicle in history.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Soichiro Honda",
+        "born": 1906,
+        "died": 1991,
+        "birthplace": {
+          "place": "Kōmyō, Shizuoka (now Hamamatsu)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.86,
+          "lng": 137.82
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Kōmyō, Shizuoka (now Hamamatsu)",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 34.86,
+          "lng": 137.82,
+          "precision": "city"
+        }
+      }
+    ]
+  },
+  {
+    "id": "forth-bridge",
+    "title": "Forth Bridge (steel cantilever bridge)",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "engineering",
+    "summary": "A railway bridge of three giant cantilevers across the Firth of Forth, one of the first major structures built of steel. With two main spans of 521 m it was the world's longest span for nearly 30 years.",
+    "location": {
+      "place": "Queensferry, Firth of Forth",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 56,
+      "lng": -3.39
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "John Fowler",
+        "born": 1817,
+        "died": 1898,
+        "birthplace": {
+          "place": "Wadsley, Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.42,
+          "lng": -1.52
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Wadsley, Sheffield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.42,
+          "lng": -1.52,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Benjamin Baker",
+        "born": 1840,
+        "died": 1907,
+        "birthplace": {
+          "place": "Keyford, Frome, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.22,
+          "lng": -2.32
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Keyford, Frome, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.22,
+          "lng": -2.32,
+          "precision": "city"
+        }
+      }
+    ]
+  }
+]

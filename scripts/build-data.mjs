@@ -76,7 +76,7 @@ function groupFor(p) {
   return { group: G.NW, how: `DEFAULT (heritage country ${iso})` };
 }
 
-const norm = (s) => s.toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, " ").replace(/\b(the|of|a|an|first)\b/g, "").trim();
+const norm = (s) => s.toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9+#]+/g, " ").replace(/\b(the|of|a|an|first)\b/g, "").trim();
 const r2 = (n) => Math.round(n * 100) / 100;
 const cleanPlace = (p) => p && ({ place: p.place, country: p.country, iso2: p.iso2, lat: r2(p.lat), lng: r2(p.lng), ...(p.precision ? { precision: p.precision } : {}) });
 

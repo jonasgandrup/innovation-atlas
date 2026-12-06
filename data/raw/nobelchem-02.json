@@ -1,0 +1,2213 @@
+[
+  {
+    "id": "oxytocin-synthesis",
+    "title": "Synthesis of oxytocin",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "chemistry",
+    "summary": "Vincent du Vigneaud worked out the structure of the pituitary hormone oxytocin and synthesised it, the first polypeptide hormone made in the laboratory, crowning his research on biologically important sulphur compounds.",
+    "location": {
+      "place": "New York (Cornell University Medical College)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vincent du Vigneaud",
+        "born": 1901,
+        "died": 1978,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American (French descent)",
+        "heritage": {
+          "place": "France",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.23,
+          "lng": 2.21,
+          "precision": "country"
+        },
+        "heritageNote": "Of French ancestry."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1955,
+        "laureates": [
+          "Vincent du Vigneaud"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "branched-chain-reactions",
+    "title": "Branched chain reactions",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "chemistry",
+    "summary": "Nikolay Semenov explained how chain reactions branch, each radical creating more than one new radical, which accounts for sudden ignition and explosion limits; Cyril Hinshelwood independently clarified such mechanisms in the hydrogen–oxygen reaction.",
+    "location": {
+      "place": "Leningrad (now Saint Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nikolay Semenov",
+        "born": 1896,
+        "died": 1986,
+        "birthplace": {
+          "place": "Saratov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.53,
+          "lng": 46.03
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Saratov",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 51.53,
+          "lng": 46.03,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Cyril Hinshelwood",
+        "born": 1897,
+        "died": 1967,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1956,
+        "laureates": [
+          "Nikolay Semenov",
+          "Cyril Hinshelwood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atp-nucleotide-synthesis",
+    "title": "Synthesis of nucleotides and ATP",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "chemistry",
+    "summary": "Alexander Todd's group confirmed the structures of nucleotides by synthesising them, made ATP, the cell's energy carrier, in 1949, and established the sugar–phosphate linkages of nucleic acids used in the DNA double-helix model.",
+    "location": {
+      "place": "Cambridge (University of Cambridge)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alexander Todd",
+        "born": 1907,
+        "died": 1997,
+        "birthplace": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25
+        },
+        "ethnicity": "Scottish",
+        "heritage": {
+          "place": "Glasgow",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 55.86,
+          "lng": -4.25,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1957,
+        "laureates": [
+          "Alexander Todd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calvin-cycle",
+    "title": "Calvin cycle of photosynthesis",
+    "year": 1950,
+    "yearLabel": "c. 1950",
+    "category": "biology",
+    "summary": "Melvin Calvin, Andrew Benson and James Bassham used carbon-14 and paper chromatography to trace how plants turn carbon dioxide into sugars, revealing the cycle of reactions now called the Calvin–Benson–Bassham cycle.",
+    "location": {
+      "place": "Berkeley, California (Radiation Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Melvin Calvin",
+        "born": 1911,
+        "died": 1997,
+        "birthplace": {
+          "place": "St. Paul, Minnesota",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 44.95,
+          "lng": -93.09
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Kalvarija",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 54.42,
+          "lng": 23.22,
+          "precision": "city"
+        },
+        "heritageNote": "Father was a Jewish immigrant from Kalvarija, Lithuania; mother came from Georgia in the Russian Empire."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1961,
+        "laureates": [
+          "Melvin Calvin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woodward-total-synthesis",
+    "title": "Total synthesis of complex natural products",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "chemistry",
+    "summary": "Robert Burns Woodward showed that intricate natural molecules can be built by planned synthesis, starting with quinine (with William Doering, 1944) and continuing with cholesterol, cortisone, strychnine, reserpine and chlorophyll.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Burns Woodward",
+        "born": 1917,
+        "died": 1979,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English and Scottish descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Father of English descent; mother an immigrant from Scotland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1965,
+        "laureates": [
+          "Robert Burns Woodward"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "molecular-orbital-theory",
+    "title": "Molecular orbital theory",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "chemistry",
+    "summary": "Robert Mulliken and Friedrich Hund described electrons in molecules as occupying orbitals spread over the whole molecule rather than bonds between pairs of atoms, a method that explains molecular spectra and bonding and underlies computational chemistry.",
+    "location": {
+      "place": "Chicago (University of Chicago)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Robert S. Mulliken",
+        "born": 1896,
+        "died": 1986,
+        "birthplace": {
+          "place": "Newburyport, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.81,
+          "lng": -70.88
+        },
+        "ethnicity": "American (Scottish descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line descends from Robert Mulliken, who emigrated from Glasgow to Massachusetts in the late 1600s."
+      },
+      {
+        "name": "Friedrich Hund",
+        "born": 1896,
+        "died": 1997,
+        "birthplace": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1966,
+        "laureates": [
+          "Robert S. Mulliken"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relaxation-methods-fast-reactions",
+    "title": "Relaxation methods for very fast reactions",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "chemistry",
+    "summary": "Manfred Eigen disturbed chemical equilibria with sudden jumps in temperature, pressure or electric field and followed the system's relaxation, measuring reactions completed in microseconds or less, such as the neutralisation of acids.",
+    "location": {
+      "place": "Göttingen (Max Planck Institute for Physical Chemistry)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Manfred Eigen",
+        "born": 1927,
+        "died": 2019,
+        "birthplace": {
+          "place": "Bochum",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.48,
+          "lng": 7.22
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bochum",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.48,
+          "lng": 7.22,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1967,
+        "laureates": [
+          "Manfred Eigen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flash-photolysis",
+    "title": "Flash photolysis",
+    "year": 1949,
+    "yearLabel": "1949",
+    "category": "chemistry",
+    "summary": "Ronald Norrish and George Porter used an intense flash of light to break molecules apart and a second flash to record spectra of the short-lived free radicals and excited states that followed, opening the study of fast photochemical reactions.",
+    "location": {
+      "place": "Cambridge (University of Cambridge)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ronald Norrish",
+        "born": 1897,
+        "died": 1978,
+        "birthplace": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Cambridge",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.21,
+          "lng": 0.12,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "George Porter",
+        "born": 1920,
+        "died": 2002,
+        "birthplace": {
+          "place": "Stainforth, South Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.6,
+          "lng": -1.03
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Stainforth, South Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.6,
+          "lng": -1.03,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1967,
+        "laureates": [
+          "Ronald Norrish",
+          "George Porter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "onsager-reciprocal-relations",
+    "title": "Onsager reciprocal relations",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "chemistry",
+    "summary": "Lars Onsager proved that in systems slightly away from equilibrium the coefficients linking coupled flows, such as heat flow and diffusion, are symmetric, a cornerstone of the thermodynamics of irreversible processes.",
+    "location": {
+      "place": "Providence, Rhode Island (Brown University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.83,
+      "lng": -71.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lars Onsager",
+        "born": 1903,
+        "died": 1976,
+        "birthplace": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1968,
+        "laureates": [
+          "Lars Onsager"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conformational-analysis",
+    "title": "Conformational analysis",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "chemistry",
+    "summary": "Odd Hassel's electron-diffraction studies established the chair shape of cyclohexane with its axial and equatorial bonds, and Derek Barton showed in 1950 that such three-dimensional conformations govern the reactivity of steroids and other molecules.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Derek Barton",
+        "born": 1918,
+        "died": 1998,
+        "birthplace": {
+          "place": "Gravesend, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.44,
+          "lng": 0.37
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Gravesend, Kent",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.44,
+          "lng": 0.37,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Odd Hassel",
+        "born": 1897,
+        "died": 1981,
+        "birthplace": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Kristiania (now Oslo)",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 59.91,
+          "lng": 10.75,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1969,
+        "laureates": [
+          "Derek Barton",
+          "Odd Hassel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free-radical-spectroscopy",
+    "title": "Spectroscopy of free radicals",
+    "year": 1959,
+    "yearLabel": "1959",
+    "category": "chemistry",
+    "summary": "Gerhard Herzberg's spectroscopy of short-lived molecular fragments, culminating in 1959 with the methylene radical (CH2), revealed the electronic structure and shapes of free radicals that take part in combustion and interstellar chemistry.",
+    "location": {
+      "place": "Ottawa (National Research Council)",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 45.42,
+      "lng": -75.7
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Gerhard Herzberg",
+        "born": 1904,
+        "died": 1999,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        },
+        "heritageNote": "German-born; emigrated to Canada in 1935."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1971,
+        "laureates": [
+          "Gerhard Herzberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protein-folding-anfinsen",
+    "title": "Amino-acid sequence determines protein folding",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "biology",
+    "summary": "Christian Anfinsen unfolded the enzyme ribonuclease with urea and a reducing agent and found that it refolded on its own into the active form, showing that a protein's three-dimensional shape is encoded in its amino-acid sequence.",
+    "location": {
+      "place": "Bethesda, Maryland (National Institutes of Health)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39,
+      "lng": -77.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Christian B. Anfinsen",
+        "born": 1916,
+        "died": 1995,
+        "birthplace": {
+          "place": "Monessen, Pennsylvania",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.15,
+          "lng": -79.88
+        },
+        "ethnicity": "Norwegian-American",
+        "heritage": {
+          "place": "Norway",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 8.47,
+          "precision": "country"
+        },
+        "heritageNote": "Son of Norwegian immigrants."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1972,
+        "laureates": [
+          "Christian B. Anfinsen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ribonuclease-sequence",
+    "title": "First complete sequence of an enzyme (ribonuclease)",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "biology",
+    "summary": "Using automated amino-acid analysis they had developed, Stanford Moore and William Stein determined the full amino-acid sequence of ribonuclease, the first enzyme to be sequenced, and identified residues of its active site.",
+    "location": {
+      "place": "New York (Rockefeller Institute)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Stanford Moore",
+        "born": 1913,
+        "died": 1982,
+        "birthplace": {
+          "place": "Chicago",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "William H. Stein",
+        "born": 1911,
+        "died": 1980,
+        "birthplace": {
+          "place": "New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.71,
+          "lng": -74.01
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1972,
+        "laureates": [
+          "Stanford Moore",
+          "William H. Stein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ferrocene-sandwich-structure",
+    "title": "Sandwich structure of ferrocene",
+    "year": 1952,
+    "yearLabel": "1952",
+    "category": "chemistry",
+    "summary": "Geoffrey Wilkinson, with R. B. Woodward at Harvard, and Ernst Otto Fischer in Munich independently showed that ferrocene is an iron atom sandwiched between two flat carbon rings, opening the chemistry of organometallic sandwich compounds.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Geoffrey Wilkinson",
+        "born": 1921,
+        "died": 1996,
+        "birthplace": {
+          "place": "Todmorden, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.71,
+          "lng": -2.1
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Todmorden, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.71,
+          "lng": -2.1,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Ernst Otto Fischer",
+        "born": 1918,
+        "died": 2007,
+        "birthplace": {
+          "place": "Solln (now part of Munich)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.08,
+          "lng": 11.52
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Solln (now part of Munich)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.08,
+          "lng": 11.52,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1973,
+        "laureates": [
+          "Ernst Otto Fischer",
+          "Geoffrey Wilkinson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "polymer-solution-theory",
+    "title": "Flory–Huggins theory of polymer solutions",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "chemistry",
+    "summary": "Paul Flory, independently of Maurice Huggins, derived a statistical theory of how long chain molecules mix with solvents; with his later work on chain dimensions and the theta state, it underpins the physical chemistry of plastics and rubbers.",
+    "location": {
+      "place": "Elizabeth, New Jersey (Esso Laboratories)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.66,
+      "lng": -74.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul J. Flory",
+        "born": 1910,
+        "died": 1985,
+        "birthplace": {
+          "place": "Sterling, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.79,
+          "lng": -89.7
+        },
+        "ethnicity": "American (Huguenot-German descent)",
+        "heritage": {
+          "place": "Alsace (ancestral)",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.32,
+          "lng": 7.44,
+          "precision": "region"
+        },
+        "heritageNote": "Sixth-generation American of Huguenot-German descent; family roots traced to Alsace."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1974,
+        "laureates": [
+          "Paul J. Flory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enzyme-stereochemistry-cornforth",
+    "title": "Stereochemistry of enzyme reactions",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "chemistry",
+    "summary": "John Cornforth, working with George Popják, used isotopically labelled hydrogen to trace the three-dimensional course of each enzymatic step by which cells build cholesterol, showing how enzymes control stereochemistry.",
+    "location": {
+      "place": "Sittingbourne, Kent (Milstead Laboratory)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.34,
+      "lng": 0.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Cornforth",
+        "born": 1917,
+        "died": 2013,
+        "birthplace": {
+          "place": "Sydney",
+          "country": "Australia",
+          "iso2": "AU",
+          "lat": -33.87,
+          "lng": 151.21
+        },
+        "ethnicity": "Australian (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Son of an English-born father who emigrated to Australia."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1975,
+        "laureates": [
+          "John Cornforth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cip-chirality-rules",
+    "title": "Cahn–Ingold–Prelog chirality rules",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "chemistry",
+    "summary": "Vladimir Prelog, with Robert Cahn and Christopher Ingold, devised the R/S rules for specifying the three-dimensional arrangement around chiral centres, part of his broader research on the stereochemistry of organic molecules and reactions.",
+    "location": {
+      "place": "Zurich (ETH Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Vladimir Prelog",
+        "born": 1906,
+        "died": 1998,
+        "birthplace": {
+          "place": "Sarajevo",
+          "country": "Bosnia and Herzegovina",
+          "iso2": "BA",
+          "lat": 43.86,
+          "lng": 18.41
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Croatia",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.1,
+          "lng": 15.2,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Sarajevo, then Austria-Hungary, to a Croatian family; raised in Croatia."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1975,
+        "laureates": [
+          "Vladimir Prelog"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "borane-bonding",
+    "title": "Structure and bonding of boranes",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "chemistry",
+    "summary": "William Lipscomb used X-ray crystallography and theory to explain the boron hydrides, whose cage structures defied ordinary bonding, developing the theory of three-centre two-electron bonds shared by three atoms.",
+    "location": {
+      "place": "Minneapolis (University of Minnesota)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 44.97,
+      "lng": -93.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William N. Lipscomb",
+        "born": 1919,
+        "died": 2011,
+        "birthplace": {
+          "place": "Cleveland, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.5,
+          "lng": -81.69
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1976,
+        "laureates": [
+          "William N. Lipscomb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dissipative-structures",
+    "title": "Dissipative structures",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "chemistry",
+    "summary": "Ilya Prigogine showed that systems far from equilibrium, sustained by a flow of energy and matter, can spontaneously form ordered patterns, which he called dissipative structures, extending thermodynamics to chemical and living systems.",
+    "location": {
+      "place": "Brussels (Université Libre de Bruxelles)",
+      "country": "Belgium",
+      "iso2": "BE",
+      "lat": 50.81,
+      "lng": 4.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ilya Prigogine",
+        "born": 1917,
+        "died": 2003,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Ashkenazi Jewish (Russian)",
+        "heritage": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62,
+          "precision": "city"
+        },
+        "heritageNote": "Jewish family of Moscow; emigrated in 1921 and settled in Belgium in 1929."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1977,
+        "laureates": [
+          "Ilya Prigogine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemiosmotic-theory",
+    "title": "Chemiosmotic theory",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "biology",
+    "summary": "Peter Mitchell proposed that mitochondria and chloroplasts make ATP by pumping protons across a membrane and using the resulting gradient to drive ATP synthesis, a long-disputed idea that became the basis of bioenergetics.",
+    "location": {
+      "place": "Edinburgh (University of Edinburgh)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 55.94,
+      "lng": -3.19
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Mitchell",
+        "born": 1920,
+        "died": 1992,
+        "birthplace": {
+          "place": "Mitcham, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.4,
+          "lng": -0.17
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Mitcham, Surrey",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.4,
+          "lng": -0.17,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1978,
+        "laureates": [
+          "Peter Mitchell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hydroboration",
+    "title": "Hydroboration",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "chemistry",
+    "summary": "Herbert C. Brown discovered that diborane adds rapidly across carbon–carbon double bonds, giving organoboranes that can be converted into alcohols and many other products and making boron compounds major reagents in organic synthesis.",
+    "location": {
+      "place": "West Lafayette, Indiana (Purdue University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.42,
+      "lng": -86.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Herbert C. Brown",
+        "born": 1912,
+        "died": 2004,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "Ashkenazi Jewish (Ukrainian)",
+        "heritage": {
+          "place": "Zhytomyr",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.25,
+          "lng": 28.66,
+          "precision": "city"
+        },
+        "heritageNote": "Born in London to Jewish immigrants from Zhytomyr, Ukraine; moved to Chicago aged two."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1979,
+        "laureates": [
+          "Herbert C. Brown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wittig-reaction",
+    "title": "Wittig reaction",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "chemistry",
+    "summary": "Georg Wittig found that phosphorus ylides react with aldehydes and ketones to form carbon–carbon double bonds at a predictable position, a method widely used to make vitamin A, drugs and other fine chemicals.",
+    "location": {
+      "place": "Tübingen (University of Tübingen)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.52,
+      "lng": 9.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Georg Wittig",
+        "born": 1897,
+        "died": 1987,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1979,
+        "laureates": [
+          "Georg Wittig"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maxam-gilbert-sequencing",
+    "title": "Maxam–Gilbert DNA sequencing",
+    "year": 1977,
+    "yearLabel": "1977",
+    "category": "biology",
+    "summary": "Allan Maxam and Walter Gilbert read DNA by chemically cleaving end-labelled fragments at specific bases and separating the pieces by size on a gel; published alongside Sanger's method, it was widely used until Sanger's approach prevailed.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walter Gilbert",
+        "born": 1932,
+        "died": null,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1980,
+        "laureates": [
+          "Walter Gilbert"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woodward-hoffmann-rules",
+    "title": "Woodward–Hoffmann rules",
+    "year": 1965,
+    "yearLabel": "1965",
+    "category": "chemistry",
+    "summary": "Roald Hoffmann and R. B. Woodward showed that the symmetry of molecular orbitals determines whether concerted reactions such as ring closures and cycloadditions can occur and with what stereochemistry, rules that explain and predict many organic reactions.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Roald Hoffmann",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Złoczów (now Zolochiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.81,
+          "lng": 24.9
+        },
+        "ethnicity": "Ashkenazi Jewish (Polish)",
+        "heritage": {
+          "place": "Złoczów (now Zolochiv)",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.81,
+          "lng": 24.9,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Złoczów, then Poland (now Zolochiv, Ukraine); survived the Holocaust."
+      },
+      {
+        "name": "Robert Burns Woodward",
+        "born": 1917,
+        "died": 1979,
+        "birthplace": {
+          "place": "Boston",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.36,
+          "lng": -71.06
+        },
+        "ethnicity": "American (English and Scottish descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Father of English descent; mother an immigrant from Scotland."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1981,
+        "laureates": [
+          "Roald Hoffmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crystallographic-electron-microscopy",
+    "title": "Crystallographic electron microscopy",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "biology",
+    "summary": "Aaron Klug and David DeRosier reconstructed three-dimensional structures from two-dimensional electron micrographs using crystallographic methods, revealing the architecture of viruses and of nucleic acid–protein complexes such as chromatin.",
+    "location": {
+      "place": "Cambridge (MRC Laboratory of Molecular Biology)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.18,
+      "lng": 0.14
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Aaron Klug",
+        "born": 1926,
+        "died": 2018,
+        "birthplace": {
+          "place": "Želva",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.22,
+          "lng": 25.1
+        },
+        "ethnicity": "Ashkenazi Jewish (Lithuanian)",
+        "heritage": {
+          "place": "Želva",
+          "country": "Lithuania",
+          "iso2": "LT",
+          "lat": 55.22,
+          "lng": 25.1,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Lithuania that moved to South Africa when he was two."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1982,
+        "laureates": [
+          "Aaron Klug"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inner-sphere-electron-transfer",
+    "title": "Inner-sphere electron transfer",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "chemistry",
+    "summary": "Henry Taube showed that electrons can pass between metal ions through a bridging atom that briefly binds both, the inner-sphere mechanism, and related the reaction rates of metal complexes to their electronic structure.",
+    "location": {
+      "place": "Chicago (University of Chicago)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henry Taube",
+        "born": 1915,
+        "died": 2005,
+        "birthplace": {
+          "place": "Neudorf, Saskatchewan",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 50.73,
+          "lng": -103
+        },
+        "ethnicity": "Canadian-American (ethnic German from Ukraine)",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Parents were ethnic German farmers who emigrated from Russian-ruled Ukraine in 1911."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1983,
+        "laureates": [
+          "Henry Taube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solid-phase-peptide-synthesis",
+    "title": "Solid-phase peptide synthesis",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "chemistry",
+    "summary": "Bruce Merrifield anchored a growing peptide chain to insoluble resin beads so that excess reagents could simply be washed away, making peptide synthesis fast and automatable; the approach was later adapted to DNA synthesis.",
+    "location": {
+      "place": "New York (Rockefeller Institute)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.76,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Bruce Merrifield",
+        "born": 1921,
+        "died": 2006,
+        "birthplace": {
+          "place": "Fort Worth, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.76,
+          "lng": -97.33
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1984,
+        "laureates": [
+          "Bruce Merrifield"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "direct-methods-crystallography",
+    "title": "Direct methods in X-ray crystallography",
+    "year": 1953,
+    "yearLabel": "1953",
+    "category": "chemistry",
+    "summary": "Herbert Hauptman and Jerome Karle showed how the phases lost in X-ray diffraction can be estimated statistically from the measured intensities alone; put into practice with Isabella Karle, direct methods made crystal structures quick to solve.",
+    "location": {
+      "place": "Washington, D.C. (Naval Research Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.82,
+      "lng": -77.02
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Herbert A. Hauptman",
+        "born": 1917,
+        "died": 2011,
+        "birthplace": {
+          "place": "The Bronx, New York City",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.84,
+          "lng": -73.87
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      },
+      {
+        "name": "Jerome Karle",
+        "born": 1918,
+        "died": 2013,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "Ashkenazi Jewish (American)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; specific homeland not documented, so the Pale of Settlement is used as an approximate ancestral region."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1985,
+        "laureates": [
+          "Herbert A. Hauptman",
+          "Jerome Karle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crossed-molecular-beams",
+    "title": "Crossed molecular beam reaction dynamics",
+    "year": 1967,
+    "yearLabel": "1967",
+    "category": "chemistry",
+    "summary": "Dudley Herschbach pioneered colliding beams of molecules under single-collision conditions, and with Yuan T. Lee built a universal crossed-beam machine at Harvard in 1967, revealing how energy and motion flow through individual reactive collisions.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dudley R. Herschbach",
+        "born": 1932,
+        "died": null,
+        "birthplace": {
+          "place": "San Jose, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 37.34,
+          "lng": -121.89
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "Yuan T. Lee",
+        "born": 1936,
+        "died": null,
+        "birthplace": {
+          "place": "Hsinchu",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 24.8,
+          "lng": 120.97
+        },
+        "ethnicity": "Taiwanese (Han Chinese)",
+        "heritage": {
+          "place": "Hsinchu",
+          "country": "Taiwan",
+          "iso2": "TW",
+          "lat": 24.8,
+          "lng": 120.97,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1986,
+        "laureates": [
+          "Dudley R. Herschbach",
+          "Yuan T. Lee"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "infrared-chemiluminescence",
+    "title": "Infrared chemiluminescence of reactions",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "chemistry",
+    "summary": "John Polanyi detected the faint infrared light emitted by newly formed molecules to measure how a reaction's energy is shared among vibration and rotation, work that also suggested the principle of chemical lasers.",
+    "location": {
+      "place": "Toronto (University of Toronto)",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 43.66,
+      "lng": -79.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John C. Polanyi",
+        "born": 1929,
+        "died": null,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "Hungarian Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Berlin to Hungarian-Jewish parents from Budapest; raised in Manchester, England."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1986,
+        "laureates": [
+          "John C. Polanyi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cryptands",
+    "title": "Cryptands",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "chemistry",
+    "summary": "Jean-Marie Lehn made three-dimensional cage molecules, cryptands, that enclose metal ions more tightly and selectively than crown ethers, and built on them the field he named supramolecular chemistry.",
+    "location": {
+      "place": "Strasbourg (University of Strasbourg)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.58,
+      "lng": 7.77
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jean-Marie Lehn",
+        "born": 1939,
+        "died": null,
+        "birthplace": {
+          "place": "Rosheim, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.5,
+          "lng": 7.47
+        },
+        "ethnicity": "French (Alsatian)",
+        "heritage": {
+          "place": "Rosheim, Alsace",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.5,
+          "lng": 7.47,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1987,
+        "laureates": [
+          "Jean-Marie Lehn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "host-guest-chemistry",
+    "title": "Host–guest chemistry",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "chemistry",
+    "summary": "Donald Cram designed rigid host molecules whose shapes complement particular guest ions or molecules, including chiral hosts that tell apart mirror-image amino acids, extending crown-ether chemistry into molecular recognition.",
+    "location": {
+      "place": "Los Angeles (UCLA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Donald J. Cram",
+        "born": 1919,
+        "died": 2001,
+        "birthplace": {
+          "place": "Chester, Vermont",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 43.26,
+          "lng": -72.6
+        },
+        "ethnicity": "American (Scottish and German descent)",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Parents came from Ontario; father of Scottish extraction, mother a German immigrant to Canada."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1987,
+        "laureates": [
+          "Donald J. Cram"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "photosynthetic-reaction-centre-structure",
+    "title": "Structure of the photosynthetic reaction centre",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "biology",
+    "summary": "Hartmut Michel crystallised a bacterial membrane protein complex and, with Johann Deisenhofer and Robert Huber, solved its atomic structure, the first of any membrane protein, showing how light energy drives electron transfer in photosynthesis.",
+    "location": {
+      "place": "Martinsried (Max Planck Institute of Biochemistry)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.11,
+      "lng": 11.45
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Johann Deisenhofer",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Zusamaltheim, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.53,
+          "lng": 10.63
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Zusamaltheim, Bavaria",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.53,
+          "lng": 10.63,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Robert Huber",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Munich",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.14,
+          "lng": 11.58,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hartmut Michel",
+        "born": 1948,
+        "died": null,
+        "birthplace": {
+          "place": "Ludwigsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.9,
+          "lng": 9.19
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Ludwigsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.9,
+          "lng": 9.19,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1988,
+        "laureates": [
+          "Johann Deisenhofer",
+          "Robert Huber",
+          "Hartmut Michel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fourier-transform-nmr",
+    "title": "Fourier-transform NMR spectroscopy",
+    "year": 1966,
+    "yearLabel": "1966",
+    "category": "chemistry",
+    "summary": "Richard Ernst, with Weston Anderson, replaced slow frequency sweeps with short radio-frequency pulses and Fourier analysis of the response, greatly increasing NMR sensitivity; he went on to develop two-dimensional NMR.",
+    "location": {
+      "place": "Palo Alto, California (Varian Associates)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.41,
+      "lng": -122.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard R. Ernst",
+        "born": 1933,
+        "died": 2021,
+        "birthplace": {
+          "place": "Winterthur",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.5,
+          "lng": 8.72
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Winterthur",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 47.5,
+          "lng": 8.72,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1991,
+        "laureates": [
+          "Richard R. Ernst"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marcus-theory",
+    "title": "Marcus theory of electron transfer",
+    "year": 1956,
+    "yearLabel": "1956",
+    "category": "chemistry",
+    "summary": "Rudolph Marcus related the rate of electron transfer between molecules to the energy needed to rearrange them and their surrounding solvent, predicting an 'inverted region' confirmed in the 1980s; the theory applies from corrosion to photosynthesis.",
+    "location": {
+      "place": "Brooklyn, New York (Polytechnic Institute of Brooklyn)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.69,
+      "lng": -73.99
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rudolph A. Marcus",
+        "born": 1923,
+        "died": 2026,
+        "birthplace": {
+          "place": "Montreal",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 45.5,
+          "lng": -73.57
+        },
+        "ethnicity": "Ashkenazi Jewish (Canadian)",
+        "heritage": {
+          "place": "Pale of Settlement (ancestral, approximate)",
+          "country": "Belarus",
+          "iso2": "BY",
+          "lat": 53,
+          "lng": 27.5,
+          "precision": "region"
+        },
+        "heritageNote": "Jewish family; father born in New York, mother in Manchester; earlier homeland not documented, so the Pale of Settlement is used."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1992,
+        "laureates": [
+          "Rudolph A. Marcus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "site-directed-mutagenesis",
+    "title": "Site-directed mutagenesis",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "biology",
+    "summary": "Michael Smith, with Clyde Hutchison and colleagues, used short synthetic DNA strands to introduce a chosen change at a precise point in a gene, allowing scientists to alter proteins one amino acid at a time.",
+    "location": {
+      "place": "Vancouver (University of British Columbia)",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 49.26,
+      "lng": -123.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Michael Smith",
+        "born": 1932,
+        "died": 2000,
+        "birthplace": {
+          "place": "Blackpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.82,
+          "lng": -3.05
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Blackpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.82,
+          "lng": -3.05,
+          "precision": "city"
+        },
+        "heritageNote": "English-born; emigrated to Canada in 1956."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1993,
+        "laureates": [
+          "Michael Smith"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stable-carbocations",
+    "title": "Stable carbocations in superacids",
+    "year": 1962,
+    "yearLabel": "1962",
+    "category": "chemistry",
+    "summary": "George Olah dissolved organic compounds in extremely strong acids (superacids) to make positively charged carbon ions stable enough to study by NMR, confirming long-proposed reaction intermediates and opening new hydrocarbon chemistry.",
+    "location": {
+      "place": "Sarnia, Ontario (Dow Chemical)",
+      "country": "Canada",
+      "iso2": "CA",
+      "lat": 42.97,
+      "lng": -82.4
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George A. Olah",
+        "born": 1927,
+        "died": 2017,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Left Hungary in 1956; worked in Canada and the United States."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1994,
+        "laureates": [
+          "George A. Olah"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atp-synthase-mechanism",
+    "title": "Rotary mechanism of ATP synthase",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "biology",
+    "summary": "Paul Boyer proposed that ATP synthase makes ATP by a 'binding change' mechanism in which a rotating core changes the shape of its catalytic sites in turn; John Walker's atomic structure of the enzyme (1994) confirmed it.",
+    "location": {
+      "place": "Los Angeles (UCLA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Paul D. Boyer",
+        "born": 1918,
+        "died": 2018,
+        "birthplace": {
+          "place": "Provo, Utah",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.23,
+          "lng": -111.66
+        },
+        "ethnicity": "American (German and Dutch descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal line: Pennsylvania Boyers of earlier Bayer ancestry from Germany and the Netherlands."
+      },
+      {
+        "name": "John E. Walker",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Halifax, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Halifax, West Yorkshire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.72,
+          "lng": -1.86,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1997,
+        "laureates": [
+          "Paul D. Boyer",
+          "John E. Walker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sodium-potassium-pump",
+    "title": "Sodium–potassium pump (Na⁺/K⁺-ATPase)",
+    "year": 1957,
+    "yearLabel": "1957",
+    "category": "biology",
+    "summary": "Jens Christian Skou found an enzyme in crab nerve membranes that splits ATP only when both sodium and potassium are present, the first ion pump to be identified, which maintains the ion gradients that nerves and all cells depend on.",
+    "location": {
+      "place": "Aarhus (Aarhus University)",
+      "country": "Denmark",
+      "iso2": "DK",
+      "lat": 56.17,
+      "lng": 10.2
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jens C. Skou",
+        "born": 1918,
+        "died": 2018,
+        "birthplace": {
+          "place": "Lemvig",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.55,
+          "lng": 8.31
+        },
+        "ethnicity": "Danish",
+        "heritage": {
+          "place": "Lemvig",
+          "country": "Denmark",
+          "iso2": "DK",
+          "lat": 56.55,
+          "lng": 8.31,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1997,
+        "laureates": [
+          "Jens C. Skou"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gaussian-quantum-chemistry",
+    "title": "Computational quantum chemistry (Gaussian program)",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "chemistry",
+    "summary": "John Pople developed systematic approximate methods for solving the quantum mechanics of molecules and released them in the Gaussian program (1970), letting chemists routinely compute molecular structures, energies and spectra.",
+    "location": {
+      "place": "Pittsburgh (Carnegie Mellon University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.44,
+      "lng": -79.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John A. Pople",
+        "born": 1925,
+        "died": 2004,
+        "birthplace": {
+          "place": "Burnham-on-Sea, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.24,
+          "lng": -3
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Burnham-on-Sea, Somerset",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.24,
+          "lng": -3,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1998,
+        "laureates": [
+          "John A. Pople"
+        ]
+      }
+    ]
+  }
+]

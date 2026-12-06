@@ -1,0 +1,2051 @@
+[
+  {
+    "id": "chemical-dynamics-osmotic-pressure",
+    "title": "Laws of chemical dynamics and osmotic pressure",
+    "year": 1884,
+    "yearLabel": "1884–1886",
+    "category": "chemistry",
+    "summary": "Van 't Hoff's Études de dynamique chimique (1884) showed how reaction rates and chemical equilibria depend on concentration and temperature, and in 1886 he showed that dissolved substances obey an osmotic-pressure law analogous to the gas laws.",
+    "location": {
+      "place": "Amsterdam (University of Amsterdam)",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Jacobus van 't Hoff",
+        "born": 1852,
+        "died": 1911,
+        "birthplace": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Rotterdam",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 51.92,
+          "lng": 4.48,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1901,
+        "laureates": [
+          "Jacobus van 't Hoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sugar-purine-synthesis",
+    "title": "Synthesis of sugars and purines",
+    "year": 1890,
+    "yearLabel": "1890",
+    "category": "chemistry",
+    "summary": "Emil Fischer synthesised glucose, fructose and mannose in 1890 and worked out the spatial configuration of the sugars; he also showed that uric acid, caffeine and related compounds share one parent structure, which he named purine.",
+    "location": {
+      "place": "Würzburg (University of Würzburg)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.79,
+      "lng": 9.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emil Fischer",
+        "born": 1852,
+        "died": 1919,
+        "birthplace": {
+          "place": "Euskirchen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.66,
+          "lng": 6.79
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Euskirchen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.66,
+          "lng": 6.79,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1902,
+        "laureates": [
+          "Emil Fischer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electrolytic-dissociation-theory",
+    "title": "Electrolytic dissociation theory",
+    "year": 1884,
+    "yearLabel": "1884",
+    "category": "chemistry",
+    "summary": "From conductivity measurements made in Stockholm, Svante Arrhenius proposed in his 1884 Uppsala thesis that salts, acids and bases dissolved in water separate into charged ions; completed in 1887, the theory underpins modern solution chemistry.",
+    "location": {
+      "place": "Stockholm (Physical Institute of the Academy of Sciences)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.34,
+      "lng": 18.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Svante Arrhenius",
+        "born": 1859,
+        "died": 1927,
+        "birthplace": {
+          "place": "Vik (Wik) estate, near Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.73,
+          "lng": 17.33
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Vik (Wik) estate, near Uppsala",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.73,
+          "lng": 17.33,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1903,
+        "laureates": [
+          "Svante Arrhenius"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "synthetic-indigo",
+    "title": "Synthesis of indigo",
+    "year": 1880,
+    "yearLabel": "1880",
+    "category": "chemistry",
+    "summary": "Adolf von Baeyer synthesised the blue dye indigo in the laboratory and determined its structure in 1883, work that led to commercial synthetic indigo in 1897 and helped found the modern dye industry.",
+    "location": {
+      "place": "Munich (University of Munich)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.15,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolf von Baeyer",
+        "born": 1835,
+        "died": 1917,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1905,
+        "laureates": [
+          "Adolf von Baeyer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fluorine-isolation",
+    "title": "Isolation of fluorine",
+    "year": 1886,
+    "yearLabel": "1886",
+    "category": "chemistry",
+    "summary": "After decades of failed and sometimes fatal attempts by others, Henri Moissan isolated elemental fluorine in 1886 by electrolysing potassium hydrogen fluoride dissolved in liquid hydrogen fluoride; he later built an electric arc furnace for high-temperature chemistry.",
+    "location": {
+      "place": "Paris (École supérieure de pharmacie)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 48.84,
+      "lng": 2.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Henri Moissan",
+        "born": 1852,
+        "died": 1907,
+        "birthplace": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Paris",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 48.86,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1906,
+        "laureates": [
+          "Henri Moissan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ostwald-catalysis",
+    "title": "Kinetic definition of catalysis",
+    "year": 1894,
+    "yearLabel": "1894",
+    "category": "chemistry",
+    "summary": "Wilhelm Ostwald defined a catalyst as a substance that speeds up a chemical reaction without being consumed and without shifting its equilibrium, turning catalysis into a measurable part of chemical kinetics alongside his studies of equilibria and reaction rates.",
+    "location": {
+      "place": "Leipzig (University of Leipzig)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.34,
+      "lng": 12.37
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wilhelm Ostwald",
+        "born": 1853,
+        "died": 1932,
+        "birthplace": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11
+        },
+        "ethnicity": "Baltic German",
+        "heritage": {
+          "place": "Riga",
+          "country": "Latvia",
+          "iso2": "LV",
+          "lat": 56.95,
+          "lng": 24.11,
+          "precision": "city"
+        },
+        "heritageNote": "Baltic German family of Riga, then in the Russian Empire."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1909,
+        "laureates": [
+          "Wilhelm Ostwald"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "isoprene-rule-terpenes",
+    "title": "Terpene chemistry and the isoprene rule",
+    "year": 1887,
+    "yearLabel": "1887",
+    "category": "chemistry",
+    "summary": "Studying essential oils, Otto Wallach sorted the confusing family of terpenes into distinct compounds and proposed in 1887 that they are built from five-carbon isoprene units, a foundation of the chemistry of fragrances and natural products.",
+    "location": {
+      "place": "Bonn (University of Bonn)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.73,
+      "lng": 7.1
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otto Wallach",
+        "born": 1847,
+        "died": 1931,
+        "birthplace": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königsberg (now Kaliningrad)",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 54.71,
+          "lng": 20.51,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Königsberg, then Prussia (now Kaliningrad, Russia)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1910,
+        "laureates": [
+          "Otto Wallach"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grignard-reagents",
+    "title": "Grignard reagents",
+    "year": 1900,
+    "yearLabel": "1900",
+    "category": "chemistry",
+    "summary": "Victor Grignard found that magnesium reacts with organic halides in ether to give organomagnesium compounds, versatile reagents for forming carbon–carbon bonds that became standard tools of organic synthesis.",
+    "location": {
+      "place": "Lyon (University of Lyon)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 45.76,
+      "lng": 4.84
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Victor Grignard",
+        "born": 1871,
+        "died": 1935,
+        "birthplace": {
+          "place": "Cherbourg",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.64,
+          "lng": -1.62
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Cherbourg",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 49.64,
+          "lng": -1.62,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1912,
+        "laureates": [
+          "Victor Grignard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "catalytic-hydrogenation-nickel",
+    "title": "Catalytic hydrogenation over nickel",
+    "year": 1897,
+    "yearLabel": "1897",
+    "category": "chemistry",
+    "summary": "Paul Sabatier, with Jean-Baptiste Senderens, found that finely divided nickel catalyses the addition of hydrogen to organic compounds, a method later used to harden vegetable oils for margarine and to make many fuels and chemicals.",
+    "location": {
+      "place": "Toulouse (University of Toulouse)",
+      "country": "France",
+      "iso2": "FR",
+      "lat": 43.6,
+      "lng": 1.44
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Sabatier",
+        "born": 1854,
+        "died": 1941,
+        "birthplace": {
+          "place": "Carcassonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.21,
+          "lng": 2.35
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Carcassonne",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.21,
+          "lng": 2.35,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1912,
+        "laureates": [
+          "Paul Sabatier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coordination-theory-werner",
+    "title": "Coordination theory of metal complexes",
+    "year": 1893,
+    "yearLabel": "1893",
+    "category": "chemistry",
+    "summary": "Alfred Werner proposed that a metal atom in a complex binds a fixed number of surrounding groups arranged in space, such as six at the corners of an octahedron, founding coordination chemistry; he confirmed it by resolving chiral complexes in 1911.",
+    "location": {
+      "place": "Zurich (Federal Polytechnic, now ETH)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Alfred Werner",
+        "born": 1866,
+        "died": 1919,
+        "birthplace": {
+          "place": "Mulhouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.75,
+          "lng": 7.34
+        },
+        "ethnicity": "Alsatian",
+        "heritage": {
+          "place": "Mulhouse",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 47.75,
+          "lng": 7.34,
+          "precision": "city"
+        },
+        "heritageNote": "Born in French Mulhouse, annexed by Germany in 1871; became a Swiss citizen in 1894."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1913,
+        "laureates": [
+          "Alfred Werner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "precise-atomic-weights",
+    "title": "Precise determination of atomic weights",
+    "year": 1888,
+    "yearLabel": "1888–1914",
+    "category": "chemistry",
+    "summary": "Theodore Richards and his Harvard students redetermined the atomic weights of dozens of elements with unprecedented accuracy, correcting long-accepted values, and in 1914 showed that lead from radioactive minerals has a different atomic weight.",
+    "location": {
+      "place": "Cambridge, Massachusetts (Harvard University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Theodore William Richards",
+        "born": 1868,
+        "died": 1928,
+        "birthplace": {
+          "place": "Germantown, Philadelphia",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.04,
+          "lng": -75.17
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1914,
+        "laureates": [
+          "Theodore William Richards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chlorophyll-chemistry",
+    "title": "Chemistry of chlorophyll",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "chemistry",
+    "summary": "Richard Willstätter showed that magnesium is an essential part of the chlorophyll molecule and, with Arthur Stoll, purified and characterised chlorophylls a and b and other plant pigments, opening the chemistry of photosynthesis.",
+    "location": {
+      "place": "Zurich (ETH Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Willstätter",
+        "born": 1872,
+        "died": 1942,
+        "birthplace": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4
+        },
+        "ethnicity": "Ashkenazi Jewish (German)",
+        "heritage": {
+          "place": "Karlsruhe",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.01,
+          "lng": 8.4,
+          "precision": "city"
+        },
+        "heritageNote": "German-Jewish family of Karlsruhe; he emigrated to Switzerland in 1939."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1915,
+        "laureates": [
+          "Richard Willstätter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nernst-heat-theorem",
+    "title": "Nernst heat theorem (third law of thermodynamics)",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "chemistry",
+    "summary": "Walther Nernst proposed that entropy changes in chemical reactions vanish as temperature approaches absolute zero, allowing chemical equilibria to be calculated from heat measurements; the principle became the third law of thermodynamics.",
+    "location": {
+      "place": "Berlin (University of Berlin)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.52,
+      "lng": 13.39
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Walther Nernst",
+        "born": 1864,
+        "died": 1941,
+        "birthplace": {
+          "place": "Briesen (now Wąbrzeźno)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.28,
+          "lng": 18.95
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Briesen (now Wąbrzeźno)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 53.28,
+          "lng": 18.95,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Briesen, West Prussia, then Germany (now Wąbrzeźno, Poland)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1920,
+        "laureates": [
+          "Walther Nernst"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mass-spectrograph-isotopes",
+    "title": "Mass spectrograph and isotopes of stable elements",
+    "year": 1919,
+    "yearLabel": "1919",
+    "category": "chemistry",
+    "summary": "Francis Aston's mass spectrograph sorted ions by mass precisely enough to show that neon, chlorine and dozens of other non-radioactive elements are mixtures of isotopes whose masses are close to whole numbers.",
+    "location": {
+      "place": "Cambridge (Cavendish Laboratory)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.2,
+      "lng": 0.12
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Francis William Aston",
+        "born": 1877,
+        "died": 1945,
+        "birthplace": {
+          "place": "Harborne, Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -1.95
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Harborne, Birmingham",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.46,
+          "lng": -1.95,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1922,
+        "laureates": [
+          "Francis William Aston"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "organic-microanalysis",
+    "title": "Quantitative organic microanalysis",
+    "year": 1911,
+    "yearLabel": "c. 1911",
+    "category": "chemistry",
+    "summary": "Fritz Pregl scaled down elemental analysis so that the carbon, hydrogen and nitrogen in an organic compound could be measured on a few milligrams instead of grams, essential for studying scarce natural substances such as bile acids and hormones.",
+    "location": {
+      "place": "Innsbruck (University of Innsbruck)",
+      "country": "Austria",
+      "iso2": "AT",
+      "lat": 47.26,
+      "lng": 11.38
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Fritz Pregl",
+        "born": 1869,
+        "died": 1930,
+        "birthplace": {
+          "place": "Laibach (now Ljubljana)",
+          "country": "Slovenia",
+          "iso2": "SI",
+          "lat": 46.06,
+          "lng": 14.51
+        },
+        "ethnicity": "Austrian (Slovene descent)",
+        "heritage": {
+          "place": "Laibach (now Ljubljana)",
+          "country": "Slovenia",
+          "iso2": "SI",
+          "lat": 46.06,
+          "lng": 14.51,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Laibach (now Ljubljana) to a Slovene father and a German mother."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1923,
+        "laureates": [
+          "Fritz Pregl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ultramicroscope",
+    "title": "Ultramicroscope",
+    "year": 1902,
+    "yearLabel": "1902",
+    "category": "chemistry",
+    "summary": "Richard Zsigmondy and Henry Siedentopf of Zeiss lit colloidal particles from the side so that they appeared as bright points on a dark field, making particles far smaller than the wavelength of light visible and revealing the nature of colloids.",
+    "location": {
+      "place": "Jena",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 50.93,
+      "lng": 11.59
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Richard Zsigmondy",
+        "born": 1865,
+        "died": 1929,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian (Hungarian descent)",
+        "heritage": {
+          "place": "Pressburg (now Bratislava)",
+          "country": "Slovakia",
+          "iso2": "SK",
+          "lat": 48.15,
+          "lng": 17.11,
+          "precision": "city"
+        },
+        "heritageNote": "Hungarian gentry family; his father came from Pressburg, then in Hungary (now Bratislava)."
+      },
+      {
+        "name": "Henry Siedentopf",
+        "born": 1872,
+        "died": 1940,
+        "birthplace": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.8
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Bremen",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.08,
+          "lng": 8.8,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1925,
+        "laureates": [
+          "Richard Zsigmondy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ultracentrifuge",
+    "title": "Ultracentrifuge",
+    "year": 1924,
+    "yearLabel": "1924",
+    "category": "chemistry",
+    "summary": "The Svedberg built centrifuges spinning fast enough to make proteins settle out of solution, using their sedimentation to measure molecular weights and showing that proteins such as haemoglobin are large molecules of uniform size.",
+    "location": {
+      "place": "Uppsala (Uppsala University)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "The Svedberg",
+        "born": 1884,
+        "died": 1971,
+        "birthplace": {
+          "place": "Fleräng, Valbo (near Gävle)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.63,
+          "lng": 17.02
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Fleräng, Valbo (near Gävle)",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 60.63,
+          "lng": 17.02,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1926,
+        "laureates": [
+          "The Svedberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bile-acid-structure",
+    "title": "Structure of the bile acids",
+    "year": 1912,
+    "yearLabel": "1912–1927",
+    "category": "chemistry",
+    "summary": "Heinrich Wieland worked out the chemical constitution of the bile acids, steroid compounds made in the liver, and their relationship to cholesterol; his ring skeleton was corrected in 1932, but the work laid foundations of steroid chemistry.",
+    "location": {
+      "place": "Munich",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Heinrich Wieland",
+        "born": 1877,
+        "died": 1957,
+        "birthplace": {
+          "place": "Pforzheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.89,
+          "lng": 8.7
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Pforzheim",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.89,
+          "lng": 8.7,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1927,
+        "laureates": [
+          "Heinrich Wieland"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-d-ergosterol",
+    "title": "Sterols and the provitamin of vitamin D",
+    "year": 1927,
+    "yearLabel": "1927",
+    "category": "chemistry",
+    "summary": "Adolf Windaus studied the structure of cholesterol and other sterols and showed that ultraviolet light converts the plant sterol ergosterol into vitamin D, explaining why sunlight and irradiated foods prevent rickets.",
+    "location": {
+      "place": "Göttingen (University of Göttingen)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolf Windaus",
+        "born": 1876,
+        "died": 1959,
+        "birthplace": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Berlin",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 52.52,
+          "lng": 13.4,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1928,
+        "laureates": [
+          "Adolf Windaus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cozymase-fermentation",
+    "title": "Coenzyme and phosphate in alcoholic fermentation",
+    "year": 1906,
+    "yearLabel": "1906",
+    "category": "biology",
+    "summary": "Arthur Harden and William Young found that yeast juice ferments sugar only in the presence of a small heat-stable helper molecule, cozymase, and of phosphate; Hans von Euler-Chelpin later worked out cozymase's composition (now known as NAD).",
+    "location": {
+      "place": "London (Lister Institute)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 51.49,
+      "lng": -0.17
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Arthur Harden",
+        "born": 1865,
+        "died": 1940,
+        "birthplace": {
+          "place": "Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.24
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Manchester",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.48,
+          "lng": -2.24,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Hans von Euler-Chelpin",
+        "born": 1873,
+        "died": 1964,
+        "birthplace": {
+          "place": "Augsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.37,
+          "lng": 10.9
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Augsburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 48.37,
+          "lng": 10.9,
+          "precision": "city"
+        },
+        "heritageNote": "German-born; worked in Stockholm and became a Swedish citizen."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1929,
+        "laureates": [
+          "Arthur Harden",
+          "Hans von Euler-Chelpin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haemin-synthesis",
+    "title": "Structure and synthesis of haem",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "chemistry",
+    "summary": "Hans Fischer determined the structure of haemin, the iron-containing pigment of blood, and synthesised it in 1929, then showed that chlorophyll is built on a closely related porphyrin ring.",
+    "location": {
+      "place": "Munich (Technical University of Munich)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 48.15,
+      "lng": 11.57
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hans Fischer",
+        "born": 1881,
+        "died": 1945,
+        "birthplace": {
+          "place": "Höchst am Main (now Frankfurt)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.1,
+          "lng": 8.54
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Höchst am Main (now Frankfurt)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 50.1,
+          "lng": 8.54,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1930,
+        "laureates": [
+          "Hans Fischer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bergius-coal-hydrogenation",
+    "title": "Coal hydrogenation (Bergius process)",
+    "year": 1913,
+    "yearLabel": "1913",
+    "category": "energy",
+    "summary": "Friedrich Bergius turned coal into liquid hydrocarbons by reacting it with hydrogen at high pressure and temperature; developed industrially in Germany, the process supplied much of its synthetic fuel during the Second World War.",
+    "location": {
+      "place": "Hannover",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 52.37,
+      "lng": 9.73
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Friedrich Bergius",
+        "born": 1884,
+        "died": 1949,
+        "birthplace": {
+          "place": "Goldschmieden, near Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.13,
+          "lng": 16.92
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Goldschmieden, near Breslau (now Wrocław)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.13,
+          "lng": 16.92,
+          "precision": "city"
+        },
+        "heritageNote": "Born near Breslau, then Germany (now Wrocław, Poland)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1931,
+        "laureates": [
+          "Friedrich Bergius"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "langmuir-adsorption",
+    "title": "Adsorption theory and surface monolayers",
+    "year": 1916,
+    "yearLabel": "1916",
+    "category": "chemistry",
+    "summary": "Irving Langmuir showed that gases adsorb on solid surfaces in layers a single molecule thick, giving the Langmuir adsorption isotherm, and studied oriented monolayers on water, founding modern surface chemistry.",
+    "location": {
+      "place": "Schenectady, New York (General Electric Research Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.81,
+      "lng": -73.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Irving Langmuir",
+        "born": 1881,
+        "died": 1957,
+        "birthplace": {
+          "place": "Brooklyn, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.68,
+          "lng": -73.94
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1932,
+        "laureates": [
+          "Irving Langmuir"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deuterium",
+    "title": "Deuterium (heavy hydrogen)",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "chemistry",
+    "summary": "Harold Urey, with Ferdinand Brickwedde and George Murphy, detected a hydrogen isotope of mass 2 in the spectrum of evaporated liquid hydrogen; deuterium and heavy water became key tools in chemistry, biology and nuclear physics.",
+    "location": {
+      "place": "New York (Columbia University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.81,
+      "lng": -73.96
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Harold Urey",
+        "born": 1893,
+        "died": 1981,
+        "birthplace": {
+          "place": "Walkerton, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.47,
+          "lng": -86.48
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Of mostly German ancestry; grandson of pioneer settlers in Indiana."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1934,
+        "laureates": [
+          "Harold Urey"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "molecular-dipole-moments",
+    "title": "Molecular dipole moments",
+    "year": 1912,
+    "yearLabel": "1912",
+    "category": "chemistry",
+    "summary": "Peter Debye explained how molecules with a permanent separation of charge align in an electric field and showed that measuring these dipole moments reveals molecular shape; he later added X-ray and electron diffraction of gases.",
+    "location": {
+      "place": "Zurich (University of Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Peter Debye",
+        "born": 1884,
+        "died": 1966,
+        "birthplace": {
+          "place": "Maastricht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 50.85,
+          "lng": 5.69
+        },
+        "ethnicity": "Dutch",
+        "heritage": {
+          "place": "Maastricht",
+          "country": "Netherlands",
+          "iso2": "NL",
+          "lat": 50.85,
+          "lng": 5.69,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1936,
+        "laureates": [
+          "Peter Debye"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-c-structure-synthesis",
+    "title": "Structure and synthesis of vitamin C",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "chemistry",
+    "summary": "Norman Haworth determined the structure of vitamin C (ascorbic acid) and synthesised it with Edmund Hirst in 1933, independently of Tadeus Reichstein, making it the first vitamin produced artificially; it built on his ring formulas for sugars.",
+    "location": {
+      "place": "Birmingham (University of Birmingham)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 52.45,
+      "lng": -1.93
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Norman Haworth",
+        "born": 1883,
+        "died": 1950,
+        "birthplace": {
+          "place": "Chorley, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.65,
+          "lng": -2.63
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Chorley, Lancashire",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.65,
+          "lng": -2.63,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1937,
+        "laureates": [
+          "Norman Haworth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vitamin-a-structure",
+    "title": "Structure of vitamin A and the carotenoids",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "chemistry",
+    "summary": "Paul Karrer determined the structures of beta-carotene and vitamin A, the first vitamin structure to be established, showing that the vitamin corresponds to half of the carotene molecule; he later synthesised riboflavin.",
+    "location": {
+      "place": "Zurich (University of Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.37,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paul Karrer",
+        "born": 1889,
+        "died": 1971,
+        "birthplace": {
+          "place": "Moscow",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 55.76,
+          "lng": 37.62
+        },
+        "ethnicity": "Swiss",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Moscow to Swiss parents, who returned to Switzerland in 1892."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1937,
+        "laureates": [
+          "Paul Karrer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "riboflavin-vitamin-b2",
+    "title": "Isolation and synthesis of riboflavin (vitamin B2)",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "chemistry",
+    "summary": "Richard Kuhn's group isolated riboflavin (vitamin B2) from milk in 1933 and synthesised it in 1935, part of his wider work on carotenoids and vitamins; Paul Karrer achieved the synthesis independently.",
+    "location": {
+      "place": "Heidelberg (Kaiser Wilhelm Institute for Medical Research)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 49.41,
+      "lng": 8.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Richard Kuhn",
+        "born": 1900,
+        "died": 1967,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Austrian",
+        "heritage": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1938,
+        "laureates": [
+          "Richard Kuhn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sex-hormones-isolation",
+    "title": "Isolation of the sex hormones",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "chemistry",
+    "summary": "Adolf Butenandt isolated the female sex hormone oestrone in 1929, as Edward Doisy did independently, then androsterone (1931) and progesterone (1934), and showed that these hormones share the steroid skeleton.",
+    "location": {
+      "place": "Göttingen (University of Göttingen)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 51.54,
+      "lng": 9.94
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Adolf Butenandt",
+        "born": 1903,
+        "died": 1995,
+        "birthplace": {
+          "place": "Lehe (now Bremerhaven)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 8.58
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Lehe (now Bremerhaven)",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 8.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1939,
+        "laureates": [
+          "Adolf Butenandt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macrocyclic-musks",
+    "title": "Large-ring compounds (macrocyclic musks)",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "chemistry",
+    "summary": "Leopold Ružička showed that the musk odorants civetone and muscone contain rings of 17 and 15 carbon atoms, overturning the belief that such large rings could not exist, and devised ways to make them; he also worked out the structures of higher terpenes.",
+    "location": {
+      "place": "Zurich (ETH Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Leopold Ružička",
+        "born": 1887,
+        "died": 1976,
+        "birthplace": {
+          "place": "Vukovar",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.35,
+          "lng": 19
+        },
+        "ethnicity": "Croatian",
+        "heritage": {
+          "place": "Vukovar",
+          "country": "Croatia",
+          "iso2": "HR",
+          "lat": 45.35,
+          "lng": 19,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1939,
+        "laureates": [
+          "Leopold Ružička"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enzyme-crystallisation",
+    "title": "Crystallisation of enzymes",
+    "year": 1926,
+    "yearLabel": "1926",
+    "category": "biology",
+    "summary": "James Sumner crystallised the enzyme urease from jack beans in 1926, and from 1930 John Northrop crystallised pepsin and other digestive enzymes, proving that enzymes are proteins.",
+    "location": {
+      "place": "Ithaca, New York (Cornell University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "James B. Sumner",
+        "born": 1887,
+        "died": 1955,
+        "birthplace": {
+          "place": "Canton, Massachusetts",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 42.16,
+          "lng": -71.14
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      },
+      {
+        "name": "John H. Northrop",
+        "born": 1891,
+        "died": 1987,
+        "birthplace": {
+          "place": "Yonkers, New York",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.93,
+          "lng": -73.9
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1946,
+        "laureates": [
+          "James B. Sumner",
+          "John H. Northrop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tobacco-mosaic-virus-crystallisation",
+    "title": "Crystallisation of tobacco mosaic virus",
+    "year": 1935,
+    "yearLabel": "1935",
+    "category": "biology",
+    "summary": "Wendell Stanley purified tobacco mosaic virus into needle-like crystals that remained infectious, showing that a virus can be handled as a chemical substance; it was soon found to be a nucleoprotein of RNA and protein.",
+    "location": {
+      "place": "Princeton, New Jersey (Rockefeller Institute)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.35,
+      "lng": -74.66
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wendell M. Stanley",
+        "born": 1904,
+        "died": 1971,
+        "birthplace": {
+          "place": "Ridgeville, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 40.29,
+          "lng": -85.03
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1946,
+        "laureates": [
+          "Wendell M. Stanley"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morphine-structure",
+    "title": "Structure of morphine",
+    "year": 1925,
+    "yearLabel": "1925",
+    "category": "chemistry",
+    "summary": "Robert Robinson, with John Masson Gulland, proposed the correct structure of morphine in 1925, part of his wider work on alkaloids and plant pigments that included a celebrated one-step synthesis of tropinone (1917).",
+    "location": {
+      "place": "Manchester (University of Manchester)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.47,
+      "lng": -2.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Robert Robinson",
+        "born": 1886,
+        "died": 1975,
+        "birthplace": {
+          "place": "Rufford Farm, near Chesterfield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.24,
+          "lng": -1.42
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Rufford Farm, near Chesterfield",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.24,
+          "lng": -1.42,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1947,
+        "laureates": [
+          "Robert Robinson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moving-boundary-electrophoresis",
+    "title": "Moving-boundary electrophoresis",
+    "year": 1937,
+    "yearLabel": "1937",
+    "category": "chemistry",
+    "summary": "Arne Tiselius designed an apparatus that separates proteins by how fast they move in an electric field, resolving blood serum into albumin and alpha, beta and gamma globulins and launching electrophoresis as a biochemical tool.",
+    "location": {
+      "place": "Uppsala (Uppsala University)",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 59.86,
+      "lng": 17.64
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Arne Tiselius",
+        "born": 1902,
+        "died": 1971,
+        "birthplace": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07
+        },
+        "ethnicity": "Swedish",
+        "heritage": {
+          "place": "Stockholm",
+          "country": "Sweden",
+          "iso2": "SE",
+          "lat": 59.33,
+          "lng": 18.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1948,
+        "laureates": [
+          "Arne Tiselius"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adiabatic-demagnetisation",
+    "title": "Cooling by adiabatic demagnetisation",
+    "year": 1933,
+    "yearLabel": "1933",
+    "category": "physics",
+    "summary": "William Giauque proposed in 1926, as Peter Debye did independently, that demagnetising a magnetised paramagnetic salt would cool it; in 1933 he and Duncan MacDougall used the method to go below 1 kelvin, opening ultra-low-temperature research.",
+    "location": {
+      "place": "Berkeley, California (University of California)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.87,
+      "lng": -122.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "William Giauque",
+        "born": 1895,
+        "died": 1982,
+        "birthplace": {
+          "place": "Niagara Falls, Ontario",
+          "country": "Canada",
+          "iso2": "CA",
+          "lat": 43.09,
+          "lng": -79.08
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Switzerland",
+          "country": "Switzerland",
+          "iso2": "CH",
+          "lat": 46.82,
+          "lng": 8.23,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Ontario to American parents. Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1949,
+        "laureates": [
+          "William Giauque"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diels-alder-reaction",
+    "title": "Diels–Alder reaction",
+    "year": 1928,
+    "yearLabel": "1928",
+    "category": "chemistry",
+    "summary": "Otto Diels and his student Kurt Alder found that a diene and an alkene join in a single step to form a six-membered ring, a reliable reaction for building complex molecules that is widely used to make drugs, plastics and natural products.",
+    "location": {
+      "place": "Kiel (University of Kiel)",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 54.35,
+      "lng": 10.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Otto Diels",
+        "born": 1876,
+        "died": 1954,
+        "birthplace": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Hamburg",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 53.55,
+          "lng": 9.99,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Kurt Alder",
+        "born": 1902,
+        "died": 1958,
+        "birthplace": {
+          "place": "Königshütte (now Chorzów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.3,
+          "lng": 18.95
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Königshütte (now Chorzów)",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 50.3,
+          "lng": 18.95,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Königshütte, Upper Silesia, then Germany (now Chorzów, Poland)."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1950,
+        "laureates": [
+          "Otto Diels",
+          "Kurt Alder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neptunium",
+    "title": "Neptunium, the first transuranium element",
+    "year": 1940,
+    "yearLabel": "1940",
+    "category": "chemistry",
+    "summary": "Edwin McMillan and Philip Abelson identified element 93, neptunium, formed when uranium-238 captures a neutron and then beta-decays; the first element heavier than uranium, its decay pointed the way to plutonium.",
+    "location": {
+      "place": "Berkeley, California (Radiation Laboratory)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 37.88,
+      "lng": -122.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Edwin McMillan",
+        "born": 1907,
+        "died": 1991,
+        "birthplace": {
+          "place": "Redondo Beach, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.85,
+          "lng": -118.39
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "Scotland",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 56.49,
+          "lng": -4.2,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented; inferred from the paternal surname line."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1951,
+        "laureates": [
+          "Edwin McMillan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "partition-chromatography",
+    "title": "Partition chromatography",
+    "year": 1941,
+    "yearLabel": "1941",
+    "category": "chemistry",
+    "summary": "Archer Martin and Richard Synge separated amino acids by letting them distribute between water held on silica gel and a flowing solvent; the principle led to paper chromatography and, in 1952, to gas–liquid chromatography.",
+    "location": {
+      "place": "Leeds (Wool Industries Research Association)",
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "lat": 53.82,
+      "lng": -1.58
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Archer Martin",
+        "born": 1910,
+        "died": 2002,
+        "birthplace": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.51,
+          "lng": -0.13,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Richard Synge",
+        "born": 1914,
+        "died": 1994,
+        "birthplace": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Liverpool",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 53.41,
+          "lng": -2.98,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1952,
+        "laureates": [
+          "Archer Martin",
+          "Richard Synge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macromolecular-theory",
+    "title": "Macromolecules (polymer theory)",
+    "year": 1920,
+    "yearLabel": "1920",
+    "category": "chemistry",
+    "summary": "Hermann Staudinger argued that rubber, starch, cellulose and synthetic polymers are giant chain molecules held together by ordinary chemical bonds rather than loose clusters of small molecules; the macromolecular concept founded polymer science.",
+    "location": {
+      "place": "Zurich (ETH Zurich)",
+      "country": "Switzerland",
+      "iso2": "CH",
+      "lat": 47.38,
+      "lng": 8.55
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hermann Staudinger",
+        "born": 1881,
+        "died": 1965,
+        "birthplace": {
+          "place": "Worms",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.63,
+          "lng": 8.36
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Worms",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 49.63,
+          "lng": 8.36,
+          "precision": "city"
+        }
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1953,
+        "laureates": [
+          "Hermann Staudinger"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nature-of-the-chemical-bond",
+    "title": "Nature of the chemical bond",
+    "year": 1931,
+    "yearLabel": "1931",
+    "category": "chemistry",
+    "summary": "Linus Pauling applied quantum mechanics to chemical bonding, introducing orbital hybridisation, resonance and an electronegativity scale to explain the shapes and strengths of bonds; his 1939 book of the same name shaped modern chemistry.",
+    "location": {
+      "place": "Pasadena, California (Caltech)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Linus Pauling",
+        "born": 1901,
+        "died": 1994,
+        "birthplace": {
+          "place": "Portland, Oregon",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 45.52,
+          "lng": -122.68
+        },
+        "ethnicity": "American (German descent)",
+        "heritage": {
+          "place": "Germany",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.17,
+          "lng": 10.45,
+          "precision": "country"
+        },
+        "heritageNote": "Paternal grandparents were German immigrants."
+      }
+    ],
+    "awards": [
+      {
+        "prize": "nobel-chemistry",
+        "year": 1954,
+        "laureates": [
+          "Linus Pauling"
+        ]
+      }
+    ]
+  }
+]

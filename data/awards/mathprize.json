@@ -1,0 +1,13 @@
+[
+  {"id": "topological-k-theory", "prize": "fields", "year": 1966, "laureates": ["Michael Atiyah"]},
+  {"id": "atiyah-singer-index-theorem", "prize": "fields", "year": 1966, "laureates": ["Michael Atiyah"]},
+  {"id": "atiyah-singer-index-theorem", "prize": "abel", "year": 2004, "laureates": ["Michael Atiyah", "Isadore Singer"]},
+  {"id": "poincare-conjecture-proof", "prize": "fields", "year": 2006, "laureates": ["Grigori Perelman"]},
+  {"id": "fundamental-lemma-proof", "prize": "fields", "year": 2010, "laureates": ["Ngô Bảo Châu"]},
+  {"id": "higher-composition-laws", "prize": "fields", "year": 2014, "laureates": ["Manjul Bhargava"]},
+  {"id": "mirzakhani-moduli-volumes", "prize": "fields", "year": 2014, "laureates": ["Maryam Mirzakhani"]},
+  {"id": "boundedness-of-fano-varieties", "prize": "fields", "year": 2018, "laureates": ["Caucher Birkar"]},
+  {"id": "bounded-gaps-between-primes", "prize": "fields", "year": 2022, "laureates": ["James Maynard"]},
+  {"id": "fermat-last-theorem-proof", "prize": "abel", "year": 2016, "laureates": ["Andrew Wiles"]},
+  {"id": "hardness-versus-randomness", "prize": "abel", "year": 2021, "laureates": ["Avi Wigderson"]}
+]
