@@ -22,7 +22,7 @@ export function EraChips({ range, onRange, inSheet = false }: { range: [number, 
           onClick={() => onRange([e.from, e.to])}
           aria-pressed={activeEra === e.id}
           className={cn(
-            "h-8 shrink-0 rounded-full px-3 text-[13px] font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+            "h-8 shrink-0 rounded-full px-3 text-[0.8125rem] font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
             activeEra === e.id ? "bg-[var(--accent)] text-white" : "text-muted-foreground hover:bg-[var(--fill)] hover:text-foreground",
             inSheet && activeEra !== e.id && "bg-[var(--fill)]",
           )}
@@ -145,10 +145,10 @@ export function Timeline({
       {inSheet ? (
         <div className="flex items-center gap-3">
           {playButton}
-          <div className="min-w-0 flex-1 text-[17px] font-semibold">{ERAS.find((e) => e.id === activeEra)?.label ?? (playing ? "Playing" : "Custom range")}</div>
-          <div className="shrink-0 text-right text-[13px] leading-tight text-muted-foreground tabular">
+          <div className="min-w-0 flex-1 text-[1.0625rem] font-semibold">{ERAS.find((e) => e.id === activeEra)?.label ?? (playing ? "Playing" : "Custom range")}</div>
+          <div className="shrink-0 text-right text-[0.8125rem] leading-tight text-muted-foreground tabular">
             <div>{yearShort(range[0])} – {yearShort(range[1])}</div>
-            <div className="text-[12px]">{fmtInt(stats.innovations)} innovations</div>
+            <div className="text-[0.75rem]">{fmtInt(stats.innovations)} innovations</div>
           </div>
         </div>
       ) : (
@@ -156,9 +156,9 @@ export function Timeline({
           {playButton}
           {eraChips}
           {!isMobile && (
-            <div className="shrink-0 pl-2 text-right text-[13px] leading-tight tabular">
+            <div className="shrink-0 pl-2 text-right text-[0.8125rem] leading-tight tabular">
               <div className="font-medium">{yearShort(range[0])} – {yearShort(range[1])}</div>
-              <div className="text-[12px] text-muted-foreground">{fmtInt(stats.innovations)} innovations</div>
+              <div className="text-[0.75rem] text-muted-foreground">{fmtInt(stats.innovations)} innovations</div>
             </div>
           )}
         </div>
@@ -208,7 +208,7 @@ export function Timeline({
           onValueChange={(v) => onRange([tToYear(v[0] / 1000), tToYear(v[1] / 1000)])}
           thumbLabels={["Start year", "End year"]}
         />
-        <div ref={axisRef} className={cn("relative mt-1.5 h-4 text-[11px] text-muted-foreground tabular", inSheet && "hidden")}>
+        <div ref={axisRef} className={cn("relative mt-1.5 h-4 text-[0.6875rem] text-muted-foreground tabular", inSheet && "hidden")}>
           {ticks.map((t) => (
             <span key={t.y} className={cn("absolute whitespace-nowrap", !t.edge && "-translate-x-1/2")} style={{ left: `${t.left * 100}%` }}>
               {t.label}
@@ -216,7 +216,7 @@ export function Timeline({
           ))}
         </div>
         {isMobile && !inSheet && (
-          <div className="mt-0.5 text-center text-[12px] text-muted-foreground tabular">
+          <div className="mt-0.5 text-center text-[0.75rem] text-muted-foreground tabular">
             {yearShort(range[0])} – {yearShort(range[1])} · {fmtInt(stats.innovations)} innovations
           </div>
         )}

@@ -11,6 +11,7 @@ import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
 import { HeroImage, ImageCredit, Portrait } from "./media";
 import { BackButton, type Back } from "./place-panel";
+import { ItemMenu } from "./item-menu";
 
 type PlaceLink = { data: AtlasData; onPlace: (id: string) => void };
 
@@ -46,14 +47,14 @@ function Journey({ person, inv, data, onPlace }: { person: Person; inv: Innovati
               <s.icon className="size-3.5 text-muted-foreground" />
             </span>
             <div className="min-w-0 pt-0.5">
-              <div className="text-[12px] text-muted-foreground">{s.label}{s.note && <span> · {s.note}</span>}</div>
-              <div className="text-[14px] leading-snug">{s.value}</div>
+              <div className="text-[0.75rem] text-muted-foreground">{s.label}{s.note && <span> · {s.note}</span>}</div>
+              <div className="text-[0.875rem] leading-snug">{s.value}</div>
             </div>
           </li>
         ))}
       </ol>
       {km >= 50 && (
-        <p className="mt-3 text-[12px] text-muted-foreground tabular">{fmtInt(km)} km from heritage to where the work happened</p>
+        <p className="mt-3 text-[0.75rem] text-muted-foreground tabular">{fmtInt(km)} km from heritage to where the work happened</p>
       )}
     </div>
   );
@@ -71,7 +72,7 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
       <div className="flex items-center gap-3">
         {!isCulture && <Portrait entry={portrait} name={person.name} group={person.group} size={44} />}
         <div className="min-w-0 flex-1">
-          <h3 className="text-[16px] leading-snug font-semibold">
+          <h3 className="text-[1rem] leading-snug font-semibold">
             {isCulture ? (
               person.name
             ) : (
@@ -85,7 +86,7 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
               </button>
             )}
           </h3>
-          {life && <p className="text-[13px] text-muted-foreground tabular">{life}</p>}
+          {life && <p className="text-[0.8125rem] text-muted-foreground tabular">{life}</p>}
         </div>
         {person.wiki && (
           <a
@@ -100,7 +101,7 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
           </a>
         )}
       </div>
-      <p className="mt-2.5 flex items-center gap-1.5 text-[13px]">
+      <p className="mt-2.5 flex items-center gap-1.5 text-[0.8125rem]">
         <span className="size-2 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} aria-hidden />
         <span className="min-w-0">
           {person.ethnicity} <span className="text-muted-foreground">· {g.label}</span>
@@ -109,7 +110,7 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
       {won.length > 0 && (
         <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
           {won.map((a) => (
-            <span key={a.prize + a.year} className="inline-flex items-center gap-1 text-[13px] font-medium text-gold tabular">
+            <span key={a.prize + a.year} className="inline-flex items-center gap-1 text-[0.8125rem] font-medium text-gold tabular">
               <AwardIcon className="size-3.5" aria-hidden />
               {PRIZE_BY_ID[a.prize]?.short} {a.year}
             </span>
@@ -119,23 +120,25 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
       <div className="mt-4">
         <Journey person={person} inv={inv} data={data} onPlace={onPlace} />
       </div>
-      {person.heritageNote && <p className="mt-3 border-t border-[var(--hairline)] pt-3 text-[13px] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
+      {person.heritageNote && <p className="mt-3 border-t border-[var(--hairline)] pt-3 text-[0.8125rem] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
       {also.length > 0 && (
         <div className="mt-3 border-t border-[var(--hairline)] pt-2.5">
-          <div className="text-[12px] text-muted-foreground">Also in the atlas</div>
+          <div className="text-[0.75rem] text-muted-foreground">Also in the atlas</div>
           <ul className="-mx-2 mt-1">
             {also.slice(0, 6).map((o) => (
               <li key={o.id}>
-                <button onClick={() => onSelect(o.id)} className="flex w-full items-baseline gap-2.5 rounded-lg px-2 py-1 text-left hover:bg-[var(--fill-strong)]">
-                  <span className="w-12 shrink-0 text-right text-[12px] text-muted-foreground tabular">{fmtYearShort(o.year)}</span>
-                  <span className="min-w-0 flex-1 truncate text-[13px]">{o.title}</span>
-                  {o.awards?.length ? <AwardIcon className="size-3 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
-                </button>
+                <ItemMenu item={{ kind: "inv", id: o.id }} title={o.title}>
+                  <button onClick={() => onSelect(o.id)} className="flex w-full items-baseline gap-2.5 rounded-lg px-2 py-1 text-left hover:bg-[var(--fill-strong)]">
+                    <span className="w-12 shrink-0 text-right text-[0.75rem] text-muted-foreground tabular">{fmtYearShort(o.year)}</span>
+                    <span className="min-w-0 flex-1 truncate text-[0.8125rem]">{o.title}</span>
+                    {o.awards?.length ? <AwardIcon className="size-3 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+                  </button>
+                </ItemMenu>
               </li>
             ))}
           </ul>
           {also.length > 6 && (
-            <button onClick={() => onPerson(person.name)} className="mt-1 px-0 text-[13px] font-medium text-[var(--accent)] hover:underline">
+            <button onClick={() => onPerson(person.name)} className="mt-1 px-0 text-[0.8125rem] font-medium text-[var(--accent)] hover:underline">
               All {fmtInt(also.length + 1)} works
             </button>
           )}
@@ -157,7 +160,7 @@ function Sources({ inv }: { inv: Innovation }) {
   if (!list.length) return null;
   return (
     <section className="mt-7 border-t border-[var(--hairline)] pt-4" aria-labelledby="sources-h">
-      <h3 id="sources-h" className="mb-1.5 flex items-center gap-1.5 text-[13px] font-semibold">
+      <h3 id="sources-h" className="mb-1.5 flex items-center gap-1.5 text-[0.8125rem] font-semibold">
         <BookOpen className="size-3.5 text-muted-foreground" aria-hidden /> Sources
       </h3>
       <ul className="-mx-2">
@@ -167,10 +170,10 @@ function Sources({ inv }: { inv: Innovation }) {
               href={x.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-baseline gap-2 rounded-lg px-2 py-1 text-[13px] hover:bg-[var(--fill)]"
+              className="flex items-baseline gap-2 rounded-lg px-2 py-1 text-[0.8125rem] hover:bg-[var(--fill)]"
             >
               <span className="min-w-0 flex-1 truncate">{x.title}</span>
-              <span className="shrink-0 text-[12px] text-muted-foreground">{x.host}</span>
+              <span className="shrink-0 text-[0.75rem] text-muted-foreground">{x.host}</span>
               <ArrowUpRight className="size-3 shrink-0 self-center text-muted-foreground" aria-hidden />
             </a>
           </li>
@@ -186,7 +189,7 @@ function Action({ icon, label, primary, ...rest }: { icon: ReactNode; label: str
     <button
       {...rest}
       className={cn(
-        "flex h-[58px] min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-2xl text-[13px] font-semibold transition-transform outline-none active:scale-[0.97] focus-visible:ring-[3px] focus-visible:ring-ring/50 [&_svg]:size-[19px]",
+        "flex h-[58px] min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-2xl text-[0.8125rem] font-semibold transition-transform outline-none active:scale-[0.97] focus-visible:ring-[3px] focus-visible:ring-ring/50 [&_svg]:size-[19px]",
         primary ? "bg-[var(--accent)] text-white" : "bg-[var(--fill)] text-[var(--accent)]",
       )}
     >
@@ -240,10 +243,10 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
         <li key={a.prize + a.year} className="flex gap-3">
           <AwardIcon className="mt-0.5 size-[18px] shrink-0 text-gold" strokeWidth={1.8} aria-hidden />
           <div className="min-w-0">
-            <div className="text-[14px] leading-snug font-semibold">
+            <div className="text-[0.875rem] leading-snug font-semibold">
               {PRIZE_BY_ID[a.prize]?.label} <span className="font-normal text-muted-foreground tabular">{a.year}</span>
             </div>
-            {a.laureates && a.laureates.length > 0 && <div className="mt-0.5 text-[13px] leading-snug text-muted-foreground">{a.laureates.join(", ")}</div>}
+            {a.laureates && a.laureates.length > 0 && <div className="mt-0.5 text-[0.8125rem] leading-snug text-muted-foreground">{a.laureates.join(", ")}</div>}
           </div>
         </li>
       ))}
@@ -252,7 +255,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
 
   const rest = (
     <>
-      <h3 className="mt-8 mb-3 text-[19px] font-semibold tracking-[-0.02em]">
+      <h3 className="mt-8 mb-3 text-[1.1875rem] font-semibold tracking-[-0.02em]">
         {inv.attribution === "culture" ? "Credited to" : inv.people.length > 1 ? "The people" : "The person"}
       </h3>
       <div className="space-y-3">
@@ -263,19 +266,21 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
 
       {related.length > 0 && (
         <>
-          <h3 className="mt-8 mb-1.5 text-[19px] font-semibold tracking-[-0.02em]">Around the same time</h3>
+          <h3 className="mt-8 mb-1.5 text-[1.1875rem] font-semibold tracking-[-0.02em]">Around the same time</h3>
           <ul className="-mx-2">
             {related.map((r) => (
               <li key={r.id}>
-                <button onClick={() => onSelect(r.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
-                  <span className="w-14 shrink-0 text-right text-[12px] text-muted-foreground tabular">{fmtYearShort(r.year)}</span>
-                  <span className="min-w-0 flex-1 truncate text-[14px]">{r.title}</span>
-                  <span className="flex shrink-0 -space-x-1">
-                    {r.people.slice(0, 4).map((p, i) => (
-                      <span key={i} className="size-2.5 rounded-full shadow-[0_0_0_1.5px_var(--glass-strong)]" style={{ background: `var(--g-${p.group})` }} />
-                    ))}
-                  </span>
-                </button>
+                <ItemMenu item={{ kind: "inv", id: r.id }} title={r.title}>
+                  <button onClick={() => onSelect(r.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
+                    <span className="w-14 shrink-0 text-right text-[0.75rem] text-muted-foreground tabular">{fmtYearShort(r.year)}</span>
+                    <span className="min-w-0 flex-1 truncate text-[0.875rem]">{r.title}</span>
+                    <span className="flex shrink-0 -space-x-1">
+                      {r.people.slice(0, 4).map((p, i) => (
+                        <span key={i} className="size-2.5 rounded-full shadow-[0_0_0_1.5px_var(--glass-strong)]" style={{ background: `var(--g-${p.group})` }} />
+                      ))}
+                    </span>
+                  </button>
+                </ItemMenu>
               </li>
             ))}
           </ul>
@@ -296,8 +301,8 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
             {back && <BackButton back={back} className="mb-2.5" />}
             <div className="flex items-start gap-2" data-sheet-handle>
               <div className="min-w-0 flex-1">
-                <h2 className="font-display text-[26px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
-                <p className="mt-1 text-[15px] text-muted-foreground">
+                <h2 className="font-display text-[1.625rem] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
+                <p className="mt-1 text-[0.9375rem] text-muted-foreground">
                   {cat?.label} · <span className="tabular">{inv.yearLabel}</span> · <PlaceName p={inv.location} data={data} onPlace={onPlace} />
                 </p>
               </div>
@@ -312,7 +317,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
                 title={inv.title}
                 side="top"
                 align="center"
-                trigger={(saved) => <Action icon={<Bookmark className={cn(saved && "fill-current")} />} label={saved ? "Saved" : "Save"} />}
+                trigger={(saved) => <Action icon={<Bookmark className={cn(saved && "pop fill-current")} />} label={saved ? "Saved" : "Save"} />}
               />
               <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} side="top" align="center" trigger={<Action icon={<Share />} label="Share" />} />
               <Action icon={<ArrowRight />} label="Next" onClick={onNext} disabled={count < 2} />
@@ -328,7 +333,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
           </div>
         )}
         {hero && <ImageCredit entry={hero} className="mt-1.5" />}
-        <p className="mt-4 text-[16px] leading-relaxed text-foreground/90">{inv.summary}</p>
+        <p className="mt-4 text-[1rem] leading-relaxed text-foreground/90">{inv.summary}</p>
         {awards}
         {rest}
       </div>
@@ -373,16 +378,16 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
             <ImageCredit entry={hero} className="mt-1.5" />
           </div>
         )}
-        <div className="flex items-center gap-1.5 text-[13px] text-muted-foreground">
+        <div className="flex items-center gap-1.5 text-[0.8125rem] text-muted-foreground">
           <Icon className="size-3.5" aria-hidden />
           <span>{cat?.label}</span>
           <span aria-hidden>·</span>
           <span className="tabular">{inv.yearLabel}</span>
         </div>
-        <h2 className="mt-2.5 font-display text-[28px] leading-[1.08] font-semibold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
-        <p className="mt-3 text-[15px] leading-relaxed text-foreground/85">{inv.summary}</p>
+        <h2 className="mt-2.5 font-display text-[1.75rem] leading-[1.08] font-semibold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
+        <p className="mt-3 text-[0.9375rem] leading-relaxed text-foreground/85">{inv.summary}</p>
         {awards}
-        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-muted-foreground">
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.8125rem] text-muted-foreground">
           <span className="flex items-center gap-2">
             <MapPin className="size-3.5" />
             <PlaceName p={inv.location} data={data} onPlace={onPlace} className="text-foreground/80" />
@@ -392,7 +397,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
             target="_blank"
             rel="noopener noreferrer"
             title={inv.wiki ? `Wikipedia: ${inv.wiki}` : "Search Wikipedia"}
-            className="ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[13px] font-medium text-[var(--accent)] hover:bg-[var(--fill)]"
+            className="ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.8125rem] font-medium text-[var(--accent)] hover:bg-[var(--fill)]"
           >
             {inv.wiki ? "Read on Wikipedia" : "Search Wikipedia"} <ArrowUpRight className="size-3.5" />
           </a>

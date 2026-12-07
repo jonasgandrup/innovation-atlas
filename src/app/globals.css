@@ -99,8 +99,9 @@
     --background: #000000;
     --foreground: #f5f5f7;
     --muted-foreground: #98989d;
-    --primary: #f5f5f7;
-    --primary-foreground: #000000;
+    --primary: #0a84ff;
+    --primary-foreground: #ffffff;
+    --gold: #e0b443;
     --ring: #2997ff;
     --accent: #2997ff;
     --glass: rgba(28, 28, 30, 0.62);
@@ -147,12 +148,14 @@
 
 * { box-sizing: border-box; min-width: 0; }
 html, body { height: 100%; }
+/* 100% follows the browser's text size; on iPhone a script in the layout scales it to the Dynamic Type setting */
+html { font-size: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -198,6 +201,15 @@ body {
   .tour-fill { animation-duration: var(--tour-dur) !important; }
 }
 
+/* a control that just turned on (a bookmark filling) gives a small spring of a pop */
+@keyframes pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.28); }
+  65% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+.pop { animation: pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+
 /* a playing tour's current stop, filling up as in Stories */
 @keyframes tour-fill {
   from { transform: scaleX(0); }
@@ -210,4 +222,54 @@ body {
 
 @media (forced-colors: active) {
   .glass, .glass-strong { border: 1px solid CanvasText; }
+}
+
+/* Reduce Transparency: glass becomes solid, as in iOS */
+@media (prefers-reduced-transparency: reduce) {
+  :root { --glass: #f5f5f7; --glass-strong: #ffffff; }
+  :root[data-theme="dark"] { --glass: #1c1c1e; --glass-strong: #2c2c2e; }
+  .glass, .glass-strong { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --glass: #1c1c1e; --glass-strong: #2c2c2e; }
+}
+
+/* Increase Contrast: darker secondary text, visible hairlines, solid glass with a real edge */
+@media (prefers-contrast: more) {
+  :root {
+    --muted-foreground: #3a3a3c;
+    --hairline: rgba(0, 0, 0, 0.32);
+    --glass: #ffffff;
+    --glass-strong: #ffffff;
+    --glass-border: rgba(0, 0, 0, 0.45);
+    --fill: rgba(0, 0, 0, 0.1);
+    --fill-strong: rgba(0, 0, 0, 0.16);
+    --primary: #0040dd;
+    --accent: #0040dd;
+  }
+  :root[data-theme="dark"] {
+    --muted-foreground: #d1d1d6;
+    --hairline: rgba(255, 255, 255, 0.38);
+    --glass: #1c1c1e;
+    --glass-strong: #1c1c1e;
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --fill: rgba(255, 255, 255, 0.14);
+    --fill-strong: rgba(255, 255, 255, 0.22);
+    --primary: #409cff;
+    --accent: #409cff;
+  }
+  .glass, .glass-strong { border-width: 1px; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --muted-foreground: #d1d1d6;
+    --hairline: rgba(255, 255, 255, 0.38);
+    --glass: #1c1c1e;
+    --glass-strong: #1c1c1e;
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --fill: rgba(255, 255, 255, 0.14);
+    --fill-strong: rgba(255, 255, 255, 0.22);
+    --primary: #409cff;
+    --accent: #409cff;
+  }
 }

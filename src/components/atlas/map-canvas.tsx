@@ -28,7 +28,11 @@ export type MapHandle = {
   flyToInnovation: (inv: Innovation) => void;
   /** Fit every place in a person's or a place's journeys. */
   flyToFocus: (focus: MapFocus) => void;
+  /** What is under a point on screen (for a context menu): one person's dot, a place's callout, or nothing. */
+  hitAt: (clientX: number, clientY: number) => MapHit;
 };
+
+export type MapHit = { kind: "dot"; dot: Dot } | { kind: "place"; ref: PlaceRef } | null;
 
 /** A recorded place, as it appears in the data (a work location, birthplace or heritage). */
 export type PlaceRef = { place: string; country: string; lat: number; lng: number };
@@ -136,6 +140,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
   propsRef.current = props;
   const zoomRef = useRef<ZoomBehavior<HTMLCanvasElement, unknown> | null>(null);
   const selRef = useRef<Selection<HTMLCanvasElement, unknown, null, undefined> | null>(null);
+  const hitRef = useRef<((x: number, y: number) => MapHit) | null>(null);
   const engRef = useRef<Engine | null>(null);
   const kick = useRef<() => void>(() => {});
 
@@ -950,6 +955,16 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const i = bi >= 0 ? e.beads[bi].ids[0] : e.beadMix >= 0.5 ? -1 : pick(x, y);
       propsRef.current.onSelect(i >= 0 ? propsRef.current.dots[i] : null);
     };
+    hitRef.current = (cx, cy) => {
+      const rect = canvas.getBoundingClientRect();
+      const x = cx - rect.left, y = cy - rect.top;
+      const label = pickLabel(x, y);
+      if (label) return { kind: "place", ref: label.refs[0] };
+      const bi = pickBead(x, y);
+      if (bi >= 0) return e.beads[bi].n === 1 ? { kind: "dot", dot: propsRef.current.dots[e.beads[bi].ids[0]] } : null;
+      const i = e.beadMix >= 0.5 ? -1 : pick(x, y);
+      return i >= 0 ? { kind: "dot", dot: propsRef.current.dots[i] } : null;
+    };
     canvas.addEventListener("pointermove", onMove);
     canvas.addEventListener("pointerleave", onLeave);
     canvas.addEventListener("click", onClick);
@@ -997,6 +1012,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
   };
 
   useImperativeHandle(ref, () => ({
+    hitAt: (x, y) => hitRef.current?.(x, y) ?? null,
     zoomBy(factor) {
       const sel = selRef.current, zb = zoomRef.current;
       if (!sel || !zb) return;

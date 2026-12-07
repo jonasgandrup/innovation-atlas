@@ -12,6 +12,7 @@ import { SaveButton } from "./library-ui";
 import { Portrait } from "./media";
 import { CardBar, useCollapse, type Back } from "./place-panel";
 import { PlaceName } from "./detail-panel";
+import { ItemMenu } from "./item-menu";
 
 export type PersonProps = {
   name: string;
@@ -71,8 +72,8 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
 
   const titleBlock = (
     <>
-      <h2 className="font-display text-[30px] leading-[1.05] font-bold tracking-[-0.025em] [text-wrap:balance]">{person.name}</h2>
-      <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-[15px] opacity-80">
+      <h2 className="font-display text-[1.875rem] leading-[1.05] font-bold tracking-[-0.025em] [text-wrap:balance]">{person.name}</h2>
+      <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-[0.9375rem] opacity-80">
         {life && <span className="tabular">{life}</span>}
         {life && <span aria-hidden>·</span>}
         <span className="inline-flex items-center gap-1.5">
@@ -106,7 +107,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
           {info.prizes.length > 0 && (
             <ul className="mt-4 space-y-1.5">
               {info.prizes.map((a) => (
-                <li key={a.prize + a.year} className="flex items-center gap-2 text-[15px] font-medium tabular">
+                <li key={a.prize + a.year} className="flex items-center gap-2 text-[0.9375rem] font-medium tabular">
                   <AwardIcon className="size-[18px] shrink-0 text-gold" strokeWidth={1.8} aria-hidden />
                   {PRIZE_BY_ID[a.prize]?.label} <span className="font-normal text-muted-foreground">{a.year}</span>
                 </li>
@@ -114,7 +115,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
             </ul>
           )}
 
-          <div className="mt-4 rounded-2xl bg-[var(--fill)] px-4 py-3 text-[14px] leading-snug">
+          <div className="mt-4 rounded-2xl bg-[var(--fill)] px-4 py-3 text-[0.875rem] leading-snug">
             <div className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden />
               <div className="min-w-0">
@@ -127,13 +128,13 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
                     info.places[0]?.label
                   )}
                 </div>
-                <div className="mt-0.5 text-[13px] text-muted-foreground">
+                <div className="mt-0.5 text-[0.8125rem] text-muted-foreground">
                   {person.birthplace ? <>Born in <PlaceName p={person.birthplace} data={data} onPlace={onPlace} /></> : "Birthplace not recorded"}
                   {` · heritage ${heritage === born ? "there too" : heritage}`}
                   {person.heritage.precision !== "city" && " (approximate)"}
                 </div>
                 {info.places.length > 0 && (
-                  <div className="mt-0.5 text-[13px] text-muted-foreground">
+                  <div className="mt-0.5 text-[0.8125rem] text-muted-foreground">
                     {info.places.length === 1 && works.length > 1 ? `All ${works.length} works happened in ` : "Worked in "}
                     {info.places.map((p, i) => (
                       <span key={p.label}>
@@ -145,40 +146,44 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
                 )}
               </div>
             </div>
-            {person.heritageNote && <p className="mt-2.5 border-t border-[var(--hairline)] pt-2.5 text-[13px] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
+            {person.heritageNote && <p className="mt-2.5 border-t border-[var(--hairline)] pt-2.5 text-[0.8125rem] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
           </div>
 
-          <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+          <h3 className="mt-8 mb-1 text-[1.1875rem] font-semibold tracking-[-0.02em]">
             Work in the atlas <span className="font-normal text-muted-foreground tabular">{fmtInt(works.length)}</span>
           </h3>
           <ul className="-mx-2">
             {works.map((w) => (
               <li key={w.id} className="border-t border-[var(--hairline)] first:border-t-0">
-                <button onClick={() => onSelect(w.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-[var(--fill)]">
-                  <span className="w-12 shrink-0 text-right text-[13px] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
-                  <span className="min-w-0 flex-1 text-[15px] leading-snug font-medium">{w.title}</span>
-                  {personAwards(w, name).length > 0 && <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" />}
-                  <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
-                </button>
+                <ItemMenu item={{ kind: "inv", id: w.id }} title={w.title}>
+                  <button onClick={() => onSelect(w.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-[var(--fill)]">
+                    <span className="w-12 shrink-0 text-right text-[0.8125rem] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
+                    <span className="min-w-0 flex-1 text-[0.9375rem] leading-snug font-medium">{w.title}</span>
+                    {personAwards(w, name).length > 0 && <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" />}
+                    <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
+                  </button>
+                </ItemMenu>
               </li>
             ))}
           </ul>
 
           {info.coworkers.length > 0 && (
             <>
-              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">Worked with</h3>
+              <h3 className="mt-8 mb-1 text-[1.1875rem] font-semibold tracking-[-0.02em]">Worked with</h3>
               <ul className="-mx-2">
                 {info.coworkers.slice(0, 12).map(({ p, n }) => (
                   <li key={p.name}>
-                    <button onClick={() => onPerson(p.name)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
-                      <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={36} />
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-[15px] font-medium">{p.name}</span>
-                        <span className="block truncate text-[13px] text-muted-foreground">{p.ethnicity}</span>
-                      </span>
-                      {n > 1 && <span className="text-[13px] text-muted-foreground tabular">{n} together</span>}
-                      <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
-                    </button>
+                    <ItemMenu item={{ kind: "person", id: p.name }} title={p.name}>
+                      <button onClick={() => onPerson(p.name)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
+                        <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={36} />
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate text-[0.9375rem] font-medium">{p.name}</span>
+                          <span className="block truncate text-[0.8125rem] text-muted-foreground">{p.ethnicity}</span>
+                        </span>
+                        {n > 1 && <span className="text-[0.8125rem] text-muted-foreground tabular">{n} together</span>}
+                        <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
+                      </button>
+                    </ItemMenu>
                   </li>
                 ))}
               </ul>
@@ -190,7 +195,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
               href={wikiUrl(person.wiki)}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-1 rounded-full text-[14px] font-medium text-[var(--accent)] hover:underline"
+              className="mt-6 inline-flex items-center gap-1 rounded-full text-[0.875rem] font-medium text-[var(--accent)] hover:underline"
             >
               {person.name} on Wikipedia <ArrowUpRight className="size-3.5" />
             </a>

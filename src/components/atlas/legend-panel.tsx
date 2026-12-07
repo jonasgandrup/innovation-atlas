@@ -6,6 +6,7 @@ import { cn, fmtInt } from "@/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Button } from "@/components/ui/button";
 import type { Stats } from "./atlas";
+import { MadeBy } from "./made-by";
 
 type Common = {
   groups: Set<GroupId>;
@@ -39,7 +40,7 @@ export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>;
       </PopoverTrigger>
       <PopoverContent className="w-64" align="start" side={compact ? "bottom" : "right"}>
         <button
-          className="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-[14px] font-medium hover:bg-[var(--fill)]"
+          className="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-[0.875rem] font-medium hover:bg-[var(--fill)]"
           onClick={() => onCats(new Set(CATEGORIES.map((c) => c.id as CategoryId)))}
         >
           All fields
@@ -54,7 +55,7 @@ export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>;
               key={c.id}
               role="menuitemcheckbox"
               aria-checked={on}
-              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[14px] hover:bg-[var(--fill)]"
+              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[0.875rem] hover:bg-[var(--fill)]"
               onClick={(e) => {
                 const id = c.id as CategoryId;
                 if (e.altKey || all) { onCats(new Set([id])); return; }
@@ -69,7 +70,7 @@ export function FieldsFilter({ cats, onCats, compact }: { cats: Set<CategoryId>;
             </button>
           );
         })}
-        <p className="px-3 pt-2 pb-1 text-[12px] text-muted-foreground">Pick one to focus; pick more to combine.</p>
+        <p className="px-3 pt-2 pb-1 text-[0.75rem] text-muted-foreground">Pick one to focus; pick more to combine.</p>
       </PopoverContent>
     </Popover>
   );
@@ -94,18 +95,18 @@ export function AwardsFilter({ award, onAward, counts, compact }: { award: Award
         </Button>
       </PopoverTrigger>
       <PopoverContent className="w-72" align="start" side={compact ? "bottom" : "right"}>
-        <p className="px-3 pt-1 pb-2 text-[12px] text-muted-foreground">Work recognised with a Nobel Prize in the sciences, the Turing Award, the Fields Medal or the Abel Prize.</p>
+        <p className="px-3 pt-1 pb-2 text-[0.75rem] text-muted-foreground">Work recognised with a Nobel Prize in the sciences, the Turing Award, the Fields Medal or the Abel Prize.</p>
         {AWARD_FILTERS.map((a, i) => (
           <div key={a.id}>
             {i === 1 && <div className="my-1 h-px bg-[var(--hairline)]" />}
             <button
               role="menuitemradio"
               aria-checked={award === a.id}
-              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[14px] hover:bg-[var(--fill)]"
+              className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left text-[0.875rem] hover:bg-[var(--fill)]"
               onClick={() => onAward(a.id)}
             >
               <span className="flex-1">{a.label}</span>
-              <span className="text-[12px] text-muted-foreground tabular">{fmtInt(counts[a.id])}</span>
+              <span className="text-[0.75rem] text-muted-foreground tabular">{fmtInt(counts[a.id])}</span>
               <Check className={cn("size-4", award !== a.id && "invisible")} />
             </button>
           </div>
@@ -147,8 +148,8 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
       aria-label="Heritage legend and filters"
     >
       <div className="flex items-baseline justify-between px-3 pb-1.5">
-        <h2 className="text-[13px] font-semibold">Heritage</h2>
-        <span className="text-[12px] text-muted-foreground">people</span>
+        <h2 className="text-[0.8125rem] font-semibold">Heritage</h2>
+        <span className="text-[0.75rem] text-muted-foreground">people</span>
       </div>
       <ul onMouseLeave={() => onEmphasis(null)}>
         {GROUPS.map((g) => {
@@ -171,8 +172,8 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
                 <span className="size-2.5 shrink-0 rounded-full shadow-[0_0_0_2px_var(--glass)]" style={{ background: `var(--g-${g.id})` }} />
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="flex items-baseline justify-between gap-2">
-                    <span className="truncate text-[13px] leading-5">{g.label}</span>
-                    <span className="text-[12px] text-muted-foreground tabular">{fmtInt(n)}</span>
+                    <span className="truncate text-[0.8125rem] leading-5">{g.label}</span>
+                    <span className="text-[0.75rem] text-muted-foreground tabular">{fmtInt(n)}</span>
                   </span>
                   <span className="mt-0.5 h-[3px] overflow-hidden rounded-full">
                     <span className="block h-full rounded-full bg-foreground/25 transition-[width] duration-500" style={{ width: `${(n / max) * 100}%` }} />
@@ -195,6 +196,7 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
           )}
         </div>
       </div>
+      <MadeBy className="mt-2 border-t border-[var(--hairline)] px-2 pt-2.5 pb-0.5 text-[0.75rem]" />
     </motion.aside>
   );
 }
@@ -214,8 +216,8 @@ export function SheetFilters(p: Common) {
         )}
       </div>
       <div className="mt-4 mb-1.5 flex items-baseline justify-between">
-        <h3 className="text-[15px] font-semibold">Heritage</h3>
-        <span className="text-[12px] text-muted-foreground">tap to show or hide</span>
+        <h3 className="text-[0.9375rem] font-semibold">Heritage</h3>
+        <span className="text-[0.75rem] text-muted-foreground">tap to show or hide</span>
       </div>
       <div className="grid grid-cols-2 gap-1.5">
         {GROUPS.map((g) => {
@@ -225,7 +227,7 @@ export function SheetFilters(p: Common) {
               key={g.id}
               aria-pressed={on}
               onClick={() => p.onToggle(g.id, false)}
-              className={cn("flex h-11 min-w-0 items-center gap-2 rounded-xl bg-[var(--fill)] px-3 text-left text-[13px] transition-opacity", !on && "opacity-40")}
+              className={cn("flex h-11 min-w-0 items-center gap-2 rounded-xl bg-[var(--fill)] px-3 text-left text-[0.8125rem] transition-opacity", !on && "opacity-40")}
             >
               <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} />
               <span className="min-w-0 flex-1 truncate">{g.short}</span>
@@ -234,6 +236,7 @@ export function SheetFilters(p: Common) {
           );
         })}
       </div>
+      <MadeBy className="mt-4 text-[0.75rem]" />
     </div>
   );
 }

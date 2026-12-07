@@ -12,7 +12,7 @@ function TooltipContent({ className, sideOffset = 6, ...props }: React.Component
     <TooltipPrimitive.Portal>
       <TooltipPrimitive.Content
         sideOffset={sideOffset}
-        className={cn("z-50 rounded-lg bg-foreground px-2.5 py-1.5 text-[12px] font-medium text-background shadow-lg data-[state=delayed-open]:animate-in data-[state=delayed-open]:fade-in-0", className)}
+        className={cn("z-50 rounded-lg bg-foreground px-2.5 py-1.5 text-[0.75rem] font-medium text-background shadow-lg data-[state=delayed-open]:animate-in data-[state=delayed-open]:fade-in-0", className)}
         {...props}
       />
     </TooltipPrimitive.Portal>

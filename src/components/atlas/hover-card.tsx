@@ -31,8 +31,8 @@ function GroupCard({ dots, x, y, mode }: { dots: Dot[]; x: number; y: number; mo
   const sub = mode === "heritage" ? "heritage" : mode === "birthplace" ? "born here" : "worked here";
   return (
     <div className="glass-strong pointer-events-none absolute z-40 rounded-2xl px-3.5 py-3 shadow-xl" style={{ left, top, width: W }} role="tooltip">
-      <div className="text-[15px] leading-snug font-semibold">{title}</div>
-      <div className="text-[13px] text-muted-foreground tabular">{fmtInt(dots.length)} people · {sub}</div>
+      <div className="text-[0.9375rem] leading-snug font-semibold">{title}</div>
+      <div className="text-[0.8125rem] text-muted-foreground tabular">{fmtInt(dots.length)} people · {sub}</div>
       <div className="mt-2 flex h-1.5 overflow-hidden rounded-full">
         {groups.map((n, i) => n > 0 && <span key={i} style={{ flex: n, background: `var(--g-${GROUPS[i].id})` }} />)}
       </div>
@@ -43,14 +43,14 @@ function GroupCard({ dots, x, y, mode }: { dots: Dot[]; x: number; y: number; mo
           .sort((a, b) => b[0] - a[0])
           .slice(0, 3)
           .map(([n, i]) => (
-            <li key={i} className="flex items-center gap-1.5 text-[12px]">
+            <li key={i} className="flex items-center gap-1.5 text-[0.75rem]">
               <span className="size-2 rounded-full" style={{ background: `var(--g-${GROUPS[i].id})` }} />
               <span className="flex-1 truncate">{GROUPS[i].label}</span>
               <span className="text-muted-foreground tabular">{fmtInt(n)}</span>
             </li>
           ))}
       </ul>
-      <div className="mt-2 text-[12px] text-muted-foreground">Click to zoom in</div>
+      <div className="mt-2 text-[0.75rem] text-muted-foreground">Click to zoom in</div>
     </div>
   );
 }
@@ -69,21 +69,21 @@ export function HoverCard({ dot, group, x, y, mode }: { dot: Dot; group?: Dot[];
     : `Made · ${inv.location.place}`;
   return (
     <div className="glass-strong pointer-events-none absolute z-40 rounded-2xl px-3.5 py-3 shadow-xl" style={{ left, top, width: W }} role="tooltip">
-      <div className="flex items-center gap-1.5 text-[12px] text-muted-foreground">
+      <div className="flex items-center gap-1.5 text-[0.75rem] text-muted-foreground">
         <span className="size-2 rounded-full" style={{ background: `var(--g-${g.id})` }} />
         <span className="truncate">{p.ethnicity}</span>
       </div>
-      <div className="mt-1 text-[15px] leading-snug font-semibold">{inv.title}</div>
-      <div className="mt-0.5 text-[13px] text-muted-foreground">
+      <div className="mt-1 text-[0.9375rem] leading-snug font-semibold">{inv.title}</div>
+      <div className="mt-0.5 text-[0.8125rem] text-muted-foreground">
         <span className="tabular">{inv.yearLabel}</span> · {p.name}
       </div>
-      <div className="mt-1.5 text-[12px] text-muted-foreground">{where}</div>
+      <div className="mt-1.5 text-[0.75rem] text-muted-foreground">{where}</div>
       {(() => {
         const won = personAwards(inv, p.name);
         const a = won[0] ?? inv.awards?.[0];
         if (!a) return null;
         return (
-          <div className="mt-1.5 flex items-center gap-1.5 text-[12px] font-medium">
+          <div className="mt-1.5 flex items-center gap-1.5 text-[0.75rem] font-medium">
             <Award className="size-3.5" aria-hidden />
             {won.length ? "" : "Work recognised with the "}{PRIZE_BY_ID[a.prize]?.label} {a.year}
           </div>

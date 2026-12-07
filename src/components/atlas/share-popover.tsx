@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 /** Copies text, falling back to a hidden textarea where the async clipboard is blocked (sandboxed frames). */
-async function copyText(text: string, input: HTMLInputElement | null) {
+export async function copyText(text: string, input: HTMLInputElement | null = null) {
   try {
     await navigator.clipboard.writeText(text);
     return true;
@@ -68,17 +68,17 @@ export function SharePopover({
       </PopoverTrigger>
       <PopoverContent className="w-80" side={side} align={align} onOpenAutoFocus={(e) => e.preventDefault()}>
         <div className="px-1.5 pt-1">
-          <div className="flex items-center gap-1.5 text-[14px] font-semibold">
+          <div className="flex items-center gap-1.5 text-[0.875rem] font-semibold">
             {copied ? <Check className="size-4 text-[#30a14e] dark:text-[#32d74b]" /> : <Link2 className="size-4" />}
             {copied ? "Link copied" : label}
           </div>
-          <p className="mt-0.5 text-[12px] text-muted-foreground">{note}</p>
+          <p className="mt-0.5 text-[0.75rem] text-muted-foreground">{note}</p>
           <div className="mt-2.5 flex items-center gap-1.5">
             <input
               ref={input}
               readOnly
               value={url}
-              className="h-8 min-w-0 flex-1 rounded-lg bg-[var(--fill)] px-2.5 text-[12px] text-muted-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+              className="h-8 min-w-0 flex-1 rounded-lg bg-[var(--fill)] px-2.5 text-[0.75rem] text-muted-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
               aria-label="Link"
             />
             <Button
@@ -91,7 +91,7 @@ export function SharePopover({
               {copied ? <Check className="size-4" /> : <Copy className="size-4" />}
             </Button>
           </div>
-          {copied === false && <p className="mt-1.5 text-[12px] text-muted-foreground">Select the link and copy it.</p>}
+          {copied === false && <p className="mt-1.5 text-[0.75rem] text-muted-foreground">Select the link and copy it.</p>}
         </div>
       </PopoverContent>
     </Popover>

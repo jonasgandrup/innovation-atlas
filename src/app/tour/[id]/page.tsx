@@ -57,20 +57,20 @@ export default async function TourPage({ params }: PageProps<"/tour/[id]">) {
     <main className="mx-auto max-w-xl px-6 py-16 text-foreground">
       {/* open the atlas at once; the page below only shows if scripts are off */}
       <script dangerouslySetInnerHTML={{ __html: `location.replace(${JSON.stringify(target)})` }} />
-      <p className="text-[14px] text-muted-foreground">Tour</p>
-      <h1 className="mt-1 font-display text-[34px] leading-tight font-semibold tracking-[-0.025em]">{t.title}</h1>
-      <p className="mt-2 text-[17px] leading-relaxed">{t.blurb}</p>
+      <p className="text-[0.875rem] text-muted-foreground">Tour</p>
+      <h1 className="mt-1 font-display text-[2.125rem] leading-tight font-semibold tracking-[-0.025em]">{t.title}</h1>
+      <p className="mt-2 text-[1.0625rem] leading-relaxed">{t.blurb}</p>
       <ol className="mt-6 space-y-4">
         {stops(id).map((s, i) => (
           <li key={i}>
-            <p className="text-[15px] font-semibold">
+            <p className="text-[0.9375rem] font-semibold">
               {i + 1}. {s.title} {s.when && <span className="font-normal text-muted-foreground tabular">· {s.when}</span>}
             </p>
-            <p className="mt-0.5 text-[15px] leading-relaxed text-muted-foreground">{s.text}</p>
+            <p className="mt-0.5 text-[0.9375rem] leading-relaxed text-muted-foreground">{s.text}</p>
           </li>
         ))}
       </ol>
-      <a href={target} className="mt-8 inline-block rounded-full bg-foreground px-5 py-2.5 text-[15px] font-medium text-background">
+      <a href={target} className="mt-8 inline-block rounded-full bg-foreground px-5 py-2.5 text-[0.9375rem] font-medium text-background">
         Start the tour
       </a>
     </main>

@@ -3,20 +3,21 @@ import { GROUPS } from "@/lib/taxonomy";
 import { fmtInt } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/ui/kbd";
+import { MadeBy } from "./made-by";
 
 export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { open: boolean; onOpenChange: (o: boolean) => void; total: number; people: number; onIntro: () => void }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="thin-scroll max-h-[86vh] max-w-2xl overflow-y-auto p-7 sm:p-8">
-        <DialogTitle className="pr-10 font-display text-[28px] leading-tight tracking-[-0.025em]">About Innovation Atlas</DialogTitle>
-        <DialogDescription className="mt-2 text-[15px] leading-relaxed">
+        <DialogTitle className="pr-10 font-display text-[1.75rem] leading-tight tracking-[-0.025em]">About Innovation Atlas</DialogTitle>
+        <DialogDescription className="mt-2 text-[0.9375rem] leading-relaxed">
           {fmtInt(total)} inventions and discoveries, from the first stone tools 3.3 million years ago to large language models, and the {fmtInt(people)} people and cultures credited with them.
           Each dot is one person. Its colour is their heritage.
         </DialogDescription>
 
-        <div className="mt-6 space-y-6 text-[15px] leading-relaxed">
+        <div className="mt-6 space-y-6 text-[0.9375rem] leading-relaxed">
           <section>
-            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Three ways to place a dot</h3>
+            <h3 className="mb-1.5 text-[1.0625rem] font-semibold tracking-[-0.01em]">Three ways to place a dot</h3>
             <ul className="space-y-1.5 text-foreground/85">
               <li><span className="font-medium text-foreground">Heritage</span>: the person’s ancestral homeland. A US-born physicist whose parents emigrated from Germany sits in Germany.</li>
               <li><span className="font-medium text-foreground">Birthplace</span>: where they were born.</li>
@@ -26,7 +27,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">How heritage was assigned</h3>
+            <h3 className="mb-1.5 text-[1.0625rem] font-semibold tracking-[-0.01em]">How heritage was assigned</h3>
             <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
               <li>Born in their ethnic homeland: their birthplace.</li>
               <li>Immigrants and children of immigrants: the family’s homeland before migrating (town if known, otherwise country).</li>
@@ -40,7 +41,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Time, prizes and insights</h3>
+            <h3 className="mb-1.5 text-[1.0625rem] font-semibold tracking-[-0.01em]">Time, prizes and insights</h3>
             <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
               <li>The timeline runs from 3.3 million years ago to today. Deep time is compressed so recent centuries get room. Before 10,000 BCE dates read in years ago.</li>
               <li>Work recognised with a Nobel Prize in physics, chemistry or medicine, the Turing Award, the Fields Medal or the Abel Prize carries a medal. The prize filter beside “All fields” shows only that work.</li>
@@ -51,25 +52,25 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-2 text-[17px] font-semibold tracking-[-0.01em]">The eight colours</h3>
+            <h3 className="mb-2 text-[1.0625rem] font-semibold tracking-[-0.01em]">The eight colours</h3>
             <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
               {GROUPS.map((g) => (
                 <li key={g.id} className="flex gap-2.5">
                   <span className="mt-[7px] size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} />
                   <span>
-                    <span className="block text-[14px] font-medium">{g.label}</span>
-                    <span className="block text-[13px] leading-snug text-muted-foreground">{g.examples}</span>
+                    <span className="block text-[0.875rem] font-medium">{g.label}</span>
+                    <span className="block text-[0.8125rem] leading-snug text-muted-foreground">{g.examples}</span>
                   </span>
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-[13px] text-muted-foreground">
+            <p className="mt-3 text-[0.8125rem] text-muted-foreground">
               Hues come from a palette tested for colour-vision deficiency. Groups that sit side by side on the map get colours that stay distinct. Every card names the specific ethnicity, so colour is never the only cue.
             </p>
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Read with care</h3>
+            <h3 className="mb-1.5 text-[1.0625rem] font-semibold tracking-[-0.01em]">Read with care</h3>
             <p className="text-foreground/85">
               Ethnicity and ancestry are simplifications. Many people had mixed or contested identities, and borders have moved.
               The map shows who was <em>documented and credited</em>. That record leans towards Europe, towards men and towards named individuals over the many
@@ -81,7 +82,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
             </p>
           </section>
 
-          <section className="rounded-2xl bg-[var(--fill)] p-4 text-[14px]">
+          <section className="rounded-2xl bg-[var(--fill)] p-4 text-[0.875rem]">
             <h3 className="mb-2 font-semibold">Shortcuts</h3>
             <div className="grid gap-y-1.5 sm:grid-cols-2">
               <span><Kbd>⌘K</Kbd> or <Kbd>/</Kbd> search</span>
@@ -92,7 +93,8 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
               <span><Kbd>⌥</Kbd>-click a colour to show only that group</span>
             </div>
           </section>
-          <button onClick={onIntro} className="text-[14px] font-medium text-[var(--accent)] hover:underline">Show the welcome screen again</button>
+          <button onClick={onIntro} className="text-[0.875rem] font-medium text-[var(--accent)] hover:underline">Show the welcome screen again</button>
+          <MadeBy className="border-t border-[var(--hairline)] pt-5 text-[0.875rem]" />
         </div>
       </DialogContent>
     </Dialog>

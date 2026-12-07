@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 /** Who made a picture, and its licence: set small under it, as a caption, rather than on it. */
 export function ImageCredit({ entry, className }: { entry: ImageEntry; className?: string }) {
   return (
-    <p className={cn("truncate text-[11px] text-muted-foreground", className)}>
+    <p className={cn("truncate text-[0.6875rem] text-muted-foreground", className)}>
       <a href={commonsPage(entry)} target="_blank" rel="noopener noreferrer" className="hover:underline" title="Image on Wikimedia Commons">
         {entry[3]}{entry[4] ? ` · ${entry[4]}` : ""}
       </a>
@@ -49,7 +49,7 @@ export function HeroImage({
         className={cn("size-full transition-opacity duration-500", photo ? "object-cover" : "object-contain p-4 dark:mix-blend-multiply", state === "ok" ? "opacity-100" : "opacity-0")}
       />
       {label && (
-        <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-2 pt-6 pb-1.5 text-[12px] leading-tight font-semibold text-white">{label}</span>
+        <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-2 pt-6 pb-1.5 text-[0.75rem] leading-tight font-semibold text-white">{label}</span>
       )}
     </Tag>
   );

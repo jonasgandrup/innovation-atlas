@@ -1,5 +1,10 @@
 import { Atlas } from "@/components/atlas/atlas";
+import { Announcer } from "@/components/atlas/announce";
 
 export default function Home() {
-  return <Atlas />;
+  return (
+    <Announcer>
+      <Atlas />
+    </Announcer>
+  );
 }

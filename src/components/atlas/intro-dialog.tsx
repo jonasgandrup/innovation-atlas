@@ -4,6 +4,7 @@ import { Dialog as DialogPrimitive } from "radix-ui";
 import { fmtInt } from "@/lib/utils";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { MadeBy } from "./made-by";
 
 const KEY = "innovation-atlas:intro-seen";
 
@@ -43,10 +44,10 @@ export function IntroDialog({
         onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
       >
         <div className="thin-scroll overflow-y-auto px-8 pt-10 pb-2 sm:px-10">
-          <DialogPrimitive.Title className="text-center font-display text-[30px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">
+          <DialogPrimitive.Title className="text-center font-display text-[1.875rem] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">
             Welcome to Innovation Atlas
           </DialogPrimitive.Title>
-          <DialogPrimitive.Description className="mx-auto mt-3 max-w-[34ch] text-center text-[15px] leading-snug text-muted-foreground [text-wrap:pretty]">
+          <DialogPrimitive.Description className="mx-auto mt-3 max-w-[34ch] text-center text-[0.9375rem] leading-snug text-muted-foreground [text-wrap:pretty]">
             {fmtInt(total)} inventions and discoveries, and the {fmtInt(people)} people and cultures credited with them, on one map.
           </DialogPrimitive.Description>
           <ul className="mt-8 space-y-5">
@@ -54,21 +55,22 @@ export function IntroDialog({
               <li key={s.title} className="flex items-start gap-4">
                 <s.icon className="mt-0.5 size-7 shrink-0 text-[var(--accent)]" strokeWidth={1.6} aria-hidden />
                 <span>
-                  <span className="block text-[15px] leading-snug font-semibold">{s.title}</span>
-                  <span className="block text-[14px] leading-snug text-muted-foreground">{s.body}</span>
+                  <span className="block text-[0.9375rem] leading-snug font-semibold">{s.title}</span>
+                  <span className="block text-[0.875rem] leading-snug text-muted-foreground">{s.body}</span>
                 </span>
               </li>
             ))}
           </ul>
         </div>
         <div className="px-8 pt-6 pb-7 sm:px-10">
-          <Button onClick={() => close(false)} className="h-12 w-full text-[16px] font-semibold">
+          <Button onClick={() => close(false)} className="h-12 w-full text-[1rem] font-semibold">
             Continue
           </Button>
-          <div className="mt-3 flex justify-center gap-6 text-[14px] font-medium text-[var(--accent)]">
+          <div className="mt-3 flex justify-center gap-6 text-[0.875rem] font-medium text-[var(--accent)]">
             <button className="rounded outline-none hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50" onClick={() => { seen(); onTours(); }}>Take a tour</button>
             <button className="rounded outline-none hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50" onClick={() => { seen(); onSurprise(); }}>Surprise me</button>
           </div>
+          <MadeBy className="mt-5 text-center text-[0.75rem]" />
         </div>
       </DialogContent>
     </Dialog>

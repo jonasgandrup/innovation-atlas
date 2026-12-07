@@ -35,8 +35,8 @@ function StackedBar({ counts, scale, label, onTip }: { counts: Counts; scale: nu
 function Section({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
     <section className="border-t border-[var(--hairline)] pt-5">
-      <h3 className="text-[19px] font-semibold tracking-[-0.02em]">{title}</h3>
-      {note && <p className="mt-0.5 text-[13px] leading-snug text-muted-foreground">{note}</p>}
+      <h3 className="text-[1.1875rem] font-semibold tracking-[-0.02em]">{title}</h3>
+      {note && <p className="mt-0.5 text-[0.8125rem] leading-snug text-muted-foreground">{note}</p>}
       <div className="mt-4">{children}</div>
     </section>
   );
@@ -118,8 +118,8 @@ export function InsightsDialog({
   return (
     <Dialog open={open} onOpenChange={(o) => { onOpenChange(o); if (!o) setTip(null); }}>
       <DialogContent className="thin-scroll max-h-[90vh] max-w-4xl overflow-y-auto p-6 sm:p-8">
-        <DialogTitle className="pr-10 font-display text-[28px] leading-tight tracking-[-0.025em]">Insights</DialogTitle>
-        <DialogDescription className="mt-1 text-[15px]">
+        <DialogTitle className="pr-10 font-display text-[1.75rem] leading-tight tracking-[-0.025em]">Insights</DialogTitle>
+        <DialogDescription className="mt-1 text-[0.9375rem]">
           {filtersActive ? "For the innovations in the current view. Change the filters or time range to compare." : "Across the whole atlas. Filter by time, field, heritage or prize to compare."}
         </DialogDescription>
 
@@ -136,15 +136,15 @@ export function InsightsDialog({
                 { v: `${pct(s.bornAway, s.withBirth)}%`, l: "were born outside their heritage country" },
               ].map((t) => (
                 <div key={t.l} className="px-4 first:pl-0 sm:border-l sm:border-[var(--hairline)] sm:first:border-l-0">
-                  <div className="font-display text-[28px] leading-none font-semibold tracking-tight tabular">{t.v}</div>
-                  <div className="mt-1.5 text-[13px] leading-snug text-muted-foreground">{t.l}</div>
+                  <div className="font-display text-[1.75rem] leading-none font-semibold tracking-tight tabular">{t.v}</div>
+                  <div className="mt-1.5 text-[0.8125rem] leading-snug text-muted-foreground">{t.l}</div>
                 </div>
               ))}
             </div>
 
             <ul className="flex flex-wrap gap-x-4 gap-y-1.5 px-1 pt-1" aria-label="Legend">
               {GROUPS.map((g) => (
-                <li key={g.id} className="flex items-center gap-1.5 text-[12px] text-muted-foreground">
+                <li key={g.id} className="flex items-center gap-1.5 text-[0.75rem] text-muted-foreground">
                   <span className="size-2.5 rounded-full" style={{ background: `var(--g-${g.id})` }} />
                   {g.label}
                 </li>
@@ -155,9 +155,9 @@ export function InsightsDialog({
               <div className="space-y-3">
                 {s.eras.map((e) => (
                   <div key={e.id} className="grid grid-cols-[92px_1fr_64px] items-center gap-3 sm:grid-cols-[110px_1fr_72px]">
-                    <span className="text-[13px] font-medium">{e.label}</span>
+                    <span className="text-[0.8125rem] font-medium">{e.label}</span>
                     <StackedBar counts={e.counts} scale={1} label={e.label} onTip={setTip} />
-                    <span className="text-right text-[12px] text-muted-foreground tabular">{fmtInt(e.n)}</span>
+                    <span className="text-right text-[0.75rem] text-muted-foreground tabular">{fmtInt(e.n)}</span>
                   </div>
                 ))}
               </div>
@@ -170,11 +170,11 @@ export function InsightsDialog({
                     const p = pct(e.away, e.n);
                     return (
                       <div key={e.id} className="grid grid-cols-[92px_1fr_40px] items-center gap-3">
-                        <span className="text-[13px]">{e.label}</span>
+                        <span className="text-[0.8125rem]">{e.label}</span>
                         <div className="h-3 rounded-[4px] bg-[var(--fill)]" title={`${e.label}: ${fmtInt(e.away)} of ${fmtInt(e.n)} people`}>
                           <div className="h-full rounded-[4px] bg-[var(--accent)]" style={{ width: `${Math.max(p, 0.5)}%` }} />
                         </div>
-                        <span className="text-right text-[12px] text-muted-foreground tabular">{p}%</span>
+                        <span className="text-right text-[0.75rem] text-muted-foreground tabular">{p}%</span>
                       </div>
                     );
                   })}
@@ -185,9 +185,9 @@ export function InsightsDialog({
                 <div className="space-y-2.5">
                   {s.topPlaces.map((p) => (
                     <div key={p.country} className="grid grid-cols-[108px_1fr_40px] items-center gap-3">
-                      <span className="truncate text-[13px]" title={p.country}>{p.country}</span>
+                      <span className="truncate text-[0.8125rem]" title={p.country}>{p.country}</span>
                       <StackedBar counts={p.c} scale={p.n / placeMax} label={p.country} onTip={setTip} />
-                      <span className="text-right text-[12px] text-muted-foreground tabular">{fmtInt(p.n)}</span>
+                      <span className="text-right text-[0.75rem] text-muted-foreground tabular">{fmtInt(p.n)}</span>
                     </div>
                   ))}
                 </div>
@@ -202,12 +202,12 @@ export function InsightsDialog({
                       <button onClick={() => onSelect(d.innovation.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left hover:bg-[var(--fill-strong)]">
                         <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${d.group})` }} />
                         <span className="min-w-0 flex-1">
-                          <span className="block truncate text-[13px] font-medium">{d.person.name}</span>
-                          <span className="flex items-center gap-1 truncate text-[12px] text-muted-foreground">
+                          <span className="block truncate text-[0.8125rem] font-medium">{d.person.name}</span>
+                          <span className="flex items-center gap-1 truncate text-[0.75rem] text-muted-foreground">
                             {d.person.heritage.country} <ArrowRight className="size-3 shrink-0" /> {d.innovation.location.country}
                           </span>
                         </span>
-                        <span className="shrink-0 text-[12px] text-muted-foreground tabular">{fmtInt(Math.round(km / 100) * 100)} km</span>
+                        <span className="shrink-0 text-[0.75rem] text-muted-foreground tabular">{fmtInt(Math.round(km / 100) * 100)} km</span>
                       </button>
                     </li>
                   ))}
@@ -219,7 +219,7 @@ export function InsightsDialog({
                   <div className="space-y-2.5">
                     {GROUPS.map((g, i) => (
                       <div key={g.id} className="grid grid-cols-[132px_1fr_40px] items-center gap-3">
-                        <span className="truncate text-[13px]" title={g.label}>{g.short}</span>
+                        <span className="truncate text-[0.8125rem]" title={g.label}>{g.short}</span>
                         <div className="h-3">
                           <div
                             className="h-full min-w-[2px] rounded-[4px]"
@@ -227,14 +227,14 @@ export function InsightsDialog({
                             title={`${g.label}: ${fmtInt(s.prize[i])} laureates`}
                           />
                         </div>
-                        <span className="text-right text-[12px] text-muted-foreground tabular">{fmtInt(s.prize[i])}</span>
+                        <span className="text-right text-[0.75rem] text-muted-foreground tabular">{fmtInt(s.prize[i])}</span>
                       </div>
                     ))}
                   </div>
                 </Section>
               ) : (
                 <Section title="Prize winners by heritage" note="No prize-winning work in the current view." >
-                  <p className="text-[13px] text-muted-foreground">Widen the time range to the 20th century or later.</p>
+                  <p className="text-[0.8125rem] text-muted-foreground">Widen the time range to the 20th century or later.</p>
                 </Section>
               )}
             </div>
@@ -247,11 +247,11 @@ export function InsightsDialog({
                       const p = e.named ? (e.women / e.named) * 100 : 0;
                       return (
                         <div key={e.id} className="grid grid-cols-[92px_1fr_40px] items-center gap-3">
-                          <span className="text-[13px]">{e.label}</span>
+                          <span className="text-[0.8125rem]">{e.label}</span>
                           <div className="h-3 rounded-[4px] bg-[var(--fill)]" title={`${e.label}: ${fmtInt(e.women)} of ${fmtInt(e.named)} named people`}>
                             <div className="h-full rounded-[4px] bg-[var(--accent)]" style={{ width: `${Math.max(p, 0.5)}%` }} />
                           </div>
-                          <span className="text-right text-[12px] text-muted-foreground tabular">{Math.round(p)}%</span>
+                          <span className="text-right text-[0.75rem] text-muted-foreground tabular">{Math.round(p)}%</span>
                         </div>
                       );
                     })}
@@ -260,7 +260,7 @@ export function InsightsDialog({
               )}
               <Section title="Most credited people" note="People credited with more than one innovation in view.">
                 {s.prolific.length === 0 ? (
-                  <p className="text-[13px] text-muted-foreground">No one appears more than once in this view.</p>
+                  <p className="text-[0.8125rem] text-muted-foreground">No one appears more than once in this view.</p>
                 ) : (
                   <ol className="-mx-2">
                     {s.prolific.map(({ d, ids }) => (
@@ -268,10 +268,10 @@ export function InsightsDialog({
                         <button onClick={() => onSelect(d.innovation.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left hover:bg-[var(--fill-strong)]">
                           <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${d.group})` }} />
                           <span className="min-w-0 flex-1">
-                            <span className="block truncate text-[13px] font-medium">{d.person.name}</span>
-                            <span className="block truncate text-[12px] text-muted-foreground">{d.person.ethnicity}</span>
+                            <span className="block truncate text-[0.8125rem] font-medium">{d.person.name}</span>
+                            <span className="block truncate text-[0.75rem] text-muted-foreground">{d.person.ethnicity}</span>
                           </span>
-                          <span className="shrink-0 text-[12px] text-muted-foreground tabular">{ids.size} innovations</span>
+                          <span className="shrink-0 text-[0.75rem] text-muted-foreground tabular">{ids.size} innovations</span>
                         </button>
                       </li>
                     ))}
@@ -280,7 +280,7 @@ export function InsightsDialog({
               </Section>
             </div>
 
-            <p className="px-1 text-[12px] leading-relaxed text-muted-foreground">
+            <p className="px-1 text-[0.75rem] leading-relaxed text-muted-foreground">
               These charts count who was documented and credited, which leans towards Europe and towards named individuals. Read them as a picture of the historical record, not of human ability.
             </p>
           </div>
@@ -288,7 +288,7 @@ export function InsightsDialog({
 
         {tip && (
           <div
-            className="glass-strong pointer-events-none fixed z-[60] rounded-xl px-3 py-2 text-[12px] shadow-xl"
+            className="glass-strong pointer-events-none fixed z-[60] rounded-xl px-3 py-2 text-[0.75rem] shadow-xl"
             style={{ left: Math.min(tip.x + 14, (typeof window !== "undefined" ? window.innerWidth : 1200) - 260), top: tip.y + 14, maxWidth: 250 }}
             role="tooltip"
           >

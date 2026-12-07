@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
 import { Portrait } from "./media";
+import { ItemMenu } from "./item-menu";
 
 export type Back = { label: string; onBack: () => void } | null;
 
@@ -38,7 +39,7 @@ export function BackButton({ back, className }: { back: NonNullable<Back>; class
     <button
       onClick={back.onBack}
       className={cn(
-        "glass flex h-8 max-w-[70%] items-center gap-1 rounded-full pr-3 pl-2 text-[14px] font-medium outline-none hover:bg-[var(--glass-hover)] focus-visible:ring-[3px] focus-visible:ring-ring/50",
+        "glass flex h-8 max-w-[70%] items-center gap-1 rounded-full pr-3 pl-2 text-[0.875rem] font-medium outline-none hover:bg-[var(--glass-hover)] focus-visible:ring-[3px] focus-visible:ring-ring/50",
         className,
       )}
     >
@@ -63,7 +64,7 @@ export function CardBar({ back, title, compact, isMobile, children }: { back: Ba
       data-sheet-handle
     >
       {back && <BackButton back={back} className="max-w-[45%] shrink-0" />}
-      <div aria-hidden className={cn("min-w-0 flex-1 truncate text-center text-[15px] font-semibold transition-opacity duration-200", !isMobile && compact ? "opacity-100" : "opacity-0")}>
+      <div aria-hidden className={cn("min-w-0 flex-1 truncate text-center text-[0.9375rem] font-semibold transition-opacity duration-200", !isMobile && compact ? "opacity-100" : "opacity-0")}>
         {title}
       </div>
       <div className="flex shrink-0 items-center gap-1.5">{children}</div>
@@ -146,15 +147,15 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
   const title = (
     <>
-      <h2 className="font-display text-[30px] leading-[1.05] font-bold tracking-[-0.025em] [text-wrap:balance]">{place.name}</h2>
-      <p className="mt-1 text-[15px] opacity-80">{place.name === place.country ? "Region" : place.country}</p>
+      <h2 className="font-display text-[1.875rem] leading-[1.05] font-bold tracking-[-0.025em] [text-wrap:balance]">{place.name}</h2>
+      <p className="mt-1 text-[0.9375rem] opacity-80">{place.name === place.country ? "Region" : place.country}</p>
     </>
   );
 
   const stat = (label: string, value: string) => (
     <div className="min-w-0 flex-1 px-3 first:pl-0 last:pr-0">
-      <div className="text-[11px] font-semibold tracking-wide text-muted-foreground uppercase">{label}</div>
-      <div className="mt-0.5 text-[16px] leading-tight font-semibold tabular">{value}</div>
+      <div className="text-[0.6875rem] font-semibold tracking-wide text-muted-foreground uppercase">{label}</div>
+      <div className="mt-0.5 text-[1rem] leading-tight font-semibold tabular">{value}</div>
     </div>
   );
 
@@ -186,8 +187,8 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {total > 0 && (
             <section className="mt-7" aria-label="Who worked here">
-              <h3 className="text-[19px] font-semibold tracking-[-0.02em]">Who worked here</h3>
-              <p className="mt-0.5 text-[13px] text-muted-foreground">
+              <h3 className="text-[1.1875rem] font-semibold tracking-[-0.02em]">Who worked here</h3>
+              <p className="mt-0.5 text-[0.8125rem] text-muted-foreground">
                 {fmtInt(info.people)} {info.people === 1 ? "person or culture" : "people and cultures"}, by heritage
               </p>
               <div className="mt-2.5 flex h-2.5 overflow-hidden rounded-full" role="img" aria-label={groups.map((g) => `${g.label} ${info.perGroup.get(g.id as GroupId)}`).join(", ")}>
@@ -197,7 +198,7 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
               </div>
               <ul className="mt-2.5 space-y-1">
                 {groups.slice(0, 4).map((g) => (
-                  <li key={g.id} className="flex items-center gap-2 text-[13px]">
+                  <li key={g.id} className="flex items-center gap-2 text-[0.8125rem]">
                     <span className="size-2 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} />
                     <span className="min-w-0 flex-1 truncate">{GROUP_BY_ID[g.id as GroupId].label}</span>
                     <span className="text-muted-foreground tabular">{fmtInt(info.perGroup.get(g.id as GroupId) ?? 0)}</span>
@@ -206,13 +207,13 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
               </ul>
               {info.known > 0 && (
                 <div className="mt-3 border-t border-[var(--hairline)] pt-3">
-                  <p className="text-[14px] font-medium">
+                  <p className="text-[0.875rem] font-medium">
                     {info.elsewhere === 0
                       ? info.known === 1 ? "Born here too." : `All ${fmtInt(info.known)} were born here.`
                       : `${fmtInt(info.elsewhere)} of ${fmtInt(info.known)} came from elsewhere`}
                   </p>
                   {info.origins.length > 0 && (
-                    <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">
+                    <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                       {info.origins.slice(0, 6).map(([c, n], i) => (
                         <span key={c}>
                           {i > 0 && ", "}
@@ -229,13 +230,13 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {place.works.length >= 3 && (
             <section className="mt-8" aria-label="When">
-              <h3 className="text-[19px] font-semibold tracking-[-0.02em]">When</h3>
+              <h3 className="text-[1.1875rem] font-semibold tracking-[-0.02em]">When</h3>
               <div className="mt-2 flex h-12 items-end gap-[2px]" aria-hidden>
                 {info.bins.map((n, i) => (
                   <span key={i} className="min-w-0 flex-1 rounded-[2px] bg-[var(--accent)]" style={{ height: n ? `${Math.max(10, (n / maxBin) * 100)}%` : 2, opacity: n ? 0.85 : 0.18 }} />
                 ))}
               </div>
-              <div className="mt-1 flex justify-between text-[12px] text-muted-foreground tabular">
+              <div className="mt-1 flex justify-between text-[0.75rem] text-muted-foreground tabular">
                 <span>{fmtYearShort(first.year)}</span>
                 <span>{fmtYearShort(last.year)}</span>
               </div>
@@ -244,26 +245,28 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {place.works.length > 0 && (
             <>
-              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+              <h3 className="mt-8 mb-1 text-[1.1875rem] font-semibold tracking-[-0.02em]">
                 Innovations here <span className="font-normal text-muted-foreground tabular">{fmtInt(place.works.length)}</span>
               </h3>
               <ul className="-mx-2">
                 {(allWorks ? place.works : place.works.slice(0, SHOW)).map((w) => (
                   <li key={w.id} className="border-t border-[var(--hairline)] first:border-t-0">
-                    <button onClick={() => onSelect(w.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-[var(--fill)]">
-                      <span className="w-14 shrink-0 text-right text-[13px] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block text-[15px] leading-snug font-medium">{w.title}</span>
-                        <span className="block truncate text-[13px] text-muted-foreground">{w.people.map((p) => p.name).join(", ")}</span>
-                      </span>
-                      {w.awards?.length ? <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
-                      <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
-                    </button>
+                    <ItemMenu item={{ kind: "inv", id: w.id }} title={w.title}>
+                      <button onClick={() => onSelect(w.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-[var(--fill)]">
+                        <span className="w-14 shrink-0 text-right text-[0.8125rem] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-[0.9375rem] leading-snug font-medium">{w.title}</span>
+                          <span className="block truncate text-[0.8125rem] text-muted-foreground">{w.people.map((p) => p.name).join(", ")}</span>
+                        </span>
+                        {w.awards?.length ? <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+                        <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
+                      </button>
+                    </ItemMenu>
                   </li>
                 ))}
               </ul>
               {place.works.length > SHOW && (
-                <button onClick={() => setAllWorks((v) => !v)} className="mt-1 text-[14px] font-medium text-[var(--accent)] hover:underline">
+                <button onClick={() => setAllWorks((v) => !v)} className="mt-1 text-[0.875rem] font-medium text-[var(--accent)] hover:underline">
                   {allWorks ? "Show fewer" : `Show all ${fmtInt(place.works.length)}`}
                 </button>
               )}
@@ -272,7 +275,7 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {place.born.length > 0 && (
             <>
-              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+              <h3 className="mt-8 mb-1 text-[1.1875rem] font-semibold tracking-[-0.02em]">
                 Born here <span className="font-normal text-muted-foreground tabular">{fmtInt(place.born.length)}</span>
               </h3>
               <ul className="-mx-2">
@@ -280,23 +283,25 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
                   const where = [...new Set(works.map((w) => data.places.of(w.location)).filter((x) => x && x !== place).map((x) => x!.name.split(",")[0]))];
                   return (
                     <li key={p.name}>
-                      <button onClick={() => onPerson(p.name)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
-                        <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={36} />
-                        <span className="min-w-0 flex-1">
-                          <span className="block truncate text-[15px] font-medium">{p.name}</span>
-                          <span className="block truncate text-[13px] text-muted-foreground">
-                            {where.length ? `Worked in ${where.slice(0, 2).join(" and ")}${where.length > 2 ? ` and ${where.length - 2} more` : ""}` : "Worked here"}
+                      <ItemMenu item={{ kind: "person", id: p.name }} title={p.name}>
+                        <button onClick={() => onPerson(p.name)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
+                          <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={36} />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-[0.9375rem] font-medium">{p.name}</span>
+                            <span className="block truncate text-[0.8125rem] text-muted-foreground">
+                              {where.length ? `Worked in ${where.slice(0, 2).join(" and ")}${where.length > 2 ? ` and ${where.length - 2} more` : ""}` : "Worked here"}
+                            </span>
                           </span>
-                        </span>
-                        <span className="shrink-0 text-[13px] text-muted-foreground tabular">{p.born != null ? fmtYearShort(p.born) : ""}</span>
-                        <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
-                      </button>
+                          <span className="shrink-0 text-[0.8125rem] text-muted-foreground tabular">{p.born != null ? fmtYearShort(p.born) : ""}</span>
+                          <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
+                        </button>
+                      </ItemMenu>
                     </li>
                   );
                 })}
               </ul>
               {place.born.length > SHOW && (
-                <button onClick={() => setAllBorn((v) => !v)} className="mt-1 text-[14px] font-medium text-[var(--accent)] hover:underline">
+                <button onClick={() => setAllBorn((v) => !v)} className="mt-1 text-[0.875rem] font-medium text-[var(--accent)] hover:underline">
                   {allBorn ? "Show fewer" : `Show all ${fmtInt(place.born.length)}`}
                 </button>
               )}
@@ -305,22 +310,24 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {info.nearby.length > 0 && (
             <>
-              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">Nearby</h3>
+              <h3 className="mt-8 mb-1 text-[1.1875rem] font-semibold tracking-[-0.02em]">Nearby</h3>
               <ul className="-mx-2">
                 {info.nearby.map(({ p, km }) => (
                   <li key={p.id}>
-                    <button onClick={() => onPlace(p.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
-                      <span className="grid size-9 shrink-0 place-items-center rounded-full bg-[var(--fill)]">
-                        <MapPin className="size-4 text-[var(--accent)]" aria-hidden />
-                      </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-[15px] font-medium">{p.name}</span>
-                        <span className="block truncate text-[13px] text-muted-foreground tabular">
-                          {fmtInt(Math.max(1, Math.round(km)))} km · {fmtInt(p.works.length)} {p.works.length === 1 ? "innovation" : "innovations"}
+                    <ItemMenu item={{ kind: "place", id: p.id }} title={p.name}>
+                      <button onClick={() => onPlace(p.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2 text-left hover:bg-[var(--fill)]">
+                        <span className="grid size-9 shrink-0 place-items-center rounded-full bg-[var(--fill)]">
+                          <MapPin className="size-4 text-[var(--accent)]" aria-hidden />
                         </span>
-                      </span>
-                      <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
-                    </button>
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate text-[0.9375rem] font-medium">{p.name}</span>
+                          <span className="block truncate text-[0.8125rem] text-muted-foreground tabular">
+                            {fmtInt(Math.max(1, Math.round(km)))} km · {fmtInt(p.works.length)} {p.works.length === 1 ? "innovation" : "innovations"}
+                          </span>
+                        </span>
+                        <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
+                      </button>
+                    </ItemMenu>
                   </li>
                 ))}
               </ul>
@@ -328,7 +335,7 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
           )}
 
           {wiki && (
-            <a href={wikiUrl(wiki)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-1 text-[14px] font-medium text-[var(--accent)] hover:underline">
+            <a href={wikiUrl(wiki)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-1 text-[0.875rem] font-medium text-[var(--accent)] hover:underline">
               {wiki} on Wikipedia <ArrowUpRight className="size-3.5" />
             </a>
           )}

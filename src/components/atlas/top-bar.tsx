@@ -51,8 +51,8 @@ export function TopBar({
           <TooltipContent>{sidebar ? "Hide sidebar" : "Show sidebar"} <Kbd className="ml-1">⌃⌘S</Kbd></TooltipContent>
         </Tooltip>
         <div className="min-w-0">
-          <h1 className="font-display text-[19px] leading-tight font-semibold tracking-[-0.022em]">Innovation Atlas</h1>
-          <p className="truncate text-[13px] text-muted-foreground tabular">
+          <h1 className="font-display text-[1.1875rem] leading-tight font-semibold tracking-[-0.022em]">Innovation Atlas</h1>
+          <p className="truncate text-[0.8125rem] text-muted-foreground tabular">
             {stats.innovations === total ? `${fmtInt(total)} innovations` : `${fmtInt(stats.innovations)} of ${fmtInt(total)} innovations`} · {fmtInt(stats.people)} people
           </p>
         </div>
@@ -66,7 +66,7 @@ export function TopBar({
             <TooltipTrigger asChild>
               <Button variant="glass" onClick={onSearch} className="w-44 justify-start pl-3.5 text-muted-foreground hover:text-foreground">
                 <Search />
-                <span className="text-[14px] font-normal">Search</span>
+                <span className="text-[0.875rem] font-normal">Search</span>
               </Button>
             </TooltipTrigger>
             <TooltipContent>Search <Kbd className="ml-1">⌘K</Kbd></TooltipContent>
@@ -77,7 +77,7 @@ export function TopBar({
               <TooltipTrigger asChild>
                 <Button variant="ghost" onClick={onTours} className={cn("h-9 pr-3.5 pl-3", touring && "text-[var(--accent)]")}>
                   <Route />
-                  <span className="text-[14px]">Tours</span>
+                  <span className="text-[0.875rem]">Tours</span>
                 </Button>
               </TooltipTrigger>
               <TooltipContent>Guided tours <Kbd className="ml-1">T</Kbd></TooltipContent>

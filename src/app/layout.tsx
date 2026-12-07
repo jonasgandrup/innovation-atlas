@@ -7,7 +7,9 @@ export const metadata: Metadata = {
   title: "Innovation Atlas",
   description: SITE_DESCRIPTION,
   applicationName: "Innovation Atlas",
-  appleWebApp: { title: "Atlas", statusBarStyle: "black-translucent" },
+  authors: [{ name: "Jonas Gandrup", url: "https://jonasgandrup.com" }],
+  creator: "Jonas Gandrup",
+  appleWebApp: { capable: true, title: "Atlas", statusBarStyle: "black-translucent" },
   // public/icon.svg for tabs; the PNGs are drawn at build time (app/apple-touch-icon.png/, app/og.png/)
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
@@ -35,10 +37,15 @@ export const viewport: Viewport = {
   ],
 };
 
+// On iPhone and iPad, text follows the Dynamic Type size chosen in Settings, as native apps do: the system body
+// style is 17pt at the default size, so the page's root size scales by body/17 (kept within what the layout holds).
+const DYNAMIC_TYPE = `(function(){try{var n=navigator;if(!/iP(hone|ad|od)/.test(n.userAgent)&&!(n.maxTouchPoints>1&&/Mac/.test(n.platform)))return;var r=document.documentElement;function f(){var d=document.createElement("div");d.style.cssText="font:-apple-system-body;position:absolute;visibility:hidden";r.appendChild(d);var px=parseFloat(getComputedStyle(d).fontSize);d.remove();if(px>0)r.style.fontSize=16*Math.min(1.35,Math.max(0.85,px/17))+"px"}f();document.addEventListener("visibilitychange",function(){if(!document.hidden)f()})}catch(e){}})()`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
       <head>
+        <script dangerouslySetInnerHTML={{ __html: DYNAMIC_TYPE }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         {/* Inter for non-Apple platforms; Apple devices use SF Pro via the system font stack. */}

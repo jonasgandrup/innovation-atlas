@@ -11,7 +11,7 @@ const DialogTitle = ({ className, ...p }: React.ComponentProps<typeof DialogPrim
   <DialogPrimitive.Title className={cn("text-xl font-semibold tracking-tight", className)} {...p} />
 );
 const DialogDescription = ({ className, ...p }: React.ComponentProps<typeof DialogPrimitive.Description>) => (
-  <DialogPrimitive.Description className={cn("text-[15px] text-muted-foreground", className)} {...p} />
+  <DialogPrimitive.Description className={cn("text-[0.9375rem] text-muted-foreground", className)} {...p} />
 );
 
 function DialogContent({
@@ -23,7 +23,7 @@ function DialogContent({
       <DialogPrimitive.Content
         className={cn(
           "glass-strong fixed top-1/2 left-1/2 z-50 w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 rounded-3xl p-6 shadow-2xl outline-none",
-          "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 duration-200",
+          "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-[0.97] data-[state=open]:zoom-in-[0.94] data-[state=open]:duration-[380ms] data-[state=closed]:duration-150 ease-[cubic-bezier(0.32,0.72,0,1)]",
           className,
         )}
         {...props}

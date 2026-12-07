@@ -26,7 +26,8 @@ Also:
   to a stop. Press Play (or Space) and the tour moves on by itself, each stop's segment filling up as in Stories; on
   iPhone, swipe sideways between stops. Cards opened from other cards stack, with a back button, as in iOS.
 - **Saved and your own tours**: save any innovation, person or place (the bookmark on its card) to *Saved* or to a
-  tour of your own, as in Guides in Maps. In Tours, edit one: title, a line about it, a note for each stop, order.
+  tour of your own, as in Guides in Maps. In Tours, edit one: title, a line about it, a note for each stop, and the
+  order (drag a stop by its handle, or focus the handle and use the arrow keys).
   It plays like the hand-written tours. Everything stays in this browser (`src/lib/library.ts`, in localStorage);
   sharing a tour gives a link that carries the whole tour (`#guide=…`), so whoever opens it can play it and save a
   copy, with no account.
@@ -47,6 +48,15 @@ Also:
   copies it, and the browser's Back button closes what you opened. Each innovation, place and tour also has its own
   page (`/i/<id>`, `/at/<place>`, `/tour/<id>`) that gives link previews its title, summary and picture and then opens
   it on the map. Places get one where work happened; a birthplace alone is shared as a plain link.
+- **Context menus**: right-click on a Mac, long-press on iPhone, on any innovation, person, place, search result, tour
+  or the map itself: open, show the place, save, add to a tour, copy a link.
+- **Motion**: cards grow out of what you tapped (a dot, a search row, a tour tile) and shrink back into it; with
+  Reduce Motion on they simply fade.
+- **Home Screen and offline**: add it to the Home Screen and it opens full screen with its own icon and launch screen.
+  After one visit it works offline (`public/sw.js`): the app and map data from the cache, photos as far as they were seen.
+- **Accessibility**: text follows Dynamic Type on iPhone and the browser's text size elsewhere; Increase Contrast and
+  Reduce Transparency make the glass solid and the lines stronger; VoiceOver hears which card opened and which tour
+  stop is playing; everything in the menus and the tour editor works from the keyboard.
 - **Welcome tour** on the first visit (reopen it from About).
 - **Surprise me** opens a random innovation; each person card links to their other work in the atlas.
 - **Sources**: records and people link to the English Wikipedia articles they were checked against, and people's
@@ -114,6 +124,10 @@ that groups whose dots sit side by side on the map stay distinct:
 | Americas & Oceania (Indigenous peoples, mestizo Latin Americans, Pacific peoples) | `#008a17` | `#0aac23` |
 
 Colour is never the only cue: every hover card, list row and detail card names the specific ethnicity.
+
+## Credits
+
+Made by [Jonas Gandrup](https://jonasgandrup.com).
 
 ## Caveats
 

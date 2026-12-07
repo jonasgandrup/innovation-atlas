@@ -12,6 +12,7 @@ import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, Command
 import { cn, fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
 import { Portrait } from "./media";
 import { useThisYear } from "./this-year";
+import { ItemMenu } from "./item-menu";
 
 const yearCell = fmtYearShort;
 
@@ -112,7 +113,7 @@ export function SearchDialog({
             placeholder="Search the atlas"
             autoFocus
             cancel={
-              <DialogPrimitive.Close className="hidden shrink-0 text-[17px] text-[var(--accent)] outline-none max-sm:block">Cancel</DialogPrimitive.Close>
+              <DialogPrimitive.Close className="hidden shrink-0 text-[1.0625rem] text-[var(--accent)] outline-none max-sm:block">Cancel</DialogPrimitive.Close>
             }
           />
           <CommandList>
@@ -130,16 +131,18 @@ export function SearchDialog({
                 <>
                   {topPerson && (
                     <CommandGroup heading="Top hit">
+                      <ItemMenu item={{ kind: "person", id: topPerson.person.name }} title={topPerson.person.name}>
                       <CommandItem value={`p:${topPerson.person.name}`} onSelect={() => onPerson(topPerson.person.name)} className="py-3">
                         <Portrait entry={topPerson.person.wiki ? images?.[topPerson.person.wiki] : undefined} name={topPerson.person.name} group={topPerson.person.group} size={48} />
                         <span className="min-w-0 flex-1">
-                          <span className="block truncate text-[16px] font-semibold">{topPerson.person.name}</span>
-                          <span className="block truncate text-[13px] text-muted-foreground">
+                          <span className="block truncate text-[1rem] font-semibold">{topPerson.person.name}</span>
+                          <span className="block truncate text-[0.8125rem] text-muted-foreground">
                             Person · {[topPerson.person.ethnicity, lifespan(topPerson.person), `${topPerson.works.length} ${topPerson.works.length === 1 ? "innovation" : "innovations"}`].filter(Boolean).join(" · ")}
                           </span>
                         </span>
                         <ChevronRight className="size-4 text-muted-foreground" />
                       </CommandItem>
+                      </ItemMenu>
                     </CommandGroup>
                   )}
                   {topInv && (
@@ -155,14 +158,16 @@ export function SearchDialog({
                   {restPeople.length > 0 && (
                     <CommandGroup heading="People">
                       {restPeople.map(({ person: p, works }) => (
-                        <CommandItem key={p.name} value={`p:${p.name}`} onSelect={() => onPerson(p.name)}>
+                        <ItemMenu key={p.name} item={{ kind: "person", id: p.name }} title={p.name}>
+                        <CommandItem value={`p:${p.name}`} onSelect={() => onPerson(p.name)}>
                           <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={32} />
                           <span className="min-w-0 flex-1">
                             <span className="block truncate font-medium">{p.name}</span>
-                            <span className="block truncate text-[13px] text-muted-foreground">{[p.ethnicity, lifespan(p)].filter(Boolean).join(" · ")}</span>
+                            <span className="block truncate text-[0.8125rem] text-muted-foreground">{[p.ethnicity, lifespan(p)].filter(Boolean).join(" · ")}</span>
                           </span>
-                          <span className="shrink-0 text-[13px] text-muted-foreground tabular">{works.length}</span>
+                          <span className="shrink-0 text-[0.8125rem] text-muted-foreground tabular">{works.length}</span>
                         </CommandItem>
+                        </ItemMenu>
                       ))}
                     </CommandGroup>
                   )}
@@ -207,6 +212,7 @@ function PlaceRow({ place, images, placeWiki, onPlace, big }: { place: PlaceInfo
     place.born.length ? `${fmtInt(place.born.length)} born here` : null,
   ].filter(Boolean);
   return (
+    <ItemMenu item={{ kind: "place", id: place.id }} title={place.name}>
     <CommandItem value={`pl:${place.id}`} onSelect={() => onPlace(place.id)} className={big ? "py-3" : undefined}>
       <span className="grid shrink-0 place-items-center overflow-hidden rounded-lg bg-[var(--fill)]" style={{ width: size, height: size }}>
         {img && isPhoto(img) ? (
@@ -217,11 +223,12 @@ function PlaceRow({ place, images, placeWiki, onPlace, big }: { place: PlaceInfo
         )}
       </span>
       <span className="min-w-0 flex-1">
-        <span className={big ? "block truncate text-[16px] font-semibold" : "block truncate font-medium"}>{place.name}</span>
-        <span className="block truncate text-[13px] text-muted-foreground">Place · {bits.join(" · ")}</span>
+        <span className={big ? "block truncate text-[1rem] font-semibold" : "block truncate font-medium"}>{place.name}</span>
+        <span className="block truncate text-[0.8125rem] text-muted-foreground">Place · {bits.join(" · ")}</span>
       </span>
       {big && <ChevronRight className="size-4 text-muted-foreground" />}
     </CommandItem>
+    </ItemMenu>
   );
 }
 
@@ -229,6 +236,7 @@ function InvRow({ inv, images, onSelect, right }: { inv: Innovation; images: Ima
   const Icon = CATEGORY_BY_ID[inv.category]?.icon;
   const img = inv.wiki ? images?.[inv.wiki] : undefined;
   return (
+    <ItemMenu item={{ kind: "inv", id: inv.id }} title={inv.title}>
     <CommandItem value={`i:${inv.id}`} onSelect={() => onSelect(inv.id)}>
       {/* the article's picture, as Spotlight shows a thumbnail; the field's symbol when there is none */}
       <span className={cn("grid size-9 shrink-0 place-items-center overflow-hidden rounded-lg", img && !isPhoto(img) ? "bg-white shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.1)]" : "bg-[var(--fill)]")}>
@@ -244,7 +252,7 @@ function InvRow({ inv, images, onSelect, right }: { inv: Innovation; images: Ima
           <span className="truncate">{inv.title}</span>
           {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-gold" aria-label="Prize-winning" /> : null}
         </span>
-        <span className="flex items-center gap-1.5 truncate text-[13px] text-muted-foreground">
+        <span className="flex items-center gap-1.5 truncate text-[0.8125rem] text-muted-foreground">
           <span className="flex shrink-0 -space-x-0.5">
             {inv.people.slice(0, 3).map((p, i) => (
               <span key={i} className="size-2 rounded-full" style={{ background: `var(--g-${p.group})` }} />
@@ -253,7 +261,8 @@ function InvRow({ inv, images, onSelect, right }: { inv: Innovation; images: Ima
           <span className="truncate">{inv.people.map((p) => p.name).join(", ")} · {inv.people.map((p) => p.ethnicity).filter((v, i, a) => a.indexOf(v) === i).join(", ")}</span>
         </span>
       </span>
-      <span className="shrink-0 text-[13px] text-muted-foreground tabular">{right ?? yearCell(inv.year)}</span>
+      <span className="shrink-0 text-[0.8125rem] text-muted-foreground tabular">{right ?? yearCell(inv.year)}</span>
     </CommandItem>
+    </ItemMenu>
   );
 }

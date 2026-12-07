@@ -78,11 +78,11 @@ export default async function PlacePage({ params }: PageProps<"/at/[id]">) {
     <main className="mx-auto max-w-xl px-6 py-16 text-foreground">
       {/* open the atlas at once; the page below only shows if scripts are off */}
       <script dangerouslySetInnerHTML={{ __html: `location.replace(${JSON.stringify(target)})` }} />
-      <p className="text-[14px] text-muted-foreground">Place · {p.country}</p>
-      <h1 className="mt-1 font-display text-[34px] leading-tight font-semibold tracking-[-0.025em]">{p.name}</h1>
-      <p className="mt-4 text-[17px] leading-relaxed">{line(id)}</p>
+      <p className="text-[0.875rem] text-muted-foreground">Place · {p.country}</p>
+      <h1 className="mt-1 font-display text-[2.125rem] leading-tight font-semibold tracking-[-0.025em]">{p.name}</h1>
+      <p className="mt-4 text-[1.0625rem] leading-relaxed">{line(id)}</p>
       {p.works.length > 0 && (
-        <ul className="mt-6 space-y-1 text-[15px]">
+        <ul className="mt-6 space-y-1 text-[0.9375rem]">
           {p.works.map((w) => (
             <li key={w.id}>
               <span className="text-muted-foreground tabular">{w.yearLabel}</span> · {w.title}
@@ -90,7 +90,7 @@ export default async function PlacePage({ params }: PageProps<"/at/[id]">) {
           ))}
         </ul>
       )}
-      <a href={target} className="mt-6 inline-block rounded-full bg-foreground px-5 py-2.5 text-[15px] font-medium text-background">
+      <a href={target} className="mt-6 inline-block rounded-full bg-foreground px-5 py-2.5 text-[0.9375rem] font-medium text-background">
         Open in Innovation Atlas
       </a>
     </main>

@@ -1,12 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, MotionConfig, motion, useReducedMotion } from "motion/react";
+import { fromTap, trackTaps } from "@/lib/origin";
+import { ContextMenu, ContextMenuContent, ContextMenuTrigger } from "@/components/ui/context-menu";
+import { ItemMenuItems, MapMenuItems, MenuProvider, type MenuActions } from "./item-menu";
 import { loadAtlas, type AtlasData } from "@/lib/data";
 import type { Dot, Innovation, Mode } from "@/lib/types";
 import type { PlaceInfo } from "@/lib/places";
 import { TOUR_BY_ID, stopRef, type Tour } from "@/lib/tours";
-import { createGuide, decodeGuide, encodeGuide, getLibrary, guideTour, sharedTour, useLibrary, type Guide } from "@/lib/library";
+import { createGuide, decodeGuide, encodeGuide, getLibrary, guideTour, sharedTour, useLibrary, type Guide, type ItemRef } from "@/lib/library";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
 import { awardMatches, cn, fmtInt, fmtYear } from "@/lib/utils";
@@ -14,7 +17,7 @@ import { useImages, usePlaceWiki, imageUrl } from "@/lib/images";
 import { decodeHash, encodeState, type ViewState } from "@/lib/url-state";
 import { usePalette } from "@/hooks/use-palette";
 import { useMediaQuery } from "@/hooks/use-media-query";
-import { MapCanvas, type HoverTarget, type Insets, type MapFocus, type MapHandle } from "./map-canvas";
+import { MapCanvas, type HoverTarget, type Insets, type MapFocus, type MapHandle, type MapHit } from "./map-canvas";
 import { TopBar } from "./top-bar";
 import { LegendPanel } from "./legend-panel";
 import { Timeline } from "./timeline";
@@ -29,11 +32,12 @@ import { SearchDialog } from "./search-dialog";
 import { AboutDialog } from "./about-dialog";
 import { InsightsDialog } from "./insights-dialog";
 import { IntroDialog, introSeen } from "./intro-dialog";
-import { TourCard, TourGallery, TourSheetHeader, ToursCarousel, stopsOf } from "./tour";
+import { TourCard, TourGallery, TourSheetHeader, ToursCarousel, stopTitle, stopsOf } from "./tour";
+import { useAnnounce } from "./announce";
 import { MapControls } from "./map-controls";
 import { ThisYearCarousel } from "./this-year";
 import { GuideEditor } from "./library-ui";
-import { LoadingScreen } from "./loading-screen";
+import { LaunchFade, LoadingScreen } from "./loading-screen";
 import { Hint } from "./hint";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -93,14 +97,22 @@ function placeFocus(data: AtlasData, place: PlaceInfo): MapFocus {
   return { trips, lit, anchor: { lng: place.lng, lat: place.lat, title: place.name, sub } };
 }
 
-/** The side panel on larger screens: one card on the right, sliding in. */
+/** The side panel on larger screens: one card on the right. It grows out of what opened it (a dot, a search
+ * result, a tile) and shrinks back there when it closes; opened from the keyboard, it slides in. */
 function SidePanel({ label, children }: { label: string; children: React.ReactNode }) {
+  const reduced = useReducedMotion() ?? false;
+  const [from] = useState(() => {
+    const top = 88, edge = 16, w = 420;
+    const h = window.innerHeight - top - edge;
+    return fromTap({ cx: window.innerWidth - edge - w / 2, cy: top + h / 2, w, h }, reduced);
+  });
+  const hidden = from ? { ...from, opacity: 0 } : { x: 40, opacity: 0 };
   return (
     <motion.aside
-      initial={{ x: 40, opacity: 0 }}
-      animate={{ x: 0, opacity: 1 }}
-      exit={{ x: 40, opacity: 0 }}
-      transition={{ type: "spring", stiffness: 380, damping: 36 }}
+      initial={hidden}
+      animate={{ x: 0, y: 0, scale: 1, opacity: 1 }}
+      exit={hidden}
+      transition={{ type: "spring", stiffness: 330, damping: 32, mass: 0.9, opacity: { duration: from ? 0.16 : 0.25 } }}
       aria-label={label}
       className="glass-strong absolute top-[88px] right-4 bottom-4 z-30 flex w-[420px] flex-col overflow-hidden rounded-[28px]"
     >
@@ -115,6 +127,13 @@ export function Atlas() {
   const [bytes, setBytes] = useState(0);
   const palette = usePalette();
   const isMobile = useMediaQuery("(max-width: 720px)");
+  useEffect(trackTaps, []);
+  // offline support for the site (public/sw.js); not in development, nor in the single-page artifact build
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
+    if (document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") !== "1") return;
+    navigator.serviceWorker.register(new URL("sw.js", document.baseURI)).catch(() => {});
+  }, []);
 
   const [mode, setMode] = useState<Mode>("heritage");
   const [range, setRange] = useState<[number, number]>([MIN_YEAR, MAX_YEAR]);
@@ -326,6 +345,8 @@ export function Atlas() {
   const library = useLibrary();
   const [shared, setShared] = useState<{ code: string; tour: Tour } | null>(null);
   const [editing, setEditing] = useState<string | null>(null);
+  // what a right-click or long-press on the map landed on
+  const [mapHit, setMapHit] = useState<MapHit>(null);
   const findTour = (id: string): Tour | undefined => {
     if (id === "shared") return shared?.tour;
     const g = library.guides.find((x) => x.id === id);
@@ -334,6 +355,21 @@ export function Atlas() {
   const tourDef: Tour | null = (tour && findTour(tour.id)) || null;
   const mineTours = useMemo(() => library.guides.filter((g) => g.stops.length).map(guideTour), [library]);
   const tourStops = useMemo(() => (tourDef && data ? stopsOf(tourDef, data) : []), [tourDef, data]);
+  // VoiceOver hears what opened, since a card appearing beside the map moves no focus: the name, or the tour stop
+  const { say } = useAnnounce();
+  const spoken = useMemo(() => {
+    if (!data) return "";
+    if (tourDef && tour && tourStops[tour.stop]) {
+      return `${tourDef.title}, stop ${tour.stop + 1} of ${tourStops.length}: ${stopTitle(tourStops[tour.stop], data).title}`;
+    }
+    if (panel === "place" && place) return data.places.byId.get(place)?.name ?? "";
+    if (panel === "person" && person) return person;
+    if (panel === "detail" && selectedId) return data.byId.get(selectedId)?.title ?? "";
+    return "";
+  }, [data, tourDef, tour, tourStops, panel, place, person, selectedId]);
+  useEffect(() => {
+    if (spoken) say(spoken);
+  }, [spoken, say]);
   const goStop = useCallback(
     (t: Tour, i: number) => {
       if (!data) return;
@@ -663,9 +699,64 @@ export function Atlas() {
     goStop(t, 0);
   };
 
+  // ---- context menus: right-click or long-press anything that names an innovation, person, place or tour --
+  const linkTo = (item: ItemRef) => {
+    if (item.kind === "inv")
+      return hasPages() ? new URL(`i/${encodeURIComponent(item.id)}`, pageUrl()).toString() : pageUrl() + "#" + encodeState({ ...viewState, ...bare, id: item.id });
+    if (item.kind === "person") return pageUrl() + "#" + encodeState({ ...viewState, ...bare, person: item.id });
+    const info = data.places.byId.get(item.id);
+    return info?.works.length && hasPages() ? new URL(`at/${encodeURIComponent(item.id)}`, pageUrl()).toString() : pageUrl() + "#" + encodeState({ ...viewState, ...bare, place: item.id });
+  };
+  const menuActions: MenuActions = {
+    open: (item) => {
+      setSearchOpen(false);
+      setToursOpen(false);
+      if (item.kind === "inv") select(item.id, { fly: true, ensureVisible: true });
+      else if (item.kind === "person") openPerson(item.id);
+      else openPlace(item.id);
+    },
+    link: linkTo,
+    place: (item) => {
+      if (item.kind === "inv") {
+        const inv = data.byId.get(item.id);
+        return inv ? data.places.of(inv.location)?.id ?? null : null;
+      }
+      if (item.kind === "person") {
+        const p = data.byPerson.get(item.id)?.[0]?.people.find((x) => x.name === item.id);
+        return p?.birthplace ? data.places.of(p.birthplace)?.id ?? null : null;
+      }
+      return null;
+    },
+    edit: (id) => { setToursOpen(false); setSearchOpen(false); setEditing(id); },
+    tourLink: (t) => {
+      const g = library.guides.find((x) => x.id === t.id);
+      if (g) return shareGuide(g);
+      if (t.id === "shared" && shared) return pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: "shared", guide: shared.code });
+      return hasPages() ? new URL(`tour/${encodeURIComponent(t.id)}`, pageUrl()).toString() : pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: t.id, stop: 0 });
+    },
+  };
+  const hitTitle = (h: MapHit) => {
+    if (h?.kind === "dot") return { item: { kind: "inv" as const, id: h.dot.innovation.id }, title: h.dot.innovation.title };
+    if (h?.kind === "place") {
+      const info = data.places.of(h.ref);
+      return info ? { item: { kind: "place" as const, id: info.id }, title: info.name } : null;
+    }
+    return null;
+  };
+  const hit = hitTitle(mapHit);
+
   return (
+    <MotionConfig reducedMotion="user">
+    <MenuProvider value={menuActions}>
     <TooltipProvider delayDuration={300}>
       <main className="fixed inset-0 overflow-hidden bg-background text-foreground">
+        <ContextMenu>
+          <ContextMenuTrigger asChild>
+            <div
+              className="contents"
+              onContextMenu={(e) => setMapHit(mapRef.current?.hitAt(e.clientX, e.clientY) ?? null)}
+              onPointerDown={(e) => { if (e.pointerType !== "mouse") setMapHit(mapRef.current?.hitAt(e.clientX, e.clientY) ?? null); }}
+            >
         <MapCanvas
           ref={mapRef}
           geo={data.geo}
@@ -688,6 +779,16 @@ export function Atlas() {
             if (info && info.id !== place) openPlace(info.id, { nav: current ? "push" : "reset" });
           }}
         />
+            </div>
+          </ContextMenuTrigger>
+          <ContextMenuContent>
+            {hit ? (
+              <ItemMenuItems item={hit.item} title={hit.title} />
+            ) : (
+              <MapMenuItems onSurprise={surprise} onFit={() => mapRef.current?.reset()} link={shareView} />
+            )}
+          </ContextMenuContent>
+        </ContextMenu>
 
         {isMobile ? (
           <>
@@ -809,7 +910,7 @@ export function Atlas() {
               }
               aria-live="polite"
             >
-              <div className={isMobile ? "font-display text-[28px] leading-none font-semibold tracking-[-0.03em] tabular" : "font-display text-[40px] leading-none font-semibold tracking-[-0.03em] tabular"}>
+              <div className={isMobile ? "font-display text-[1.75rem] leading-none font-semibold tracking-[-0.03em] tabular" : "font-display text-[2.5rem] leading-none font-semibold tracking-[-0.03em] tabular"}>
                 {fmtYear(range[1])}
               </div>
               {caption && (
@@ -821,11 +922,11 @@ export function Atlas() {
                     <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${caption.people[0].group})` }} />
                   )}
                   <div className="min-w-0">
-                    <div className="text-[15px] leading-snug font-semibold">
+                    <div className="text-[0.9375rem] leading-snug font-semibold">
                       {caption.title}
                       {caption.yearLabel !== fmtYear(range[1]) && <span className="font-normal text-muted-foreground tabular"> · {caption.yearLabel}</span>}
                     </div>
-                    <div className="truncate text-[13px] text-muted-foreground">{caption.people.map((p) => p.name).join(", ")}</div>
+                    <div className="truncate text-[0.8125rem] text-muted-foreground">{caption.people.map((p) => p.name).join(", ")}</div>
                   </div>
                 </div>
               )}
@@ -885,7 +986,10 @@ export function Atlas() {
           onTours={() => { setIntroOpen(false); setTimeout(() => setToursOpen(true), 200); }}
         />
         <AboutDialog onIntro={() => { setAboutOpen(false); setIntroOpen(true); }} open={aboutOpen} onOpenChange={setAboutOpen} total={data.innovations.length} people={data.dots.length} />
+        <LaunchFade />
       </main>
     </TooltipProvider>
+    </MenuProvider>
+    </MotionConfig>
   );
 }

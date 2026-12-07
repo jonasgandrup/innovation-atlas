@@ -53,11 +53,11 @@ export default async function InnovationPage({ params }: PageProps<"/i/[id]">) {
     <main className="mx-auto max-w-xl px-6 py-16 text-foreground">
       {/* open the atlas at once; the page below only shows if scripts are off */}
       <script dangerouslySetInnerHTML={{ __html: `location.replace(${JSON.stringify(target)})` }} />
-      <p className="text-[14px] text-muted-foreground">{fmtYear(inv.year)} · {placeLine(inv.location)}</p>
-      <h1 className="mt-1 font-display text-[34px] leading-tight font-semibold tracking-[-0.025em]">{inv.title}</h1>
-      <p className="mt-2 text-[15px] text-muted-foreground">{inv.people.map((p) => `${p.name} (${p.ethnicity})`).join(", ")}</p>
-      <p className="mt-4 text-[17px] leading-relaxed">{inv.summary}</p>
-      <a href={target} className="mt-6 inline-block rounded-full bg-foreground px-5 py-2.5 text-[15px] font-medium text-background">
+      <p className="text-[0.875rem] text-muted-foreground">{fmtYear(inv.year)} · {placeLine(inv.location)}</p>
+      <h1 className="mt-1 font-display text-[2.125rem] leading-tight font-semibold tracking-[-0.025em]">{inv.title}</h1>
+      <p className="mt-2 text-[0.9375rem] text-muted-foreground">{inv.people.map((p) => `${p.name} (${p.ethnicity})`).join(", ")}</p>
+      <p className="mt-4 text-[1.0625rem] leading-relaxed">{inv.summary}</p>
+      <a href={target} className="mt-6 inline-block rounded-full bg-foreground px-5 py-2.5 text-[0.9375rem] font-medium text-background">
         Open in Innovation Atlas
       </a>
     </main>

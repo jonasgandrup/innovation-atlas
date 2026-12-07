@@ -50,7 +50,7 @@ export function MobileHome({
         <div className="flex items-center gap-2.5">
           <button
             onClick={onSearch}
-            className="flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-xl bg-[var(--fill)] px-3 text-left text-[17px] text-muted-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            className="flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-xl bg-[var(--fill)] px-3 text-left text-[1.0625rem] text-muted-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
           >
             <Search className="size-[18px] shrink-0" />
             <span className="truncate">Search {fmtInt(total)} innovations</span>
@@ -77,10 +77,10 @@ export function MobileHome({
         <div className="mt-4">
           <SheetFilters {...filters} />
         </div>
-        <p className="mt-3 text-[12px] text-muted-foreground tabular">
+        <p className="mt-3 text-[0.75rem] text-muted-foreground tabular">
           {fmtInt(filters.stats.innovations)} innovations · {fmtInt(filters.stats.people)} people in view
         </p>
-        <div className="mt-2 flex items-center gap-4 text-[14px] font-medium text-[var(--accent)]">
+        <div className="mt-2 flex items-center gap-4 text-[0.875rem] font-medium text-[var(--accent)]">
           <SharePopover getUrl={shareUrl} label="Share this view" side="top" align="start" trigger={<button>Share this view</button>} />
         </div>
       </div>
