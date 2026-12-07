@@ -25,6 +25,11 @@ Also:
   silicon* or *The House of Wisdom*. Each stop flies the map there and opens its card; `#tour=to-space&stop=5` links
   to a stop. Press Play (or Space) and the tour moves on by itself, each stop's segment filling up as in Stories; on
   iPhone, swipe sideways between stops. Cards opened from other cards stack, with a back button, as in iOS.
+- **Saved and your own tours**: save any innovation, person or place (the bookmark on its card) to *Saved* or to a
+  tour of your own, as in Guides in Maps. In Tours, edit one: title, a line about it, a note for each stop, order.
+  It plays like the hand-written tours. Everything stays in this browser (`src/lib/library.ts`, in localStorage);
+  sharing a tour gives a link that carries the whole tour (`#guide=…`), so whoever opens it can play it and save a
+  copy, with no account.
 - **This year in history**: work from exactly 25, 50, 100, 150 … years ago, on the iPhone home sheet and in search
   before you type (`src/lib/anniversaries.ts`).
 - **Pictures**: lead images and portraits from the Wikipedia articles, credited to their authors on Wikimedia Commons

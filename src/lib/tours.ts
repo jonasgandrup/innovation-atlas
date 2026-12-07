@@ -2,16 +2,21 @@
 // innovation (or a place) on the map; the text says why it matters and how it leads to the next.
 // A stop whose record is missing from the data is skipped, so a renamed id can't break a tour.
 
-export type TourStop = { text: string } & ({ id: string } | { place: string });
+/** A stop is an innovation, a place or (in tours you make) a person, with the tour's words about it. */
+export type TourStop = { text: string } & ({ id: string } | { place: string } | { person: string });
 
 export type Tour = {
   id: string;
   title: string;
   /** One line under the title in the gallery. */
   blurb: string;
-  /** Wikipedia article whose lead photo is the tour's cover (any article in public/data/images.json). */
+  /** Wikipedia article whose lead photo is the tour's cover (any article in public/data/images.json); "" for the first stop's picture. */
   cover: string;
   stops: TourStop[];
+  /** One of yours (src/lib/library.ts), which you can edit. */
+  mine?: boolean;
+  /** Opened from someone's link, and not saved yet. */
+  shared?: boolean;
 };
 
 export const TOURS: Tour[] = [
@@ -133,3 +138,8 @@ export const TOURS: Tour[] = [
 ];
 
 export const TOUR_BY_ID = new Map(TOURS.map((t) => [t.id, t]));
+
+/** What a stop opens: an innovation (by id), a person (by name) or a place (by id). */
+export function stopRef(s: TourStop): { kind: "inv" | "person" | "place"; id: string } {
+  return "id" in s ? { kind: "inv", id: s.id } : "place" in s ? { kind: "place", id: s.place } : { kind: "person", id: s.person };
+}

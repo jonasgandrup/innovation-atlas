@@ -21,6 +21,7 @@ function stops(id: string) {
       const inv = innovations.find((i) => i.id === s.id);
       return inv ? [{ title: inv.title, when: inv.yearLabel, text: s.text }] : [];
     }
+    if (!("place" in s)) return [];
     const p = places.byId.get(s.place);
     return p ? [{ title: p.name, when: "", text: s.text }] : [];
   });

@@ -8,6 +8,7 @@ import { GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { cn, fmtInt, fmtYearShort, lifespan, personAwards, placeLine, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
+import { SaveButton } from "./library-ui";
 import { Portrait } from "./media";
 import { CardBar, useCollapse, type Back } from "./place-panel";
 import { PlaceName } from "./detail-panel";
@@ -60,6 +61,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
 
   const header = (
     <CardBar back={back} title={person.name} compact={compact} isMobile={isMobile}>
+      <SaveButton item={{ kind: "person", id: person.name }} title={person.name} />
       <SharePopover getUrl={shareUrl} title={person.name} label={`Share ${person.name}`} note="Opens the atlas on this person." variant="glass" size="icon-sm" />
       <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
         <X className="size-4" />

@@ -1,6 +1,6 @@
 "use client";
 import { useMemo, type ReactNode } from "react";
-import { ArrowRight, ArrowUpRight, Award as AwardIcon, BookOpen, ChevronLeft, ChevronRight, List, MapPin, Share, Sprout, Baby, X, Hammer } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Award as AwardIcon, BookOpen, Bookmark, ChevronLeft, ChevronRight, List, MapPin, Share, Sprout, Baby, X, Hammer } from "lucide-react";
 import type { AtlasData } from "@/lib/data";
 import type { Innovation, Person } from "@/lib/types";
 import type { Images } from "@/lib/images";
@@ -8,6 +8,7 @@ import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { cn, fmtInt, fmtYearShort, haversineKm, hostOf, lifespan, personAwards, placeLine, wikiSearchUrl, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
+import { SaveButton } from "./library-ui";
 import { HeroImage, Portrait } from "./media";
 import { BackButton, type Back } from "./place-panel";
 
@@ -309,6 +310,13 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
             </div>
             <div className="mt-4 flex gap-2.5">
               <Action primary icon={<BookOpen />} label="Wikipedia" onClick={() => window.open(wikiHref, "_blank", "noopener,noreferrer")} />
+              <SaveButton
+                item={{ kind: "inv", id: inv.id }}
+                title={inv.title}
+                side="top"
+                align="center"
+                trigger={(saved) => <Action icon={<Bookmark className={cn(saved && "fill-current")} />} label={saved ? "Saved" : "Save"} />}
+              />
               <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} side="top" align="center" trigger={<Action icon={<Share />} label="Share" />} />
               <Action icon={<ArrowRight />} label="Next" onClick={onNext} disabled={count < 2} />
             </div>
@@ -353,6 +361,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
         </div>
         )}
         <div className="flex items-center gap-1">
+          <SaveButton item={{ kind: "inv", id: inv.id }} title={inv.title} variant="ghost" />
           <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} variant="ghost" size="icon-sm" />
           <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close details">
             <X className="size-4" />

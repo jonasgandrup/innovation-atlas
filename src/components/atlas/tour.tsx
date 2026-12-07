@@ -1,19 +1,23 @@
 "use client";
 import { useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, Check, Pause, Play, Route, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bookmark, BookmarkPlus, Check, Pause, Pencil, Play, Route, X } from "lucide-react";
 import { motion } from "motion/react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { AtlasData } from "@/lib/data";
 import { imageUrl, isPhoto, type Images } from "@/lib/images";
-import { TOURS, type Tour, type TourStop } from "@/lib/tours";
-import { cn, fmtYearShort, placeLine } from "@/lib/utils";
+import { TOURS, stopRef, type Tour, type TourStop } from "@/lib/tours";
+import { SAVED_ID } from "@/lib/library";
+import { cn, fmtInt, fmtYearShort, lifespan, placeLine } from "@/lib/utils";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 
 /** A tour's stops that exist in the data (a renamed record just drops out). */
 export function stopsOf(tour: Tour, data: AtlasData): TourStop[] {
-  return tour.stops.filter((s) => ("id" in s ? data.byId.has(s.id) : data.places.byId.has(s.place)));
+  return tour.stops.filter((s) => {
+    const r = stopRef(s);
+    return r.kind === "inv" ? data.byId.has(r.id) : r.kind === "place" ? data.places.byId.has(r.id) : data.byPerson.has(r.id);
+  });
 }
 
 /** What a stop is called, and the line under it. */
@@ -22,50 +26,104 @@ export function stopTitle(stop: TourStop, data: AtlasData) {
     const inv = data.byId.get(stop.id)!;
     return { title: inv.title, sub: `${inv.yearLabel} · ${placeLine(inv.location)}` };
   }
+  if ("person" in stop) {
+    const works = data.byPerson.get(stop.person)!;
+    const p = works[0].people.find((x) => x.name === stop.person)!;
+    return { title: p.name, sub: ["Person", lifespan(p), p.ethnicity].filter(Boolean).join(" · ") };
+  }
   const p = data.places.byId.get(stop.place)!;
   return { title: p.name, sub: p.name === p.country ? "Place" : `Place · ${p.country}` };
 }
 
-function coverOf(tour: Tour, images: Images | null) {
-  const e = images?.[tour.cover];
-  return e && isPhoto(e) ? e : undefined;
+/** A stop's words: the tour's, or (a stop of yours without a note) a line about it. */
+function stopText(stop: TourStop, data: AtlasData): { text: string; own: boolean } {
+  if (stop.text) return { text: stop.text, own: true };
+  if ("id" in stop) return { text: data.byId.get(stop.id)!.summary, own: false };
+  if ("person" in stop) {
+    const n = data.byPerson.get(stop.person)!.length;
+    return { text: `${fmtInt(n)} ${n === 1 ? "innovation" : "innovations"} in the atlas.`, own: false };
+  }
+  const p = data.places.byId.get(stop.place)!;
+  return { text: [p.works.length ? `${fmtInt(p.works.length)} innovations happened here.` : "", p.born.length ? `${fmtInt(p.born.length)} people were born here.` : ""].filter(Boolean).join(" "), own: false };
+}
+
+/** The tour's cover photo; a tour of yours takes the first picture among its stops. */
+function coverOf(tour: Tour, images: Images | null, data: AtlasData, placeWiki?: Record<string, string> | null) {
+  const photo = (title?: string) => {
+    const e = title ? images?.[title] : undefined;
+    return e && isPhoto(e) ? e : undefined;
+  };
+  if (tour.cover) return photo(tour.cover);
+  for (const s of stopsOf(tour, data)) {
+    const r = stopRef(s);
+    const title = r.kind === "inv" ? data.byId.get(r.id)?.wiki : r.kind === "person" ? data.byPerson.get(r.id)?.[0].people.find((p) => p.name === r.id)?.wiki : placeWiki?.[r.id];
+    const e = photo(title);
+    if (e) return e;
+  }
+  return undefined;
 }
 
 /** Tour years, oldest to newest stop: "1799 – 1971". */
 function spanOf(tour: Tour, data: AtlasData) {
   const ys = tour.stops.flatMap((s) => ("id" in s && data.byId.get(s.id) ? [data.byId.get(s.id)!.year] : []));
-  return ys.length ? `${fmtYearShort(Math.min(...ys))} – ${fmtYearShort(Math.max(...ys))}` : "";
+  if (!ys.length) return "";
+  const [a, b] = [fmtYearShort(Math.min(...ys)), fmtYearShort(Math.max(...ys))];
+  return a === b ? a : `${a} – ${b}`;
 }
 
-function TourTile({ tour, data, images, onStart, className, compact }: { tour: Tour; data: AtlasData; images: Images | null; onStart: (t: Tour) => void; className?: string; compact?: boolean }) {
-  const cover = coverOf(tour, images);
+type TileProps = { tour: Tour; data: AtlasData; images: Images | null; placeWiki?: Record<string, string> | null; onStart: (t: Tour) => void; onEdit?: (id: string) => void; className?: string; compact?: boolean };
+
+function TourTile({ tour, data, images, placeWiki, onStart, onEdit, className, compact }: TileProps) {
+  const cover = coverOf(tour, images, data, placeWiki);
   const n = stopsOf(tour, data).length;
+  const span = spanOf(tour, data);
   return (
-    <button
-      onClick={() => onStart(tour)}
-      className={cn(
-        "group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl bg-neutral-800 text-left text-white outline-none transition-transform active:scale-[0.98] focus-visible:ring-[3px] focus-visible:ring-ring/60",
-        className,
-      )}
-    >
-      {cover && (
-        // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export
-        <img src={imageUrl(cover, 300)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.hidden = true)} className="absolute inset-0 size-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-[1.03]" />
-      )}
-      <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/5" aria-hidden />
-      <span className={cn("relative", compact ? "p-3" : "p-4")}>
-        <span className={cn("block font-semibold tracking-wide text-white/75 uppercase tabular", compact ? "text-[10px]" : "text-[12px]")}>
-          {n} stops{compact ? "" : ` · ${spanOf(tour, data)}`}
+    <div className={cn("group relative", className)}>
+      <button
+        onClick={() => onStart(tour)}
+        className="relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-3xl bg-neutral-800 text-left text-white outline-none transition-transform active:scale-[0.98] focus-visible:ring-[3px] focus-visible:ring-ring/60"
+      >
+        {cover && (
+          // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export
+          <img src={imageUrl(cover, 300)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.hidden = true)} className="absolute inset-0 size-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-[1.03]" />
+        )}
+        {!cover && tour.id === SAVED_ID && <Bookmark className="absolute top-1/3 left-1/2 size-10 -translate-x-1/2 -translate-y-1/2 fill-current text-white/25" aria-hidden />}
+        <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/5" aria-hidden />
+        <span className={cn("relative", compact ? "p-3" : "p-4")}>
+          <span className={cn("block font-semibold tracking-wide text-white/75 uppercase tabular", compact ? "text-[10px]" : "text-[12px]")}>
+            {n} {n === 1 ? "stop" : "stops"}{compact || !span ? "" : ` · ${span}`}
+          </span>
+          <span className={cn("mt-0.5 block font-display leading-[1.1] font-bold tracking-[-0.02em] [text-wrap:balance]", compact ? "text-[16px]" : "mt-1 text-[21px]")}>{tour.title}</span>
+          {!compact && tour.blurb && <span className="mt-1.5 line-clamp-2 text-[13px] leading-snug text-white/80">{tour.blurb}</span>}
         </span>
-        <span className={cn("mt-0.5 block font-display leading-[1.1] font-bold tracking-[-0.02em] [text-wrap:balance]", compact ? "text-[16px]" : "mt-1 text-[21px]")}>{tour.title}</span>
-        {!compact && <span className="mt-1.5 line-clamp-2 text-[13px] leading-snug text-white/80">{tour.blurb}</span>}
-      </span>
-    </button>
+      </button>
+      {onEdit && (
+        <button
+          onClick={() => onEdit(tour.id)}
+          aria-label={`Edit ${tour.title}`}
+          className={cn("absolute grid place-items-center rounded-full bg-black/45 text-white backdrop-blur-md outline-none hover:bg-black/60 focus-visible:ring-[3px] focus-visible:ring-ring/60", compact ? "top-2 right-2 size-7" : "top-3 right-3 size-8")}
+        >
+          <Pencil className={compact ? "size-3.5" : "size-4"} />
+        </button>
+      )}
+    </div>
   );
 }
 
-/** Every tour, as the guides in Maps: a picture, a title and one line each. */
-export function TourGallery({ open, onOpenChange, data, images, onStart }: { open: boolean; onOpenChange: (o: boolean) => void; data: AtlasData; images: Images | null; onStart: (t: Tour) => void }) {
+/** Every tour, as the guides in Maps: yours first, then ours, each a picture, a title and one line. */
+export function TourGallery({
+  open, onOpenChange, data, images, placeWiki, mine, onStart, onEdit,
+}: {
+  open: boolean;
+  onOpenChange: (o: boolean) => void;
+  data: AtlasData;
+  images: Images | null;
+  placeWiki: Record<string, string> | null;
+  /** Your tours that have stops ("Saved" among them). */
+  mine: Tour[];
+  onStart: (t: Tour) => void;
+  onEdit: (id: string) => void;
+}) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-h-[88vh] max-w-[860px] overflow-y-auto p-0 thin-scroll">
@@ -75,7 +133,24 @@ export function TourGallery({ open, onOpenChange, data, images, onStart }: { ope
             Short stories through the atlas. Each stop flies the map to the place and the people.
           </DialogPrimitive.Description>
         </div>
-        <div className="grid grid-cols-2 gap-3 px-6 pt-3 pb-6 sm:grid-cols-3 sm:gap-4 sm:px-8 sm:pb-8">
+        <h3 className="px-6 pt-4 text-[17px] font-semibold sm:px-8">Your tours</h3>
+        {mine.length ? (
+          <div className="grid grid-cols-2 gap-3 px-6 pt-2 sm:grid-cols-3 sm:gap-4 sm:px-8">
+            {mine.map((t) => (
+              <TourTile key={t.id} tour={t} data={data} images={images} placeWiki={placeWiki} onStart={onStart} onEdit={onEdit} />
+            ))}
+          </div>
+        ) : (
+          <p className="mx-6 mt-2 flex items-center gap-3 rounded-2xl bg-[var(--fill)] px-4 py-3.5 text-[14px] leading-snug text-muted-foreground sm:mx-8">
+            <Bookmark className="size-5 shrink-0 text-[var(--accent)]" aria-hidden />
+            <span>
+              Make your own: tap <span className="font-medium text-foreground">Save</span> on any innovation, person or place to keep it, or start a tour of
+              your own, with your notes at each stop. Share it as a link.
+            </span>
+          </p>
+        )}
+        <h3 className="px-6 pt-6 text-[17px] font-semibold sm:px-8">Featured</h3>
+        <div className="grid grid-cols-2 gap-3 px-6 pt-2 pb-6 sm:grid-cols-3 sm:gap-4 sm:px-8 sm:pb-8">
           {TOURS.map((t) => (
             <TourTile key={t.id} tour={t} data={data} images={images} onStart={onStart} />
           ))}
@@ -85,8 +160,8 @@ export function TourGallery({ open, onOpenChange, data, images, onStart }: { ope
   );
 }
 
-/** iPhone home sheet: tours side by side, scrolled sideways, as "Guides" in Maps. */
-export function ToursCarousel({ data, images, onStart, onAll }: { data: AtlasData; images: Images | null; onStart: (t: Tour) => void; onAll: () => void }) {
+/** iPhone home sheet: tours side by side, scrolled sideways, as "Guides" in Maps; yours first. */
+export function ToursCarousel({ data, images, placeWiki, mine, onStart, onAll }: { data: AtlasData; images: Images | null; placeWiki: Record<string, string> | null; mine: Tour[]; onStart: (t: Tour) => void; onAll: () => void }) {
   return (
     <section aria-label="Tours">
       <div className="flex items-baseline justify-between">
@@ -94,8 +169,8 @@ export function ToursCarousel({ data, images, onStart, onAll }: { data: AtlasDat
         <button onClick={onAll} className="text-[15px] text-[var(--accent)]">See all</button>
       </div>
       <div className="-mx-4 mt-2 flex snap-x gap-2.5 overflow-x-auto scroll-px-4 px-4 pb-1 scrollbar-none" data-no-sheet-drag>
-        {TOURS.map((t) => (
-          <TourTile key={t.id} tour={t} data={data} images={images} onStart={onStart} compact className="w-[140px] shrink-0 snap-start" />
+        {[...mine, ...TOURS].map((t) => (
+          <TourTile key={t.id} tour={t} data={data} images={images} placeWiki={placeWiki} onStart={onStart} compact className="w-[140px] shrink-0 snap-start" />
         ))}
       </div>
     </section>
@@ -103,8 +178,8 @@ export function ToursCarousel({ data, images, onStart, onAll }: { data: AtlasDat
 }
 
 /** How long a stop stays up when the tour plays by itself: long enough to read it, and watch the map arrive. */
-function stopSeconds(stop: TourStop) {
-  const words = stop.text.split(/\s+/).length;
+function stopSeconds(text: string) {
+  const words = text.split(/\s+/).length;
   return Math.min(18, Math.max(9, 5 + words * 0.28));
 }
 
@@ -153,6 +228,10 @@ type StopProps = {
   running: boolean;
   onAuto: () => void;
   shareUrl: () => string;
+  /** A tour of yours: open it to edit. */
+  onEdit?: () => void;
+  /** A tour from someone's link: keep a copy. */
+  onSave?: () => void;
 };
 
 function StopNav({ stops, at, onGo, onEnd, auto, onAuto, big }: Pick<StopProps, "stops" | "at" | "onGo" | "onEnd" | "auto" | "onAuto"> & { big?: boolean }) {
@@ -184,14 +263,25 @@ function useDirection(at: number) {
   return dir;
 }
 
-function TourTop({ tour, stops, at, onEnd, shareUrl, subtle }: Pick<StopProps, "tour" | "stops" | "at" | "onEnd" | "shareUrl"> & { subtle?: boolean }) {
+function TourTop({ tour, stops, at, onEnd, shareUrl, onEdit, onSave, subtle }: Pick<StopProps, "tour" | "stops" | "at" | "onEnd" | "shareUrl" | "onEdit" | "onSave"> & { subtle?: boolean }) {
+  const v = subtle ? "subtle" : "ghost";
   return (
     <div className="mt-2 flex items-center gap-1.5">
-      <Route className="size-3.5 shrink-0 text-[var(--accent)]" aria-hidden />
+      {tour.id === SAVED_ID ? <Bookmark className="size-3.5 shrink-0 fill-current text-[var(--accent)]" aria-hidden /> : <Route className="size-3.5 shrink-0 text-[var(--accent)]" aria-hidden />}
       <span className="min-w-0 flex-1 truncate text-[13px] font-semibold text-[var(--accent)]">
         {tour.title} <span className="font-normal text-muted-foreground tabular">· {at + 1} of {stops.length}</span>
       </span>
-      <SharePopover getUrl={shareUrl} title={tour.title} label={`Share ${tour.title}`} note="Opens the atlas at the start of this tour." variant={subtle ? "subtle" : "ghost"} size="icon-sm" />
+      {onSave && (
+        <Button variant="subtle" size="sm" onClick={onSave} className="h-8 gap-1 rounded-full px-3 text-[13px]">
+          <BookmarkPlus className="size-3.5" /> Save tour
+        </Button>
+      )}
+      {onEdit && (
+        <Button variant={v} size="icon-sm" onClick={onEdit} aria-label={`Edit ${tour.title}`}>
+          <Pencil className="size-4" />
+        </Button>
+      )}
+      <SharePopover getUrl={shareUrl} title={tour.title} label={`Share ${tour.title}`} note={tour.mine || tour.shared ? "The whole tour, with your notes, is in the link." : "Opens the atlas at the start of this tour."} variant={v} size="icon-sm" />
       <Button variant={subtle ? "subtle" : "ghost"} size="icon-sm" onClick={onEnd} aria-label="End tour" className={subtle ? undefined : "-mr-2"}>
         <X className="size-4" />
       </Button>
@@ -204,6 +294,7 @@ export function TourCard(props: StopProps) {
   const { tour, stops, at, data, onGo, onEnd, auto, running, onAuto } = props;
   const stop = stops[at];
   const { title, sub } = stopTitle(stop, data);
+  const words = stopText(stop, data);
   const dir = useDirection(at);
   const next = () => (at < stops.length - 1 ? onGo(at + 1) : onAuto());
   return (
@@ -215,12 +306,12 @@ export function TourCard(props: StopProps) {
       aria-label={`Tour: ${tour.title}`}
       className="glass-strong absolute bottom-4 left-4 z-20 w-[400px] rounded-[28px] px-5 pt-3.5 pb-4"
     >
-      <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(stop)} onDone={next} />
+      <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(words.text)} onDone={next} />
       <TourTop {...props} />
       <div key={at} className={cn("animate-in fade-in duration-300", dir > 0 ? "slide-in-from-right-3" : "slide-in-from-left-3")}>
         <h2 className="mt-1 font-display text-[22px] leading-[1.12] font-semibold tracking-[-0.02em] [text-wrap:balance]">{title}</h2>
         <p className="mt-0.5 text-[13px] text-muted-foreground tabular">{sub}</p>
-        <p className="mt-2.5 text-[15px] leading-relaxed text-foreground/90" aria-live="polite">{stop.text}</p>
+        <p className={cn("mt-2.5 text-[15px] leading-relaxed", words.own ? "text-foreground/90" : "line-clamp-4 text-muted-foreground")} aria-live="polite">{words.text}</p>
       </div>
       <div className="mt-4">
         <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} auto={auto} onAuto={onAuto} />
@@ -234,6 +325,7 @@ export function TourSheetHeader(props: StopProps) {
   const { stops, at, data, onGo, onEnd, auto, running, onAuto } = props;
   const stop = stops[at];
   const { title, sub } = stopTitle(stop, data);
+  const words = stopText(stop, data);
   const dir = useDirection(at);
   const next = () => (at < stops.length - 1 ? onGo(at + 1) : onAuto());
   const swipe = useRef<{ id: number; x: number; y: number } | null>(null);
@@ -255,13 +347,13 @@ export function TourSheetHeader(props: StopProps) {
       onPointerCancel={() => (swipe.current = null)}
     >
       <div data-sheet-handle>
-        <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(stop)} onDone={next} />
+        <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(words.text)} onDone={next} />
         <TourTop {...props} subtle />
       </div>
       <div key={at} className={cn("animate-in fade-in duration-300", dir > 0 ? "slide-in-from-right-6" : "slide-in-from-left-6")}>
         <h2 className="mt-1 font-display text-[26px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{title}</h2>
         <p className="mt-0.5 text-[14px] text-muted-foreground tabular">{sub}</p>
-        <p className="mt-3 text-[17px] leading-relaxed" aria-live="polite">{stop.text}</p>
+        <p className={cn("mt-3 text-[17px] leading-relaxed", !words.own && "line-clamp-4 text-muted-foreground")} aria-live="polite">{words.text}</p>
       </div>
       <div className="mt-4">
         <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} auto={auto} onAuto={onAuto} big />

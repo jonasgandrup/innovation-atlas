@@ -5,7 +5,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { loadAtlas, type AtlasData } from "@/lib/data";
 import type { Dot, Innovation, Mode } from "@/lib/types";
 import type { PlaceInfo } from "@/lib/places";
-import { TOUR_BY_ID, type Tour } from "@/lib/tours";
+import { TOUR_BY_ID, stopRef, type Tour } from "@/lib/tours";
+import { createGuide, decodeGuide, encodeGuide, getLibrary, guideTour, sharedTour, useLibrary, type Guide } from "@/lib/library";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
 import { awardMatches, cn, fmtInt, fmtYear } from "@/lib/utils";
@@ -31,6 +32,7 @@ import { IntroDialog, introSeen } from "./intro-dialog";
 import { TourCard, TourGallery, TourSheetHeader, ToursCarousel, stopsOf } from "./tour";
 import { MapControls } from "./map-controls";
 import { ThisYearCarousel } from "./this-year";
+import { GuideEditor } from "./library-ui";
 import { LoadingScreen } from "./loading-screen";
 import { Hint } from "./hint";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -320,7 +322,17 @@ export function Atlas() {
   }, []);
 
   // ---- tours ---------------------------------------------------------------------------------
-  const tourDef: Tour | null = (tour && TOUR_BY_ID.get(tour.id)) || null;
+  // a tour is one of ours, one of yours, or one from someone's link
+  const library = useLibrary();
+  const [shared, setShared] = useState<{ code: string; tour: Tour } | null>(null);
+  const [editing, setEditing] = useState<string | null>(null);
+  const findTour = (id: string): Tour | undefined => {
+    if (id === "shared") return shared?.tour;
+    const g = library.guides.find((x) => x.id === id);
+    return TOUR_BY_ID.get(id) ?? (g ? guideTour(g) : undefined);
+  };
+  const tourDef: Tour | null = (tour && findTour(tour.id)) || null;
+  const mineTours = useMemo(() => library.guides.filter((g) => g.stops.length).map(guideTour), [library]);
   const tourStops = useMemo(() => (tourDef && data ? stopsOf(tourDef, data) : []), [tourDef, data]);
   const goStop = useCallback(
     (t: Tour, i: number) => {
@@ -332,28 +344,32 @@ export function Atlas() {
       setPlaying(false);
       setToursOpen(false);
       setTour({ id: t.id, stop: at });
-      if ("id" in s) select(s.id, { fly: true, ensureVisible: true });
-      else openPlace(s.place, { fly: true });
+      const r = stopRef(s);
+      if (r.kind === "inv") select(r.id, { fly: true, ensureVisible: true });
+      else if (r.kind === "person") openPerson(r.id);
+      else openPlace(r.id, { fly: true });
     },
-    [data, select, openPlace],
+    [data, select, openPerson, openPlace],
   );
   const endTour = useCallback(() => {
     setTour(null);
     setTourAuto(false);
   }, []);
-  const stopCard: Card | null = tourStops[tour?.stop ?? -1] ? ("id" in tourStops[tour!.stop] ? { kind: "inv", id: (tourStops[tour!.stop] as { id: string }).id } : { kind: "place", id: (tourStops[tour!.stop] as { place: string }).place }) : null;
+  // a tour of yours can lose stops while it plays: stay on the last one left
+  const tourAt = Math.min(tour?.stop ?? 0, Math.max(0, tourStops.length - 1));
+  const stopCard: Card | null = tour && tourStops[tourAt] ? stopRef(tourStops[tourAt]) : null;
 
   // ---- the view lives in the URL hash, so it can be shared or bookmarked ----------------------
   // Opening a card or a tour stop adds a history entry, so Back returns to the one before, as in any app (the
   // back button on a card is the same Back); filter and time changes replace the current entry.
   const viewState: ViewState = useMemo(
-    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId, person, place, tour: tour?.id ?? null, stop: tour?.stop ?? 0 }),
-    [mode, range, cats, groups, award, women, selectedId, person, place, tour],
+    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId, person, place, tour: tour?.id ?? null, stop: tour?.stop ?? 0, guide: tour?.id === "shared" ? shared?.code ?? null : null }),
+    [mode, range, cats, groups, award, women, selectedId, person, place, tour, shared],
   );
   const pageUrl = () => location.href.split("#")[0];
   // share pages (/i/…, /at/…, /tour/…) give links their own preview; the single-file build has none
   const hasPages = () => document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") === "1";
-  const bare = { id: null, person: null, place: null, tour: null, stop: 0 };
+  const bare = { id: null, person: null, place: null, tour: null, stop: 0, guide: null };
   const shareView = useCallback(() => {
     const h = encodeState({ ...viewState, ...bare });
     return pageUrl() + (h ? "#" + h : "");
@@ -370,11 +386,16 @@ export function Atlas() {
     return pageUrl() + "#" + encodeState({ ...viewState, ...bare, place });
   }, [viewState, place, placeInfo]); // eslint-disable-line react-hooks/exhaustive-deps
   // a tour is shared from its start
+  // a tour of yours (or one from a link) travels whole in the link
+  const shareGuide = useCallback((g: Pick<Guide, "title" | "blurb" | "stops">) => pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: "shared", guide: encodeGuide(g) }), [viewState]); // eslint-disable-line react-hooks/exhaustive-deps
   const shareTour = useCallback(() => {
     if (!tour) return shareView();
+    if (tour.id === "shared" && shared) return pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: "shared", guide: shared.code });
+    const g = library.guides.find((x) => x.id === tour.id);
+    if (g) return shareGuide(g);
     if (hasPages()) return new URL(`tour/${encodeURIComponent(tour.id)}`, pageUrl()).toString();
     return pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: tour.id, stop: 0 });
-  }, [viewState, tour, shareView]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [viewState, tour, shareView, shared, library, shareGuide]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const openKey = (s: { id?: string | null; person?: string | null; place?: string | null; tour?: string | null; stop?: number }) =>
     `${s.id ?? ""}|${s.person ?? ""}|${s.place ?? ""}|${s.tour ? `${s.tour}:${s.stop ?? 0}` : ""}`;
@@ -395,7 +416,11 @@ export function Atlas() {
       if (full || s.award) setAward(s.award ?? "all");
       if (full || s.women !== undefined) setWomen(!!s.women);
       lastOpen.current = openKey(s);
-      const t = s.tour ? TOUR_BY_ID.get(s.tour) : undefined;
+      // a tour from a link plays from the link; one of yours from this device
+      const fromLink = s.guide ? sharedTour(s.guide) : null;
+      if (fromLink) setShared({ code: s.guide!, tour: fromLink });
+      const mine = s.tour ? getLibrary().guides.find((g) => g.id === s.tour) : undefined;
+      const t = fromLink ?? (s.tour ? TOUR_BY_ID.get(s.tour) ?? (mine ? guideTour(mine) : undefined) : undefined);
       if (full || t) setTour(t ? { id: t.id, stop: s.stop ?? 0 } : null);
       let card: Card | null = null;
       if (s.person && data.byPerson.has(s.person)) card = { kind: "person", id: s.person };
@@ -473,7 +498,7 @@ export function Atlas() {
         toggleSidebar();
         return;
       }
-      if (typing || searchOpen || aboutOpen || insightsOpen || introOpen || toursOpen) return;
+      if (typing || searchOpen || aboutOpen || insightsOpen || introOpen || toursOpen || editing) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (e.key === "Escape") { if (current) closeAll(); else if (tour) endTour(); else if (panel) setPanel(null); else if (playing) setPlaying(false); }
       else if (tourDef && e.key === " " && !(e.target as HTMLElement)?.closest?.("button, a")) { e.preventDefault(); setTourAuto((a) => !a); }
@@ -491,7 +516,7 @@ export function Atlas() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [searchOpen, aboutOpen, insightsOpen, introOpen, toursOpen, current, selectedId, tour, tourDef, panel, playing, step, surprise, toggleSidebar, closeAll, endTour, goStop]);
+  }, [searchOpen, aboutOpen, insightsOpen, introOpen, toursOpen, editing, current, selectedId, tour, tourDef, panel, playing, step, surprise, toggleSidebar, closeAll, endTour, goStop]);
 
   // ---- play through time ---------------------------------------------------------------------
   const rangeRef = useRef(range);
@@ -616,11 +641,23 @@ export function Atlas() {
   const cardLabel = panel === "detail" && selected ? selected.title : panel === "person" && person ? person : panel === "place" && placeInfo ? placeInfo.name : "";
   const tourRunning = tourAuto && !!current && !!stopCard && sameCard(current, stopCard) && !searchOpen && !aboutOpen && !insightsOpen;
   const tourProps = touring
-    ? { tour: tourDef!, stops: tourStops, at: tour!.stop, data, onGo: (i: number) => goStop(tourDef!, i), onEnd: endTour, auto: tourAuto, running: tourRunning, onAuto: () => setTourAuto((a) => !a), shareUrl: shareTour }
+    ? {
+        tour: tourDef!, stops: tourStops, at: tourAt, data, onGo: (i: number) => goStop(tourDef!, i), onEnd: endTour, auto: tourAuto, running: tourRunning, onAuto: () => setTourAuto((a) => !a), shareUrl: shareTour,
+        onEdit: tourDef!.mine ? () => setEditing(tourDef!.id) : undefined,
+        onSave: tourDef!.shared ? saveShared : undefined,
+      }
     : null;
   // iPhone: the tour fills the sheet while its stop is showing (the stop's card underneath); a card opened from
   // it covers it, with a way back
   const tourInSheet = isMobile && touring && (!current || sameCard(current, stopCard));
+  // keep a tour from someone's link: it becomes one of yours, and keeps playing
+  function saveShared() {
+    const g = shared && decodeGuide(shared.code);
+    if (!g || !tour) return;
+    const id = createGuide(g.title, g.stops, g.blurb);
+    setTour({ id, stop: tour.stop });
+    setShared(null);
+  }
   const startTour = (t: Tour) => {
     setTourAuto(false);
     goStop(t, 0);
@@ -690,7 +727,7 @@ export function Atlas() {
                   list={listProps}
                   onPeek={setPeekH}
                   shareUrl={shareView}
-                  tours={<ToursCarousel data={data} images={images} onStart={startTour} onAll={() => setToursOpen(true)} />}
+                  tours={<ToursCarousel data={data} images={images} placeWiki={placeWiki} mine={mineTours} onStart={startTour} onAll={() => setToursOpen(true)} />}
                   thisYear={<ThisYearCarousel data={data} images={images} onSelect={(id) => select(id, { fly: true, ensureVisible: true })} />}
                 />
               )}
@@ -806,7 +843,29 @@ export function Atlas() {
           onPerson={(name) => { setSearchOpen(false); openPerson(name); }}
           onPlace={(id) => { setSearchOpen(false); openPlace(id); }}
         />
-        <TourGallery open={toursOpen} onOpenChange={setToursOpen} data={data} images={images} onStart={startTour} />
+        <TourGallery
+          open={toursOpen}
+          onOpenChange={setToursOpen}
+          data={data}
+          images={images}
+          placeWiki={placeWiki}
+          mine={mineTours}
+          onStart={startTour}
+          onEdit={(id) => {
+            setToursOpen(false);
+            setEditing(id);
+          }}
+        />
+        <GuideEditor
+          id={editing}
+          onClose={() => setEditing(null)}
+          data={data}
+          onPlay={(t) => {
+            setEditing(null);
+            startTour(t);
+          }}
+          shareUrl={shareGuide}
+        />
         <InsightsDialog
           open={insightsOpen}
           onOpenChange={setInsightsOpen}
