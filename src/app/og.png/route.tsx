@@ -1,15 +1,13 @@
 import { ImageResponse } from "next/og";
 import { geoEqualEarth } from "d3-geo";
 import { siteData } from "@/lib/site";
+import { HERITAGE_DARK } from "@/lib/brand";
 
 // The link preview for the atlas: the real map, every person a dot in their heritage colour.
 const size = { width: 1200, height: 630 };
 export const dynamic = "force-static";
 
-const COLORS: Record<string, string> = {
-  "nw-europe": "#338ced", "s-europe": "#00a888", "e-europe": "#e76624", mena: "#9887ef",
-  "ss-africa": "#eb6263", "s-asia": "#d28e05", "e-asia": "#e24d8b", "americas-oceania": "#0aac23",
-};
+const COLORS: Record<string, string> = HERITAGE_DARK;
 
 export function GET() {
   const { geo, innovations } = siteData();

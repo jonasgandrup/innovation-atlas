@@ -1,16 +1,14 @@
 "use client";
 import { useState } from "react";
 import { motion } from "motion/react";
+import { MARK_DOTS } from "@/lib/brand";
 
 // The launch screen looks like the app's icon coming to life: its eight heritage dots gather one by one, the name
 // settles under them, and a hairline fills as the map data arrives. When the map is ready the same screen fades off
 // it, so opening the atlas is one continuous motion rather than a cut. Plain CSS animation, so it plays from the
 // static HTML before any JavaScript has loaded.
 
-const DOTS: [number, number, number, string][] = [
-  [25, 24, 9, "#338ced"], [40, 22, 6, "#e76624"], [45, 34, 5, "#9887ef"], [35, 43, 6, "#d28e05"],
-  [21, 40, 5.5, "#00a888"], [50, 46, 3.5, "#e24d8b"], [26, 52, 3.5, "#eb6263"], [12, 31, 3, "#0aac23"],
-];
+const DOTS = MARK_DOTS;
 
 function Mark({ still }: { still?: boolean }) {
   return (
