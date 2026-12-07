@@ -11,7 +11,8 @@
     "data": "node scripts/build-data.mjs",
     "artifact": "next build && node scripts/package-artifact.mjs",
     "check": "node data/validate.mjs data/raw/*.json $(ls data/awards/*.json 2>/dev/null)",
-    "audit": "node scripts/audit-data.mjs"
+    "audit": "node scripts/audit-data.mjs",
+    "images": "node scripts/fetch-images.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

@@ -1,4 +1,5 @@
 "use client";
+import { motion } from "motion/react";
 import { Award, Check, ChevronDown, RotateCcw, SlidersHorizontal, Venus } from "lucide-react";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { cn, fmtInt } from "@/lib/utils";
@@ -132,10 +133,19 @@ export function WomenToggle({ women, onWomen, count, compact }: { women: boolean
   );
 }
 
+export type LegendProps = Common;
+
 export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId | null; onEmphasis: (g: GroupId | null) => void }) {
   const max = Math.max(1, ...Object.values(p.stats.perGroup));
   return (
-    <aside className="glass absolute top-[88px] left-4 z-10 w-[292px] rounded-3xl p-2 pt-3" aria-label="Heritage legend and filters">
+    <motion.aside
+      initial={{ x: -24, opacity: 0 }}
+      animate={{ x: 0, opacity: 1 }}
+      exit={{ x: -24, opacity: 0 }}
+      transition={{ type: "spring", stiffness: 420, damping: 38 }}
+      className="glass absolute top-[88px] left-4 z-10 w-[292px] rounded-3xl p-2 pt-3"
+      aria-label="Heritage legend and filters"
+    >
       <div className="flex items-baseline justify-between px-3 pb-1.5">
         <h2 className="text-[13px] font-semibold">Heritage</h2>
         <span className="text-[12px] text-muted-foreground">people</span>
@@ -185,36 +195,45 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
           )}
         </div>
       </div>
-    </aside>
+    </motion.aside>
   );
 }
 
-export function LegendChips(p: Common) {
+/** iPhone: the filters inside the sheet, as wrapping chips. */
+export function SheetFilters(p: Common) {
   return (
-    <div className="absolute inset-x-0 top-[max(136px,calc(env(safe-area-inset-top)+124px))] z-10 flex gap-1.5 overflow-x-auto px-3 pb-2 scrollbar-none" aria-label="Heritage filters">
-      <FieldsFilter cats={p.cats} onCats={p.onCats} compact />
-      <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} compact />
-      <WomenToggle women={p.women} onWomen={p.onWomen} count={p.womenCount} compact />
-      {GROUPS.map((g) => {
-        const on = p.groups.has(g.id);
-        return (
-          <button
-            key={g.id}
-            aria-pressed={on}
-            onClick={() => p.onToggle(g.id, false)}
-            className={cn("glass flex h-9 shrink-0 items-center gap-2 rounded-full px-3 text-[13px] whitespace-nowrap", !on && "opacity-45")}
-          >
-            <span className="size-2.5 rounded-full" style={{ background: `var(--g-${g.id})` }} />
-            {g.short}
-            <span className="text-muted-foreground tabular">{fmtInt(p.stats.perGroup[g.id])}</span>
-          </button>
-        );
-      })}
-      {p.filtersActive && (
-        <button onClick={p.onReset} className="glass flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-[13px]">
-          <RotateCcw className="size-3.5" /> Reset
-        </button>
-      )}
+    <div aria-label="Filters">
+      <div className="flex flex-wrap gap-1.5">
+        <FieldsFilter cats={p.cats} onCats={p.onCats} compact />
+        <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} compact />
+        <WomenToggle women={p.women} onWomen={p.onWomen} count={p.womenCount} compact />
+        {p.filtersActive && (
+          <Button variant="ghost" size="sm" onClick={p.onReset} className="h-9 gap-1.5 text-[var(--accent)]">
+            <RotateCcw className="size-3.5" /> Reset
+          </Button>
+        )}
+      </div>
+      <div className="mt-4 mb-1.5 flex items-baseline justify-between">
+        <h3 className="text-[15px] font-semibold">Heritage</h3>
+        <span className="text-[12px] text-muted-foreground">tap to show or hide</span>
+      </div>
+      <div className="grid grid-cols-2 gap-1.5">
+        {GROUPS.map((g) => {
+          const on = p.groups.has(g.id);
+          return (
+            <button
+              key={g.id}
+              aria-pressed={on}
+              onClick={() => p.onToggle(g.id, false)}
+              className={cn("flex h-11 min-w-0 items-center gap-2 rounded-xl bg-[var(--fill)] px-3 text-left text-[13px] transition-opacity", !on && "opacity-40")}
+            >
+              <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} />
+              <span className="min-w-0 flex-1 truncate">{g.short}</span>
+              <span className="text-muted-foreground tabular">{fmtInt(p.stats.perGroup[g.id])}</span>
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }

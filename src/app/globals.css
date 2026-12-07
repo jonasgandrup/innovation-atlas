@@ -32,6 +32,7 @@
   --fill: rgba(0, 0, 0, 0.05);
   --fill-strong: rgba(0, 0, 0, 0.09);
   --hairline: rgba(0, 0, 0, 0.08);
+  --sheet: #ffffff;
   /* map */
   --map-bg-1: #fbfbfd;
   --map-bg-2: #ececf0;
@@ -70,6 +71,7 @@
   --fill: rgba(255, 255, 255, 0.07);
   --fill-strong: rgba(255, 255, 255, 0.13);
   --hairline: rgba(255, 255, 255, 0.1);
+  --sheet: #1c1c1e;
   --map-bg-1: #0d0f14;
   --map-bg-2: #000000;
   --map-land-dot: rgba(235, 235, 245, 0.17);
@@ -107,6 +109,7 @@
     --fill: rgba(255, 255, 255, 0.07);
     --fill-strong: rgba(255, 255, 255, 0.13);
     --hairline: rgba(255, 255, 255, 0.1);
+    --sheet: #1c1c1e;
     --map-bg-1: #0d0f14;
     --map-bg-2: #000000;
     --map-land-dot: rgba(235, 235, 245, 0.17);
@@ -168,6 +171,11 @@ body {
   box-shadow: var(--glass-shadow);
   -webkit-backdrop-filter: saturate(180%) blur(30px);
   backdrop-filter: saturate(180%) blur(30px);
+}
+/* the iPhone sheet is opaque, like Maps: nothing behind it shows through */
+@utility sheet {
+  background: var(--sheet);
+  box-shadow: 0 -1px 0 var(--glass-border), 0 -8px 40px rgba(0, 0, 0, 0.18);
 }
 @utility tabular { font-variant-numeric: tabular-nums; }
 @utility scrollbar-none {

@@ -69,3 +69,23 @@ export function wikiSearchUrl(q: string) {
 export function hostOf(url: string) {
   try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; }
 }
+
+/** "1867 – 1934", "born 1952" or null. */
+export function lifespan(p: { born: number | null; died: number | null }) {
+  if (p.born == null && p.died == null) return null;
+  const b = p.born == null ? "?" : fmtYear(p.born);
+  if (p.died == null) return p.born != null && p.born > 1900 ? `born ${b}` : b;
+  return `${b} – ${fmtYear(p.died)}`;
+}
+
+/** "Paris, France", without repeating the country. */
+export function placeLine(p: { place: string; country: string }) {
+  if (!p.place || p.place === p.country) return p.country;
+  if (p.place.toLowerCase().includes(p.country.toLowerCase())) return p.place;
+  return `${p.place}, ${p.country}`;
+}
+
+/** "Bardeen, Brattain & Shockley" */
+export function joinNames(names: string[]) {
+  return names.length < 2 ? names[0] ?? "" : `${names.slice(0, -1).join(", ")} & ${names[names.length - 1]}`;
+}

@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { Check, Copy, Link2 } from "lucide-react";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Button } from "@/components/ui/button";
@@ -22,14 +22,19 @@ async function copyText(text: string, input: HTMLInputElement | null) {
  * Shows the URL in a field as well as copying it, so it still works where the clipboard is blocked.
  */
 export function SharePopover({
-  getUrl, label, variant = "glass", size = "icon", side = "bottom", align = "end",
+  getUrl, label, variant = "glass", size = "icon", side = "bottom", align = "end", title, trigger, note = "Opens with the same view, filters and time range.",
 }: {
   getUrl: () => string;
   label: string;
-  variant?: "glass" | "ghost";
+  variant?: "glass" | "ghost" | "subtle";
   size?: "icon" | "icon-sm";
   side?: "bottom" | "top" | "left" | "right";
   align?: "start" | "center" | "end";
+  /** Title for the system share sheet. */
+  title?: string;
+  /** Replaces the default link button. */
+  trigger?: ReactNode;
+  note?: string;
 }) {
   const [url, setUrl] = useState("");
   const [copied, setCopied] = useState<null | boolean>(null);
@@ -44,10 +49,21 @@ export function SharePopover({
         requestAnimationFrame(() => copyText(u, input.current).then(setCopied));
       }}
     >
-      <PopoverTrigger asChild>
-        <Button variant={variant} size={size} aria-label={label} title={label}>
-          <Link2 className={size === "icon-sm" ? "size-4" : undefined} />
-        </Button>
+      <PopoverTrigger
+        asChild
+        onClick={(e) => {
+          // phones and tablets: the system share sheet, as in any Apple app
+          if (typeof navigator.share === "function" && matchMedia("(pointer: coarse)").matches) {
+            e.preventDefault();
+            navigator.share({ title: title ?? document.title, url: getUrl() }).catch(() => {});
+          }
+        }}
+      >
+        {trigger ?? (
+          <Button variant={variant} size={size} aria-label={label} title={label}>
+            <Link2 className={size === "icon-sm" ? "size-4" : undefined} />
+          </Button>
+        )}
       </PopoverTrigger>
       <PopoverContent className="w-80" side={side} align={align}>
         <div className="px-1.5 pt-1">
@@ -55,7 +71,7 @@ export function SharePopover({
             {copied ? <Check className="size-4" /> : <Link2 className="size-4" />}
             {copied ? "Link copied" : label}
           </div>
-          <p className="mt-0.5 text-[12px] text-muted-foreground">Opens with the same view, filters and time range.</p>
+          <p className="mt-0.5 text-[12px] text-muted-foreground">{note}</p>
           <div className="mt-2.5 flex items-center gap-1.5">
             <input
               ref={input}

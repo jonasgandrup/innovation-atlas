@@ -1,9 +1,28 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Innovation Atlas",
-  description: "An interactive map of human inventions and discoveries, placed by the heritage, birthplace and workplace of the people behind them.",
+  description: SITE_DESCRIPTION,
+  applicationName: "Innovation Atlas",
+  appleWebApp: { title: "Atlas", statusBarStyle: "black-translucent" },
+  // public/icon.svg for tabs; the PNGs are drawn at build time (app/apple-touch-icon.png/, app/og.png/)
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  openGraph: {
+    title: "Innovation Atlas",
+    description: SITE_DESCRIPTION,
+    siteName: "Innovation Atlas",
+    type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Innovation Atlas: a world map of inventions, coloured by the heritage of the people behind them" }],
+  },
+  twitter: { card: "summary_large_image", title: "Innovation Atlas", description: SITE_DESCRIPTION, images: ["/og.png"] },
+  // tells the app that /i/<id> share pages exist; package-artifact turns this off for the single-page build
+  other: { "atlas:pages": "1" },
 };
 
 export const viewport: Viewport = {

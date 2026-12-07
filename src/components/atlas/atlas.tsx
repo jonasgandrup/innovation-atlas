@@ -1,21 +1,25 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { loadAtlas, type AtlasData } from "@/lib/data";
 import type { Dot, Innovation, Mode } from "@/lib/types";
 import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
-import { awardMatches, fmtYearShort } from "@/lib/utils";
+import { awardMatches, fmtYear } from "@/lib/utils";
+import { useImages, imageUrl } from "@/lib/images";
 import { decodeHash, encodeState, type ViewState } from "@/lib/url-state";
 import { usePalette } from "@/hooks/use-palette";
 import { useMediaQuery } from "@/hooks/use-media-query";
-import { MapCanvas, type Insets, type MapHandle } from "./map-canvas";
+import { MapCanvas, type HoverTarget, type Insets, type MapHandle } from "./map-canvas";
 import { TopBar } from "./top-bar";
-import { LegendPanel, LegendChips } from "./legend-panel";
+import { LegendPanel } from "./legend-panel";
 import { Timeline } from "./timeline";
-import { DetailPanel } from "./detail-panel";
-import { ListPanel } from "./list-panel";
+import { DetailBody } from "./detail-panel";
+import { PersonBody } from "./person-panel";
+import { ListBody } from "./list-panel";
+import { Sheet, detentHeight, type Detent } from "./sheet";
+import { MobileHome, MapCapsule } from "./mobile-home";
 import { HoverCard } from "./hover-card";
 import { SearchDialog } from "./search-dialog";
 import { AboutDialog } from "./about-dialog";
@@ -35,6 +39,26 @@ export type Stats = {
 
 const ALL_GROUPS = GROUPS.map((g) => g.id) as GroupId[];
 const ALL_CATS = CATEGORIES.map((c) => c.id) as CategoryId[];
+const SIDEBAR_KEY = "innovation-atlas:sidebar";
+/** Width of the time window while playing, as a share of the whole timeline. */
+const PLAY_WINDOW = 0.06;
+const PLAY_MS = 26000;
+
+/** The side panel on larger screens: one card on the right, sliding in. */
+function SidePanel({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <motion.aside
+      initial={{ x: 40, opacity: 0 }}
+      animate={{ x: 0, opacity: 1 }}
+      exit={{ x: 40, opacity: 0 }}
+      transition={{ type: "spring", stiffness: 380, damping: 36 }}
+      aria-label={label}
+      className="glass-strong absolute top-[88px] right-4 bottom-4 z-30 flex w-[420px] flex-col overflow-hidden rounded-[28px]"
+    >
+      {children}
+    </motion.aside>
+  );
+}
 
 export function Atlas() {
   const [data, setData] = useState<AtlasData | null>(null);
@@ -51,8 +75,18 @@ export function Atlas() {
   const [women, setWomen] = useState(false);
   const [emphasis, setEmphasis] = useState<GroupId | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [panel, setPanel] = useState<"detail" | "list" | null>(null);
-  const [hover, setHover] = useState<{ dot: Dot; x: number; y: number } | null>(null);
+  const [person, setPerson] = useState<string | null>(null);
+  /** The innovation a person page was opened from, for its back button. */
+  const [personFrom, setPersonFrom] = useState<string | null>(null);
+  const [panel, setPanel] = useState<"detail" | "list" | "person" | null>(null);
+  const [hover, setHover] = useState<(HoverTarget & { x: number; y: number }) | null>(null);
+  // the sidebar choice is remembered (the server render is the loading screen, so reading storage here is safe)
+  const [sidebar, setSidebar] = useState(() => {
+    try { return localStorage.getItem(SIDEBAR_KEY) !== "0"; } catch { return true; }
+  });
+  const [detent, setDetent] = useState<Detent>("peek");
+  const [peekH, setPeekH] = useState(300);
+  const images = useImages();
   const [searchOpen, setSearchOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [insightsOpen, setInsightsOpen] = useState(false);
@@ -63,6 +97,12 @@ export function Atlas() {
 
   useEffect(() => {
     loadAtlas(setBytes).then(setData).catch((e) => setError(String(e?.message || e)));
+  }, []);
+  const toggleSidebar = useCallback(() => {
+    setSidebar((v) => {
+      try { localStorage.setItem(SIDEBAR_KEY, v ? "0" : "1"); } catch {}
+      return !v;
+    });
   }, []);
 
   const selected: Innovation | null = (selectedId && data?.byId.get(selectedId)) || null;
@@ -130,8 +170,11 @@ export function Atlas() {
     (id: string | null, opts: { fly?: boolean; ensureVisible?: boolean } = {}) => {
       setSelectedId(id);
       setHover(null);
+      setPerson(null);
+      setPersonFrom(null);
       if (!id || !data) {
-        setPanel((p) => (p === "detail" ? null : p));
+        setPanel((p) => (p === "detail" || p === "person" ? null : p));
+        setDetent("peek");
         return;
       }
       const inv = data.byId.get(id);
@@ -144,53 +187,112 @@ export function Atlas() {
         if (women && !inv.people.some((p) => p.woman)) setWomen(false);
       }
       setPanel("detail");
+      setDetent((d) => (d === "full" ? d : "half"));
       if (opts.fly) requestAnimationFrame(() => mapRef.current?.flyToInnovation(inv));
     },
     [data, range, cats, groups, awardFamilies, women],
   );
 
-  // ---- the view lives in the URL hash, so it can be shared or bookmarked ----------------------
-  const viewState: ViewState = useMemo(
-    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId }),
-    [mode, range, cats, groups, award, women, selectedId],
-  );
-  const shareUrl = useCallback(
-    (withSelection = true) => {
-      const h = encodeState(withSelection ? viewState : { ...viewState, id: null });
-      return location.href.split("#")[0] + (h ? "#" + h : "");
+  // a person's page: their life and every work, with all their dots lit on the map
+  const openPerson = useCallback(
+    (name: string, opts: { fly?: boolean } = { fly: true }) => {
+      if (!data) return;
+      const works = data.byPerson.get(name);
+      if (!works) return;
+      setPersonFrom(selectedId && data.byId.get(selectedId)?.people.some((p) => p.name === name) ? selectedId : null);
+      setPerson(name);
+      setSelectedId(null);
+      setHover(null);
+      setPanel("person");
+      setDetent((d) => (d === "full" ? d : "half"));
+      // their dots must be visible: widen any filter that hides them
+      if (works.some((w) => w.year < range[0] || w.year > range[1])) setRange([MIN_YEAR, MAX_YEAR]);
+      if (works.some((w) => !cats.has(w.category))) setCats(new Set(ALL_CATS));
+      if (works.some((w) => !awardMatches(w, awardFamilies))) setAward("all");
+      const g = works[0].people.find((p) => p.name === name)?.group;
+      if (g && !groups.has(g)) setGroups(new Set(ALL_GROUPS));
+      if (women && !works[0].people.find((p) => p.name === name)?.woman) setWomen(false);
+      if (opts.fly) requestAnimationFrame(() => mapRef.current?.flyToPerson(name, works));
     },
-    [viewState],
+    [data, selectedId, range, cats, groups, awardFamilies, women],
   );
+  const closeAll = useCallback(() => {
+    setSelectedId(null);
+    setPerson(null);
+    setPersonFrom(null);
+    setPanel(null);
+    setDetent("peek");
+  }, []);
+
+  // ---- the view lives in the URL hash, so it can be shared or bookmarked ----------------------
+  // Opening an innovation or a person adds a history entry, so Back closes it, as in any app;
+  // filter and time changes replace the current entry.
+  const viewState: ViewState = useMemo(
+    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId, person }),
+    [mode, range, cats, groups, award, women, selectedId, person],
+  );
+  const pageUrl = () => location.href.split("#")[0];
+  const shareView = useCallback(() => {
+    const h = encodeState({ ...viewState, id: null, person: null });
+    return pageUrl() + (h ? "#" + h : "");
+  }, [viewState]);
+  const shareInnovation = useCallback(() => {
+    if (!selectedId) return shareView();
+    // a page per innovation gives a proper preview in Messages, Slack and the like (not in the single-file build)
+    if (document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") === "1")
+      return new URL(`i/${encodeURIComponent(selectedId)}`, pageUrl()).toString();
+    return pageUrl() + "#" + encodeState({ ...viewState, person: null });
+  }, [selectedId, viewState, shareView]);
+  const sharePerson = useCallback(() => pageUrl() + "#" + encodeState({ ...viewState, id: null }), [viewState]);
+
   const hydrated = useRef(false);
+  const lastOpen = useRef("|");
+  const latest = useRef({ select, openPerson, closeAll });
+  useEffect(() => { latest.current = { select, openPerson, closeAll }; });
   useEffect(() => {
     if (!data) return;
-    const apply = () => {
+    const apply = (full: boolean) => {
       const s = decodeHash(location.hash);
       const legacy = !!s.id && Object.keys(s).length === 1; // an old #id link: make sure it can be seen
-      if (s.mode) setMode(s.mode);
-      if (s.range) setRange(s.range);
-      if (s.cats) setCats(new Set(s.cats));
-      if (s.groups) setGroups(new Set(s.groups));
-      if (s.award) setAward(s.award);
-      if (s.women !== undefined) setWomen(s.women);
-      if (s.id && data.byId.has(s.id)) select(s.id, { fly: true, ensureVisible: legacy });
+      // Back and Forward restore the whole view; the first load only sets what the link names
+      if (full || s.mode) setMode(s.mode ?? "heritage");
+      if (full || s.range) setRange(s.range ?? [MIN_YEAR, MAX_YEAR]);
+      if (full || s.cats) setCats(new Set(s.cats ?? ALL_CATS));
+      if (full || s.groups) setGroups(new Set(s.groups ?? ALL_GROUPS));
+      if (full || s.award) setAward(s.award ?? "all");
+      if (full || s.women !== undefined) setWomen(!!s.women);
+      lastOpen.current = `${s.id ?? ""}|${s.person ?? ""}`;
+      if (s.person && data.byPerson.has(s.person)) {
+        latest.current.openPerson(s.person, { fly: true });
+        if (s.id && data.byId.has(s.id)) setPersonFrom(s.id);
+      } else if (s.id && data.byId.has(s.id)) latest.current.select(s.id, { fly: true, ensureVisible: legacy });
+      else if (full) latest.current.closeAll();
       return Object.keys(s).length > 0;
     };
-    const hadState = apply();
+    const hadState = apply(false);
     hydrated.current = true;
     // first visit (and not arriving on a shared link): welcome, once the map has drawn
     const intro = !hadState && !introSeen() ? setTimeout(() => setIntroOpen(true), 500) : undefined;
-    window.addEventListener("hashchange", apply);
-    return () => { clearTimeout(intro); window.removeEventListener("hashchange", apply); };
-  }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
+    const onPop = () => apply(true);
+    window.addEventListener("popstate", onPop);
+    return () => { clearTimeout(intro); window.removeEventListener("popstate", onPop); };
+  }, [data]);
   useEffect(() => {
     if (!hydrated.current) return;
-    const t = setTimeout(() => {
+    const open = `${selectedId ?? ""}|${person ?? ""}`;
+    const write = () => {
       const h = encodeState(viewState);
-      try { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); } catch {}
-    }, 350);
+      const url = h ? "#" + h : location.pathname + location.search;
+      try {
+        if (open !== lastOpen.current && (selectedId || person)) history.pushState(null, "", url);
+        else history.replaceState(null, "", url);
+      } catch {}
+      lastOpen.current = open;
+    };
+    if (open !== lastOpen.current) { write(); return; }
+    const t = setTimeout(write, 350);
     return () => clearTimeout(t);
-  }, [viewState]);
+  }, [viewState, selectedId, person]);
 
   // step through visible innovations chronologically
   const step = useCallback(
@@ -219,9 +321,14 @@ export function Atlas() {
         setSearchOpen((o) => !o);
         return;
       }
+      if (e.ctrlKey && e.metaKey && e.key.toLowerCase() === "s") {
+        e.preventDefault();
+        toggleSidebar();
+        return;
+      }
       if (typing || searchOpen || aboutOpen || insightsOpen || introOpen) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
-      else if (e.key === "Escape") { if (selectedId) select(null); else if (panel) setPanel(null); }
+      else if (e.key === "Escape") { if (selectedId || person) closeAll(); else if (panel) setPanel(null); else if (playing) setPlaying(false); }
       else if (e.key === "ArrowRight" && selectedId) step(1);
       else if (e.key === "ArrowLeft" && selectedId) step(-1);
       else if (e.key === "1") setMode("heritage");
@@ -234,21 +341,25 @@ export function Atlas() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [searchOpen, aboutOpen, insightsOpen, introOpen, selectedId, panel, select, step, surprise]);
+  }, [searchOpen, aboutOpen, insightsOpen, introOpen, selectedId, person, panel, playing, step, surprise, toggleSidebar, closeAll]);
 
   // ---- play through time ---------------------------------------------------------------------
   const rangeRef = useRef(range);
   useEffect(() => { rangeRef.current = range; }, [range]);
   useEffect(() => {
     if (!playing) return;
+    // a window of time travels from the start (or from where the window is now) to the present,
+    // so the map shows one period at a time
     let raf = 0, last = 0;
-    const lo = rangeRef.current[0];
-    let t = rangeRef.current[1] >= MAX_YEAR - 1 ? yearToT(lo) + 0.004 : yearToT(rangeRef.current[1]);
+    const a0 = yearToT(rangeRef.current[0]), b0 = yearToT(rangeRef.current[1]);
+    const custom = b0 - a0 >= 0.01 && b0 - a0 <= 0.5;
+    const w = custom ? b0 - a0 : PLAY_WINDOW;
+    let t = custom && b0 < 0.999 ? b0 : w;
     const tick = (now: number) => {
       const dt = last ? now - last : 16;
       last = now;
-      t = Math.min(1, t + dt / 26000);
-      setRange([lo, tToYear(t)]);
+      t = Math.min(1, t + dt / PLAY_MS);
+      setRange([tToYear(Math.max(0, t - w)), tToYear(t)]);
       if (t >= 1) { setPlaying(false); return; }
       raf = requestAnimationFrame(tick);
     };
@@ -265,13 +376,24 @@ export function Atlas() {
     window.addEventListener("resize", on);
     return () => window.removeEventListener("resize", on);
   }, []);
+  const sheetPeek = peekH + 20;
   const insets: Insets = useMemo(
     () =>
       isMobile
-        ? { top: 184, right: 0, bottom: panel ? Math.round(vh * 0.56) : 150, left: 0 }
-        : { top: 84, right: panelOpen ? 436 : 0, bottom: 150, left: 320 },
-    [isMobile, panelOpen, panel, vh],
+        ? { top: 64, right: 0, bottom: detentHeight(detent === "full" ? "half" : detent, vh, sheetPeek), left: 0 }
+        : { top: 84, right: panelOpen ? 436 : 0, bottom: 150, left: sidebar ? 320 : 0 },
+    [isMobile, panelOpen, vh, detent, sheetPeek, sidebar],
   );
+  const focus = useMemo(() => (person && data ? { name: person, works: data.byPerson.get(person) ?? [] } : null), [person, data]);
+
+  // while playing: a caption names the latest notable work in the window, like a title card in Memories
+  const caption = useMemo(() => {
+    if (!playing || !data) return null;
+    const pool = visibleInnovations.filter((i) => i.attribution !== "culture");
+    for (let j = pool.length - 1; j >= 0; j--) if (pool[j].awards?.length) return pool[j];
+    for (let j = pool.length - 1; j >= 0; j--) if (pool[j].wiki) return pool[j];
+    return pool[pool.length - 1] ?? null;
+  }, [playing, data, visibleInnovations]);
 
   const toggleGroup = useCallback((g: GroupId, solo: boolean) => {
     setGroups((prev) => {
@@ -295,6 +417,48 @@ export function Atlas() {
   if (error) return <LoadingScreen error={error} bytes={bytes} />;
   if (!data || !palette) return <LoadingScreen bytes={bytes} />;
 
+  const timelineProps = {
+    dots: data.dots,
+    match: dotMatch,
+    range,
+    onRange: (r: [number, number]) => { setPlaying(false); setRange(r); },
+    playing,
+    onPlay: () => setPlaying((p) => !p),
+    stats,
+    rightInset: panelOpen ? 436 : 0,
+    isMobile,
+  };
+  const legendProps = { groups, stats, onToggle: toggleGroup, cats, onCats: setCats, award, onAward: setAward, awardCounts, women, onWomen: setWomen, womenCount, filtersActive, onReset: resetFilters };
+  const detailProps = !selected ? null : {
+    inv: selected,
+    data,
+    images,
+    isMobile,
+    onClose: closeAll,
+    onSelect: (id: string) => select(id, { fly: true, ensureVisible: true }),
+    onPerson: (name: string) => openPerson(name),
+    onPrev: () => step(-1),
+    onNext: () => step(1),
+    onBackToList: () => setPanel("list"),
+    shareUrl: shareInnovation,
+    position: visibleInnovations.findIndex((i) => i.id === selected.id),
+    count: visibleInnovations.length,
+  };
+  const personProps = !person ? null : {
+    name: person,
+    data,
+    images,
+    isMobile,
+    fromTitle: personFrom ? data.byId.get(personFrom)?.title ?? null : null,
+    onBack: () => personFrom && select(personFrom, { fly: true }),
+    onClose: closeAll,
+    onSelect: (id: string) => select(id, { fly: true, ensureVisible: true }),
+    onPerson: (name: string) => openPerson(name),
+    shareUrl: sharePerson,
+  };
+  const listProps = { items: visibleInnovations, selectedId, onSelect: (id: string) => select(id, { fly: true }) };
+  const captionImage = caption?.wiki ? images?.[caption.wiki] : undefined;
+
   return (
     <TooltipProvider delayDuration={300}>
       <main className="fixed inset-0 overflow-hidden bg-background text-foreground">
@@ -306,113 +470,150 @@ export function Atlas() {
           visible={visible}
           emphasis={emphasis}
           selected={selected}
+          focus={focus}
           journeys={journeys}
+          pulse={playing}
           palette={palette}
           insets={insets}
           project={data.project}
-          onHover={(dot, x, y) => setHover(dot ? { dot, x, y } : null)}
-          onSelect={(dot) => select(dot ? dot.innovation.id : null, { fly: false })}
-        />
-
-        <TopBar
-          mode={mode}
-          onMode={setMode}
-          stats={stats}
-          total={data.innovations.length}
-          isMobile={isMobile}
-          onSearch={() => setSearchOpen(true)}
-          onList={() => setPanel((p) => (p === "list" ? null : "list"))}
-          listOpen={panel === "list"}
-          onAbout={() => setAboutOpen(true)}
-          onInsights={() => setInsightsOpen(true)}
-          shareUrl={shareUrl}
-          onSurprise={surprise}
+          onHover={(t, x, y) => setHover(t ? { ...t, x, y } : null)}
+          onSelect={(dot) => (dot ? select(dot.innovation.id, { fly: false }) : person ? closeAll() : select(null))}
         />
 
         {isMobile ? (
-          <LegendChips groups={groups} stats={stats} onToggle={toggleGroup} cats={cats} onCats={setCats} award={award} onAward={setAward} awardCounts={awardCounts} women={women} onWomen={setWomen} womenCount={womenCount} filtersActive={filtersActive} onReset={resetFilters} />
+          <>
+            <MapCapsule onInsights={() => setInsightsOpen(true)} onAbout={() => setAboutOpen(true)} journeys={journeys} onJourneys={() => setJourneys((j) => !j)} />
+            <Sheet
+              key={panel === "detail" || panel === "person" ? "card" : "home"}
+              label={panel === "detail" && selected ? selected.title : panel === "person" && person ? person : "Search, views and timeline"}
+              vh={vh}
+              peek={sheetPeek}
+              detent={detent}
+              detents={panel === "detail" || panel === "person" ? ["half", "full"] : ["peek", "half", "full"]}
+              onDetent={setDetent}
+              onDismiss={panel === "detail" || panel === "person" ? closeAll : undefined}
+            >
+              {panel === "detail" && selected ? (
+                <DetailBody key={selected.id} {...detailProps!} />
+              ) : panel === "person" && person ? (
+                <PersonBody key={person} {...personProps!} />
+              ) : (
+                <MobileHome
+                  detent={detent}
+                  total={data.innovations.length}
+                  onSearch={() => setSearchOpen(true)}
+                  onSurprise={surprise}
+                  mode={mode}
+                  onMode={setMode}
+                  timeline={timelineProps}
+                  filters={legendProps}
+                  list={listProps}
+                  onPeek={setPeekH}
+                  shareUrl={shareView}
+                />
+              )}
+            </Sheet>
+          </>
         ) : (
-          <LegendPanel
-            groups={groups}
-            stats={stats}
-            emphasis={emphasis}
-            onEmphasis={setEmphasis}
-            onToggle={toggleGroup}
-            cats={cats}
-            onCats={setCats}
-            award={award}
-            onAward={setAward}
-            awardCounts={awardCounts}
-            women={women}
-            onWomen={setWomen}
-            womenCount={womenCount}
-            filtersActive={filtersActive}
-            onReset={resetFilters}
-          />
+          <>
+            <TopBar
+              mode={mode}
+              onMode={setMode}
+              stats={stats}
+              total={data.innovations.length}
+              onSearch={() => setSearchOpen(true)}
+              onList={() => setPanel((p) => (p === "list" ? null : "list"))}
+              listOpen={panel === "list"}
+              onAbout={() => setAboutOpen(true)}
+              onInsights={() => setInsightsOpen(true)}
+              shareUrl={shareView}
+              onSurprise={surprise}
+              sidebar={sidebar}
+              onSidebar={toggleSidebar}
+              filtersActive={filtersActive}
+            />
+            <AnimatePresence>
+              {sidebar && <LegendPanel key="legend" {...legendProps} emphasis={emphasis} onEmphasis={setEmphasis} />}
+            </AnimatePresence>
+            <MapControls
+              className={panelOpen ? "bottom-[164px] right-[452px]" : "bottom-[164px] right-4"}
+              onZoomIn={() => mapRef.current?.zoomBy(1.6)}
+              onZoomOut={() => mapRef.current?.zoomBy(1 / 1.6)}
+              onReset={() => mapRef.current?.reset()}
+              journeys={journeys}
+              onJourneys={() => setJourneys((j) => !j)}
+            />
+            <Timeline {...timelineProps} />
+            <AnimatePresence>
+              {panel === "detail" && selected && (
+                <SidePanel key="detail" label={`Details: ${selected.title}`}>
+                  <DetailBody {...detailProps!} />
+                </SidePanel>
+              )}
+              {panel === "person" && person && (
+                <SidePanel key="person" label={person}>
+                  <PersonBody key={person} {...personProps!} />
+                </SidePanel>
+              )}
+              {panel === "list" && (
+                <SidePanel key="list" label="List of innovations">
+                  <ListBody {...listProps} onClose={() => setPanel(null)} />
+                </SidePanel>
+              )}
+            </AnimatePresence>
+          </>
         )}
 
-        <MapControls
-          className={isMobile ? "bottom-[164px] right-3" : panelOpen ? "bottom-[164px] right-[452px]" : "bottom-[164px] right-4"}
-          onZoomIn={() => mapRef.current?.zoomBy(1.6)}
-          onZoomOut={() => mapRef.current?.zoomBy(1 / 1.6)}
-          onReset={() => mapRef.current?.reset()}
-          journeys={journeys}
-          onJourneys={() => setJourneys((j) => !j)}
-          onSurprise={isMobile ? surprise : undefined}
-        />
+        <Hint hidden={!!selectedId || !!person || !!panel || playing || introOpen} isMobile={isMobile} bottom={isMobile ? sheetPeek + 12 : 170} />
 
-        <Timeline
-          dots={data.dots}
-          match={dotMatch}
-          range={range}
-          onRange={(r) => { setPlaying(false); setRange(r); }}
-          playing={playing}
-          onPlay={() => setPlaying((p) => !p)}
-          stats={stats}
-          rightInset={panelOpen ? 436 : 0}
-          isMobile={isMobile}
-        />
+        {hover && !isMobile && <HoverCard dot={hover.dot} group={hover.group} x={hover.x} y={hover.y} mode={mode} />}
 
         <AnimatePresence>
-          {panel === "detail" && selected && (
-            <DetailPanel
-              key="detail"
-              inv={selected}
-              data={data}
-              isMobile={isMobile}
-              onClose={() => select(null)}
-              onSelect={(id) => select(id, { fly: true, ensureVisible: true })}
-              onPrev={() => step(-1)}
-              onNext={() => step(1)}
-              onBackToList={() => setPanel("list")}
-              shareUrl={shareUrl}
-              position={visibleInnovations.findIndex((i) => i.id === selected.id)}
-              count={visibleInnovations.length}
-            />
-          )}
-          {panel === "list" && (
-            <ListPanel
-              key="list"
-              items={visibleInnovations}
-              isMobile={isMobile}
-              selectedId={selectedId}
-              onClose={() => setPanel(null)}
-              onSelect={(id) => select(id, { fly: true })}
-            />
+          {playing && (
+            <motion.div
+              key="caption"
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 8 }}
+              className={
+                isMobile
+                  ? "glass-strong pointer-events-none absolute top-[max(12px,env(safe-area-inset-top))] left-3 z-20 w-[calc(100%-80px)] rounded-3xl px-4 py-3"
+                  : "glass-strong pointer-events-none absolute bottom-[164px] left-4 z-20 w-[380px] rounded-3xl px-5 py-4"
+              }
+              aria-live="polite"
+            >
+              <div className={isMobile ? "font-display text-[28px] leading-none font-semibold tracking-[-0.03em] tabular" : "font-display text-[40px] leading-none font-semibold tracking-[-0.03em] tabular"}>
+                {fmtYear(range[1])}
+              </div>
+              {caption && (
+                <div className="mt-2.5 flex items-center gap-3">
+                  {captionImage ? (
+                    // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
+                    <img src={imageUrl(captionImage, 48)} alt="" referrerPolicy="no-referrer" className="size-12 shrink-0 rounded-xl bg-[var(--fill)] object-cover" />
+                  ) : (
+                    <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${caption.people[0].group})` }} />
+                  )}
+                  <div className="min-w-0">
+                    <div className="text-[15px] leading-snug font-semibold">
+                      {caption.title}
+                      {caption.yearLabel !== fmtYear(range[1]) && <span className="font-normal text-muted-foreground tabular"> · {caption.yearLabel}</span>}
+                    </div>
+                    <div className="truncate text-[13px] text-muted-foreground">{caption.people.map((p) => p.name).join(", ")}</div>
+                  </div>
+                </div>
+              )}
+            </motion.div>
           )}
         </AnimatePresence>
 
-        <Hint hidden={!!selectedId || !!panel || playing || introOpen} isMobile={isMobile} />
-
-        {hover && !isMobile && <HoverCard dot={hover.dot} x={hover.x} y={hover.y} mode={mode} />}
-
-        {playing && (
-          <div className="pointer-events-none absolute inset-x-0 top-[18%] z-10 text-center font-semibold tracking-tight text-foreground/[0.08] tabular" style={{ fontSize: "clamp(72px, 14vw, 200px)", lineHeight: 1 }}>
-            {fmtYearShort(range[1])}
-          </div>
-        )}
-
-        <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} innovations={data.innovations} onSelect={(id) => { setSearchOpen(false); select(id, { fly: true, ensureVisible: true }); }} />
+        <SearchDialog
+          open={searchOpen}
+          onOpenChange={setSearchOpen}
+          data={data}
+          images={images}
+          onSelect={(id) => { setSearchOpen(false); select(id, { fly: true, ensureVisible: true }); }}
+          onPerson={(name) => { setSearchOpen(false); openPerson(name); }}
+        />
         <InsightsDialog
           open={insightsOpen}
           onOpenChange={setInsightsOpen}

@@ -5,7 +5,7 @@ import { select, type Selection } from "d3-selection";
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from "d3-zoom";
 import "d3-transition";
 import { easeCubicInOut } from "d3-ease";
-import type { Dot, GeoData, Innovation, Mode } from "@/lib/types";
+import type { Dot, GeoData, Innovation, Mode, Person } from "@/lib/types";
 import { GROUPS, type GroupId } from "@/lib/taxonomy";
 import { yearToT } from "@/lib/timescale";
 
@@ -26,7 +26,12 @@ export type MapHandle = {
   zoomBy: (factor: number) => void;
   reset: () => void;
   flyToInnovation: (inv: Innovation) => void;
+  /** Fit every place in one person's life and work. */
+  flyToPerson: (name: string, works: Innovation[]) => void;
 };
+
+/** What the pointer is over: one person's dot, or a grouped circle of several. */
+export type HoverTarget = { dot: Dot; group?: Dot[] };
 
 type Props = {
   geo: GeoData;
@@ -35,17 +40,25 @@ type Props = {
   visible: Uint8Array;
   emphasis: GroupId | null;
   selected: Innovation | null;
+  /** A person whose page is open: their dots stay bright and their journeys are drawn. */
+  focus: { name: string; works: Innovation[] } | null;
   journeys: boolean;
+  /** Ring each dot as it appears (while playing through time). */
+  pulse: boolean;
   palette: MapPalette;
   insets: Insets;
   project: (lng: number, lat: number) => [number, number];
-  onHover: (dot: Dot | null, x: number, y: number) => void;
+  onHover: (target: HoverTarget | null, x: number, y: number) => void;
   onSelect: (dot: Dot | null) => void;
 };
 
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 const TAU = Math.PI * 2;
+const MAX_ZOOM = 16;
+const FONT = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Segoe UI', Roboto, sans-serif";
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+
+type Bead = { x: number; y: number; n: number; g: number[]; ids: number[] };
 
 type Engine = {
   W: number; H: number; dpr: number;
@@ -64,6 +77,13 @@ type Engine = {
   order: Uint32Array;
   grid: Map<number, number[]>;
   hover: number;
+  /** previous visibility, to notice dots that just appeared */
+  was: Uint8Array; born: Float64Array;
+  /** 1 = places drawn as grouped circles (world zoom), 0 = one dot per person; eased between */
+  beadMix: number;
+  beads: Bead[]; beadKey: string; hoverBead: number;
+  /** fit animation when the sidebar opens or closes */
+  fitFrom: [number, number, number] | null; fitTo: [number, number, number] | null; fitT0: number; fitLeft: number;
   landCanvas: HTMLCanvasElement | null;
   landKey: string;
   landPath: Path2D | null;
@@ -114,6 +134,9 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       alpha: f32(), emph: new Float32Array(n).fill(1), appear: new Float64Array(n),
       sx: f32(), sy: f32(), order: new Uint32Array(n),
       grid: new Map(), hover: -1,
+      was: new Uint8Array(n), born: new Float64Array(n),
+      beadMix: 1, beads: [], beadKey: "", hoverBead: -1,
+      fitFrom: null, fitTo: null, fitT0: 0, fitLeft: -1,
       landCanvas: null, landKey: "", landPath: null, bordersPath: null,
       glow: new Map(), sprites: new Map(), spriteKey: "", raf: 0, last: 0, selStart: 0, initialized: false, mode: null,
     };
@@ -160,6 +183,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         e.appear[i] = reduce ? 0 : now + 350 + yearToT(dots[i].innovation.year) * 2600;
         continue;
       }
+      if (visible[i] && !e.was[i]) e.born[i] = now;
       e.fx[i] = e.cx[i]; e.fy[i] = e.cy[i]; e.fdx[i] = e.cdx[i]; e.fdy[i] = e.cdy[i];
       if (modeChanged) {
         e.t0[i] = now + (e.tx[i] / 1000) * 320 + (i % 7) * 12;
@@ -170,6 +194,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         if (!visible[i]) { e.fdx[i] = e.cdx[i]; e.fdy[i] = e.cdy[i]; e.tdx[i] = e.cdx[i]; e.tdy[i] = e.cdy[i]; e.tx[i] = e.cx[i]; e.ty[i] = e.cy[i]; }
       }
     }
+    e.was.set(visible);
     e.initialized = true;
     kick.current();
   }, [props.dots, props.mode, props.visible]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -178,9 +203,16 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const e = engRef.current!;
     e.selStart = performance.now();
     kick.current();
-  }, [props.selected]);
+  }, [props.selected, props.focus]);
 
-  useEffect(() => { kick.current(); }, [props.emphasis, props.palette, props.insets, props.journeys]);
+  useEffect(() => { kick.current(); }, [props.emphasis, props.palette, props.journeys]);
+  // the sidebar opening or closing refits the world beside it
+  const refit = useRef<() => void>(() => {});
+  useEffect(() => {
+    const e = engRef.current!;
+    if (e.fitLeft >= 0 && e.fitLeft !== props.insets.left) refit.current();
+    else kick.current();
+  }, [props.insets]);
 
   // ---- main effect: canvas, zoom, render loop -----------------------------------------------
   useEffect(() => {
@@ -194,7 +226,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
 
     const resize = () => {
       const r = wrap.getBoundingClientRect();
-      const { geo, insets } = propsRef.current;
+      const { insets } = propsRef.current;
       e.W = Math.max(1, r.width);
       e.H = Math.max(1, r.height);
       e.dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -202,25 +234,52 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       canvas.height = Math.round(e.H * e.dpr);
       canvas.style.width = `${e.W}px`;
       canvas.style.height = `${e.H}px`;
+      e.fitTo = null;
+      e.fitLeft = insets.left;
+      applyFit(computeFit());
+      kick.current();
+    };
+
+    // the whole world, centred in the space the panels leave free
+    const computeFit = (): [number, number, number] => {
+      const { geo, insets } = propsRef.current;
       const availH = Math.max(120, e.H - insets.top - insets.bottom);
-      e.s0 = Math.max(e.W / geo.width, Math.min((e.H * 0.5) / geo.height, availH / geo.height));
-      if (geo.height * e.s0 > availH && e.W / geo.width < e.s0) e.s0 = Math.max(e.W / geo.width, availH / geo.height);
-      e.ox = (e.W - geo.width * e.s0) / 2;
-      e.oy = insets.top + (availH - geo.height * e.s0) / 2;
+      let s0: number, ox: number;
+      if (insets.left > 0) {
+        // beside the sidebar: fit whole, so nothing hides under it
+        const availW = Math.max(200, e.W - insets.left - 32);
+        s0 = Math.min(availW / geo.width, availH / geo.height);
+        ox = insets.left + 16 + (availW - geo.width * s0) / 2;
+      } else {
+        s0 = Math.max(e.W / geo.width, Math.min((e.H * 0.5) / geo.height, availH / geo.height));
+        if (geo.height * s0 > availH && e.W / geo.width < s0) s0 = Math.max(e.W / geo.width, availH / geo.height);
+        ox = (e.W - geo.width * s0) / 2;
+      }
+      return [s0, ox, insets.top + (availH - geo.height * s0) / 2];
+    };
+    const applyFit = ([s0, ox, oy]: [number, number, number]) => {
+      const { geo } = propsRef.current;
+      e.s0 = s0; e.ox = ox; e.oy = oy;
       const mw = geo.width * e.s0, mh = geo.height * e.s0;
       e.kMin = Math.min(0.6, e.W / mw);
-      zoomRef.current?.scaleExtent([e.kMin, 60]);
+      zoomRef.current?.scaleExtent([e.kMin, MAX_ZOOM]);
       zoomRef.current?.translateExtent([
         [Math.min(0, e.ox) - e.W * 0.2, Math.min(0, e.oy) - e.H * 0.3],
         [Math.max(e.W, e.ox + mw) + e.W * 0.2, Math.max(e.H, e.oy + mh) + e.H * 0.3],
       ]);
       e.landKey = "";
+    };
+    refit.current = () => {
+      e.fitFrom = [e.s0, e.ox, e.oy];
+      e.fitTo = computeFit();
+      e.fitT0 = performance.now();
+      e.fitLeft = propsRef.current.insets.left;
       kick.current();
     };
 
     // land layer cache
     const drawLand = (pal: MapPalette) => {
-      const key = `${e.W}x${e.H}@${e.dpr}|${e.t.k.toFixed(4)},${e.t.x.toFixed(2)},${e.t.y.toFixed(2)}|${pal.landDot}${pal.landFill}`;
+      const key = `${e.W}x${e.H}@${e.dpr}|${e.s0.toFixed(4)},${e.ox.toFixed(2)},${e.oy.toFixed(2)}|${e.t.k.toFixed(4)},${e.t.x.toFixed(2)},${e.t.y.toFixed(2)}|${pal.landDot}${pal.landFill}`;
       if (key === e.landKey && e.landCanvas) return;
       e.landKey = key;
       const { geo } = propsRef.current;
@@ -275,13 +334,16 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       return { cx: mx + nx * bend, cy: my + ny * bend, len };
     };
 
-    const LABEL_FONT = "500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Segoe UI', Roboto, sans-serif";
     type Rect = { px: number; py: number; w: number; h: number };
-    // where a label pill for an anchor at (x, y) goes: right of the anchor, flipped left near the edge, kept inside the insets
-    const pillRect = (text: string, x: number, y: number, dot?: string): Rect => {
-      ctx.font = LABEL_FONT;
-      const w = ctx.measureText(text).width + (dot ? 26 : 18);
-      const h = 24;
+    const TITLE_FONT = `600 12.5px ${FONT}`;
+    const SUB_FONT = `400 11.5px ${FONT}`;
+    // where a callout for an anchor at (x, y) goes: right of the anchor, flipped left near the edge, kept inside the insets
+    const callRect = (t1: string, t2: string, x: number, y: number, dot?: string): Rect => {
+      ctx.font = TITLE_FONT;
+      const w1 = ctx.measureText(t1).width + (dot ? 12 : 0);
+      ctx.font = SUB_FONT;
+      const w = Math.max(w1, ctx.measureText(t2).width) + 22;
+      const h = 38;
       const { insets } = propsRef.current;
       let px = x + 12;
       const maxX = e.W - insets.right - 64; // keep clear of the zoom and journeys buttons on the right edge
@@ -289,37 +351,169 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const py = clamp(y - h / 2, insets.top + 4, e.H - insets.bottom - h - 4);
       return { px, py, w, h };
     };
-    const pill = (text: string, { px, py, w, h }: Rect, pal: MapPalette, dot?: string) => {
-      ctx.font = LABEL_FONT;
+    const callout = (t1: string, t2: string, { px, py, w, h }: Rect, pal: MapPalette, dot?: string) => {
       ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,0.18)";
-      ctx.shadowBlur = 10;
-      ctx.shadowOffsetY = 2;
+      ctx.shadowColor = "rgba(0,0,0,0.22)";
+      ctx.shadowBlur = 14;
+      ctx.shadowOffsetY = 3;
       ctx.fillStyle = pal.labelBg;
       ctx.beginPath();
-      ctx.roundRect(px, py, w, h, 12);
+      ctx.roundRect(px, py, w, h, 11);
       ctx.fill();
       ctx.restore();
-      let tx = px + 9;
+      let tx = px + 11;
       if (dot) {
         ctx.fillStyle = dot;
         ctx.beginPath();
-        ctx.arc(px + 13, py + h / 2, 3.5, 0, TAU);
+        ctx.arc(px + 14, py + 13.5, 3.5, 0, TAU);
         ctx.fill();
-        tx = px + 21;
+        tx = px + 23;
       }
-      ctx.fillStyle = pal.labelFg;
       ctx.textBaseline = "middle";
-      ctx.fillText(text, tx, py + h / 2 + 0.5);
+      ctx.fillStyle = pal.labelFg;
+      ctx.font = TITLE_FONT;
+      ctx.fillText(t1, tx, py + 13.5);
+      const a = ctx.globalAlpha;
+      ctx.globalAlpha = a * 0.62;
+      ctx.font = SUB_FONT;
+      ctx.fillText(t2, px + 11, py + 27);
+      ctx.globalAlpha = a;
+    };
+
+    // ---- grouped circles ----------------------------------------------------------------------
+    const beadRadius = (n: number, r: number) => (n < 2 ? r : Math.min(24, 4.2 + 0.78 * Math.sqrt(n)));
+    /** Merge visible dots into circles that don't overlap. Positions are zoomed but not panned, so panning reuses them. */
+    const groupBeads = (r: number): Bead[] => {
+      const { dots, visible } = propsRef.current;
+      const k = e.t.k;
+      const start = new Map<number, Bead>();
+      for (let i = 0; i < e.n; i++) {
+        if (!visible[i] || e.alpha[i] < 0.5) continue;
+        const x = k * (e.ox + e.cx[i] * e.s0), y = k * (e.oy + e.cy[i] * e.s0);
+        const key = Math.round(x) * 100003 + Math.round(y);
+        let b = start.get(key);
+        if (!b) start.set(key, (b = { x, y, n: 0, g: new Array(GROUPS.length).fill(0), ids: [] }));
+        b.n++;
+        b.g[dots[i].groupOrder]++;
+        b.ids.push(i);
+      }
+      let beads = [...start.values()].sort((a, b) => b.n - a.n);
+      const cell = 54; // ≥ two largest radii plus the gap, so neighbours are always in adjacent cells
+      for (let pass = 0; pass < 6; pass++) {
+        const grid = new Map<number, Bead[]>();
+        const out: Bead[] = [];
+        let merged = false;
+        for (const b of beads) {
+          const gx = Math.floor(b.x / cell), gy = Math.floor(b.y / cell);
+          const rb = beadRadius(b.n, r);
+          let hit: Bead | null = null;
+          for (let ix = gx - 1; ix <= gx + 1 && !hit; ix++)
+            for (let iy = gy - 1; iy <= gy + 1 && !hit; iy++)
+              for (const a of grid.get(ix * 100003 + iy) ?? [])
+                if (Math.hypot(a.x - b.x, a.y - b.y) < beadRadius(a.n, r) + rb + 3) { hit = a; break; }
+          if (!hit) {
+            out.push(b);
+            const gk = gx * 100003 + gy;
+            const cellArr = grid.get(gk);
+            if (cellArr) cellArr.push(b); else grid.set(gk, [b]);
+            continue;
+          }
+          merged = true;
+          hit.x = (hit.x * hit.n + b.x * b.n) / (hit.n + b.n);
+          hit.y = (hit.y * hit.n + b.y * b.n) / (hit.n + b.n);
+          hit.n += b.n;
+          for (let j = 0; j < b.g.length; j++) hit.g[j] += b.g[j];
+          for (const i of b.ids) hit.ids.push(i);
+        }
+        beads = out.sort((a, b) => b.n - a.n);
+        if (!merged) break;
+      }
+      return beads;
+    };
+    const drawBeads = (pal: MapPalette, r: number, spriteCss: number, mix: number) => {
+      const tx = e.t.x, ty = e.t.y;
+      for (let bi = e.beads.length - 1; bi >= 0; bi--) {
+        const b = e.beads[bi];
+        const x = b.x + tx, y = b.y + ty;
+        const rr = beadRadius(b.n, r);
+        if (x < -rr * 3 || y < -rr * 3 || x > e.W + rr * 3 || y > e.H + rr * 3) continue;
+        let main = 0;
+        for (let j = 1; j < b.g.length; j++) if (b.g[j] > b.g[main]) main = j;
+        const mainId = GROUPS[main].id;
+        if (b.n === 1) {
+          ctx.globalAlpha = mix;
+          ctx.drawImage(e.sprites.get(mainId)!, x - spriteCss / 2, y - spriteCss / 2, spriteCss, spriteCss);
+          if (bi === e.hoverBead) {
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = pal.labelFg;
+            ctx.beginPath(); ctx.arc(x, y, r + 3.5, 0, TAU); ctx.stroke();
+          }
+          continue;
+        }
+        if (pal.glow) {
+          const col = pal.groups[mainId];
+          let sprite = e.glow.get(col);
+          if (!sprite) { sprite = makeGlow(col); e.glow.set(col, sprite); }
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.32 * mix;
+          ctx.drawImage(sprite, x - rr * 2.4, y - rr * 2.4, rr * 4.8, rr * 4.8);
+          ctx.globalCompositeOperation = "source-over";
+        }
+        ctx.globalAlpha = mix;
+        // a thin ring in the colours of every heritage making up at least 6% of the circle
+        const parts: number[] = [];
+        for (let j = 0; j < b.g.length; j++) if (b.g[j] / b.n >= 0.06) parts.push(j);
+        const mixed = parts.length > 1;
+        ctx.fillStyle = pal.ring;
+        ctx.beginPath(); ctx.arc(x, y, rr + (mixed ? 4.5 : 1.5), 0, TAU); ctx.fill();
+        if (mixed) {
+          const tot = parts.reduce((s, j) => s + b.g[j], 0);
+          let a0 = -Math.PI / 2;
+          ctx.lineWidth = 2.5;
+          for (const j of parts) {
+            const a1 = a0 + (b.g[j] / tot) * TAU;
+            ctx.strokeStyle = pal.groups[GROUPS[j].id];
+            ctx.beginPath(); ctx.arc(x, y, rr + 2.6, a0 + 0.06, a1 - 0.06); ctx.stroke();
+            a0 = a1;
+          }
+        }
+        ctx.fillStyle = pal.groups[mainId];
+        ctx.beginPath(); ctx.arc(x, y, rr, 0, TAU); ctx.fill();
+        if (rr >= 8.5) {
+          ctx.fillStyle = "#fff";
+          ctx.font = `600 ${Math.round(clamp(rr * 0.62, 9.5, 15))}px ${FONT}`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(b.n >= 1000 ? `${(b.n / 1000).toFixed(1)}k` : String(b.n), x, y + 0.5);
+          ctx.textAlign = "start";
+        }
+        if (bi === e.hoverBead) {
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = pal.labelFg;
+          ctx.beginPath(); ctx.arc(x, y, rr + (mixed ? 7 : 4), 0, TAU); ctx.stroke();
+        }
+      }
+      ctx.globalAlpha = 1;
     };
 
     const render = (now: number) => {
       e.raf = 0;
-      const { dots, visible, emphasis, selected, palette: pal, journeys } = propsRef.current;
+      const { dots, visible, emphasis, selected, focus, palette: pal, journeys, pulse } = propsRef.current;
+      const focusName = focus?.name ?? null;
       const project = propsRef.current.project;
       const dt = e.last ? Math.min(64, now - e.last) : 16;
       e.last = now;
       let animating = false;
+
+      if (e.fitTo && e.fitFrom) {
+        const p = (now - e.fitT0) / 480;
+        if (p >= 1) { applyFit(e.fitTo); e.fitTo = null; }
+        else {
+          const q = easeCubicInOut(Math.max(0, p));
+          applyFit([0, 1, 2].map((j) => e.fitFrom![j] + (e.fitTo![j] - e.fitFrom![j]) * q) as [number, number, number]);
+          animating = true;
+        }
+      }
 
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -375,7 +569,11 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         const ta = visible[i] && !waiting ? 1 : 0;
         if (Math.abs(e.alpha[i] - ta) > 0.004) { e.alpha[i] += (ta - e.alpha[i]) * fade; animating = true; } else e.alpha[i] = ta;
         const d = dots[i];
-        const te = selId ? (d.innovation.id === selId ? 1 : 0.22) : emphasis ? (d.group === emphasis ? 1 : 0.12) : 1;
+        const te = selId
+          ? (d.innovation.id === selId ? 1 : 0.22)
+          : focusName
+            ? (d.person.name === focusName && d.innovation.attribution !== "culture" ? 1 : 0.16)
+            : emphasis ? (d.group === emphasis ? 1 : 0.12) : 1;
         if (Math.abs(e.emph[i] - te) > 0.004) { e.emph[i] += (te - e.emph[i]) * fade; animating = true; } else e.emph[i] = te;
         e.sx[i] = toScreenX(e.cx[i]) + e.cdx[i] * spacing;
         e.sy[i] = toScreenY(e.cy[i]) + e.cdy[i] * spacing;
@@ -383,6 +581,18 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       }
       // draw dimmed first, emphasised on top
       const ord = Array.from(e.order.subarray(0, nOrder)).sort((a, b) => e.emph[a] - e.emph[b]);
+      const moved = animating;
+
+      // at world zoom nearby places merge into one circle with a count; zooming in splits them
+      const beadTarget = selId || focusName ? 0 : clamp((2.4 - k) / 0.6, 0, 1);
+      if (Math.abs(e.beadMix - beadTarget) > 0.004) { e.beadMix += (beadTarget - e.beadMix) * (1 - Math.exp(-dt / 90)); animating = true; }
+      else e.beadMix = beadTarget;
+      const mix = e.beadMix;
+      if (mix > 0.01) {
+        const key = `${k.toFixed(4)}|${e.s0.toFixed(4)},${e.ox.toFixed(2)},${e.oy.toFixed(2)}|${r.toFixed(2)}`;
+        if (moved || key !== e.beadKey) { e.beadKey = key; e.beads = groupBeads(r); }
+      } else e.beads = [];
+      const dotMix = 1 - mix;
 
       // journeys: faint arcs from each person's heritage to where the work happened
       if (journeys) {
@@ -412,7 +622,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       }
 
       // glow pass (dark theme)
-      if (pal.glow) {
+      if (pal.glow && dotMix > 0.02) {
         ctx.globalCompositeOperation = "lighter";
         const gr = r * 4.2;
         for (const i of ord) {
@@ -421,7 +631,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
           const col = pal.groups[dots[i].group];
           let sprite = e.glow.get(col);
           if (!sprite) { sprite = makeGlow(col); e.glow.set(col, sprite); }
-          ctx.globalAlpha = 0.28 * e.alpha[i] * e.emph[i] * e.emph[i];
+          ctx.globalAlpha = 0.28 * e.alpha[i] * e.emph[i] * e.emph[i] * dotMix;
           ctx.drawImage(sprite, x - gr, y - gr, gr * 2, gr * 2);
         }
         ctx.globalCompositeOperation = "source-over";
@@ -431,13 +641,13 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const grid = e.grid;
       grid.clear();
       const cell = 24;
-      for (const i of ord) {
+      for (const i of dotMix > 0.02 ? ord : []) {
         const x = e.sx[i], y = e.sy[i];
         if (x < -8 || y < -8 || x > e.W + 8 || y > e.H + 8) continue;
-        ctx.globalAlpha = e.alpha[i] * (0.25 + 0.75 * e.emph[i]);
+        ctx.globalAlpha = e.alpha[i] * (0.25 + 0.75 * e.emph[i]) * dotMix;
         const sz = spriteCss * (0.55 + 0.45 * e.alpha[i]);
         ctx.drawImage(e.sprites.get(dots[i].group)!, x - sz / 2, y - sz / 2, sz, sz);
-        if (visible[i] && e.emph[i] > 0.5) {
+        if (visible[i] && e.emph[i] > 0.5 && mix < 0.5) {
           const gk = Math.floor(x / cell) * 100000 + Math.floor(y / cell);
           let arr = grid.get(gk);
           if (!arr) grid.set(gk, (arr = []));
@@ -446,110 +656,152 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       }
       ctx.globalAlpha = 1;
 
-      // selection: arcs heritage → birthplace → location, markers and labels
-      if (selected) {
+      if (mix > 0.02) drawBeads(pal, r, spriteCss, mix);
+
+      // dots that just appeared ring once, like a ripple
+      if (pulse) {
+        ctx.lineWidth = 1.5;
+        for (const i of ord) {
+          const age = (now - e.born[i]) / 1100;
+          if (age < 0 || age >= 1 || e.emph[i] < 0.5) continue;
+          animating = true;
+          ctx.strokeStyle = pal.groups[dots[i].group];
+          ctx.globalAlpha = (1 - age) * (1 - age) * 0.5;
+          ctx.beginPath();
+          ctx.arc(e.sx[i], e.sy[i], r + 1.5 + age * 11, 0, TAU);
+          ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+      }
+
+      // selection: arcs heritage → birthplace → location, markers and labels. An open person page
+      // draws the same for every one of their works.
+      const trips: { inv: Innovation; people: Person[] }[] = selected
+        ? [{ inv: selected, people: selected.people }]
+        : focus
+          ? focus.works.map((inv) => ({ inv, people: inv.people.filter((p) => p.name === focus.name) }))
+          : [];
+      if (trips.length) {
         const sp = clamp((now - e.selStart) / 900, 0, 1);
         if (sp < 1) animating = true;
         const ease = easeCubicInOut(sp);
-        const L = project(selected.location.lng, selected.location.lat);
-        const lx = toScreenX(L[0]), ly = toScreenY(L[1]);
-        type Label = { x: number; y: number; who: string | null; roles: string[]; place: string; dot?: string };
+        const inv0Culture = trips[0].inv.attribution === "culture";
+        type Label = { x: number; y: number; who: string | null; roles: string[]; place: string; dot?: string; subs: string[] };
         const labels: Label[] = [];
-        const addLabel = (x: number, y: number, role: string, place: string, who: string | null, dot?: string) => {
+        const addLabel = (x: number, y: number, role: string, place: string, who: string | null, dot?: string, sub?: string) => {
           const near = labels.find((l) => Math.hypot(l.x - x, l.y - y) < 8 && (l.who === who || !who || !l.who));
           if (near) {
             if (!near.roles.includes(role)) near.roles.push(role);
             near.who = near.who ?? who;
             near.dot = near.dot ?? dot;
+            if (sub && !near.subs.includes(sub)) near.subs.push(sub);
             return;
           }
-          labels.push({ x, y, who, roles: [role], place, dot });
+          labels.push({ x, y, who, roles: [role], place, dot, subs: sub ? [sub] : [] });
         };
-        const showPersonLabels = selected.people.length <= 3;
-        selected.people.forEach((p) => {
-          const col = pal.groups[p.group];
-          const Hh = project(p.heritage.lng, p.heritage.lat);
-          const B = p.birthplace ? project(p.birthplace.lng, p.birthplace.lat) : Hh;
-          const hx = toScreenX(Hh[0]), hy = toScreenY(Hh[1]);
-          const bx = toScreenX(B[0]), by = toScreenY(B[1]);
-          ctx.lineCap = "round";
-          const seg = (x1: number, y1: number, x2: number, y2: number, dashed: boolean, color: string, prog: number) => {
-            const c = curve(x1, y1, x2, y2);
-            if (c.len < 3 || prog <= 0) return;
-            const approx = c.len * 1.15;
-            ctx.strokeStyle = color;
-            ctx.lineWidth = 1.75;
-            ctx.setLineDash(dashed ? [5, 5] : [approx, approx]);
-            ctx.lineDashOffset = dashed ? 0 : approx * (1 - prog);
-            ctx.globalAlpha = dashed ? prog * 0.95 : 0.95;
-            ctx.beginPath();
-            ctx.moveTo(x1, y1);
-            ctx.quadraticCurveTo(c.cx, c.cy, x2, y2);
-            ctx.stroke();
-            ctx.setLineDash([]);
-            ctx.globalAlpha = 1;
-          };
-          seg(hx, hy, bx, by, true, col, clamp(ease * 2, 0, 1));
-          seg(bx, by, lx, ly, false, pal.labelFg, clamp(ease * 2 - 0.6, 0, 1));
-          // heritage marker: ring in group colour
-          ctx.lineWidth = 2;
-          ctx.strokeStyle = col;
-          ctx.fillStyle = pal.ring;
+        const showPersonLabels = !!focus || (selected?.people.length ?? 0) <= 3;
+        ctx.lineCap = "round";
+        const seg = (x1: number, y1: number, x2: number, y2: number, dashed: boolean, color: string, prog: number) => {
+          const c = curve(x1, y1, x2, y2);
+          if (c.len < 3 || prog <= 0) return;
+          const approx = c.len * 1.15;
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1.75;
+          ctx.setLineDash(dashed ? [5, 5] : [approx, approx]);
+          ctx.lineDashOffset = dashed ? 0 : approx * (1 - prog);
+          ctx.globalAlpha = dashed ? prog * 0.95 : 0.95;
           ctx.beginPath();
-          ctx.arc(hx, hy, 6.5, 0, TAU);
+          ctx.moveTo(x1, y1);
+          ctx.quadraticCurveTo(c.cx, c.cy, x2, y2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.globalAlpha = 1;
+        };
+        const diamonds: [number, number][] = [];
+        for (const { inv, people } of trips) {
+          const L = project(inv.location.lng, inv.location.lat);
+          const lx = toScreenX(L[0]), ly = toScreenY(L[1]);
+          for (const p of people) {
+            const col = pal.groups[p.group];
+            const Hh = project(p.heritage.lng, p.heritage.lat);
+            const B = p.birthplace ? project(p.birthplace.lng, p.birthplace.lat) : Hh;
+            const hx = toScreenX(Hh[0]), hy = toScreenY(Hh[1]);
+            const bx = toScreenX(B[0]), by = toScreenY(B[1]);
+            seg(hx, hy, bx, by, true, col, clamp(ease * 2, 0, 1));
+            seg(bx, by, lx, ly, false, pal.labelFg, clamp(ease * 2 - 0.6, 0, 1));
+            // heritage marker: ring in group colour
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = col;
+            ctx.fillStyle = pal.ring;
+            ctx.beginPath();
+            ctx.arc(hx, hy, 6.5, 0, TAU);
+            ctx.fill();
+            ctx.stroke();
+            ctx.fillStyle = col;
+            ctx.beginPath();
+            ctx.arc(hx, hy, 2.5, 0, TAU);
+            ctx.fill();
+            if (Math.hypot(hx - bx, hy - by) >= 6) {
+              ctx.fillStyle = pal.labelFg;
+              ctx.strokeStyle = pal.ring;
+              ctx.lineWidth = 2;
+              ctx.beginPath();
+              ctx.arc(bx, by, 4, 0, TAU);
+              ctx.stroke();
+              ctx.fill();
+            }
+            if (showPersonLabels) {
+              const who = focus || inv.attribution === "culture" ? null : p.name.split(" ").slice(-1)[0];
+              addLabel(hx, hy, "heritage", p.heritage.place, who, col);
+              if (p.birthplace) addLabel(bx, by, "born", p.birthplace.place, who);
+            }
+          }
+          diamonds.push([lx, ly]);
+          addLabel(lx, ly, "work", inv.location.place, null, undefined, focus ? inv.title : undefined);
+        }
+        // location markers: rounded diamonds
+        for (const [lx, ly] of diamonds) {
+          ctx.save();
+          ctx.translate(lx, ly);
+          ctx.rotate(Math.PI / 4);
+          ctx.fillStyle = pal.labelFg;
+          ctx.strokeStyle = pal.ring;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.roundRect(-5.5, -5.5, 11, 11, 2.5);
           ctx.fill();
           ctx.stroke();
-          ctx.fillStyle = col;
-          ctx.beginPath();
-          ctx.arc(hx, hy, 2.5, 0, TAU);
-          ctx.fill();
-          if (Math.hypot(hx - bx, hy - by) >= 6) {
-            ctx.fillStyle = pal.labelFg;
-            ctx.strokeStyle = pal.ring;
-            ctx.lineWidth = 2;
-            ctx.beginPath();
-            ctx.arc(bx, by, 4, 0, TAU);
-            ctx.stroke();
-            ctx.fill();
-          }
-          if (showPersonLabels) {
-            const who = selected.attribution === "culture" ? null : p.name.split(" ").slice(-1)[0];
-            addLabel(hx, hy, "heritage", p.heritage.place, who, col);
-            if (p.birthplace) addLabel(bx, by, "born", p.birthplace.place, who);
-          }
-        });
-        // location marker: rounded diamond
-        ctx.save();
-        ctx.translate(lx, ly);
-        ctx.rotate(Math.PI / 4);
-        ctx.fillStyle = pal.labelFg;
-        ctx.strokeStyle = pal.ring;
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.roundRect(-5.5, -5.5, 11, 11, 2.5);
-        ctx.fill();
-        ctx.stroke();
-        ctx.restore();
-        addLabel(lx, ly, "work", selected.location.place, null);
+          ctx.restore();
+        }
         if (sp > 0.35) {
           ctx.globalAlpha = clamp((sp - 0.35) / 0.4, 0, 1);
           const join = (r: string[]) => (r.length < 2 ? r[0] : `${r.slice(0, -1).join(", ")} & ${r[r.length - 1]}`);
           // most useful first: where it happened, then heritage, then birthplaces; a label that can't find
-          // free space nearby is dropped (the detail panel lists every place), and small map areas get fewer
+          // free space nearby is dropped (the panel lists every place), and small map areas get fewer
           const rank = (l: Label) => (l.roles.includes("work") ? 0 : l.roles.includes("heritage") ? 1 : 2);
           const { insets } = propsRef.current;
-          const maxLabels = Math.max(3, Math.floor((e.H - insets.top - insets.bottom) / 40));
+          const maxLabels = Math.max(3, Math.floor((e.H - insets.top - insets.bottom) / 52));
           const placed: Rect[] = [];
           const hits = (a: Rect) => placed.some((b) => a.px < b.px + b.w + 4 && b.px < a.px + a.w + 4 && a.py < b.py + b.h + 3 && b.py < a.py + a.h + 3);
+          const short = (t: string, n: number) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
           for (const l of [...labels].sort((a, b) => rank(a) - rank(b))) {
             if (placed.length >= maxLabels) break;
-            const short = (t: string, n: number) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
-            const text = `${l.who ? short(l.who, 18) + " · " : ""}${join(l.roles)} · ${short(l.place.replace(/\s*\(.*?\)/g, ""), 30)}`;
-            for (const dy of [0, 27, -27, 54, -54]) {
-              const r = pillRect(text, l.x, l.y + dy, l.dot);
-              if (hits(r)) continue;
-              pill(text, r, pal, l.dot);
-              placed.push(r);
+            // Maps-style callout: the place in bold, what happened there underneath
+            const roles = l.roles.map((x, i) => {
+              const t = x === "work" ? (inv0Culture ? "where it’s from" : "where it happened") : x;
+              return i ? t : t[0].toUpperCase() + t.slice(1);
+            });
+            const t1 = short(l.place.replace(/\s*\(.*?\)/g, ""), 32);
+            // on a person's page, a work place names the work, or how many happened there
+            const t2 =
+              l.subs.length === 1 ? short(l.subs[0], 34)
+              : l.subs.length > 1 ? `${l.subs.length} works`
+              : `${join(roles)}${l.who ? " · " + short(l.who, 18) : ""}`;
+            for (const dy of [0, 42, -42, 84, -84]) {
+              const rc = callRect(t1, t2, l.x, l.y + dy, l.dot);
+              if (hits(rc)) continue;
+              callout(t1, t2, rc, pal, l.dot);
+              placed.push(rc);
               break;
             }
           }
@@ -558,7 +810,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       }
 
       // hover ring
-      if (e.hover >= 0 && e.alpha[e.hover] > 0.5) {
+      if (e.beadMix < 0.5 && e.hover >= 0 && e.alpha[e.hover] > 0.5) {
         const x = e.sx[e.hover], y = e.sy[e.hover];
         ctx.lineWidth = 2;
         ctx.strokeStyle = pal.labelFg;
@@ -577,7 +829,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
 
     // zoom behaviour
     const zb = d3zoom<HTMLCanvasElement, unknown>()
-      .scaleExtent([1, 60])
+      .scaleExtent([1, MAX_ZOOM])
       .on("zoom", (ev) => {
         e.t = ev.transform;
         kick.current();
@@ -603,26 +855,61 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         }
       return best;
     };
+    const pickBead = (x: number, y: number) => {
+      if (e.beadMix < 0.5) return -1;
+      const r = clamp(2.3 + Math.log2(e.t.k) * 0.62, 2.3, 5.2);
+      let best = -1, bd = Infinity;
+      e.beads.forEach((b, i) => {
+        const d = Math.hypot(b.x + e.t.x - x, b.y + e.t.y - y);
+        const reach = Math.max(beadRadius(b.n, r) + 3, 10);
+        if (d < reach && d < bd) { bd = d; best = i; }
+      });
+      return best;
+    };
     const onMove = (ev: PointerEvent) => {
       if (ev.pointerType === "touch") return;
       const rect = canvas.getBoundingClientRect();
       const x = ev.clientX - rect.left, y = ev.clientY - rect.top;
-      const i = ev.buttons ? -1 : pick(x, y);
-      if (i !== e.hover) {
+      const { dots } = propsRef.current;
+      const bi = ev.buttons ? -1 : pickBead(x, y);
+      const i = ev.buttons || bi >= 0 || e.beadMix >= 0.5 ? -1 : pick(x, y);
+      if (i !== e.hover || bi !== e.hoverBead) {
         e.hover = i;
-        canvas.style.cursor = i >= 0 ? "pointer" : "grab";
+        e.hoverBead = bi;
+        canvas.style.cursor = i >= 0 || bi >= 0 ? "pointer" : "grab";
         kick.current();
       }
-      propsRef.current.onHover(i >= 0 ? propsRef.current.dots[i] : null, x, y);
+      if (bi >= 0) {
+        const b = e.beads[bi];
+        propsRef.current.onHover(b.n > 1 ? { dot: dots[b.ids[0]], group: b.ids.map((j) => dots[j]) } : { dot: dots[b.ids[0]] }, x, y);
+      } else propsRef.current.onHover(i >= 0 ? { dot: dots[i] } : null, x, y);
     };
     const onLeave = () => {
       e.hover = -1;
+      e.hoverBead = -1;
       kick.current();
       propsRef.current.onHover(null, 0, 0);
     };
     const onClick = (ev: MouseEvent) => {
       const rect = canvas.getBoundingClientRect();
-      const i = pick(ev.clientX - rect.left, ev.clientY - rect.top);
+      const x = ev.clientX - rect.left, y = ev.clientY - rect.top;
+      const bi = pickBead(x, y);
+      if (bi >= 0 && e.beads[bi].n > 1) {
+        // a grouped circle: zoom in on it until it splits into its people
+        const b = e.beads[bi];
+        const { insets } = propsRef.current;
+        const k = clamp(Math.max(2.8, e.t.k * 2.5), e.kMin, MAX_ZOOM);
+        const ux = b.x / e.t.k, uy = b.y / e.t.k;
+        const cxs = insets.left + (e.W - insets.left - insets.right) / 2;
+        const cys = insets.top + (e.H - insets.top - insets.bottom) / 2;
+        // keep the circle under the pointer if it's comfortably inside the map area, else bring it to the middle
+        const inside = x > insets.left + 80 && x < e.W - insets.right - 80 && y > insets.top + 60 && y < e.H - insets.bottom - 60;
+        const fx = inside ? x : cxs, fy = inside ? y : cys;
+        selRef.current?.transition().duration(750).ease(easeCubicInOut).call(zoomRef.current!.transform, zoomIdentity.translate(fx - k * ux, fy - k * uy).scale(k));
+        propsRef.current.onHover(null, 0, 0);
+        return;
+      }
+      const i = bi >= 0 ? e.beads[bi].ids[0] : e.beadMix >= 0.5 ? -1 : pick(x, y);
       propsRef.current.onSelect(i >= 0 ? propsRef.current.dots[i] : null);
     };
     canvas.addEventListener("pointermove", onMove);
@@ -652,6 +939,23 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     kick.current();
   }, [props.palette]);
 
+  const flyToPoints = (pts: [number, number][]) => {
+    const sel = selRef.current, zb = zoomRef.current, e = engRef.current;
+    if (!sel || !zb || !e) return;
+    const { insets } = propsRef.current;
+    const us = pts.map(([x, y]) => [e.ox + x * e.s0, e.oy + y * e.s0]);
+    const xs = us.map((p) => p[0]), ys = us.map((p) => p[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const availW = Math.max(200, e.W - insets.left - insets.right - 120);
+    const availH = Math.max(160, e.H - insets.top - insets.bottom - 120);
+    const fit = Math.min(availW / Math.max(1, x1 - x0), availH / Math.max(1, y1 - y0));
+    const k = clamp(fit, Math.min(1, e.kMin), 4.5);
+    const cxs = insets.left + (e.W - insets.left - insets.right) / 2;
+    const cys = insets.top + (e.H - insets.top - insets.bottom) / 2;
+    const t = zoomIdentity.translate(cxs - k * (x0 + x1) / 2, cys - k * (y0 + y1) / 2).scale(k);
+    sel.transition().duration(1200).ease(easeCubicInOut).call(zb.transform, t);
+  };
+
   useImperativeHandle(ref, () => ({
     zoomBy(factor) {
       const sel = selRef.current, zb = zoomRef.current;
@@ -664,25 +968,26 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       sel.transition().duration(900).ease(easeCubicInOut).call(zb.transform, zoomIdentity);
     },
     flyToInnovation(inv) {
-      const sel = selRef.current, zb = zoomRef.current, e = engRef.current;
-      if (!sel || !zb || !e) return;
-      const { project, insets } = propsRef.current;
+      const { project } = propsRef.current;
       const pts: [number, number][] = [project(inv.location.lng, inv.location.lat)];
       for (const p of inv.people) {
         pts.push(project(p.heritage.lng, p.heritage.lat));
         if (p.birthplace) pts.push(project(p.birthplace.lng, p.birthplace.lat));
       }
-      const us = pts.map(([x, y]) => [e.ox + x * e.s0, e.oy + y * e.s0]);
-      const xs = us.map((p) => p[0]), ys = us.map((p) => p[1]);
-      const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-      const availW = Math.max(200, e.W - insets.left - insets.right - 120);
-      const availH = Math.max(160, e.H - insets.top - insets.bottom - 120);
-      const fit = Math.min(availW / Math.max(1, x1 - x0), availH / Math.max(1, y1 - y0));
-      const k = clamp(fit, Math.min(1, e.kMin), 4.5);
-      const cxs = insets.left + (e.W - insets.left - insets.right) / 2;
-      const cys = insets.top + (e.H - insets.top - insets.bottom) / 2;
-      const t = zoomIdentity.translate(cxs - k * (x0 + x1) / 2, cys - k * (y0 + y1) / 2).scale(k);
-      sel.transition().duration(1200).ease(easeCubicInOut).call(zb.transform, t);
+      flyToPoints(pts);
+    },
+    flyToPerson(name, works) {
+      const { project } = propsRef.current;
+      const pts: [number, number][] = [];
+      for (const inv of works) {
+        pts.push(project(inv.location.lng, inv.location.lat));
+        for (const p of inv.people) {
+          if (p.name !== name) continue;
+          pts.push(project(p.heritage.lng, p.heritage.lat));
+          if (p.birthplace) pts.push(project(p.birthplace.lng, p.birthplace.lat));
+        }
+      }
+      if (pts.length) flyToPoints(pts);
     },
   }));
 

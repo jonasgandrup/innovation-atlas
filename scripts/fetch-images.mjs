@@ -1,0 +1,84 @@
+// Looks up the lead image of every linked Wikipedia article (records and people) and writes
+// public/data/images.json: { "Article title": [commonsPath, width, height, credit, licence] }.
+// Only freely licensed Commons files are kept (the API's default for page images), with their
+// author and licence so the app can credit them. Run after `npm run data`; safe to re-run.
+import fs from "node:fs";
+import path from "node:path";
+
+const API = "https://en.wikipedia.org/w/api.php";
+const UA = "InnovationAtlas/1.0 (static site build script)";
+const OUT = path.resolve("public/data/images.json");
+
+const data = JSON.parse(fs.readFileSync(path.resolve("public/data/innovations.json"), "utf8"));
+const titles = new Set();
+for (const inv of data) {
+  if (inv.wiki) titles.add(inv.wiki);
+  for (const p of inv.people) if (p.wiki) titles.add(p.wiki);
+}
+const all = [...titles];
+console.log(`${all.length} articles`);
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(base, params) {
+  const url = `${base}?${new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params })}`;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const res = await fetch(url, { headers: { "User-Agent": UA, "Api-User-Agent": UA } });
+    if (res.ok) return res.json();
+    if (res.status === 429 || res.status >= 500) { await sleep(1500 * 2 ** attempt); continue; }
+    throw new Error(`${res.status} ${url}`);
+  }
+  throw new Error(`gave up: ${url}`);
+}
+
+const chunk = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
+const strip = (html = "") =>
+  html
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+// 1. article → lead image file name
+const fileOf = new Map();
+for (const [n, batch] of chunk(all, 50).entries()) {
+  const j = await get(API, { action: "query", prop: "pageimages", piprop: "name", redirects: "1", titles: batch.join("|") });
+  const back = new Map(batch.map((t) => [t, t]));
+  for (const x of j.query?.normalized ?? []) back.set(x.to, back.get(x.from) ?? x.from);
+  for (const x of j.query?.redirects ?? []) back.set(x.to, back.get(x.from) ?? x.from);
+  for (const p of j.query?.pages ?? []) if (p.pageimage) fileOf.set(back.get(p.title) ?? p.title, p.pageimage);
+  process.stdout.write(`\rpage images ${n + 1}/${Math.ceil(all.length / 50)}`);
+  await sleep(150);
+}
+console.log(`\n${fileOf.size} articles have a free lead image`);
+
+// 2. file → path on Commons, size, author and licence
+const files = [...new Set(fileOf.values())];
+const info = new Map();
+for (const [n, batch] of chunk(files, 50).entries()) {
+  const j = await get(API, { // en.wikipedia serves Commons file info too
+    action: "query", prop: "imageinfo", iiprop: "url|size|extmetadata",
+    iiextmetadatafilter: "Artist|LicenseShortName|Credit", titles: batch.map((f) => `File:${f}`).join("|"),
+  });
+  const back = new Map(batch.map((f) => [`File:${f}`, f]));
+  for (const x of j.query?.normalized ?? []) back.set(x.to, back.get(x.from) ?? x.from);
+  for (const p of j.query?.pages ?? []) {
+    const ii = p.imageinfo?.[0];
+    if (!ii?.url?.includes("/wikipedia/commons/")) continue;
+    const rel = ii.url.split("/wikipedia/commons/")[1].split("?")[0];
+    const m = ii.extmetadata ?? {};
+    let credit = strip(m.Artist?.value) || strip(m.Credit?.value) || "Wikimedia Commons";
+    if (credit.length > 80) credit = credit.slice(0, 79).trimEnd() + "…";
+    info.set(back.get(p.title) ?? p.title.replace(/^File:/, ""), [rel, ii.width, ii.height, credit, strip(m.LicenseShortName?.value) || ""]);
+  }
+  process.stdout.write(`\rimage info ${n + 1}/${Math.ceil(files.length / 50)}`);
+  await sleep(150);
+}
+
+const out = {};
+for (const t of [...fileOf.keys()].sort()) {
+  const i = info.get(fileOf.get(t));
+  // pictures a browser can show (no video, scans or TIFF), big enough to fill a card
+  if (i && /\.(jpe?g|png|svg|gif|webp)$/i.test(i[0]) && i[1] >= 120 && i[2] >= 90) out[t] = i;
+}
+fs.writeFileSync(OUT, JSON.stringify(out));
+console.log(`\n${Object.keys(out).length} images → ${path.relative(process.cwd(), OUT)} (${(fs.statSync(OUT).size / 1024).toFixed(0)} KB)`);

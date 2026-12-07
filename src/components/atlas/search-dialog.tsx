@@ -1,42 +1,74 @@
 "use client";
 import { useMemo, useState } from "react";
 import { Dialog as DialogPrimitive } from "radix-ui";
-import type { Innovation } from "@/lib/types";
-import { Award } from "lucide-react";
+import type { Innovation, Person } from "@/lib/types";
+import type { AtlasData } from "@/lib/data";
+import type { Images } from "@/lib/images";
+import { Award, ChevronRight } from "lucide-react";
 import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { fmtYearShort } from "@/lib/utils";
+import { fmtYearShort, lifespan } from "@/lib/utils";
+import { Portrait } from "./media";
 
 const yearCell = fmtYearShort;
 
+type PersonHit = { person: Person; works: Innovation[]; s: number };
+
+const norm = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
 export function SearchDialog({
-  open, onOpenChange, innovations, onSelect,
+  open, onOpenChange, data, images, onSelect, onPerson,
 }: {
   open: boolean;
   onOpenChange: (o: boolean) => void;
-  innovations: Innovation[];
+  data: AtlasData;
+  images: Images | null;
   onSelect: (id: string) => void;
+  onPerson: (name: string) => void;
 }) {
+  const innovations = data.innovations;
   const [q, setQ] = useState("");
   const index = useMemo(
     () =>
       innovations.map((inv) => ({
         inv,
-        hay: [inv.title, inv.category, inv.location.place, inv.location.country, ...inv.people.flatMap((p) => [p.name, p.ethnicity, p.heritage.country, p.heritage.place, p.birthplace?.place ?? "", p.birthplace?.country ?? ""]), ...(inv.awards ?? []).flatMap((a) => [PRIZE_BY_ID[a.prize]?.label ?? "", `prize ${a.year}`])]
-          .join(" ")
-          .toLowerCase(),
+        hay: norm([inv.title, inv.category, inv.location.place, inv.location.country, ...inv.people.flatMap((p) => [p.name, p.ethnicity, p.heritage.country, p.heritage.place, p.birthplace?.place ?? "", p.birthplace?.country ?? ""]), ...(inv.awards ?? []).flatMap((a) => [PRIZE_BY_ID[a.prize]?.label ?? "", `prize ${a.year}`])]
+          .join(" ")),
       })),
     [innovations],
   );
+  // named people (not cultures), searched by name, as Spotlight puts a contact above documents
+  const people = useMemo(
+    () =>
+      [...data.byPerson].map(([name, works]) => ({
+        person: works[0].people.find((p) => p.name === name)!,
+        works,
+        words: norm(name).split(/[\s\-.]+/).filter(Boolean),
+        hay: norm(name),
+      })),
+    [data],
+  );
+  const peopleHits = useMemo(() => {
+    const terms = norm(q).trim().split(/\s+/).filter(Boolean);
+    if (!terms.length) return [] as PersonHit[];
+    const out: PersonHit[] = [];
+    for (const p of people) {
+      if (!terms.every((t) => p.hay.includes(t))) continue;
+      const wordStarts = terms.filter((t) => p.words.some((w) => w.startsWith(t))).length;
+      const s = (p.hay.startsWith(terms.join(" ")) ? 3 : 0) + (wordStarts === terms.length ? 2 : 0);
+      out.push({ person: p.person, works: p.works, s });
+    }
+    return out.sort((a, b) => b.s - a.s || b.works.length - a.works.length || a.person.name.localeCompare(b.person.name)).slice(0, 8);
+  }, [q, people]);
   const results = useMemo(() => {
-    const terms = q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const terms = norm(q).trim().split(/\s+/).filter(Boolean);
     if (!terms.length) return index.slice(-40).reverse().map((r) => r.inv);
     const scored: { inv: Innovation; s: number }[] = [];
     for (const r of index) {
       if (!terms.every((t) => r.hay.includes(t))) continue;
-      const title = r.inv.title.toLowerCase();
-      const s = (title.startsWith(terms[0]) ? 3 : 0) + (title.includes(terms.join(" ")) ? 2 : 0) + (r.inv.people.some((p) => p.name.toLowerCase().includes(terms.join(" "))) ? 2 : 0);
+      const title = norm(r.inv.title);
+      const s = (title.startsWith(terms[0]) ? 3 : 0) + (title.includes(terms.join(" ")) ? 2 : 0) + (r.inv.people.some((p) => norm(p.name).includes(terms.join(" "))) ? 2 : 0);
       scored.push({ inv: r.inv, s });
     }
     return scored.sort((a, b) => b.s - a.s || a.inv.year - b.inv.year).slice(0, 80).map((r) => r.inv);
@@ -45,40 +77,90 @@ export function SearchDialog({
   return (
     <Dialog open={open} onOpenChange={(o) => { onOpenChange(o); if (!o) setQ(""); }}>
       <DialogContent showClose={false} className="top-[12vh] max-w-xl translate-y-0 overflow-hidden p-0">
-        <DialogTitle className="sr-only">Search innovations</DialogTitle>
+        <DialogTitle className="sr-only">Search innovations and people</DialogTitle>
         <DialogPrimitive.Description className="sr-only">Search by innovation, person, ethnicity or place</DialogPrimitive.Description>
         <Command shouldFilter={false} loop>
-          <CommandInput value={q} onValueChange={setQ} placeholder="Search inventions, people, heritage, places, prizes…" autoFocus />
+          <CommandInput value={q} onValueChange={setQ} placeholder="Search innovations, people, heritage, places, prizes…" autoFocus />
           <CommandList>
             <CommandEmpty>No matches for “{q}”.</CommandEmpty>
-            <CommandGroup heading={q ? (results.length === 80 ? "80+ results" : results.length === 1 ? "1 result" : `${results.length} results`) : "Most recent"}>
-              {results.map((inv) => {
-                const Icon = CATEGORY_BY_ID[inv.category]?.icon;
-                return (
-                  <CommandItem key={inv.id} value={inv.id} onSelect={() => onSelect(inv.id)}>
-                    <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-[var(--fill)]">{Icon && <Icon className="size-4 text-muted-foreground" />}</span>
-                    <span className="min-w-0 flex-1">
-                      <span className="flex items-center gap-1.5 truncate font-medium">
-                        <span className="truncate">{inv.title}</span>
-                        {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
-                      </span>
-                      <span className="flex items-center gap-1.5 truncate text-[13px] text-muted-foreground">
-                        <span className="flex shrink-0 -space-x-0.5">
-                          {inv.people.slice(0, 3).map((p, i) => (
-                            <span key={i} className="size-2 rounded-full" style={{ background: `var(--g-${p.group})` }} />
-                          ))}
+            {(() => {
+              // the top hit is a person when their name is what was typed, else the best-matching innovation
+              const topPerson = peopleHits[0] && peopleHits[0].s >= 2 ? peopleHits[0] : null;
+              const topInv = !topPerson && q && results[0] ? results[0] : null;
+              const restPeople = peopleHits.filter((p) => p !== topPerson).slice(0, 5);
+              const restInv = results.filter((r) => r !== topInv);
+              return (
+                <>
+                  {topPerson && (
+                    <CommandGroup heading="Top hit">
+                      <CommandItem value={`p:${topPerson.person.name}`} onSelect={() => onPerson(topPerson.person.name)} className="py-3">
+                        <Portrait entry={topPerson.person.wiki ? images?.[topPerson.person.wiki] : undefined} name={topPerson.person.name} group={topPerson.person.group} size={48} />
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate text-[16px] font-semibold">{topPerson.person.name}</span>
+                          <span className="block truncate text-[13px] text-muted-foreground">
+                            Person · {[topPerson.person.ethnicity, lifespan(topPerson.person), `${topPerson.works.length} ${topPerson.works.length === 1 ? "innovation" : "innovations"}`].filter(Boolean).join(" · ")}
+                          </span>
                         </span>
-                        <span className="truncate">{inv.people.map((p) => p.name).join(", ")} · {inv.people.map((p) => p.ethnicity).filter((v, i, a) => a.indexOf(v) === i).join(", ")}</span>
-                      </span>
-                    </span>
-                    <span className="shrink-0 text-[13px] text-muted-foreground tabular">{yearCell(inv.year)}</span>
-                  </CommandItem>
-                );
-              })}
-            </CommandGroup>
+                        <ChevronRight className="size-4 text-muted-foreground" />
+                      </CommandItem>
+                    </CommandGroup>
+                  )}
+                  {topInv && (
+                    <CommandGroup heading="Top hit">
+                      <InvRow inv={topInv} onSelect={onSelect} />
+                    </CommandGroup>
+                  )}
+                  {restPeople.length > 0 && (
+                    <CommandGroup heading="People">
+                      {restPeople.map(({ person: p, works }) => (
+                        <CommandItem key={p.name} value={`p:${p.name}`} onSelect={() => onPerson(p.name)}>
+                          <Portrait entry={p.wiki ? images?.[p.wiki] : undefined} name={p.name} group={p.group} size={32} />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate font-medium">{p.name}</span>
+                            <span className="block truncate text-[13px] text-muted-foreground">{[p.ethnicity, lifespan(p)].filter(Boolean).join(" · ")}</span>
+                          </span>
+                          <span className="shrink-0 text-[13px] text-muted-foreground tabular">{works.length}</span>
+                        </CommandItem>
+                      ))}
+                    </CommandGroup>
+                  )}
+                  {restInv.length > 0 && (
+                    <CommandGroup heading={q ? "Innovations" : "Most recent"}>
+                      {restInv.map((inv) => (
+                        <InvRow key={inv.id} inv={inv} onSelect={onSelect} />
+                      ))}
+                    </CommandGroup>
+                  )}
+                </>
+              );
+            })()}
           </CommandList>
         </Command>
       </DialogContent>
     </Dialog>
+  );
+}
+
+function InvRow({ inv, onSelect }: { inv: Innovation; onSelect: (id: string) => void }) {
+  const Icon = CATEGORY_BY_ID[inv.category]?.icon;
+  return (
+    <CommandItem value={`i:${inv.id}`} onSelect={() => onSelect(inv.id)}>
+      <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-[var(--fill)]">{Icon && <Icon className="size-4 text-muted-foreground" />}</span>
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-1.5 truncate font-medium">
+          <span className="truncate">{inv.title}</span>
+          {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+        </span>
+        <span className="flex items-center gap-1.5 truncate text-[13px] text-muted-foreground">
+          <span className="flex shrink-0 -space-x-0.5">
+            {inv.people.slice(0, 3).map((p, i) => (
+              <span key={i} className="size-2 rounded-full" style={{ background: `var(--g-${p.group})` }} />
+            ))}
+          </span>
+          <span className="truncate">{inv.people.map((p) => p.name).join(", ")} · {inv.people.map((p) => p.ethnicity).filter((v, i, a) => a.indexOf(v) === i).join(", ")}</span>
+        </span>
+      </span>
+      <span className="shrink-0 text-[13px] text-muted-foreground tabular">{yearCell(inv.year)}</span>
+    </CommandItem>
   );
 }

@@ -8,17 +8,28 @@ Each dot is one person (or culture) credited with an innovation. It is coloured 
 - **Birthplace**: where they were born.
 - **Where it happened**: the city, lab or workshop where the work was done.
 
-Switching views animates every dot to its new position. Click a dot to see the innovation, the people behind it,
-their ethnicity, and an arc that traces heritage → birthplace → work.
+Switching views animates every dot to its new position. Zoomed out, nearby dots merge into rings that show the mix of
+heritage groups and how many people they hold; zoom in (or click one) and they split apart. Click a dot to see the
+innovation, its picture, the people behind it, their ethnicity, and an arc that traces heritage → birthplace → work.
 
 Also:
-- **Timeline** from 3.3 million years ago (deep time compressed), with era presets and a play button.
+- **Timeline** from 3.3 million years ago (deep time compressed), with era presets. **Play** sweeps a window through
+  history, with each new innovation pulsing on the map and a caption card naming one from that moment.
+- **People**: search finds people as well as innovations. A person's page shows their portrait, their journey on the
+  map, their work in the atlas and who they worked with.
+- **Pictures**: lead images and portraits from the Wikipedia articles, credited to their authors on Wikimedia Commons
+  (`npm run images` refreshes `public/data/images.json`).
+- **iPhone**: one sheet at the bottom, as in Maps, that you drag between three heights (search and timeline, filters,
+  full list). Innovations and people open in the same sheet.
+- **Sidebar** can be hidden (`⌃⌘S`); the map refits beside it.
 - **Prizes**: medals on prize-winning work and laureates, and a filter for Nobel, Turing, Fields and Abel.
 - **Insights**: who was credited in each era, who worked away from their heritage country, where the work happened,
   the longest journeys and prize winners by heritage. All charts follow the current filters.
 - **Women** filter (women are listed by name in `data/people/women.json`), with their share per era in Insights.
 - **Shareable links**: the URL hash holds the view, filters, time range and open innovation
-  (`#v=birthplace&t=1900,1950&f=physics&p=nobel&w=1&i=transistor`); the link button copies it.
+  (`#v=birthplace&t=1900,1950&f=physics&p=nobel&w=1&i=transistor`, `#n=Marie%20Curie` for a person); the link button
+  copies it, and the browser's Back button closes what you opened. Each innovation also has its own page, `/i/<id>`,
+  that gives link previews its title, summary and picture and then opens it on the map.
 - **Welcome tour** on the first visit (reopen it from About).
 - **Surprise me** opens a random innovation; each person card links to their other work in the atlas.
 - **Sources**: records and people link to the English Wikipedia articles they were checked against, and people's
@@ -40,7 +51,8 @@ The site is a static export (`output: "export"`), so any static host works.
 
 - **Vercel**: import the GitHub repository at vercel.com/new. The defaults are right: framework Next.js,
   build command `npm run build`, nothing else to configure. Every push to the production branch redeploys.
-- **Anywhere else**: `npm run build` writes the site to `out/`; upload that folder.
+- **Anywhere else**: `npm run build` writes the site to `out/`; upload that folder. Set `SITE_URL` (for example
+  `SITE_URL=https://atlas.example.com npm run build`) so link previews point to absolute URLs; on Vercel this is automatic.
 
 ## Data pipeline
 
@@ -48,6 +60,7 @@ The site is a static export (`output: "export"`), so any static host works.
 | --- | --- | --- |
 | Base map: Equal Earth projection, dotted land grid, borders | `npm run geo` | `public/data/geo.json` |
 | Merge research files, assign heritage colour groups, drop duplicates | `npm run data` | `public/data/innovations.json` |
+| Lead images and portraits from Wikipedia, with author and licence | `npm run images` | `public/data/images.json` |
 | Static build plus a self-contained folder that works from any sub-path | `npm run artifact` | `out/`, `artifact/` |
 
 Research records live in `data/raw/*.json`, one array per file. Prize tags for records that already exist live in
@@ -97,5 +110,5 @@ fix a record in `data/raw`, or add a correction entry.
 
 ## Keyboard
 
-`⌘K` or `/` search · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `?` about · `←` `→` previous or next · `Esc` close ·
+`⌘K` or `/` search · `⌃⌘S` sidebar · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `?` about · `←` `→` previous or next · `Esc` close ·
 ⌥-click a legend row to show only that group.

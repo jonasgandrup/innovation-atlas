@@ -4,7 +4,7 @@ import { MAX_YEAR, MIN_YEAR } from "./timescale";
 
 /**
  * The view lives in the URL hash so any view can be shared or bookmarked:
- * #v=birthplace&t=1900,1950&f=physics,chemistry&g=nw-europe,e-asia&p=nobel&w=1&i=transistor
+ * #v=birthplace&t=1900,1950&f=physics,chemistry&g=nw-europe,e-asia&p=nobel&w=1&i=transistor&n=John%20Bardeen
  * Defaults are left out, so the plain page has no hash. A bare #id (older links) selects that innovation.
  */
 export type ViewState = {
@@ -15,6 +15,8 @@ export type ViewState = {
   award: AwardFilterId;
   women: boolean;
   id: string | null;
+  /** A person whose page is open. */
+  person: string | null;
 };
 
 const ALL_CATS = CATEGORIES.map((c) => c.id as CategoryId);
@@ -29,6 +31,7 @@ export function encodeState(s: ViewState) {
   if (s.award !== "all") q.push(`p=${s.award}`);
   if (s.women) q.push("w=1");
   if (s.id) q.push(`i=${encodeURIComponent(s.id)}`);
+  if (s.person) q.push(`n=${encodeURIComponent(s.person)}`);
   return q.join("&");
 }
 
@@ -54,6 +57,7 @@ export function decodeHash(hash: string): Partial<ViewState> {
     } else if (k === "p" && AWARD_FILTERS.some((a) => a.id === v)) out.award = v as AwardFilterId;
     else if (k === "w") out.women = v === "1";
     else if (k === "i" && v) out.id = v;
+    else if (k === "n" && v) out.person = v;
   }
   return out;
 }

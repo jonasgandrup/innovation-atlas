@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#1c2230"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- eight heritage colours, gathered like the grouped circles on the map -->
+  <circle cx="25" cy="24" r="9" fill="#338ced"/>
+  <circle cx="40" cy="22" r="6" fill="#e76624"/>
+  <circle cx="45" cy="34" r="5" fill="#9887ef"/>
+  <circle cx="35" cy="43" r="6" fill="#d28e05"/>
+  <circle cx="21" cy="40" r="5.5" fill="#00a888"/>
+  <circle cx="50" cy="46" r="3.5" fill="#e24d8b"/>
+  <circle cx="26" cy="52" r="3.5" fill="#eb6263"/>
+  <circle cx="12" cy="31" r="3" fill="#0aac23"/>
+</svg>

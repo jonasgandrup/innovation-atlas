@@ -15,10 +15,13 @@ const rel = (s) =>
     .replaceAll("'/_next/", "'./assets/")
     .replaceAll("(/_next/", "(./assets/")
     .replaceAll('\\"/_next/', '\\"./assets/')
-    .replaceAll('"/favicon.ico', '"./favicon.ico');
+    .replaceAll('"/icon.svg', '"./icon.svg')
+    .replaceAll('"/apple-touch-icon.png', '"./apple-touch-icon.png')
+    .replaceAll('"/manifest.webmanifest', '"./manifest.webmanifest');
 
 let html = fs.readFileSync(path.join(OUT, "index.html"), "utf8");
-html = rel(html);
+// the /i/<id> share pages aren't copied, so the app shares plain links instead
+html = rel(html).replace('<meta name="atlas:pages" content="1"/>', '<meta name="atlas:pages" content="0"/>');
 fs.writeFileSync(path.join(DEST, "index.html"), html);
 
 const copyDir = (src, dst, transform) => {
@@ -32,7 +35,7 @@ const copyDir = (src, dst, transform) => {
   }
 };
 copyDir(path.join(OUT, "_next/static"), path.join(DEST, "assets/static"), rel);
-fs.copyFileSync(path.join(OUT, "favicon.ico"), path.join(DEST, "favicon.ico"));
+for (const f of ["icon.svg", "apple-touch-icon.png", "manifest.webmanifest"]) fs.copyFileSync(path.join(OUT, f), path.join(DEST, f));
 copyDir(path.join(OUT, "data"), path.join(DEST, "data"));
 
 const files = [];
