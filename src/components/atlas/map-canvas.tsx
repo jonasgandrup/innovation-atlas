@@ -981,7 +981,9 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const sel = selRef.current, zb = zoomRef.current, e = engRef.current;
     if (!sel || !zb || !e) return;
     const { insets } = propsRef.current;
-    const us = pts.map(([x, y]) => [e.ox + x * e.s0, e.oy + y * e.s0]);
+    // a refit under way (the sidebar just hid or showed) moves the world: aim for where it ends up
+    const [s0, ox, oy] = e.fitTo ?? [e.s0, e.ox, e.oy];
+    const us = pts.map(([x, y]) => [ox + x * s0, oy + y * s0]);
     const xs = us.map((p) => p[0]), ys = us.map((p) => p[1]);
     const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
     const availW = Math.max(200, e.W - insets.left - insets.right - 120);
