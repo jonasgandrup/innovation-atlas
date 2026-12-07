@@ -47,6 +47,39 @@ export function BackButton({ back, className }: { back: NonNullable<Back>; class
   );
 }
 
+/**
+ * A card's top bar on larger screens: it floats over the picture, then turns into a title bar once the title has
+ * scrolled away, as in iOS. On iPhone it's the sheet's grab area.
+ */
+export function CardBar({ back, title, compact, isMobile, children }: { back: Back; title: string; compact: boolean; isMobile: boolean; children: React.ReactNode }) {
+  return (
+    <div
+      className={cn(
+        "flex items-center gap-2",
+        isMobile ? "px-4 pb-1" : "absolute inset-x-0 top-0 z-10 px-4 pt-3 pb-2.5 transition-[background-color,box-shadow] duration-200",
+        !isMobile && compact && "bg-background/90 shadow-[0_0.5px_0_var(--hairline)] backdrop-blur-xl",
+      )}
+      data-sheet-handle
+    >
+      {back && <BackButton back={back} className="max-w-[45%] shrink-0" />}
+      <div aria-hidden className={cn("min-w-0 flex-1 truncate text-center text-[15px] font-semibold transition-opacity duration-200", !isMobile && compact ? "opacity-100" : "opacity-0")}>
+        {title}
+      </div>
+      <div className="flex shrink-0 items-center gap-1.5">{children}</div>
+    </div>
+  );
+}
+
+/** Whether a card has scrolled past `at` pixels, and the scroll handler that tracks it. */
+export function useCollapse(at: number) {
+  const [compact, setCompact] = useState(false);
+  const onScroll = (e: React.UIEvent<HTMLElement>) => {
+    const c = e.currentTarget.scrollTop > at;
+    if (c !== compact) setCompact(c);
+  };
+  return [compact, onScroll] as const;
+}
+
 const SHOW = 8;
 
 /** A place, as a place card in Maps: its picture, what happened here, who came here and from where, who was born here. */
@@ -98,17 +131,15 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
   const total = [...info.perGroup.values()].reduce((a, b) => a + b, 0);
   const groups = GROUPS.filter((g) => info.perGroup.get(g.id as GroupId)).sort((a, b) => (info.perGroup.get(b.id as GroupId) ?? 0) - (info.perGroup.get(a.id as GroupId) ?? 0));
   const maxBin = Math.max(1, ...info.bins);
+  const [compact, onScroll] = useCollapse(photo ? 250 : 90);
 
   const header = (
-    <div className={cn("flex items-center justify-between gap-2", isMobile ? "px-4 pb-1" : "absolute inset-x-0 top-0 z-10 px-4 pt-3")} data-sheet-handle>
-      {back ? <BackButton back={back} /> : <span />}
-      <div className="flex items-center gap-1.5">
-        <SharePopover getUrl={shareUrl} title={place.name} label={`Share ${place.name}`} note="Opens the atlas on this place." variant="glass" size="icon-sm" />
-        <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
-          <X className="size-4" />
-        </Button>
-      </div>
-    </div>
+    <CardBar back={back} title={place.name} compact={compact} isMobile={isMobile}>
+      <SharePopover getUrl={shareUrl} title={place.name} label={`Share ${place.name}`} note="Opens the atlas on this place." variant="glass" size="icon-sm" />
+      <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
+        <X className="size-4" />
+      </Button>
+    </CardBar>
   );
 
   const title = (
@@ -128,7 +159,7 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
   return (
     <div className={cn("relative", !isMobile && "flex min-h-0 flex-1 flex-col", embedded && "mt-5")}>
       {!embedded && header}
-      <div className={cn(!isMobile && "thin-scroll flex-1 overflow-y-auto overscroll-contain pb-6")}>
+      <div onScroll={isMobile ? undefined : onScroll} className={cn(!isMobile && "thin-scroll flex-1 overflow-y-auto overscroll-contain pb-6")}>
         {photo ? (
           <div className={cn("relative overflow-hidden bg-[var(--fill)]", isMobile ? "mx-4 mt-1 h-[230px] rounded-3xl" : "h-[300px]")}>
             {/* eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export */}

@@ -23,7 +23,10 @@ Also:
   (Bell Labs)", "Bell Labs, Murray Hill") are grouped automatically, by distance and name, in `src/lib/places.ts`.
 - **Tours**: short, hand-written guided stories through the atlas (`src/lib/tours.ts`), such as *From spark to
   silicon* or *The House of Wisdom*. Each stop flies the map there and opens its card; `#tour=to-space&stop=5` links
-  to a stop. Cards opened from other cards stack, with a back button, as in iOS.
+  to a stop. Press Play (or Space) and the tour moves on by itself, each stop's segment filling up as in Stories; on
+  iPhone, swipe sideways between stops. Cards opened from other cards stack, with a back button, as in iOS.
+- **This year in history**: work from exactly 25, 50, 100, 150 … years ago, on the iPhone home sheet and in search
+  before you type (`src/lib/anniversaries.ts`).
 - **Pictures**: lead images and portraits from the Wikipedia articles, credited to their authors on Wikimedia Commons
   (`npm run images` refreshes `public/data/images.json`, and matches places to their articles in
   `public/data/places.json`).
@@ -36,8 +39,9 @@ Also:
 - **Women** filter (women are listed by name in `data/people/women.json`), with their share per era in Insights.
 - **Shareable links**: the URL hash holds the view, filters, time range and open innovation
   (`#v=birthplace&t=1900,1950&f=physics&p=nobel&w=1&i=transistor`, `#n=Marie%20Curie` for a person); the link button
-  copies it, and the browser's Back button closes what you opened. Each innovation also has its own page, `/i/<id>`,
-  that gives link previews its title, summary and picture and then opens it on the map.
+  copies it, and the browser's Back button closes what you opened. Each innovation, place and tour also has its own
+  page (`/i/<id>`, `/at/<place>`, `/tour/<id>`) that gives link previews its title, summary and picture and then opens
+  it on the map. Places get one where work happened; a birthplace alone is shared as a plain link.
 - **Welcome tour** on the first visit (reopen it from About).
 - **Surprise me** opens a random innovation; each person card links to their other work in the atlas.
 - **Sources**: records and people link to the English Wikipedia articles they were checked against, and people's
@@ -118,5 +122,5 @@ fix a record in `data/raw`, or add a correction entry.
 
 ## Keyboard
 
-`⌘K` or `/` search · `⌃⌘S` sidebar · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `T` tours · `?` about · `←` `→` previous or next (or the previous or next tour stop) · `Esc` close ·
+`⌘K` or `/` search · `⌃⌘S` sidebar · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `T` tours · `Space` play or pause a tour · `?` about · `←` `→` previous or next (or the previous or next tour stop) · `Esc` close ·
 ⌥-click a legend row to show only that group.

@@ -9,7 +9,7 @@ import { cn, fmtInt, fmtYearShort, lifespan, personAwards, placeLine, wikiUrl } 
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { Portrait } from "./media";
-import { BackButton, type Back } from "./place-panel";
+import { CardBar, useCollapse, type Back } from "./place-panel";
 import { PlaceName } from "./detail-panel";
 
 export type PersonProps = {
@@ -48,6 +48,9 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
     return { prizes, places: [...places.values()].sort((a, b) => b.n - a.n), coworkers: [...coworkers.values()].sort((a, b) => b.n - a.n || a.p.name.localeCompare(b.p.name)) };
   }, [works, name]);
 
+  const pic = person?.wiki ? images?.[person.wiki] : undefined;
+  const [compact, onScroll] = useCollapse(pic && isPhoto(pic) ? 290 : 90);
+
   if (!person) return null;
   const g = GROUP_BY_ID[person.group];
   const portrait = person.wiki ? images?.[person.wiki] : undefined;
@@ -56,15 +59,12 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
   const heritage = placeLine(person.heritage);
 
   const header = (
-    <div className={cn("flex items-center justify-between gap-2", isMobile ? "px-4 pb-1" : "absolute inset-x-0 top-0 z-10 px-4 pt-3")} data-sheet-handle>
-      {back ? <BackButton back={back} /> : <span />}
-      <div className="flex items-center gap-1.5">
-        <SharePopover getUrl={shareUrl} title={person.name} label={`Share ${person.name}`} note="Opens the atlas on this person." variant="glass" size="icon-sm" />
-        <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
-          <X className="size-4" />
-        </Button>
-      </div>
-    </div>
+    <CardBar back={back} title={person.name} compact={compact} isMobile={isMobile}>
+      <SharePopover getUrl={shareUrl} title={person.name} label={`Share ${person.name}`} note="Opens the atlas on this person." variant="glass" size="icon-sm" />
+      <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
+        <X className="size-4" />
+      </Button>
+    </CardBar>
   );
 
   const titleBlock = (
@@ -86,7 +86,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
   return (
     <div className={cn("relative", !isMobile && "flex min-h-0 flex-1 flex-col")}>
       {header}
-      <div className={cn(!isMobile && "thin-scroll flex-1 overflow-y-auto overscroll-contain pb-6")}>
+      <div onScroll={isMobile ? undefined : onScroll} className={cn(!isMobile && "thin-scroll flex-1 overflow-y-auto overscroll-contain pb-6")}>
         {photo ? (
           <div className={cn("relative overflow-hidden bg-[var(--fill)]", isMobile ? "mx-4 mt-1 h-[300px] rounded-3xl" : "h-[340px]")}>
             {/* eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export */}

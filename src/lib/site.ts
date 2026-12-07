@@ -2,19 +2,22 @@ import fs from "node:fs";
 import path from "node:path";
 import type { GeoData, Innovation } from "./types";
 import type { Images } from "./image-url";
+import { buildPlaces, type PlaceIndex } from "./places";
 
 /**
- * Build-time helpers for the pages that are not the app itself: the per-innovation share pages and
+ * Build-time helpers for the pages that are not the app itself: the share pages (per innovation, place and tour) and
  * the generated preview image. They read the same JSON the app loads.
  */
 const read = <T,>(f: string): T => JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data", f), "utf8"));
 
-let cache: { innovations: Innovation[]; images: Images; geo: GeoData } | null = null;
+let cache: { innovations: Innovation[]; images: Images; geo: GeoData; places: PlaceIndex; placeWiki: Record<string, string> } | null = null;
 export function siteData() {
   if (!cache) {
-    let images: Images = {};
+    let images: Images = {}, placeWiki: Record<string, string> = {};
     try { images = read<Images>("images.json"); } catch {}
-    cache = { innovations: read<Innovation[]>("innovations.json"), images, geo: read<GeoData>("geo.json") };
+    try { placeWiki = read<Record<string, string>>("places.json"); } catch {}
+    const innovations = read<Innovation[]>("innovations.json");
+    cache = { innovations, images, geo: read<GeoData>("geo.json"), places: buildPlaces(innovations), placeWiki };
   }
   return cache;
 }

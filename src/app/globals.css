@@ -191,6 +191,18 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  /* a tour stop's timer is a progress bar, not decoration: it keeps its time */
+  .tour-fill { animation-duration: var(--tour-dur) !important; }
+}
+
+/* a playing tour's current stop, filling up as in Stories */
+@keyframes tour-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.tour-fill {
+  transform-origin: left;
+  animation: tour-fill var(--tour-dur) linear both;
 }
 
 @media (forced-colors: active) {

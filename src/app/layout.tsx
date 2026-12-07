@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Innovation Atlas: a world map of inventions, coloured by the heritage of the people behind them" }],
   },
   twitter: { card: "summary_large_image", title: "Innovation Atlas", description: SITE_DESCRIPTION, images: ["/og.png"] },
-  // tells the app that /i/<id> share pages exist; package-artifact turns this off for the single-page build
+  // tells the app that share pages (/i/<id>, /at/<place>, /tour/<id>) exist; package-artifact turns this off for the single-page build
   other: { "atlas:pages": "1" },
 };
 

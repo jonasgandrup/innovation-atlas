@@ -1,5 +1,6 @@
 "use client";
-import { ArrowLeft, ArrowRight, Check, Route, X } from "lucide-react";
+import { useRef, useState } from "react";
+import { ArrowLeft, ArrowRight, Check, Pause, Play, Route, X } from "lucide-react";
 import { motion } from "motion/react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { AtlasData } from "@/lib/data";
@@ -8,6 +9,7 @@ import { TOURS, type Tour, type TourStop } from "@/lib/tours";
 import { cn, fmtYearShort, placeLine } from "@/lib/utils";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { SharePopover } from "./share-popover";
 
 /** A tour's stops that exist in the data (a renamed record just drops out). */
 export function stopsOf(tour: Tour, data: AtlasData): TourStop[] {
@@ -56,7 +58,7 @@ function TourTile({ tour, data, images, onStart, className, compact }: { tour: T
           {n} stops{compact ? "" : ` · ${spanOf(tour, data)}`}
         </span>
         <span className={cn("mt-0.5 block font-display leading-[1.1] font-bold tracking-[-0.02em] [text-wrap:balance]", compact ? "text-[16px]" : "mt-1 text-[21px]")}>{tour.title}</span>
-        {!compact && <span className="mt-1.5 line-clamp-2 block text-[13px] leading-snug text-white/80">{tour.blurb}</span>}
+        {!compact && <span className="mt-1.5 line-clamp-2 text-[13px] leading-snug text-white/80">{tour.blurb}</span>}
       </span>
     </button>
   );
@@ -100,8 +102,17 @@ export function ToursCarousel({ data, images, onStart, onAll }: { data: AtlasDat
   );
 }
 
-/** Progress through a tour, one segment per stop, as in Stories; tap one to jump there. */
-function Segments({ n, at, onGo, dark }: { n: number; at: number; onGo: (i: number) => void; dark?: boolean }) {
+/** How long a stop stays up when the tour plays by itself: long enough to read it, and watch the map arrive. */
+function stopSeconds(stop: TourStop) {
+  const words = stop.text.split(/\s+/).length;
+  return Math.min(18, Math.max(9, 5 + words * 0.28));
+}
+
+/**
+ * Progress through a tour, one segment per stop, as in Stories; tap one to jump there. While the tour plays by
+ * itself, the current segment fills up, and moves on when it's full.
+ */
+function Segments({ n, at, onGo, auto, running, seconds, onDone }: { n: number; at: number; onGo: (i: number) => void; auto: boolean; running: boolean; seconds: number; onDone: () => void }) {
   return (
     <div className="flex gap-1" role="tablist" aria-label="Stops">
       {Array.from({ length: n }, (_, i) => (
@@ -113,12 +124,16 @@ function Segments({ n, at, onGo, dark }: { n: number; at: number; onGo: (i: numb
           onClick={() => onGo(i)}
           className="group flex h-4 flex-1 items-center outline-none"
         >
-          <span
-            className={cn(
-              "h-[3px] w-full rounded-full transition-colors group-focus-visible:ring-2 group-focus-visible:ring-ring/60",
-              i <= at ? "bg-[var(--accent)]" : dark ? "bg-white/25" : "bg-[var(--fill-strong)]",
+          <span className="relative h-[3px] w-full overflow-hidden rounded-full bg-[var(--fill-strong)] group-focus-visible:ring-2 group-focus-visible:ring-ring/60">
+            {(i < at || (i === at && !auto)) && <span className="absolute inset-0 bg-[var(--accent)]" />}
+            {i === at && auto && (
+              <span
+                className="tour-fill absolute inset-0 bg-[var(--accent)]"
+                style={{ "--tour-dur": `${seconds}s`, animationPlayState: running ? "running" : "paused" } as React.CSSProperties}
+                onAnimationEnd={onDone}
+              />
             )}
-          />
+          </span>
         </button>
       ))}
     </div>
@@ -132,14 +147,24 @@ type StopProps = {
   data: AtlasData;
   onGo: (i: number) => void;
   onEnd: () => void;
+  /** Playing by itself (the user pressed Play) … */
+  auto: boolean;
+  /** … and not held up by another card opened on top of the stop's own. */
+  running: boolean;
+  onAuto: () => void;
+  shareUrl: () => string;
 };
 
-function StopNav({ stops, at, onGo, onEnd, big }: Pick<StopProps, "stops" | "at" | "onGo" | "onEnd"> & { big?: boolean }) {
+function StopNav({ stops, at, onGo, onEnd, auto, onAuto, big }: Pick<StopProps, "stops" | "at" | "onGo" | "onEnd" | "auto" | "onAuto"> & { big?: boolean }) {
   const last = at === stops.length - 1;
+  const round = cn("rounded-full px-3.5", big && "h-12 px-4");
   return (
     <div className="flex gap-2">
-      <Button variant="subtle" onClick={() => onGo(at - 1)} disabled={at === 0} aria-label="Previous stop" className={cn("rounded-full px-3.5", big && "h-12 px-4")}>
+      <Button variant="subtle" onClick={() => onGo(at - 1)} disabled={at === 0} aria-label="Previous stop" className={round}>
         <ArrowLeft className="size-4" />
+      </Button>
+      <Button variant="subtle" onClick={onAuto} aria-label={auto ? "Pause tour" : "Play tour"} aria-pressed={auto} className={round}>
+        {auto ? <Pause className="size-4 fill-current" /> : <Play className="size-4 fill-current" />}
       </Button>
       <Button onClick={() => (last ? onEnd() : onGo(at + 1))} className={cn("flex-1 gap-1.5 rounded-full bg-[var(--accent)] text-white hover:bg-[var(--accent)]/90", big && "h-12 text-[16px]")}>
         {last ? <>Done <Check className="size-4" /></> : <>Next stop <ArrowRight className="size-4" /></>}
@@ -148,10 +173,39 @@ function StopNav({ stops, at, onGo, onEnd, big }: Pick<StopProps, "stops" | "at"
   );
 }
 
+/** Which way the stops are moving, so the new one slides in from that side. */
+function useDirection(at: number) {
+  const [prev, setPrev] = useState(at);
+  const [dir, setDir] = useState(1);
+  if (prev !== at) {
+    setPrev(at);
+    setDir(at > prev ? 1 : -1);
+  }
+  return dir;
+}
+
+function TourTop({ tour, stops, at, onEnd, shareUrl, subtle }: Pick<StopProps, "tour" | "stops" | "at" | "onEnd" | "shareUrl"> & { subtle?: boolean }) {
+  return (
+    <div className="mt-2 flex items-center gap-1.5">
+      <Route className="size-3.5 shrink-0 text-[var(--accent)]" aria-hidden />
+      <span className="min-w-0 flex-1 truncate text-[13px] font-semibold text-[var(--accent)]">
+        {tour.title} <span className="font-normal text-muted-foreground tabular">· {at + 1} of {stops.length}</span>
+      </span>
+      <SharePopover getUrl={shareUrl} title={tour.title} label={`Share ${tour.title}`} note="Opens the atlas at the start of this tour." variant={subtle ? "subtle" : "ghost"} size="icon-sm" />
+      <Button variant={subtle ? "subtle" : "ghost"} size="icon-sm" onClick={onEnd} aria-label="End tour" className={subtle ? undefined : "-mr-2"}>
+        <X className="size-4" />
+      </Button>
+    </div>
+  );
+}
+
 /** Larger screens: the tour's story, bottom left, while the stop's card opens on the right. */
-export function TourCard({ tour, stops, at, data, onGo, onEnd }: StopProps) {
+export function TourCard(props: StopProps) {
+  const { tour, stops, at, data, onGo, onEnd, auto, running, onAuto } = props;
   const stop = stops[at];
   const { title, sub } = stopTitle(stop, data);
+  const dir = useDirection(at);
+  const next = () => (at < stops.length - 1 ? onGo(at + 1) : onAuto());
   return (
     <motion.section
       initial={{ opacity: 0, y: 12 }}
@@ -161,50 +215,56 @@ export function TourCard({ tour, stops, at, data, onGo, onEnd }: StopProps) {
       aria-label={`Tour: ${tour.title}`}
       className="glass-strong absolute bottom-4 left-4 z-20 w-[400px] rounded-[28px] px-5 pt-3.5 pb-4"
     >
-      <Segments n={stops.length} at={at} onGo={onGo} />
-      <div className="mt-2 flex items-center gap-2">
-        <Route className="size-3.5 shrink-0 text-[var(--accent)]" aria-hidden />
-        <span className="min-w-0 flex-1 truncate text-[13px] font-semibold text-[var(--accent)]">{tour.title}</span>
-        <span className="text-[12px] text-muted-foreground tabular">{at + 1} of {stops.length}</span>
-        <Button variant="ghost" size="icon-sm" onClick={onEnd} aria-label="End tour" className="-mr-2">
-          <X className="size-4" />
-        </Button>
-      </div>
-      <div key={at} className="animate-in fade-in slide-in-from-bottom-1 duration-300">
+      <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(stop)} onDone={next} />
+      <TourTop {...props} />
+      <div key={at} className={cn("animate-in fade-in duration-300", dir > 0 ? "slide-in-from-right-3" : "slide-in-from-left-3")}>
         <h2 className="mt-1 font-display text-[22px] leading-[1.12] font-semibold tracking-[-0.02em] [text-wrap:balance]">{title}</h2>
         <p className="mt-0.5 text-[13px] text-muted-foreground tabular">{sub}</p>
         <p className="mt-2.5 text-[15px] leading-relaxed text-foreground/90" aria-live="polite">{stop.text}</p>
       </div>
       <div className="mt-4">
-        <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} />
+        <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} auto={auto} onAuto={onAuto} />
       </div>
     </motion.section>
   );
 }
 
-/** iPhone: the top of the tour sheet; the stop's own card follows underneath. */
-export function TourSheetHeader({ tour, stops, at, data, onGo, onEnd }: StopProps) {
+/** iPhone: the top of the tour sheet; the stop's own card follows underneath. Swipe sideways to change stops. */
+export function TourSheetHeader(props: StopProps) {
+  const { stops, at, data, onGo, onEnd, auto, running, onAuto } = props;
   const stop = stops[at];
   const { title, sub } = stopTitle(stop, data);
+  const dir = useDirection(at);
+  const next = () => (at < stops.length - 1 ? onGo(at + 1) : onAuto());
+  const swipe = useRef<{ id: number; x: number; y: number } | null>(null);
   return (
-    <div className="px-5 pt-0.5">
+    <div
+      className="touch-pan-y px-5 pt-0.5"
+      onPointerDown={(e) => {
+        if (!(e.target as HTMLElement).closest("button")) swipe.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
+      }}
+      onPointerUp={(e) => {
+        const s0 = swipe.current;
+        swipe.current = null;
+        if (!s0 || s0.id !== e.pointerId) return;
+        const dx = e.clientX - s0.x, dy = e.clientY - s0.y;
+        if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+        if (dx < 0 && at < stops.length - 1) onGo(at + 1);
+        else if (dx > 0 && at > 0) onGo(at - 1);
+      }}
+      onPointerCancel={() => (swipe.current = null)}
+    >
       <div data-sheet-handle>
-        <Segments n={stops.length} at={at} onGo={onGo} />
-        <div className="mt-1.5 flex items-center gap-2">
-          <Route className="size-3.5 shrink-0 text-[var(--accent)]" aria-hidden />
-          <span className="min-w-0 flex-1 truncate text-[13px] font-semibold text-[var(--accent)]">
-            {tour.title} <span className="font-normal text-muted-foreground tabular">· {at + 1} of {stops.length}</span>
-          </span>
-          <Button variant="subtle" size="icon-sm" onClick={onEnd} aria-label="End tour">
-            <X className="size-4" />
-          </Button>
-        </div>
+        <Segments n={stops.length} at={at} onGo={onGo} auto={auto} running={running} seconds={stopSeconds(stop)} onDone={next} />
+        <TourTop {...props} subtle />
+      </div>
+      <div key={at} className={cn("animate-in fade-in duration-300", dir > 0 ? "slide-in-from-right-6" : "slide-in-from-left-6")}>
         <h2 className="mt-1 font-display text-[26px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{title}</h2>
         <p className="mt-0.5 text-[14px] text-muted-foreground tabular">{sub}</p>
+        <p className="mt-3 text-[17px] leading-relaxed" aria-live="polite">{stop.text}</p>
       </div>
-      <p className="mt-3 text-[17px] leading-relaxed" aria-live="polite">{stop.text}</p>
       <div className="mt-4">
-        <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} big />
+        <StopNav stops={stops} at={at} onGo={onGo} onEnd={onEnd} auto={auto} onAuto={onAuto} big />
       </div>
     </div>
   );

@@ -66,12 +66,15 @@ export function Sheet({
     if (target.closest("[data-no-sheet-drag], input, textarea")) return;
     const fromHandle = !!target.closest("[data-sheet-handle]");
     if (!fromHandle && detent === "full") return; // content scrolls; the touch handler below takes over at the top
-    const id = ev.pointerId, y0 = ev.clientY, start = y.get();
+    const id = ev.pointerId, x0 = ev.clientX, y0 = ev.clientY, start = y.get();
     let last = y0, t = performance.now(), v = 0, active = false;
     const move = (e: PointerEvent) => {
       if (e.pointerId !== id) return;
       const dy = e.clientY - y0;
       if (!active) {
+        const dx = Math.abs(e.clientX - x0);
+        // a sideways swipe (between tour stops) isn't a drag of the sheet
+        if (dx >= 6 && dx > Math.abs(dy)) return up(e);
         if (Math.abs(dy) < 6) return;
         active = true;
       }

@@ -13,10 +13,10 @@ import type { Detent } from "./sheet";
 
 /**
  * The iPhone home sheet. At its lowest height: search, the view switch and the timeline. Pulled to half
- * height it adds tours and the filters; at full height, the list of every innovation in view.
+ * height it adds tours, this year's anniversaries and the filters; at full height, the list of every innovation in view.
  */
 export function MobileHome({
-  detent, total, onSearch, onSurprise, mode, onMode, timeline, filters, list, onPeek, shareUrl, tours,
+  detent, total, onSearch, onSurprise, mode, onMode, timeline, filters, list, onPeek, shareUrl, tours, thisYear,
 }: {
   detent: Detent;
   total: number;
@@ -32,6 +32,8 @@ export function MobileHome({
   shareUrl: () => string;
   /** The tours carousel, first thing under the timeline once the sheet is pulled up. */
   tours: ReactNode;
+  /** "This year in history", under the tours. */
+  thisYear: ReactNode;
 }) {
   const peekRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -70,6 +72,7 @@ export function MobileHome({
       </div>
       <div className={cn("px-4 pt-2 transition-opacity duration-300", detent === "peek" && "opacity-0")} aria-hidden={detent === "peek"}>
         <div className="mb-5">{tours}</div>
+        <div className="mb-5">{thisYear}</div>
         <EraChips range={timeline.range} onRange={timeline.onRange} inSheet />
         <div className="mt-4">
           <SheetFilters {...filters} />

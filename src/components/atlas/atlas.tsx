@@ -30,6 +30,7 @@ import { InsightsDialog } from "./insights-dialog";
 import { IntroDialog, introSeen } from "./intro-dialog";
 import { TourCard, TourGallery, TourSheetHeader, ToursCarousel, stopsOf } from "./tour";
 import { MapControls } from "./map-controls";
+import { ThisYearCarousel } from "./this-year";
 import { LoadingScreen } from "./loading-screen";
 import { Hint } from "./hint";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -63,13 +64,26 @@ function personFocus(data: AtlasData, name: string): MapFocus {
 }
 
 /** A place's page on the map: everyone who came to work there, and where the people born there went. */
+/** Up to `n` of `works` (oldest first): prize-winners first, then evenly spaced through time. */
+function pickFew(works: Innovation[], n: number): Innovation[] {
+  if (works.length <= n) return works;
+  const prized = works.filter((w) => w.awards?.length).slice(-Math.ceil(n / 2));
+  const rest = works.filter((w) => !prized.includes(w));
+  const k = n - prized.length;
+  const spread = Array.from({ length: k }, (_, i) => rest[Math.round(((i + 0.5) * rest.length) / k - 0.5)]);
+  return [...new Set([...prized, ...spread])].sort((a, b) => a.year - b.year);
+}
+
 function placeFocus(data: AtlasData, place: PlaceInfo): MapFocus {
   const here = new Set(place.works);
   const born = new Set(place.born.map((b) => b.person.name));
   // every work here ends at the place itself, so its labs and districts don't scatter the journeys
   const at = { lat: place.lat, lng: place.lng, place: place.name };
-  const trips = place.works.map((inv) => ({ inv: { ...inv, location: { ...inv.location, ...at } }, people: inv.people }));
-  for (const { person, works } of place.born) for (const w of works) if (!here.has(w)) trips.push({ inv: w, people: [person] });
+  // the map draws the journeys of a few works only, so a busy city doesn't wire up the whole world (every dot
+  // stays lit, and the card lists everything): prize-winning work first, then a spread through the place's history
+  const trips = pickFew(place.works, 10).map((inv) => ({ inv: { ...inv, location: { ...inv.location, ...at } }, people: inv.people }));
+  const away = place.born.flatMap(({ person, works }) => works.filter((w) => !here.has(w)).map((w) => ({ inv: w, people: [person] })));
+  trips.push(...pickFew(away.map((t) => t.inv), 4).map((inv) => away.find((t) => t.inv === inv)!));
   const lit = new Set<number>();
   for (const d of data.dots) if (here.has(d.innovation) || (born.has(d.person.name) && d.innovation.attribution !== "culture")) lit.add(d.index);
   const n = place.works.length, b = place.born.length;
@@ -113,6 +127,8 @@ export function Atlas() {
   /** Cards this one was opened from, newest last, for the back button. */
   const [trail, setTrail] = useState<Card[]>([]);
   const [tour, setTour] = useState<{ id: string; stop: number } | null>(null);
+  // the tour plays by itself, stop after stop, as in Stories
+  const [tourAuto, setTourAuto] = useState(false);
   const [panel, setPanel] = useState<"detail" | "list" | "person" | "place" | null>(null);
   const [hover, setHover] = useState<(HoverTarget & { x: number; y: number }) | null>(null);
   // the sidebar choice is remembered (the server render is the loading screen, so reading storage here is safe)
@@ -321,7 +337,10 @@ export function Atlas() {
     },
     [data, select, openPlace],
   );
-  const endTour = useCallback(() => setTour(null), []);
+  const endTour = useCallback(() => {
+    setTour(null);
+    setTourAuto(false);
+  }, []);
   const stopCard: Card | null = tourStops[tour?.stop ?? -1] ? ("id" in tourStops[tour!.stop] ? { kind: "inv", id: (tourStops[tour!.stop] as { id: string }).id } : { kind: "place", id: (tourStops[tour!.stop] as { place: string }).place }) : null;
 
   // ---- the view lives in the URL hash, so it can be shared or bookmarked ----------------------
@@ -332,6 +351,8 @@ export function Atlas() {
     [mode, range, cats, groups, award, women, selectedId, person, place, tour],
   );
   const pageUrl = () => location.href.split("#")[0];
+  // share pages (/i/…, /at/…, /tour/…) give links their own preview; the single-file build has none
+  const hasPages = () => document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") === "1";
   const bare = { id: null, person: null, place: null, tour: null, stop: 0 };
   const shareView = useCallback(() => {
     const h = encodeState({ ...viewState, ...bare });
@@ -340,12 +361,20 @@ export function Atlas() {
   const shareInnovation = useCallback(() => {
     if (!selectedId) return shareView();
     // a page per innovation gives a proper preview in Messages, Slack and the like (not in the single-file build)
-    if (document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") === "1")
-      return new URL(`i/${encodeURIComponent(selectedId)}`, pageUrl()).toString();
+    if (hasPages()) return new URL(`i/${encodeURIComponent(selectedId)}`, pageUrl()).toString();
     return pageUrl() + "#" + encodeState({ ...viewState, ...bare, id: selectedId });
   }, [selectedId, viewState, shareView]); // eslint-disable-line react-hooks/exhaustive-deps
   const sharePerson = useCallback(() => pageUrl() + "#" + encodeState({ ...viewState, ...bare, person }), [viewState, person]); // eslint-disable-line react-hooks/exhaustive-deps
-  const sharePlace = useCallback(() => pageUrl() + "#" + encodeState({ ...viewState, ...bare, place }), [viewState, place]); // eslint-disable-line react-hooks/exhaustive-deps
+  const sharePlace = useCallback(() => {
+    if (place && placeInfo?.works.length && hasPages()) return new URL(`at/${encodeURIComponent(place)}`, pageUrl()).toString();
+    return pageUrl() + "#" + encodeState({ ...viewState, ...bare, place });
+  }, [viewState, place, placeInfo]); // eslint-disable-line react-hooks/exhaustive-deps
+  // a tour is shared from its start
+  const shareTour = useCallback(() => {
+    if (!tour) return shareView();
+    if (hasPages()) return new URL(`tour/${encodeURIComponent(tour.id)}`, pageUrl()).toString();
+    return pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: tour.id, stop: 0 });
+  }, [viewState, tour, shareView]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const openKey = (s: { id?: string | null; person?: string | null; place?: string | null; tour?: string | null; stop?: number }) =>
     `${s.id ?? ""}|${s.person ?? ""}|${s.place ?? ""}|${s.tour ? `${s.tour}:${s.stop ?? 0}` : ""}`;
@@ -447,6 +476,7 @@ export function Atlas() {
       if (typing || searchOpen || aboutOpen || insightsOpen || introOpen || toursOpen) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (e.key === "Escape") { if (current) closeAll(); else if (tour) endTour(); else if (panel) setPanel(null); else if (playing) setPlaying(false); }
+      else if (tourDef && e.key === " " && !(e.target as HTMLElement)?.closest?.("button, a")) { e.preventDefault(); setTourAuto((a) => !a); }
       else if (tourDef && (e.key === "ArrowRight" || e.key === "ArrowLeft")) goStop(tourDef, tour!.stop + (e.key === "ArrowRight" ? 1 : -1));
       else if (e.key === "ArrowRight" && selectedId) step(1);
       else if (e.key === "ArrowLeft" && selectedId) step(-1);
@@ -584,11 +614,17 @@ export function Atlas() {
   const captionImage = caption?.wiki ? images?.[caption.wiki] : undefined;
   const cardOpen = (panel === "detail" && !!selected) || (panel === "person" && !!person) || (panel === "place" && !!placeInfo);
   const cardLabel = panel === "detail" && selected ? selected.title : panel === "person" && person ? person : panel === "place" && placeInfo ? placeInfo.name : "";
-  const tourProps = touring ? { tour: tourDef!, stops: tourStops, at: tour!.stop, data, onGo: (i: number) => goStop(tourDef!, i), onEnd: endTour } : null;
+  const tourRunning = tourAuto && !!current && !!stopCard && sameCard(current, stopCard) && !searchOpen && !aboutOpen && !insightsOpen;
+  const tourProps = touring
+    ? { tour: tourDef!, stops: tourStops, at: tour!.stop, data, onGo: (i: number) => goStop(tourDef!, i), onEnd: endTour, auto: tourAuto, running: tourRunning, onAuto: () => setTourAuto((a) => !a), shareUrl: shareTour }
+    : null;
   // iPhone: the tour fills the sheet while its stop is showing (the stop's card underneath); a card opened from
   // it covers it, with a way back
   const tourInSheet = isMobile && touring && (!current || sameCard(current, stopCard));
-  const startTour = (t: Tour) => goStop(t, 0);
+  const startTour = (t: Tour) => {
+    setTourAuto(false);
+    goStop(t, 0);
+  };
 
   return (
     <TooltipProvider delayDuration={300}>
@@ -655,6 +691,7 @@ export function Atlas() {
                   onPeek={setPeekH}
                   shareUrl={shareView}
                   tours={<ToursCarousel data={data} images={images} onStart={startTour} onAll={() => setToursOpen(true)} />}
+                  thisYear={<ThisYearCarousel data={data} images={images} onSelect={(id) => select(id, { fly: true, ensureVisible: true })} />}
                 />
               )}
             </Sheet>

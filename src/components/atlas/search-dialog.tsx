@@ -11,6 +11,7 @@ import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
 import { Portrait } from "./media";
+import { useThisYear } from "./this-year";
 
 const yearCell = fmtYearShort;
 
@@ -32,6 +33,7 @@ export function SearchDialog({
 }) {
   const innovations = data.innovations;
   const [q, setQ] = useState("");
+  const thisYear = useThisYear(data, 5);
   const index = useMemo(
     () =>
       innovations.map((inv) => ({
@@ -111,7 +113,7 @@ export function SearchDialog({
               const topInv = !topPerson && !topPlace && q && results[0] ? results[0] : null;
               const restPeople = peopleHits.filter((p) => p !== topPerson).slice(0, 5);
               const restPlaces = placeHits.map((h) => h.p).filter((p) => p !== topPlace).slice(0, 3);
-              const restInv = results.filter((r) => r !== topInv);
+              const restInv = results.filter((r) => r !== topInv && (q || !thisYear.picks.some((a) => a.inv === r)));
               return (
                 <>
                   {topPerson && (
@@ -156,6 +158,13 @@ export function SearchDialog({
                     <CommandGroup heading="Places">
                       {restPlaces.map((p) => (
                         <PlaceRow key={p.id} place={p} images={images} placeWiki={placeWiki} onPlace={onPlace} />
+                      ))}
+                    </CommandGroup>
+                  )}
+                  {!q && thisYear.picks.length > 0 && (
+                    <CommandGroup heading={`This year in history · ${thisYear.year}`}>
+                      {thisYear.picks.map(({ years, inv }) => (
+                        <InvRow key={inv.id} inv={inv} onSelect={onSelect} right={`${years} years ago`} />
                       ))}
                     </CommandGroup>
                   )}
@@ -204,7 +213,7 @@ function PlaceRow({ place, images, placeWiki, onPlace, big }: { place: PlaceInfo
   );
 }
 
-function InvRow({ inv, onSelect }: { inv: Innovation; onSelect: (id: string) => void }) {
+function InvRow({ inv, onSelect, right }: { inv: Innovation; onSelect: (id: string) => void; right?: string }) {
   const Icon = CATEGORY_BY_ID[inv.category]?.icon;
   return (
     <CommandItem value={`i:${inv.id}`} onSelect={() => onSelect(inv.id)}>
@@ -223,7 +232,7 @@ function InvRow({ inv, onSelect }: { inv: Innovation; onSelect: (id: string) => 
           <span className="truncate">{inv.people.map((p) => p.name).join(", ")} · {inv.people.map((p) => p.ethnicity).filter((v, i, a) => a.indexOf(v) === i).join(", ")}</span>
         </span>
       </span>
-      <span className="shrink-0 text-[13px] text-muted-foreground tabular">{yearCell(inv.year)}</span>
+      <span className="shrink-0 text-[13px] text-muted-foreground tabular">{right ?? yearCell(inv.year)}</span>
     </CommandItem>
   );
 }
