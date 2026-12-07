@@ -17,8 +17,16 @@ Also:
   history, with each new innovation pulsing on the map and a caption card naming one from that moment.
 - **People**: search finds people as well as innovations. A person's page shows their portrait, their journey on the
   map, their work in the atlas and who they worked with.
+- **Places**: every city, lab or site has its own page (`#at=paris`): its photo, everything that happened there,
+  where the people who worked there came from, who was born there, and nearby places. Open one from a place name on
+  any card, a label on the map or search. The many spellings of one place in the data ("Murray Hill, New Jersey
+  (Bell Labs)", "Bell Labs, Murray Hill") are grouped automatically, by distance and name, in `src/lib/places.ts`.
+- **Tours**: short, hand-written guided stories through the atlas (`src/lib/tours.ts`), such as *From spark to
+  silicon* or *The House of Wisdom*. Each stop flies the map there and opens its card; `#tour=to-space&stop=5` links
+  to a stop. Cards opened from other cards stack, with a back button, as in iOS.
 - **Pictures**: lead images and portraits from the Wikipedia articles, credited to their authors on Wikimedia Commons
-  (`npm run images` refreshes `public/data/images.json`).
+  (`npm run images` refreshes `public/data/images.json`, and matches places to their articles in
+  `public/data/places.json`).
 - **iPhone**: one sheet at the bottom, as in Maps, that you drag between three heights (search and timeline, filters,
   full list). Innovations and people open in the same sheet.
 - **Sidebar** can be hidden (`⌃⌘S`); the map refits beside it.
@@ -60,7 +68,7 @@ The site is a static export (`output: "export"`), so any static host works.
 | --- | --- | --- |
 | Base map: Equal Earth projection, dotted land grid, borders | `npm run geo` | `public/data/geo.json` |
 | Merge research files, assign heritage colour groups, drop duplicates | `npm run data` | `public/data/innovations.json` |
-| Lead images and portraits from Wikipedia, with author and licence | `npm run images` | `public/data/images.json` |
+| Lead images and portraits from Wikipedia, with author and licence; places matched to their articles | `npm run images` | `public/data/images.json`, `public/data/places.json` |
 | Static build plus a self-contained folder that works from any sub-path | `npm run artifact` | `out/`, `artifact/` |
 
 Research records live in `data/raw/*.json`, one array per file. Prize tags for records that already exist live in
@@ -110,5 +118,5 @@ fix a record in `data/raw`, or add a correction entry.
 
 ## Keyboard
 
-`⌘K` or `/` search · `⌃⌘S` sidebar · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `?` about · `←` `→` previous or next · `Esc` close ·
+`⌘K` or `/` search · `⌃⌘S` sidebar · `1` `2` `3` switch view · `J` journeys · `I` insights · `R` surprise me · `T` tours · `?` about · `←` `→` previous or next (or the previous or next tour stop) · `Esc` close ·
 ⌥-click a legend row to show only that group.

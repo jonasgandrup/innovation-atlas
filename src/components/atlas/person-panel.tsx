@@ -1,6 +1,6 @@
 "use client";
 import { useMemo } from "react";
-import { ArrowRight, ArrowUpRight, Award as AwardIcon, ChevronLeft, ChevronRight, MapPin, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Award as AwardIcon, ChevronRight, MapPin, X } from "lucide-react";
 import type { AtlasData } from "@/lib/data";
 import type { Person } from "@/lib/types";
 import { imageUrl, isPhoto, type Images } from "@/lib/images";
@@ -9,33 +9,34 @@ import { cn, fmtInt, fmtYearShort, lifespan, personAwards, placeLine, wikiUrl } 
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { Portrait } from "./media";
+import { BackButton, type Back } from "./place-panel";
+import { PlaceName } from "./detail-panel";
 
 export type PersonProps = {
   name: string;
   data: AtlasData;
   images: Images | null;
   isMobile: boolean;
-  /** The innovation this page was opened from, for the back button. */
-  fromTitle: string | null;
-  onBack: () => void;
+  back: Back;
   onClose: () => void;
   onSelect: (id: string) => void;
   onPerson: (name: string) => void;
+  onPlace: (id: string) => void;
   shareUrl: () => string;
 };
 
 /** Everything the atlas knows about one person, as an artist page in Apple Music: portrait and name, then the work. */
-export function PersonBody({ name, data, images, isMobile, fromTitle, onBack, onClose, onSelect, onPerson, shareUrl }: PersonProps) {
+export function PersonBody({ name, data, images, isMobile, back, onClose, onSelect, onPerson, onPlace, shareUrl }: PersonProps) {
   const works = useMemo(() => data.byPerson.get(name) ?? [], [data, name]);
   const person: Person | undefined = works[0]?.people.find((p) => p.name === name);
 
   const info = useMemo(() => {
     const prizes = works.flatMap((w) => personAwards(w, name)).sort((a, b) => a.year - b.year);
-    const places = new Map<string, { label: string; n: number }>();
+    const places = new Map<string, { label: string; n: number; loc: (typeof works)[number]["location"] }>();
     for (const w of works) {
       const key = `${w.location.place}|${w.location.country}`;
       const cur = places.get(key);
-      if (cur) cur.n++; else places.set(key, { label: placeLine(w.location), n: 1 });
+      if (cur) cur.n++; else places.set(key, { label: placeLine(w.location), n: 1, loc: w.location });
     }
     const coworkers = new Map<string, { p: Person; n: number }>();
     for (const w of works)
@@ -56,17 +57,7 @@ export function PersonBody({ name, data, images, isMobile, fromTitle, onBack, on
 
   const header = (
     <div className={cn("flex items-center justify-between gap-2", isMobile ? "px-4 pb-1" : "absolute inset-x-0 top-0 z-10 px-4 pt-3")} data-sheet-handle>
-      {fromTitle ? (
-        <button
-          onClick={onBack}
-          className="glass flex h-8 max-w-[70%] items-center gap-1 rounded-full pr-3 pl-2 text-[14px] font-medium outline-none hover:bg-[var(--glass-hover)] focus-visible:ring-[3px] focus-visible:ring-ring/50"
-        >
-          <ChevronLeft className="size-4 shrink-0" />
-          <span className="truncate">{fromTitle}</span>
-        </button>
-      ) : (
-        <span />
-      )}
+      {back ? <BackButton back={back} /> : <span />}
       <div className="flex items-center gap-1.5">
         <SharePopover getUrl={shareUrl} title={person.name} label={`Share ${person.name}`} note="Opens the atlas on this person." variant="glass" size="icon-sm" />
         <Button variant="glass" size="icon-sm" onClick={onClose} aria-label="Close">
@@ -135,13 +126,19 @@ export function PersonBody({ name, data, images, isMobile, fromTitle, onBack, on
                   )}
                 </div>
                 <div className="mt-0.5 text-[13px] text-muted-foreground">
-                  {born ? `Born in ${born}` : "Birthplace not recorded"}
+                  {person.birthplace ? <>Born in <PlaceName p={person.birthplace} data={data} onPlace={onPlace} /></> : "Birthplace not recorded"}
                   {` · heritage ${heritage === born ? "there too" : heritage}`}
                   {person.heritage.precision !== "city" && " (approximate)"}
                 </div>
                 {info.places.length > 0 && (
                   <div className="mt-0.5 text-[13px] text-muted-foreground">
-                    {info.places.length === 1 && works.length > 1 ? `All ${works.length} works happened in ${info.places[0].label}` : `Worked in ${info.places.map((p) => p.label).join("; ")}`}
+                    {info.places.length === 1 && works.length > 1 ? `All ${works.length} works happened in ` : "Worked in "}
+                    {info.places.map((p, i) => (
+                      <span key={p.label}>
+                        {i > 0 && "; "}
+                        <PlaceName p={p.loc} data={data} onPlace={onPlace} />
+                      </span>
+                    ))}
                   </div>
                 )}
               </div>

@@ -1,5 +1,5 @@
 "use client";
-import { ChartNoAxesColumn, Info, List, PanelLeft, Search, Shuffle } from "lucide-react";
+import { ChartNoAxesColumn, Info, List, PanelLeft, Route, Search, Shuffle } from "lucide-react";
 import type { Mode } from "@/lib/types";
 import { MODES } from "@/lib/taxonomy";
 import { cn, fmtInt } from "@/lib/utils";
@@ -12,7 +12,7 @@ import type { Stats } from "./atlas";
 
 /** Larger screens. On iPhone the same controls live in the sheet (mobile-home.tsx). */
 export function TopBar({
-  mode, onMode, stats, total, onSearch, onList, listOpen, onAbout, onInsights, onSurprise, shareUrl, sidebar, onSidebar, filtersActive,
+  mode, onMode, stats, total, onSearch, onList, listOpen, onAbout, onInsights, onSurprise, shareUrl, sidebar, onSidebar, filtersActive, onTours, touring,
 }: {
   mode: Mode;
   onMode: (m: Mode) => void;
@@ -28,6 +28,9 @@ export function TopBar({
   sidebar: boolean;
   onSidebar: () => void;
   filtersActive: boolean;
+  onTours: () => void;
+  /** A tour is running: the sidebar stays out of the way until it ends. */
+  touring: boolean;
 }) {
   return (
     <header className="pointer-events-none absolute inset-x-0 top-0 z-20 grid grid-cols-[1fr_auto_1fr] items-center gap-4 px-5 pt-4">
@@ -36,9 +39,10 @@ export function TopBar({
           <TooltipTrigger asChild>
             <button
               onClick={onSidebar}
+              disabled={touring}
               aria-pressed={sidebar}
               aria-label={sidebar ? "Hide sidebar" : "Show sidebar"}
-              className="relative grid size-9 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors outline-none hover:bg-[var(--fill)] hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50"
+              className="relative grid size-9 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors outline-none hover:bg-[var(--fill)] hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:opacity-40"
             >
               <PanelLeft className="size-[18px]" />
               {!sidebar && filtersActive && <span className="absolute top-1.5 right-1.5 size-2 rounded-full bg-[var(--accent)] shadow-[0_0_0_2px_var(--glass-strong)]" aria-label="Filters are on" />}
@@ -63,6 +67,15 @@ export function TopBar({
             <span className="text-[14px]">Search</span>
             <Kbd className="ml-1">⌘K</Kbd>
           </Button>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button variant="glass" onClick={onTours} className={cn("pr-3.5 pl-3", touring && "text-[var(--accent)]")}>
+                <Route />
+                <span className="text-[14px]">Tours</span>
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent>Guided tours <Kbd className="ml-1">T</Kbd></TooltipContent>
+          </Tooltip>
           <Tooltip>
             <TooltipTrigger asChild>
               <Button variant="glass" size="icon" onClick={onSurprise} aria-label="Surprise me: open a random innovation">

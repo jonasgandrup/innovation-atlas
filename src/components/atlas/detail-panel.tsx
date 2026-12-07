@@ -9,12 +9,30 @@ import { cn, fmtInt, fmtYearShort, haversineKm, hostOf, lifespan, personAwards, 
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { HeroImage, Portrait } from "./media";
+import { BackButton, type Back } from "./place-panel";
 
-function Journey({ person, inv }: { person: Person; inv: Innovation }) {
+type PlaceLink = { data: AtlasData; onPlace: (id: string) => void };
+
+/** A place name that opens the place's page (plain text when the place has none). */
+export function PlaceName({ p, data, onPlace, className }: PlaceLink & { p: { place: string; country: string; lat: number; lng: number }; className?: string }) {
+  const info = data.places.of(p);
+  if (!info) return <span className={className}>{placeLine(p)}</span>;
+  return (
+    <button
+      onClick={() => onPlace(info.id)}
+      title={`Open ${info.name}`}
+      className={cn("rounded-sm text-left underline decoration-[var(--hairline)] underline-offset-[3px] hover:decoration-current focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none", className)}
+    >
+      {placeLine(p)}
+    </button>
+  );
+}
+
+function Journey({ person, inv, data, onPlace }: { person: Person; inv: Innovation } & PlaceLink) {
   const steps = [
     { icon: Sprout, label: "Heritage", value: placeLine(person.heritage), note: person.heritage.precision === "city" ? null : person.heritage.precision === "country" ? "country-level" : "regional, approximate" },
-    ...(person.birthplace ? [{ icon: Baby, label: "Born", value: placeLine(person.birthplace), note: null }] : []),
-    { icon: Hammer, label: inv.attribution === "culture" ? "Where" : "Made", value: placeLine(inv.location), note: null },
+    ...(person.birthplace ? [{ icon: Baby, label: "Born", value: <PlaceName p={person.birthplace} data={data} onPlace={onPlace} />, note: null }] : []),
+    { icon: Hammer, label: inv.attribution === "culture" ? "Where" : "Made", value: <PlaceName p={inv.location} data={data} onPlace={onPlace} />, note: null },
   ];
   const km = Math.round(haversineKm(person.heritage, inv.location) / 10) * 10;
   return (
@@ -40,7 +58,7 @@ function Journey({ person, inv }: { person: Person; inv: Innovation }) {
   );
 }
 
-function PersonCard({ person, inv, data, images, onSelect, onPerson }: { person: Person; inv: Innovation; data: AtlasData; images: Images | null; onSelect: (id: string) => void; onPerson: (name: string) => void }) {
+function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: { person: Person; inv: Innovation; data: AtlasData; images: Images | null; onSelect: (id: string) => void; onPerson: (name: string) => void; onPlace: (id: string) => void }) {
   const g = GROUP_BY_ID[person.group];
   const life = lifespan(person);
   const won = personAwards(inv, person.name);
@@ -99,7 +117,7 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson }: { person:
         </div>
       )}
       <div className="mt-4">
-        <Journey person={person} inv={inv} />
+        <Journey person={person} inv={inv} data={data} onPlace={onPlace} />
       </div>
       {person.heritageNote && <p className="mt-3 border-t border-[var(--hairline)] pt-3 text-[13px] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
       {also.length > 0 && (
@@ -186,6 +204,10 @@ export type DetailProps = {
   onClose: () => void;
   onSelect: (id: string) => void;
   onPerson: (name: string) => void;
+  onPlace: (id: string) => void;
+  back: Back;
+  /** Inside a tour on iPhone: the tour shows the title, so the card starts with its pictures. */
+  embedded?: boolean;
   onPrev: () => void;
   onNext: () => void;
   onBackToList: () => void;
@@ -195,7 +217,7 @@ export type DetailProps = {
 };
 
 /** The innovation card: in the side panel on larger screens, in the sheet on iPhone. */
-export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onPerson, onPrev, onNext, onBackToList, position, count, shareUrl }: DetailProps) {
+export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onPerson, onPlace, back, embedded, onPrev, onNext, onBackToList, position, count, shareUrl }: DetailProps) {
   const cat = CATEGORY_BY_ID[inv.category];
   const Icon = cat?.icon ?? MapPin;
   const hero = inv.wiki ? images?.[inv.wiki] : undefined;
@@ -237,7 +259,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
       </h3>
       <div className="space-y-3">
         {inv.people.map((p, i) => (
-          <PersonCard key={`${p.name}-${i}`} person={p} inv={inv} data={data} images={images} onSelect={onSelect} onPerson={onPerson} />
+          <PersonCard key={`${p.name}-${i}`} person={p} inv={inv} data={data} images={images} onSelect={onSelect} onPerson={onPerson} onPlace={onPlace} />
         ))}
       </div>
 
@@ -270,23 +292,28 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
     // iPhone: title first, then a row of actions and a strip of photos, as on a place card in Maps
     const portraits = inv.attribution === "culture" ? [] : inv.people.filter((p) => p.wiki && images?.[p.wiki]);
     return (
-      <div className="px-5 pt-1">
-        <div className="flex items-start gap-2" data-sheet-handle>
-          <div className="min-w-0 flex-1">
-            <h2 className="font-display text-[26px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
-            <p className="mt-1 text-[15px] text-muted-foreground">
-              {cat?.label} · <span className="tabular">{inv.yearLabel}</span> · {placeLine(inv.location)}
-            </p>
-          </div>
-          <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close" className="mt-0.5">
-            <X className="size-4" />
-          </Button>
-        </div>
-        <div className="mt-4 flex gap-2.5">
-          <Action primary icon={<BookOpen />} label="Wikipedia" onClick={() => window.open(wikiHref, "_blank", "noopener,noreferrer")} />
-          <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} side="top" align="center" trigger={<Action icon={<Share />} label="Share" />} />
-          <Action icon={<ArrowRight />} label="Next" onClick={onNext} disabled={count < 2} />
-        </div>
+      <div className={cn("px-5", embedded ? "mt-5 border-t border-[var(--hairline)] pt-1" : "pt-1")}>
+        {!embedded && (
+          <>
+            {back && <BackButton back={back} className="mb-2.5" />}
+            <div className="flex items-start gap-2" data-sheet-handle>
+              <div className="min-w-0 flex-1">
+                <h2 className="font-display text-[26px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
+                <p className="mt-1 text-[15px] text-muted-foreground">
+                  {cat?.label} · <span className="tabular">{inv.yearLabel}</span> · <PlaceName p={inv.location} data={data} onPlace={onPlace} />
+                </p>
+              </div>
+              <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close" className="mt-0.5">
+                <X className="size-4" />
+              </Button>
+            </div>
+            <div className="mt-4 flex gap-2.5">
+              <Action primary icon={<BookOpen />} label="Wikipedia" onClick={() => window.open(wikiHref, "_blank", "noopener,noreferrer")} />
+              <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} side="top" align="center" trigger={<Action icon={<Share />} label="Share" />} />
+              <Action icon={<ArrowRight />} label="Next" onClick={onNext} disabled={count < 2} />
+            </div>
+          </>
+        )}
         {(hero || portraits.length > 0) && (
           <div className="-mx-5 mt-4 flex snap-x gap-2.5 overflow-x-auto scroll-px-5 px-5 scrollbar-none">
             {hero && <HeroImage key={hero[0]} entry={hero} alt={inv.title} width={300} className="h-[150px] w-[220px] shrink-0 snap-start" />}
@@ -305,6 +332,9 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
   return (
     <>
       <div className="flex items-center justify-between gap-2 px-4 pt-3 pb-1">
+        {back ? (
+          <BackButton back={back} />
+        ) : (
         <div className="flex items-center gap-1">
           <Button variant="ghost" size="icon-sm" onClick={onBackToList} aria-label="Back to list" title="List view">
             <List className="size-4" />
@@ -321,6 +351,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
             </>
           )}
         </div>
+        )}
         <div className="flex items-center gap-1">
           <SharePopover getUrl={shareUrl} title={inv.title} label="Share this innovation" note={shareNote} variant="ghost" size="icon-sm" />
           <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close details">
@@ -345,7 +376,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
         <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-muted-foreground">
           <span className="flex items-center gap-2">
             <MapPin className="size-3.5" />
-            <span>{placeLine(inv.location)}</span>
+            <PlaceName p={inv.location} data={data} onPlace={onPlace} className="text-foreground/80" />
           </span>
           <a
             href={wikiHref}

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, type ComponentProps } from "react";
+import { useEffect, useRef, type ComponentProps, type ReactNode } from "react";
 import { ChartNoAxesColumn, Info, Search, Shuffle, Waypoints } from "lucide-react";
 import type { Mode } from "@/lib/types";
 import { MODES } from "@/lib/taxonomy";
@@ -13,10 +13,10 @@ import type { Detent } from "./sheet";
 
 /**
  * The iPhone home sheet. At its lowest height: search, the view switch and the timeline. Pulled to half
- * height it adds the filters; at full height, the list of every innovation in view.
+ * height it adds tours and the filters; at full height, the list of every innovation in view.
  */
 export function MobileHome({
-  detent, total, onSearch, onSurprise, mode, onMode, timeline, filters, list, onPeek, shareUrl,
+  detent, total, onSearch, onSurprise, mode, onMode, timeline, filters, list, onPeek, shareUrl, tours,
 }: {
   detent: Detent;
   total: number;
@@ -30,6 +30,8 @@ export function MobileHome({
   /** Height of the always-visible part, so the sheet's lowest height fits it exactly. */
   onPeek: (h: number) => void;
   shareUrl: () => string;
+  /** The tours carousel, first thing under the timeline once the sheet is pulled up. */
+  tours: ReactNode;
 }) {
   const peekRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -67,6 +69,7 @@ export function MobileHome({
         </div>
       </div>
       <div className={cn("px-4 pt-2 transition-opacity duration-300", detent === "peek" && "opacity-0")} aria-hidden={detent === "peek"}>
+        <div className="mb-5">{tours}</div>
         <EraChips range={timeline.range} onRange={timeline.onRange} inSheet />
         <div className="mt-4">
           <SheetFilters {...filters} />

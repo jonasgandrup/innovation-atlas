@@ -12,7 +12,7 @@
     "artifact": "next build && node scripts/package-artifact.mjs",
     "check": "node data/validate.mjs data/raw/*.json $(ls data/awards/*.json 2>/dev/null)",
     "audit": "node scripts/audit-data.mjs",
-    "images": "node scripts/fetch-images.mjs"
+    "images": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --disable-warning=ExperimentalWarning scripts/fetch-images.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

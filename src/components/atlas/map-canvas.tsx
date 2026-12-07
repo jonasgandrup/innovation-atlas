@@ -26,8 +26,21 @@ export type MapHandle = {
   zoomBy: (factor: number) => void;
   reset: () => void;
   flyToInnovation: (inv: Innovation) => void;
-  /** Fit every place in one person's life and work. */
-  flyToPerson: (name: string, works: Innovation[]) => void;
+  /** Fit every place in a person's or a place's journeys. */
+  flyToFocus: (focus: MapFocus) => void;
+};
+
+/** A recorded place, as it appears in the data (a work location, birthplace or heritage). */
+export type PlaceRef = { place: string; country: string; lat: number; lng: number };
+
+/**
+ * A person's or a place's page: the dots in `lit` stay bright and each trip's journey (heritage → birthplace →
+ * where the work happened) is drawn. On a place page the place's own callout comes first, named by `anchor`.
+ */
+export type MapFocus = {
+  trips: { inv: Innovation; people: Person[] }[];
+  lit: Set<number>;
+  anchor?: { lng: number; lat: number; title: string; sub: string };
 };
 
 /** What the pointer is over: one person's dot, or a grouped circle of several. */
@@ -40,8 +53,8 @@ type Props = {
   visible: Uint8Array;
   emphasis: GroupId | null;
   selected: Innovation | null;
-  /** A person whose page is open: their dots stay bright and their journeys are drawn. */
-  focus: { name: string; works: Innovation[] } | null;
+  /** A person or place whose page is open. */
+  focus: MapFocus | null;
   journeys: boolean;
   /** Ring each dot as it appears (while playing through time). */
   pulse: boolean;
@@ -50,6 +63,9 @@ type Props = {
   project: (lng: number, lat: number) => [number, number];
   onHover: (target: HoverTarget | null, x: number, y: number) => void;
   onSelect: (dot: Dot | null) => void;
+  /** Whether a callout's place has a page, and opening it. */
+  hasPlace: (p: PlaceRef) => boolean;
+  onPlace: (p: PlaceRef) => void;
 };
 
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
@@ -82,6 +98,8 @@ type Engine = {
   /** 1 = places drawn as grouped circles (world zoom), 0 = one dot per person; eased between */
   beadMix: number;
   beads: Bead[]; beadKey: string; hoverBead: number;
+  /** callouts drawn this frame that open a place page when clicked */
+  labelHits: { px: number; py: number; w: number; h: number; refs: PlaceRef[] }[];
   /** fit animation when the sidebar opens or closes */
   fitFrom: [number, number, number] | null; fitTo: [number, number, number] | null; fitT0: number; fitLeft: number;
   landCanvas: HTMLCanvasElement | null;
@@ -135,7 +153,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       sx: f32(), sy: f32(), order: new Uint32Array(n),
       grid: new Map(), hover: -1,
       was: new Uint8Array(n), born: new Float64Array(n),
-      beadMix: 1, beads: [], beadKey: "", hoverBead: -1,
+      beadMix: 1, beads: [], beadKey: "", hoverBead: -1, labelHits: [],
       fitFrom: null, fitTo: null, fitT0: 0, fitLeft: -1,
       landCanvas: null, landKey: "", landPath: null, bordersPath: null,
       glow: new Map(), sprites: new Map(), spriteKey: "", raf: 0, last: 0, selStart: 0, initialized: false, mode: null,
@@ -499,7 +517,6 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const render = (now: number) => {
       e.raf = 0;
       const { dots, visible, emphasis, selected, focus, palette: pal, journeys, pulse } = propsRef.current;
-      const focusName = focus?.name ?? null;
       const project = propsRef.current.project;
       const dt = e.last ? Math.min(64, now - e.last) : 16;
       e.last = now;
@@ -571,8 +588,8 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         const d = dots[i];
         const te = selId
           ? (d.innovation.id === selId ? 1 : 0.22)
-          : focusName
-            ? (d.person.name === focusName && d.innovation.attribution !== "culture" ? 1 : 0.16)
+          : focus
+            ? (focus.lit.has(i) ? 1 : 0.16)
             : emphasis ? (d.group === emphasis ? 1 : 0.12) : 1;
         if (Math.abs(e.emph[i] - te) > 0.004) { e.emph[i] += (te - e.emph[i]) * fade; animating = true; } else e.emph[i] = te;
         e.sx[i] = toScreenX(e.cx[i]) + e.cdx[i] * spacing;
@@ -584,7 +601,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const moved = animating;
 
       // at world zoom nearby places merge into one circle with a count; zooming in splits them
-      const beadTarget = selId || focusName ? 0 : clamp((2.4 - k) / 0.6, 0, 1);
+      const beadTarget = selId || focus ? 0 : clamp((2.4 - k) / 0.6, 0, 1);
       if (Math.abs(e.beadMix - beadTarget) > 0.004) { e.beadMix += (beadTarget - e.beadMix) * (1 - Math.exp(-dt / 90)); animating = true; }
       else e.beadMix = beadTarget;
       const mix = e.beadMix;
@@ -678,26 +695,26 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       // draws the same for every one of their works.
       const trips: { inv: Innovation; people: Person[] }[] = selected
         ? [{ inv: selected, people: selected.people }]
-        : focus
-          ? focus.works.map((inv) => ({ inv, people: inv.people.filter((p) => p.name === focus.name) }))
-          : [];
+        : focus?.trips ?? [];
+      e.labelHits = [];
       if (trips.length) {
         const sp = clamp((now - e.selStart) / 900, 0, 1);
         if (sp < 1) animating = true;
         const ease = easeCubicInOut(sp);
         const inv0Culture = trips[0].inv.attribution === "culture";
-        type Label = { x: number; y: number; who: string | null; roles: string[]; place: string; dot?: string; subs: string[] };
+        type Label = { x: number; y: number; who: string | null; roles: string[]; place: string; dot?: string; subs: string[]; refs: PlaceRef[] };
         const labels: Label[] = [];
-        const addLabel = (x: number, y: number, role: string, place: string, who: string | null, dot?: string, sub?: string) => {
+        const addLabel = (x: number, y: number, role: string, ref: PlaceRef, who: string | null, dot?: string, sub?: string) => {
           const near = labels.find((l) => Math.hypot(l.x - x, l.y - y) < 8 && (l.who === who || !who || !l.who));
           if (near) {
             if (!near.roles.includes(role)) near.roles.push(role);
             near.who = near.who ?? who;
             near.dot = near.dot ?? dot;
             if (sub && !near.subs.includes(sub)) near.subs.push(sub);
+            near.refs.push(ref);
             return;
           }
-          labels.push({ x, y, who, roles: [role], place, dot, subs: sub ? [sub] : [] });
+          labels.push({ x, y, who, roles: [role], place: ref.place, dot, subs: sub ? [sub] : [], refs: [ref] });
         };
         const showPersonLabels = !!focus || (selected?.people.length ?? 0) <= 3;
         ctx.lineCap = "round";
@@ -752,12 +769,12 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
             }
             if (showPersonLabels) {
               const who = focus || inv.attribution === "culture" ? null : p.name.split(" ").slice(-1)[0];
-              addLabel(hx, hy, "heritage", p.heritage.place, who, col);
-              if (p.birthplace) addLabel(bx, by, "born", p.birthplace.place, who);
+              addLabel(hx, hy, "heritage", p.heritage, who, col);
+              if (p.birthplace) addLabel(bx, by, "born", p.birthplace, who);
             }
           }
           diamonds.push([lx, ly]);
-          addLabel(lx, ly, "work", inv.location.place, null, undefined, focus ? inv.title : undefined);
+          addLabel(lx, ly, "work", inv.location, null, undefined, focus ? inv.title : undefined);
         }
         // location markers: rounded diamonds
         for (const [lx, ly] of diamonds) {
@@ -778,23 +795,31 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
           const join = (r: string[]) => (r.length < 2 ? r[0] : `${r.slice(0, -1).join(", ")} & ${r[r.length - 1]}`);
           // most useful first: where it happened, then heritage, then birthplaces; a label that can't find
           // free space nearby is dropped (the panel lists every place), and small map areas get fewer
-          const rank = (l: Label) => (l.roles.includes("work") ? 0 : l.roles.includes("heritage") ? 1 : 2);
-          const { insets } = propsRef.current;
+          const { insets, hasPlace } = propsRef.current;
+          // a place page's own place first
+          const anchor = focus?.anchor;
+          const ax = anchor ? toScreenX(project(anchor.lng, anchor.lat)[0]) : 0, ay = anchor ? toScreenY(project(anchor.lng, anchor.lat)[1]) : 0;
+          const isAnchor = (l: Label) => !!anchor && Math.hypot(l.x - ax, l.y - ay) < 10;
+          const rank = (l: Label) => (isAnchor(l) ? -1 : l.roles.includes("work") ? 0 : l.roles.includes("heritage") ? 1 : 2);
           const maxLabels = Math.max(3, Math.floor((e.H - insets.top - insets.bottom) / 52));
           const placed: Rect[] = [];
           const hits = (a: Rect) => placed.some((b) => a.px < b.px + b.w + 4 && b.px < a.px + a.w + 4 && a.py < b.py + b.h + 3 && b.py < a.py + a.h + 3);
           const short = (t: string, n: number) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
+          let anchorDrawn = false;
           for (const l of [...labels].sort((a, b) => rank(a) - rank(b))) {
             if (placed.length >= maxLabels) break;
+            // the place's own callout speaks for everything at that spot
+            if (isAnchor(l)) { if (anchorDrawn) continue; anchorDrawn = true; }
             // Maps-style callout: the place in bold, what happened there underneath
             const roles = l.roles.map((x, i) => {
               const t = x === "work" ? (inv0Culture ? "where it’s from" : "where it happened") : x;
               return i ? t : t[0].toUpperCase() + t.slice(1);
             });
-            const t1 = short(l.place.replace(/\s*\(.*?\)/g, ""), 32);
+            const t1 = isAnchor(l) ? short(anchor!.title, 32) : short(l.place.replace(/\s*\(.*?\)/g, ""), 32);
             // on a person's page, a work place names the work, or how many happened there
             const t2 =
-              l.subs.length === 1 ? short(l.subs[0], 34)
+              isAnchor(l) ? anchor!.sub
+              : l.subs.length === 1 ? short(l.subs[0], 34)
               : l.subs.length > 1 ? `${l.subs.length} works`
               : `${join(roles)}${l.who ? " · " + short(l.who, 18) : ""}`;
             for (const dy of [0, 42, -42, 84, -84]) {
@@ -802,6 +827,8 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
               if (hits(rc)) continue;
               callout(t1, t2, rc, pal, l.dot);
               placed.push(rc);
+              const refs = l.refs.filter(hasPlace);
+              if (refs.length) e.labelHits.push({ ...rc, refs });
               break;
             }
           }
@@ -855,6 +882,14 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         }
       return best;
     };
+    // a callout names a place: clicking it opens the place
+    const pickLabel = (x: number, y: number) => {
+      for (let j = e.labelHits.length - 1; j >= 0; j--) {
+        const h = e.labelHits[j];
+        if (x >= h.px && x <= h.px + h.w && y >= h.py && y <= h.py + h.h) return h;
+      }
+      return null;
+    };
     const pickBead = (x: number, y: number) => {
       if (e.beadMix < 0.5) return -1;
       const r = clamp(2.3 + Math.log2(e.t.k) * 0.62, 2.3, 5.2);
@@ -871,12 +906,13 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const rect = canvas.getBoundingClientRect();
       const x = ev.clientX - rect.left, y = ev.clientY - rect.top;
       const { dots } = propsRef.current;
-      const bi = ev.buttons ? -1 : pickBead(x, y);
-      const i = ev.buttons || bi >= 0 || e.beadMix >= 0.5 ? -1 : pick(x, y);
+      const onLabel = !ev.buttons && !!pickLabel(x, y);
+      const bi = ev.buttons || onLabel ? -1 : pickBead(x, y);
+      const i = ev.buttons || onLabel || bi >= 0 || e.beadMix >= 0.5 ? -1 : pick(x, y);
+      canvas.style.cursor = onLabel || i >= 0 || bi >= 0 ? "pointer" : "grab";
       if (i !== e.hover || bi !== e.hoverBead) {
         e.hover = i;
         e.hoverBead = bi;
-        canvas.style.cursor = i >= 0 || bi >= 0 ? "pointer" : "grab";
         kick.current();
       }
       if (bi >= 0) {
@@ -893,6 +929,8 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const onClick = (ev: MouseEvent) => {
       const rect = canvas.getBoundingClientRect();
       const x = ev.clientX - rect.left, y = ev.clientY - rect.top;
+      const label = pickLabel(x, y);
+      if (label) { propsRef.current.onPlace(label.refs[0]); return; }
       const bi = pickBead(x, y);
       if (bi >= 0 && e.beads[bi].n > 1) {
         // a grouped circle: zoom in on it until it splits into its people
@@ -976,13 +1014,12 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       }
       flyToPoints(pts);
     },
-    flyToPerson(name, works) {
+    flyToFocus(focus) {
       const { project } = propsRef.current;
-      const pts: [number, number][] = [];
-      for (const inv of works) {
+      const pts: [number, number][] = focus.anchor ? [project(focus.anchor.lng, focus.anchor.lat)] : [];
+      for (const { inv, people } of focus.trips) {
         pts.push(project(inv.location.lng, inv.location.lat));
-        for (const p of inv.people) {
-          if (p.name !== name) continue;
+        for (const p of people) {
           pts.push(project(p.heritage.lng, p.heritage.lat));
           if (p.birthplace) pts.push(project(p.birthplace.lng, p.birthplace.lat));
         }

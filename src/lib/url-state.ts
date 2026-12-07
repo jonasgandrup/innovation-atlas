@@ -4,7 +4,8 @@ import { MAX_YEAR, MIN_YEAR } from "./timescale";
 
 /**
  * The view lives in the URL hash so any view can be shared or bookmarked:
- * #v=birthplace&t=1900,1950&f=physics,chemistry&g=nw-europe,e-asia&p=nobel&w=1&i=transistor&n=John%20Bardeen
+ * #v=birthplace&t=1900,1950&f=physics,chemistry&g=nw-europe,e-asia&p=nobel&w=1&i=transistor
+ * and #n=John%20Bardeen (a person), #at=paris (a place) or #tour=to-space&stop=3 (a tour, at its third stop).
  * Defaults are left out, so the plain page has no hash. A bare #id (older links) selects that innovation.
  */
 export type ViewState = {
@@ -17,6 +18,11 @@ export type ViewState = {
   id: string | null;
   /** A person whose page is open. */
   person: string | null;
+  /** A place whose page is open (its id in the place index). */
+  place: string | null;
+  /** A tour in progress, and its stop (0-based here, 1-based in the URL). */
+  tour: string | null;
+  stop: number;
 };
 
 const ALL_CATS = CATEGORIES.map((c) => c.id as CategoryId);
@@ -32,6 +38,8 @@ export function encodeState(s: ViewState) {
   if (s.women) q.push("w=1");
   if (s.id) q.push(`i=${encodeURIComponent(s.id)}`);
   if (s.person) q.push(`n=${encodeURIComponent(s.person)}`);
+  if (s.place) q.push(`at=${encodeURIComponent(s.place)}`);
+  if (s.tour) q.push(`tour=${encodeURIComponent(s.tour)}`, `stop=${s.stop + 1}`);
   return q.join("&");
 }
 
@@ -58,6 +66,9 @@ export function decodeHash(hash: string): Partial<ViewState> {
     else if (k === "w") out.women = v === "1";
     else if (k === "i" && v) out.id = v;
     else if (k === "n" && v) out.person = v;
+    else if (k === "at" && v) out.place = v;
+    else if (k === "tour" && v) out.tour = v;
+    else if (k === "stop" && /^\d+$/.test(v)) out.stop = Math.max(0, Number(v) - 1);
   }
   return out;
 }

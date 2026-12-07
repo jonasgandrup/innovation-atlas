@@ -3,12 +3,13 @@ import { useMemo, useState } from "react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { Innovation, Person } from "@/lib/types";
 import type { AtlasData } from "@/lib/data";
-import type { Images } from "@/lib/images";
-import { Award, ChevronRight } from "lucide-react";
+import { imageUrl, isPhoto, type Images, type PlaceWiki } from "@/lib/images";
+import type { PlaceInfo } from "@/lib/places";
+import { Award, ChevronRight, MapPin } from "lucide-react";
 import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { fmtYearShort, lifespan } from "@/lib/utils";
+import { fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
 import { Portrait } from "./media";
 
 const yearCell = fmtYearShort;
@@ -18,14 +19,16 @@ type PersonHit = { person: Person; works: Innovation[]; s: number };
 const norm = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 export function SearchDialog({
-  open, onOpenChange, data, images, onSelect, onPerson,
+  open, onOpenChange, data, images, placeWiki, onSelect, onPerson, onPlace,
 }: {
   open: boolean;
   onOpenChange: (o: boolean) => void;
   data: AtlasData;
   images: Images | null;
+  placeWiki: PlaceWiki | null;
   onSelect: (id: string) => void;
   onPerson: (name: string) => void;
+  onPlace: (id: string) => void;
 }) {
   const innovations = data.innovations;
   const [q, setQ] = useState("");
@@ -61,6 +64,23 @@ export function SearchDialog({
     }
     return out.sort((a, b) => b.s - a.s || b.works.length - a.works.length || a.person.name.localeCompare(b.person.name)).slice(0, 8);
   }, [q, people]);
+  // places, by their name or any other name the data uses for them ("Bell Labs" finds Murray Hill)
+  const placeIndex = useMemo(
+    () => data.places.places.map((p) => ({ p, name: norm(p.name), hay: norm([p.name, p.country, ...p.aliases].join(" ")) })),
+    [data],
+  );
+  const placeHits = useMemo(() => {
+    const t = norm(q).trim();
+    if (!t) return [] as { p: PlaceInfo; s: number }[];
+    const terms = t.split(/\s+/);
+    const out: { p: PlaceInfo; s: number }[] = [];
+    for (const x of placeIndex) {
+      if (!terms.every((w) => x.hay.includes(w))) continue;
+      const s = (x.name === t ? 4 : 0) + (x.name.startsWith(t) ? 3 : 0) + (x.name.split(/[\s,()-]+/).some((w) => w.startsWith(terms[0])) ? 1 : 0);
+      if (s > 0) out.push({ p: x.p, s });
+    }
+    return out.sort((a, b) => b.s - a.s || b.p.works.length + b.p.born.length - (a.p.works.length + a.p.born.length)).slice(0, 4);
+  }, [q, placeIndex]);
   const results = useMemo(() => {
     const terms = norm(q).trim().split(/\s+/).filter(Boolean);
     if (!terms.length) return index.slice(-40).reverse().map((r) => r.inv);
@@ -77,7 +97,7 @@ export function SearchDialog({
   return (
     <Dialog open={open} onOpenChange={(o) => { onOpenChange(o); if (!o) setQ(""); }}>
       <DialogContent showClose={false} className="top-[12vh] max-w-xl translate-y-0 overflow-hidden p-0">
-        <DialogTitle className="sr-only">Search innovations and people</DialogTitle>
+        <DialogTitle className="sr-only">Search innovations, people and places</DialogTitle>
         <DialogPrimitive.Description className="sr-only">Search by innovation, person, ethnicity or place</DialogPrimitive.Description>
         <Command shouldFilter={false} loop>
           <CommandInput value={q} onValueChange={setQ} placeholder="Search innovations, people, heritage, places, prizes…" autoFocus />
@@ -86,8 +106,11 @@ export function SearchDialog({
             {(() => {
               // the top hit is a person when their name is what was typed, else the best-matching innovation
               const topPerson = peopleHits[0] && peopleHits[0].s >= 2 ? peopleHits[0] : null;
-              const topInv = !topPerson && q && results[0] ? results[0] : null;
+              // a place is the top hit when its name is what was typed ("Paris", "Bell Labs" is not)
+              const topPlace = !topPerson && placeHits[0] && placeHits[0].s >= 3 && placeHits[0].p.works.length > 0 ? placeHits[0].p : null;
+              const topInv = !topPerson && !topPlace && q && results[0] ? results[0] : null;
               const restPeople = peopleHits.filter((p) => p !== topPerson).slice(0, 5);
+              const restPlaces = placeHits.map((h) => h.p).filter((p) => p !== topPlace).slice(0, 3);
               const restInv = results.filter((r) => r !== topInv);
               return (
                 <>
@@ -110,6 +133,11 @@ export function SearchDialog({
                       <InvRow inv={topInv} onSelect={onSelect} />
                     </CommandGroup>
                   )}
+                  {topPlace && (
+                    <CommandGroup heading="Top hit">
+                      <PlaceRow place={topPlace} images={images} placeWiki={placeWiki} onPlace={onPlace} big />
+                    </CommandGroup>
+                  )}
                   {restPeople.length > 0 && (
                     <CommandGroup heading="People">
                       {restPeople.map(({ person: p, works }) => (
@@ -121,6 +149,13 @@ export function SearchDialog({
                           </span>
                           <span className="shrink-0 text-[13px] text-muted-foreground tabular">{works.length}</span>
                         </CommandItem>
+                      ))}
+                    </CommandGroup>
+                  )}
+                  {restPlaces.length > 0 && (
+                    <CommandGroup heading="Places">
+                      {restPlaces.map((p) => (
+                        <PlaceRow key={p.id} place={p} images={images} placeWiki={placeWiki} onPlace={onPlace} />
                       ))}
                     </CommandGroup>
                   )}
@@ -138,6 +173,34 @@ export function SearchDialog({
         </Command>
       </DialogContent>
     </Dialog>
+  );
+}
+
+function PlaceRow({ place, images, placeWiki, onPlace, big }: { place: PlaceInfo; images: Images | null; placeWiki: PlaceWiki | null; onPlace: (id: string) => void; big?: boolean }) {
+  const wiki = placeWiki?.[place.id];
+  const img = wiki ? images?.[wiki] : undefined;
+  const size = big ? 48 : 32;
+  const bits = [
+    place.name === place.country ? null : place.country,
+    place.works.length ? `${fmtInt(place.works.length)} ${place.works.length === 1 ? "innovation" : "innovations"}` : null,
+    place.born.length ? `${fmtInt(place.born.length)} born here` : null,
+  ].filter(Boolean);
+  return (
+    <CommandItem value={`pl:${place.id}`} onSelect={() => onPlace(place.id)} className={big ? "py-3" : undefined}>
+      <span className="grid shrink-0 place-items-center overflow-hidden rounded-lg bg-[var(--fill)]" style={{ width: size, height: size }}>
+        {img && isPhoto(img) ? (
+          // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
+          <img src={imageUrl(img, size)} alt="" referrerPolicy="no-referrer" className="size-full object-cover" />
+        ) : (
+          <MapPin className="size-4 text-[var(--accent)]" />
+        )}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className={big ? "block truncate text-[16px] font-semibold" : "block truncate font-medium"}>{place.name}</span>
+        <span className="block truncate text-[13px] text-muted-foreground">Place · {bits.join(" · ")}</span>
+      </span>
+      {big && <ChevronRight className="size-4 text-muted-foreground" />}
+    </CommandItem>
   );
 }
 

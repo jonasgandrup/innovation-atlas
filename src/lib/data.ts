@@ -1,6 +1,7 @@
 import { geoEqualEarth } from "d3-geo";
 import type { Dot, GeoData, Innovation, Mode } from "./types";
 import { GROUP_INDEX } from "./taxonomy";
+import { buildPlaces, type PlaceIndex } from "./places";
 
 export type AtlasData = {
   geo: GeoData;
@@ -9,6 +10,8 @@ export type AtlasData = {
   /** Named people (not cultures) → every innovation credited to them, oldest first. */
   byPerson: Map<string, Innovation[]>;
   dots: Dot[];
+  /** Every city, lab or site where work happened or someone was born. */
+  places: PlaceIndex;
   project: (lng: number, lat: number) => [number, number];
 };
 
@@ -67,5 +70,5 @@ export async function loadAtlas(onProgress?: (bytes: number) => void): Promise<A
       if (list) { if (!list.includes(inv)) list.push(inv); } else byPerson.set(p.name, [inv]);
     }
   }
-  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), byPerson, dots, project };
+  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), byPerson, dots, places: buildPlaces(innovations), project };
 }

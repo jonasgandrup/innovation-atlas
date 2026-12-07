@@ -1,5 +1,5 @@
 "use client";
-import { Award, History, MousePointerClick, Shuffle, Waypoints } from "lucide-react";
+import { History, MousePointerClick, Route, Shuffle, Waypoints } from "lucide-react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import { GROUPS } from "@/lib/taxonomy";
 import { fmtInt } from "@/lib/utils";
@@ -17,17 +17,18 @@ const STEPS = [
   { icon: MousePointerClick, title: "Every dot is a person", body: "Coloured by heritage. Select one to meet the people behind an invention and trace their journey." },
   { icon: Waypoints, title: "Watch them move", body: "Switch between heritage, birthplace and where the work happened, and the dots travel." },
   { icon: History, title: "3.3 million years", body: "Drag the timeline from the first stone tools to today, or press play." },
-  { icon: Award, title: "Prizes and insights", body: "Filter to Nobel, Turing, Fields and Abel work, and open Insights for the bigger picture." },
+  { icon: Route, title: "Take a tour", body: "Short guided stories, from the first stone tools to the space age. Or open any place to see who came there." },
 ];
 
 export function IntroDialog({
-  open, onOpenChange, total, people, onSurprise,
+  open, onOpenChange, total, people, onSurprise, onTours,
 }: {
   open: boolean;
   onOpenChange: (o: boolean) => void;
   total: number;
   people: number;
   onSurprise: () => void;
+  onTours: () => void;
 }) {
   const close = (o: boolean) => {
     if (!o) try { localStorage.setItem(KEY, "1"); } catch {}
@@ -65,6 +66,9 @@ export function IntroDialog({
         <div className="flex flex-col-reverse gap-2 border-t border-[var(--hairline)] bg-[var(--fill)] px-7 py-4 sm:flex-row sm:justify-end sm:px-8">
           <Button variant="ghost" onClick={() => { try { localStorage.setItem(KEY, "1"); } catch {} onSurprise(); }} className="gap-2">
             <Shuffle className="size-4" /> Surprise me
+          </Button>
+          <Button variant="subtle" onClick={() => { try { localStorage.setItem(KEY, "1"); } catch {} onTours(); }} className="gap-2">
+            <Route className="size-4" /> Take a tour
           </Button>
           <Button onClick={() => close(false)} autoFocus className="px-6">
             Start exploring

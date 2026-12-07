@@ -26,4 +26,21 @@ export function useImages(): Images | null {
   return images;
 }
 
+/** Place id → title of its Wikipedia article (scripts/fetch-images.mjs); its picture is in the images. */
+export type PlaceWiki = Record<string, string>;
+let placePending: Promise<PlaceWiki> | null = null;
+let placeCache: PlaceWiki | null = null;
+export function usePlaceWiki(): PlaceWiki | null {
+  const [v, setV] = useState<PlaceWiki | null>(placeCache);
+  useEffect(() => {
+    if (placeCache) return;
+    placePending ??= fetch(assetUrl("data/places.json"))
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}))
+      .then((j: PlaceWiki) => (placeCache = j));
+    placePending.then(setV);
+  }, []);
+  return v;
+}
+
 export { imageUrl, isPhoto, commonsPage } from "./image-url";
