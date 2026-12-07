@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { geoEqualEarth } from "d3-geo";
 import { siteData } from "@/lib/site";
 import { HERITAGE_DARK } from "@/lib/brand";
+import { markDataUrl } from "@/lib/mark-image";
 
 // The link preview for the atlas: the real map, every person a dot in their heritage colour.
 const size = { width: 1200, height: 630 };
@@ -43,8 +44,12 @@ export function GET() {
         {/* eslint-disable-next-line @next/next/no-img-element -- rendered to a PNG at build time */}
         <img src={`data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`} width={1200} height={630} alt="" style={{ position: "absolute", left: 0, top: 0 }} />
         <div style={{ position: "absolute", left: 60, top: 44, display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 76, color: "#f5f5f7", letterSpacing: -2.5 }}>Innovation Atlas</div>
-          <div style={{ marginTop: 6, fontSize: 30, color: "#a1a1a6", letterSpacing: -0.5 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- rendered to a PNG at build time */}
+            <img src={markDataUrl()} width={84} height={84} alt="" style={{ borderRadius: 19, boxShadow: "0 4px 18px rgba(0,0,0,0.6)" }} />
+            <div style={{ fontSize: 76, color: "#f5f5f7", letterSpacing: -2.5 }}>Innovation Atlas</div>
+          </div>
+          <div style={{ marginTop: 2, marginLeft: 110, fontSize: 30, color: "#a1a1a6", letterSpacing: -0.5 }}>
             {`${innovations.length.toLocaleString("en-US")} inventions · ${nPeople.toLocaleString("en-US")} people, by heritage`}
           </div>
         </div>

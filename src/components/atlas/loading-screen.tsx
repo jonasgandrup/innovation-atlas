@@ -1,30 +1,36 @@
 "use client";
-import { useState } from "react";
+import { useId, useState } from "react";
 import { motion } from "motion/react";
-import { MARK_DOTS } from "@/lib/brand";
+import { globeSvg, lightSvg, mark, markDefs } from "@/lib/mark";
+import { LAUNCH_ICON } from "@/lib/splash";
 
-// The launch screen looks like the app's icon coming to life: its eight heritage dots gather one by one, the name
-// settles under them, and a hairline fills as the map data arrives. When the map is ready the same screen fades off
-// it, so opening the atlas is one continuous motion rather than a cut. Plain CSS animation, so it plays from the
-// static HTML before any JavaScript has loaded.
+// The launch screen is the app's icon coming to life: Earth at night, and its lights (the atlas's people, by heritage)
+// come on one by one from west to east; the name settles under it and a hairline fills as the map data arrives. On
+// iPhone the system's launch image shows the same icon, unlit, in the same place, so the lights pick up from there.
+// When the map is ready the same screen fades off it, so opening the atlas is one continuous motion rather than a cut.
+// Plain CSS animation, so it plays from the static HTML before any JavaScript has loaded.
 
-const DOTS = MARK_DOTS;
+const LIGHTS = [...mark.lights].sort((a, b) => a.x - b.x);
 
 function Mark({ still }: { still?: boolean }) {
+  const id = "l" + useId().replace(/[^a-zA-Z0-9]/g, "");
   return (
-    <svg viewBox="6 12 52 46" className="mx-auto size-20" aria-hidden>
-      {DOTS.map(([x, y, r, c], i) => (
-        <circle
-          key={c}
-          cx={x}
-          cy={y}
-          r={r}
-          fill={c}
-          className={still ? undefined : "animate-in fade-in zoom-in-0 fill-mode-both duration-500 ease-out"}
-          style={{ transformOrigin: "center", transformBox: "fill-box", animationDelay: `${80 + i * 55}ms` }}
-        />
-      ))}
-    </svg>
+    <div
+      className={`mx-auto overflow-hidden shadow-[0_4px_14px_rgba(0,0,0,0.18)] dark:shadow-[0_0_0_0.5px_rgba(255,255,255,0.16),0_4px_14px_rgba(0,0,0,0.5)] ${still ? "" : "animate-in fade-in zoom-in-95 fill-mode-both duration-500 ease-out [@media(display-mode:standalone)]:animate-none"}`}
+      style={{ width: LAUNCH_ICON.size, height: LAUNCH_ICON.size, borderRadius: (LAUNCH_ICON.size * 14) / 64 }}
+    >
+      <svg viewBox="0 0 64 64" className="block size-full" aria-hidden>
+        <g dangerouslySetInnerHTML={{ __html: `<defs>${markDefs(id)}</defs><rect width="64" height="64" fill="url(#${id}-tile)"/>${globeSvg(id)}` }} />
+        {LIGHTS.map((l, i) => (
+          <g
+            key={l.group}
+            className={still ? undefined : "animate-in fade-in zoom-in-0 fill-mode-both duration-500 ease-out"}
+            style={{ transformOrigin: "center", transformBox: "fill-box", animationDelay: `${220 + i * 90}ms` }}
+            dangerouslySetInnerHTML={{ __html: lightSvg(l, id) }}
+          />
+        ))}
+      </svg>
+    </div>
   );
 }
 

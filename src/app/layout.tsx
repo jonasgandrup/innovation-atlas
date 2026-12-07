@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
+import { SPLASHES } from "@/lib/splash";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -9,10 +10,18 @@ export const metadata: Metadata = {
   applicationName: "Innovation Atlas",
   authors: [{ name: "Jonas Gandrup", url: "https://jonasgandrup.com" }],
   creator: "Jonas Gandrup",
-  appleWebApp: { capable: true, title: "Atlas", statusBarStyle: "black-translucent" },
-  // public/icon.svg for tabs; the PNGs are drawn at build time (app/apple-touch-icon.png/, app/og.png/)
+  appleWebApp: {
+    capable: true,
+    title: "Atlas",
+    statusBarStyle: "black-translucent",
+    startupImage: SPLASHES.map((s) => ({ url: `/splash/${s.file}`, media: s.media })),
+  },
+  // all drawn at build time from the mark in lib/mark.ts (app/icon.svg/, app/favicon.ico/, app/apple-touch-icon.png/)
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
