@@ -8,7 +8,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="thin-scroll max-h-[86vh] max-w-2xl overflow-y-auto p-7 sm:p-8">
-        <DialogTitle className="pr-10 font-display text-[28px] leading-tight tracking-[-0.025em]">Where human ingenuity comes from</DialogTitle>
+        <DialogTitle className="pr-10 font-display text-[28px] leading-tight tracking-[-0.025em]">About Innovation Atlas</DialogTitle>
         <DialogDescription className="mt-2 text-[15px] leading-relaxed">
           {fmtInt(total)} inventions and discoveries, from the first stone tools 3.3 million years ago to large language models, and the {fmtInt(people)} people and cultures credited with them.
           Each dot is one person. Its colour is their heritage.
@@ -16,7 +16,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
 
         <div className="mt-6 space-y-6 text-[15px] leading-relaxed">
           <section>
-            <h3 className="mb-1.5 text-[15px] font-semibold">Three ways to place a dot</h3>
+            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Three ways to place a dot</h3>
             <ul className="space-y-1.5 text-foreground/85">
               <li><span className="font-medium text-foreground">Heritage</span>: the person’s ancestral homeland. A US-born physicist whose parents emigrated from Germany sits in Germany.</li>
               <li><span className="font-medium text-foreground">Birthplace</span>: where they were born.</li>
@@ -26,7 +26,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[15px] font-semibold">How heritage was assigned</h3>
+            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">How heritage was assigned</h3>
             <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
               <li>Born in their ethnic homeland: their birthplace.</li>
               <li>Immigrants and children of immigrants: the family’s homeland before migrating (town if known, otherwise country).</li>
@@ -40,7 +40,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[15px] font-semibold">Time, prizes and insights</h3>
+            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Time, prizes and insights</h3>
             <ul className="list-disc space-y-1 pl-5 text-foreground/85 marker:text-muted-foreground">
               <li>The timeline runs from 3.3 million years ago to today. Deep time is compressed so recent centuries get room. Before 10,000 BCE dates read in years ago.</li>
               <li>Work recognised with a Nobel Prize in physics, chemistry or medicine, the Turing Award, the Fields Medal or the Abel Prize carries a medal. The prize filter beside “All fields” shows only that work.</li>
@@ -51,7 +51,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-2 text-[15px] font-semibold">The eight colours</h3>
+            <h3 className="mb-2 text-[17px] font-semibold tracking-[-0.01em]">The eight colours</h3>
             <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
               {GROUPS.map((g) => (
                 <li key={g.id} className="flex gap-2.5">
@@ -69,7 +69,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
           </section>
 
           <section>
-            <h3 className="mb-1.5 text-[15px] font-semibold">Read with care</h3>
+            <h3 className="mb-1.5 text-[17px] font-semibold tracking-[-0.01em]">Read with care</h3>
             <p className="text-foreground/85">
               Ethnicity and ancestry are simplifications. Many people had mixed or contested identities, and borders have moved.
               The map shows who was <em>documented and credited</em>. That record leans towards Europe, towards men and towards named individuals over the many
@@ -92,7 +92,7 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
               <span><Kbd>⌥</Kbd>-click a colour to show only that group</span>
             </div>
           </section>
-          <button onClick={onIntro} className="text-[14px] font-medium text-[var(--accent)] hover:underline">Show the welcome tour again</button>
+          <button onClick={onIntro} className="text-[14px] font-medium text-[var(--accent)] hover:underline">Show the welcome screen again</button>
         </div>
       </DialogContent>
     </Dialog>

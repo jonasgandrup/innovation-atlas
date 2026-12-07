@@ -16,7 +16,7 @@ export function MapControls({ className, onZoomIn, onZoomOut, onReset, journeys,
       aria-pressed={journeys}
       aria-label="Show journeys from heritage to where the work happened"
       title="Journeys: heritage → where it happened"
-      className={cn("grid size-10 place-items-center rounded-2xl transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50", journeys ? "bg-foreground text-background shadow-lg" : "glass text-foreground/80 hover:bg-[var(--glass-hover)] hover:text-foreground")}
+      className={cn("grid size-10 place-items-center rounded-2xl transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50", journeys ? "bg-[var(--accent)] text-white shadow-lg" : "glass text-foreground/80 hover:bg-[var(--glass-hover)] hover:text-foreground")}
     >
       <Waypoints className="size-4" />
     </button>

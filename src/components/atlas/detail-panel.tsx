@@ -9,7 +9,7 @@ import { cn, fmtInt, fmtYearShort, haversineKm, hostOf, lifespan, personAwards, 
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
-import { HeroImage, Portrait } from "./media";
+import { HeroImage, ImageCredit, Portrait } from "./media";
 import { BackButton, type Back } from "./place-panel";
 
 type PlaceLink = { data: AtlasData; onPlace: (id: string) => void };
@@ -100,18 +100,17 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
           </a>
         )}
       </div>
-      <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--glass-strong)] px-2.5 py-1 text-[12px] font-medium shadow-[0_0_0_0.5px_var(--glass-border)]">
-          <span className="size-2 rounded-full" style={{ background: `var(--g-${g.id})` }} />
-          {person.ethnicity}
+      <p className="mt-2.5 flex items-center gap-1.5 text-[13px]">
+        <span className="size-2 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} aria-hidden />
+        <span className="min-w-0">
+          {person.ethnicity} <span className="text-muted-foreground">· {g.label}</span>
         </span>
-        <span className="text-[12px] text-muted-foreground">{g.label}</span>
-      </div>
+      </p>
       {won.length > 0 && (
-        <div className="mt-2 flex flex-wrap gap-1.5">
+        <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
           {won.map((a) => (
-            <span key={a.prize + a.year} className="inline-flex items-center gap-1 rounded-full bg-foreground px-2.5 py-1 text-[12px] font-medium text-background tabular">
-              <AwardIcon className="size-3" aria-hidden />
+            <span key={a.prize + a.year} className="inline-flex items-center gap-1 text-[13px] font-medium text-gold tabular">
+              <AwardIcon className="size-3.5" aria-hidden />
               {PRIZE_BY_ID[a.prize]?.short} {a.year}
             </span>
           ))}
@@ -236,12 +235,10 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
   }, [data, inv]);
 
   const awards = inv.awards && inv.awards.length > 0 && (
-    <ul className="mt-5 space-y-2">
+    <ul className="mt-5 space-y-3 border-y border-[var(--hairline)] py-3.5">
       {inv.awards.map((a) => (
-        <li key={a.prize + a.year} className="flex gap-3 rounded-2xl bg-[var(--fill)] px-3.5 py-3">
-          <span className="grid size-8 shrink-0 place-items-center rounded-full bg-foreground text-background">
-            <AwardIcon className="size-4" aria-hidden />
-          </span>
+        <li key={a.prize + a.year} className="flex gap-3">
+          <AwardIcon className="mt-0.5 size-[18px] shrink-0 text-gold" strokeWidth={1.8} aria-hidden />
           <div className="min-w-0">
             <div className="text-[14px] leading-snug font-semibold">
               {PRIZE_BY_ID[a.prize]?.label} <span className="font-normal text-muted-foreground tabular">{a.year}</span>
@@ -255,8 +252,8 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
 
   const rest = (
     <>
-      <h3 className="mt-6 mb-2.5 text-[13px] font-semibold">
-        {inv.attribution === "culture" ? "Credited to" : inv.people.length > 1 ? `The people · ${inv.people.length}` : "The person"}
+      <h3 className="mt-8 mb-3 text-[19px] font-semibold tracking-[-0.02em]">
+        {inv.attribution === "culture" ? "Credited to" : inv.people.length > 1 ? "The people" : "The person"}
       </h3>
       <div className="space-y-3">
         {inv.people.map((p, i) => (
@@ -266,7 +263,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
 
       {related.length > 0 && (
         <>
-          <h3 className="mt-7 mb-1.5 text-[13px] font-semibold">Around the same time, same heritage</h3>
+          <h3 className="mt-8 mb-1.5 text-[19px] font-semibold tracking-[-0.02em]">Around the same time</h3>
           <ul className="-mx-2">
             {related.map((r) => (
               <li key={r.id}>
@@ -326,10 +323,11 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
           <div className="-mx-5 mt-4 flex snap-x gap-2.5 overflow-x-auto scroll-px-5 px-5 scrollbar-none">
             {hero && <HeroImage key={hero[0]} entry={hero} alt={inv.title} width={300} className="h-[150px] w-[220px] shrink-0 snap-start" />}
             {portraits.map((p) => (
-              <HeroImage key={p.name} entry={images![p.wiki!]} alt={p.name} width={120} credit={false} label={p.name.split(" ").slice(-1)[0]} onOpen={() => onPerson(p.name)} className="h-[150px] w-[112px] shrink-0 snap-start" />
+              <HeroImage key={p.name} entry={images![p.wiki!]} alt={p.name} width={120} label={p.name.split(" ").slice(-1)[0]} onOpen={() => onPerson(p.name)} className="h-[150px] w-[112px] shrink-0 snap-start" />
             ))}
           </div>
         )}
+        {hero && <ImageCredit entry={hero} className="mt-1.5" />}
         <p className="mt-4 text-[16px] leading-relaxed text-foreground/90">{inv.summary}</p>
         {awards}
         {rest}
@@ -352,7 +350,6 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
               <Button variant="ghost" size="icon-sm" onClick={onPrev} aria-label="Previous innovation" title="Previous (←)">
                 <ChevronLeft className="size-4" />
               </Button>
-              <span className="text-[12px] text-muted-foreground tabular">{fmtInt(position + 1)} / {fmtInt(count)}</span>
               <Button variant="ghost" size="icon-sm" onClick={onNext} aria-label="Next innovation" title="Next (→)">
                 <ChevronRight className="size-4" />
               </Button>
@@ -370,11 +367,14 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
       </div>
 
       <div className="thin-scroll flex-1 overflow-y-auto overscroll-contain px-5 pt-2 pb-6">
-        {hero && <HeroImage key={hero[0]} entry={hero} alt={inv.title} className="mb-4 aspect-[16/10] w-full" />}
-        <div className="flex items-center gap-2 text-[13px] text-muted-foreground">
-          <span className="grid size-6 place-items-center rounded-lg bg-[var(--fill-strong)]">
-            <Icon className="size-3.5 text-foreground" />
-          </span>
+        {hero && (
+          <div className="mb-5">
+            <HeroImage key={hero[0]} entry={hero} alt={inv.title} className="aspect-[16/10] w-full" />
+            <ImageCredit entry={hero} className="mt-1.5" />
+          </div>
+        )}
+        <div className="flex items-center gap-1.5 text-[13px] text-muted-foreground">
+          <Icon className="size-3.5" aria-hidden />
           <span>{cat?.label}</span>
           <span aria-hidden>·</span>
           <span className="tabular">{inv.yearLabel}</span>

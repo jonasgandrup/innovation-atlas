@@ -7,7 +7,7 @@ export function LoadingScreen({ bytes, error }: { bytes: number; error?: string 
           <p className="mt-3 text-[15px] text-muted-foreground">Couldn’t load the map data: {error}</p>
         ) : (
           <>
-            <p className="mt-2 text-[15px] text-muted-foreground">Gathering humanity’s inventions…</p>
+            <p className="mt-2 text-[15px] text-muted-foreground">Loading the atlas…</p>
             <div className="mx-auto mt-5 h-1 w-48 overflow-hidden rounded-full bg-[var(--fill-strong)]">
               <div className="h-full rounded-full bg-foreground/70 transition-[width] duration-300" style={{ width: `${8 + 90 * (1 - Math.exp(-bytes / 1_500_000))}%` }} />
             </div>

@@ -23,7 +23,7 @@ export function EraChips({ range, onRange, inSheet = false }: { range: [number, 
           aria-pressed={activeEra === e.id}
           className={cn(
             "h-8 shrink-0 rounded-full px-3 text-[13px] font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
-            activeEra === e.id ? "bg-foreground text-background" : "text-muted-foreground hover:bg-[var(--fill)] hover:text-foreground",
+            activeEra === e.id ? "bg-[var(--accent)] text-white" : "text-muted-foreground hover:bg-[var(--fill)] hover:text-foreground",
             inSheet && activeEra !== e.id && "bg-[var(--fill)]",
           )}
         >

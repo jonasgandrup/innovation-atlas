@@ -62,53 +62,61 @@ export function TopBar({
       </div>
       <div className="flex justify-end">
         <div className="pointer-events-auto flex shrink-0 items-center gap-2">
-          <Button variant="glass" onClick={onSearch} className="pr-2.5 pl-3.5 text-muted-foreground hover:text-foreground">
-            <Search />
-            <span className="text-[14px]">Search</span>
-            <Kbd className="ml-1">⌘K</Kbd>
-          </Button>
           <Tooltip>
             <TooltipTrigger asChild>
-              <Button variant="glass" onClick={onTours} className={cn("pr-3.5 pl-3", touring && "text-[var(--accent)]")}>
-                <Route />
-                <span className="text-[14px]">Tours</span>
+              <Button variant="glass" onClick={onSearch} className="w-44 justify-start pl-3.5 text-muted-foreground hover:text-foreground">
+                <Search />
+                <span className="text-[14px] font-normal">Search</span>
               </Button>
             </TooltipTrigger>
-            <TooltipContent>Guided tours <Kbd className="ml-1">T</Kbd></TooltipContent>
+            <TooltipContent>Search <Kbd className="ml-1">⌘K</Kbd></TooltipContent>
           </Tooltip>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button variant="glass" size="icon" onClick={onSurprise} aria-label="Surprise me: open a random innovation">
-                <Shuffle />
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>Surprise me <Kbd className="ml-1">R</Kbd></TooltipContent>
-          </Tooltip>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button variant="glass" size="icon" onClick={onInsights} aria-label="Insights: charts of the data">
-                <ChartNoAxesColumn />
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>Insights <Kbd className="ml-1">I</Kbd></TooltipContent>
-          </Tooltip>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button variant="glass" size="icon" onClick={onList} aria-label="List view" aria-pressed={listOpen} className={cn(listOpen && "bg-[var(--fill-strong)]")}>
-                <List />
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>List view</TooltipContent>
-          </Tooltip>
-          <SharePopover getUrl={shareUrl} label="Share this view" />
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button variant="glass" size="icon" onClick={onAbout} aria-label="About this map">
-                <Info />
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>About & method</TooltipContent>
-          </Tooltip>
+          {/* one capsule of tools, as in a Mac toolbar, rather than a row of loose buttons */}
+          <div className="glass flex items-center rounded-full p-0.5">
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" onClick={onTours} className={cn("h-9 pr-3.5 pl-3", touring && "text-[var(--accent)]")}>
+                  <Route />
+                  <span className="text-[14px]">Tours</span>
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>Guided tours <Kbd className="ml-1">T</Kbd></TooltipContent>
+            </Tooltip>
+            <span className="mx-0.5 h-5 w-px bg-[var(--hairline)]" aria-hidden />
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" size="icon" onClick={onSurprise} aria-label="Surprise me: open a random innovation" className="size-9 text-muted-foreground hover:text-foreground">
+                  <Shuffle />
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>Surprise me <Kbd className="ml-1">R</Kbd></TooltipContent>
+            </Tooltip>
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" size="icon" onClick={onInsights} aria-label="Insights: charts of the data" className="size-9 text-muted-foreground hover:text-foreground">
+                  <ChartNoAxesColumn />
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>Insights <Kbd className="ml-1">I</Kbd></TooltipContent>
+            </Tooltip>
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" size="icon" onClick={onList} aria-label="List view" aria-pressed={listOpen} className={cn("size-9 text-muted-foreground hover:text-foreground", listOpen && "bg-[var(--fill-strong)] text-foreground")}>
+                  <List />
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>List view</TooltipContent>
+            </Tooltip>
+            <SharePopover getUrl={shareUrl} label="Share this view" variant="ghost" className="size-9 text-muted-foreground hover:text-foreground" />
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" size="icon" onClick={onAbout} aria-label="About this map" className="size-9 text-muted-foreground hover:text-foreground">
+                  <Info />
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>About & method</TooltipContent>
+            </Tooltip>
+          </div>
         </div>
       </div>
     </header>

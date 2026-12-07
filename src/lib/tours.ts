@@ -24,7 +24,7 @@ export const TOURS: Tour[] = [
     id: "spark-to-silicon",
     title: "From spark to silicon",
     blurb: "How a stack of metal discs led, in 170 years, to a computer on a chip.",
-    cover: "Transistor",
+    cover: "Integrated circuit",
     stops: [
       { id: "voltaic-pile", text: "Volta stacks discs of zinc and copper between brine-soaked card and gets the first battery: for the first time, a steady electric current on demand." },
       { id: "electromagnetism-oersted", text: "In Copenhagen, Ørsted sees a compass needle swing beside a live wire. Electricity and magnetism turn out to be two sides of one force." },

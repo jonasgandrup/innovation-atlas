@@ -1,7 +1,6 @@
 "use client";
-import { History, MousePointerClick, Route, Shuffle, Waypoints } from "lucide-react";
+import { History, MousePointerClick, Route, Waypoints } from "lucide-react";
 import { Dialog as DialogPrimitive } from "radix-ui";
-import { GROUPS } from "@/lib/taxonomy";
 import { fmtInt } from "@/lib/utils";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
@@ -14,10 +13,10 @@ export function introSeen() {
 }
 
 const STEPS = [
-  { icon: MousePointerClick, title: "Every dot is a person", body: "Coloured by heritage. Select one to meet the people behind an invention and trace their journey." },
+  { icon: MousePointerClick, title: "Every dot is a person", body: "Coloured by heritage. Select one to see what they made and where life took them." },
   { icon: Waypoints, title: "Watch them move", body: "Switch between heritage, birthplace and where the work happened, and the dots travel." },
   { icon: History, title: "3.3 million years", body: "Drag the timeline from the first stone tools to today, or press play." },
-  { icon: Route, title: "Take a tour", body: "Short guided stories, from the first stone tools to the space age. Or open any place to see who came there." },
+  { icon: Route, title: "Take a tour", body: "Short stories with a guide, from the first printed books to the space age." },
 ];
 
 export function IntroDialog({
@@ -30,31 +29,30 @@ export function IntroDialog({
   onSurprise: () => void;
   onTours: () => void;
 }) {
+  const seen = () => { try { localStorage.setItem(KEY, "1"); } catch {} };
   const close = (o: boolean) => {
-    if (!o) try { localStorage.setItem(KEY, "1"); } catch {}
+    if (!o) seen();
     onOpenChange(o);
   };
   return (
     <Dialog open={open} onOpenChange={close}>
-      <DialogContent className="max-w-[460px] overflow-hidden p-0" showClose={false}>
-        <div className="relative px-7 pt-8 pb-6 sm:px-8">
-          <div className="flex gap-1.5" aria-hidden>
-            {GROUPS.map((g) => (
-              <span key={g.id} className="size-2.5 rounded-full" style={{ background: `var(--g-${g.id})` }} />
-            ))}
-          </div>
-          <DialogPrimitive.Title className="mt-4 font-display text-[32px] leading-[1.05] font-semibold tracking-[-0.03em] [text-wrap:balance]">
-            Where human ingenuity comes from
+      {/* laid out like a What's New sheet: centred title, tinted symbols, one Continue button */}
+      <DialogContent
+        className="flex max-h-[calc(100dvh-2rem)] max-w-[440px] flex-col overflow-hidden p-0"
+        showClose={false}
+        onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
+      >
+        <div className="thin-scroll overflow-y-auto px-8 pt-10 pb-2 sm:px-10">
+          <DialogPrimitive.Title className="text-center font-display text-[30px] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">
+            Welcome to Innovation Atlas
           </DialogPrimitive.Title>
-          <DialogPrimitive.Description className="mt-2.5 text-[15px] leading-relaxed text-muted-foreground">
+          <DialogPrimitive.Description className="mx-auto mt-3 max-w-[34ch] text-center text-[15px] leading-snug text-muted-foreground [text-wrap:pretty]">
             {fmtInt(total)} inventions and discoveries, and the {fmtInt(people)} people and cultures credited with them, on one map.
           </DialogPrimitive.Description>
-          <ul className="mt-6 space-y-4">
+          <ul className="mt-8 space-y-5">
             {STEPS.map((s) => (
-              <li key={s.title} className="flex gap-3.5">
-                <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[var(--fill)]">
-                  <s.icon className="size-[18px]" aria-hidden />
-                </span>
+              <li key={s.title} className="flex items-start gap-4">
+                <s.icon className="mt-0.5 size-7 shrink-0 text-[var(--accent)]" strokeWidth={1.6} aria-hidden />
                 <span>
                   <span className="block text-[15px] leading-snug font-semibold">{s.title}</span>
                   <span className="block text-[14px] leading-snug text-muted-foreground">{s.body}</span>
@@ -63,16 +61,14 @@ export function IntroDialog({
             ))}
           </ul>
         </div>
-        <div className="flex flex-col-reverse gap-2 border-t border-[var(--hairline)] bg-[var(--fill)] px-7 py-4 sm:flex-row sm:justify-end sm:px-8">
-          <Button variant="ghost" onClick={() => { try { localStorage.setItem(KEY, "1"); } catch {} onSurprise(); }} className="gap-2">
-            <Shuffle className="size-4" /> Surprise me
+        <div className="px-8 pt-6 pb-7 sm:px-10">
+          <Button onClick={() => close(false)} className="h-12 w-full text-[16px] font-semibold">
+            Continue
           </Button>
-          <Button variant="subtle" onClick={() => { try { localStorage.setItem(KEY, "1"); } catch {} onTours(); }} className="gap-2">
-            <Route className="size-4" /> Take a tour
-          </Button>
-          <Button onClick={() => close(false)} autoFocus className="px-6">
-            Start exploring
-          </Button>
+          <div className="mt-3 flex justify-center gap-6 text-[14px] font-medium text-[var(--accent)]">
+            <button className="rounded outline-none hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50" onClick={() => { seen(); onTours(); }}>Take a tour</button>
+            <button className="rounded outline-none hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50" onClick={() => { seen(); onSurprise(); }}>Surprise me</button>
+          </div>
         </div>
       </DialogContent>
     </Dialog>

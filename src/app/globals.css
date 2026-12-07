@@ -20,8 +20,9 @@
   --background: #f5f5f7;
   --foreground: #1d1d1f;
   --muted-foreground: #6e6e73;
-  --primary: #1d1d1f;
+  --primary: #0071e3;
   --primary-foreground: #ffffff;
+  --gold: #a8780c;
   --ring: #0071e3;
   --accent: #0071e3;
   --glass: rgba(255, 255, 255, 0.72);
@@ -59,8 +60,9 @@
   --background: #000000;
   --foreground: #f5f5f7;
   --muted-foreground: #98989d;
-  --primary: #f5f5f7;
-  --primary-foreground: #000000;
+  --primary: #0a84ff;
+  --primary-foreground: #ffffff;
+  --gold: #e0b443;
   --ring: #2997ff;
   --accent: #2997ff;
   --glass: rgba(28, 28, 30, 0.62);
@@ -138,6 +140,7 @@
   --color-primary-foreground: var(--primary-foreground);
   --color-ring: var(--ring);
   --color-accent: var(--accent);
+  --color-gold: var(--gold);
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }

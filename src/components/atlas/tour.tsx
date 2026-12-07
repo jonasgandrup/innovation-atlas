@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, Bookmark, BookmarkPlus, Check, Pause, Pencil, Pl
 import { motion } from "motion/react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { AtlasData } from "@/lib/data";
-import { imageUrl, isPhoto, type Images } from "@/lib/images";
+import { imageUrl, isPhoto, type ImageEntry, type Images } from "@/lib/images";
 import { TOURS, stopRef, type Tour, type TourStop } from "@/lib/tours";
 import { SAVED_ID } from "@/lib/library";
 import { cn, fmtInt, fmtYearShort, lifespan, placeLine } from "@/lib/utils";
@@ -47,20 +47,43 @@ function stopText(stop: TourStop, data: AtlasData): { text: string; own: boolean
   return { text: [p.works.length ? `${fmtInt(p.works.length)} innovations happened here.` : "", p.born.length ? `${fmtInt(p.born.length)} people were born here.` : ""].filter(Boolean).join(" "), own: false };
 }
 
-/** The tour's cover photo; a tour of yours takes the first picture among its stops. */
-function coverOf(tour: Tour, images: Images | null, data: AtlasData, placeWiki?: Record<string, string> | null) {
+/** The tour's cover photo; a tour of yours takes the pictures among its stops (up to four, for a mosaic). */
+function coversOf(tour: Tour, images: Images | null, data: AtlasData, placeWiki?: Record<string, string> | null) {
   const photo = (title?: string) => {
     const e = title ? images?.[title] : undefined;
     return e && isPhoto(e) ? e : undefined;
   };
-  if (tour.cover) return photo(tour.cover);
+  if (tour.cover) {
+    const e = photo(tour.cover);
+    return e ? [e] : [];
+  }
+  const out: NonNullable<ReturnType<typeof photo>>[] = [];
   for (const s of stopsOf(tour, data)) {
     const r = stopRef(s);
     const title = r.kind === "inv" ? data.byId.get(r.id)?.wiki : r.kind === "person" ? data.byPerson.get(r.id)?.[0].people.find((p) => p.name === r.id)?.wiki : placeWiki?.[r.id];
     const e = photo(title);
-    if (e) return e;
+    if (e && !out.some((o) => o[0] === e[0])) out.push(e);
+    if (out.length === 4) break;
   }
-  return undefined;
+  return out;
+}
+
+/** One picture, or for a tour of yours a mosaic of its stops, as a playlist's artwork in Music. */
+function Cover({ covers, width }: { covers: ImageEntry[]; width: number }) {
+  const hide = (e: React.SyntheticEvent<HTMLImageElement>) => (e.currentTarget.hidden = true);
+  if (covers.length < 4)
+    return covers[0] ? (
+      // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export
+      <img src={imageUrl(covers[0], width)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={hide} className="absolute inset-0 size-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-[1.03]" />
+    ) : null;
+  return (
+    <span className="absolute inset-0 grid grid-cols-2 grid-rows-2 gap-px bg-neutral-700" aria-hidden>
+      {covers.slice(0, 4).map((c) => (
+        // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export
+        <img key={c[0]} src={imageUrl(c, Math.round(width / 2) + 40)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={hide} className="size-full object-cover object-[50%_30%]" />
+      ))}
+    </span>
+  );
 }
 
 /** Tour years, oldest to newest stop: "1799 – 1971". */
@@ -74,7 +97,8 @@ function spanOf(tour: Tour, data: AtlasData) {
 type TileProps = { tour: Tour; data: AtlasData; images: Images | null; placeWiki?: Record<string, string> | null; onStart: (t: Tour) => void; onEdit?: (id: string) => void; className?: string; compact?: boolean };
 
 function TourTile({ tour, data, images, placeWiki, onStart, onEdit, className, compact }: TileProps) {
-  const cover = coverOf(tour, images, data, placeWiki);
+  const covers = coversOf(tour, images, data, placeWiki);
+  const cover = covers[0];
   const n = stopsOf(tour, data).length;
   const span = spanOf(tour, data);
   return (
@@ -83,10 +107,7 @@ function TourTile({ tour, data, images, placeWiki, onStart, onEdit, className, c
         onClick={() => onStart(tour)}
         className="relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-3xl bg-neutral-800 text-left text-white outline-none transition-transform active:scale-[0.98] focus-visible:ring-[3px] focus-visible:ring-ring/60"
       >
-        {cover && (
-          // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export
-          <img src={imageUrl(cover, 300)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.hidden = true)} className="absolute inset-0 size-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-[1.03]" />
-        )}
+        <Cover covers={covers} width={300} />
         {!cover && tour.id === SAVED_ID && <Bookmark className="absolute top-1/3 left-1/2 size-10 -translate-x-1/2 -translate-y-1/2 fill-current text-white/25" aria-hidden />}
         <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/5" aria-hidden />
         <span className={cn("relative", compact ? "p-3" : "p-4")}>
@@ -126,14 +147,14 @@ export function TourGallery({
 }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[88vh] max-w-[860px] overflow-y-auto p-0 thin-scroll">
+      <DialogContent className="max-h-[88vh] max-w-[860px] overflow-y-auto p-0 thin-scroll" onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}>
         <div className="px-6 pt-6 pb-2 sm:px-8 sm:pt-8">
           <DialogPrimitive.Title className="font-display text-[30px] leading-tight font-bold tracking-[-0.025em]">Tours</DialogPrimitive.Title>
           <DialogPrimitive.Description className="mt-1 text-[15px] text-muted-foreground">
             Short stories through the atlas. Each stop flies the map to the place and the people.
           </DialogPrimitive.Description>
         </div>
-        <h3 className="px-6 pt-4 text-[17px] font-semibold sm:px-8">Your tours</h3>
+        <h3 className="px-6 pt-4 text-[21px] font-bold tracking-[-0.02em] sm:px-8">Your tours</h3>
         {mine.length ? (
           <div className="grid grid-cols-2 gap-3 px-6 pt-2 sm:grid-cols-3 sm:gap-4 sm:px-8">
             {mine.map((t) => (
@@ -149,7 +170,7 @@ export function TourGallery({
             </span>
           </p>
         )}
-        <h3 className="px-6 pt-6 text-[17px] font-semibold sm:px-8">Featured</h3>
+        <h3 className="px-6 pt-8 text-[21px] font-bold tracking-[-0.02em] sm:px-8">Featured</h3>
         <div className="grid grid-cols-2 gap-3 px-6 pt-2 pb-6 sm:grid-cols-3 sm:gap-4 sm:px-8 sm:pb-8">
           {TOURS.map((t) => (
             <TourTile key={t.id} tour={t} data={data} images={images} onStart={onStart} />

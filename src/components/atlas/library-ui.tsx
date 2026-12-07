@@ -1,6 +1,6 @@
 "use client";
 import { useState, type ReactNode } from "react";
-import { ArrowDown, ArrowUp, Bookmark, Check, Play, Plus, Route, Trash2, X } from "lucide-react";
+import { Bookmark, Check, ChevronDown, ChevronUp, Minus, Play, Plus, Route, Trash2 } from "lucide-react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import type { AtlasData } from "@/lib/data";
 import { SAVED_ID, createGuide, deleteGuide, editGuide, guideTour, inGuide, toggleItem, useLibrary, type Guide, type ItemRef } from "@/lib/library";
@@ -120,7 +120,10 @@ export function GuideEditor({
   const tour = g ? guideTour(g) : null;
   return (
     <Dialog open={!!g} onOpenChange={(o) => { if (!o) { onClose(); setConfirm(false); } }}>
-      <DialogContent className="flex max-h-[88vh] max-w-[560px] flex-col gap-0 overflow-hidden p-0">
+      <DialogContent
+        className="flex max-h-[88vh] max-w-[560px] flex-col gap-0 overflow-hidden p-0"
+        onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
+      >
         {g && tour && (
           <>
             <div className="px-6 pt-6 pb-3">
@@ -159,7 +162,15 @@ export function GuideEditor({
                 const { title, sub } = ok ? stopTitle(st, data) : { title: "No longer in the atlas", sub: "" };
                 return (
                   <li key={`${g.stops[i].kind}:${g.stops[i].id}`} className="flex gap-3 border-b border-[var(--hairline)] py-3 last:border-0">
-                    <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-[var(--fill)] text-[12px] font-semibold tabular">{i + 1}</span>
+                    {/* as a list in edit mode on iPhone: the red minus removes, the chevrons reorder */}
+                    <button
+                      onClick={() => editGuide(g.id, { stops: g.stops.filter((_, j) => j !== i) })}
+                      aria-label={`Remove ${title}`}
+                      title="Remove"
+                      className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-[#ff3b30] text-white outline-none hover:bg-[#e0342b] focus-visible:ring-[3px] focus-visible:ring-ring/50 dark:bg-[#ff453a]"
+                    >
+                      <Minus className="size-3.5" strokeWidth={3} />
+                    </button>
                     <div className="min-w-0 flex-1">
                       <p className="truncate text-[15px] font-semibold">{title}</p>
                       {sub && <p className="truncate text-[13px] text-muted-foreground">{sub}</p>}
@@ -175,15 +186,12 @@ export function GuideEditor({
                         />
                       )}
                     </div>
-                    <div className="flex shrink-0 flex-col gap-0.5">
-                      <Button variant="ghost" size="icon-sm" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`Move ${title} up`}>
-                        <ArrowUp className="size-4" />
+                    <div className="flex shrink-0 flex-col text-muted-foreground">
+                      <Button variant="ghost" size="icon-sm" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`Move ${title} up`} className="h-7 disabled:opacity-25">
+                        <ChevronUp className="size-4" />
                       </Button>
-                      <Button variant="ghost" size="icon-sm" onClick={() => move(i, 1)} disabled={i === g.stops.length - 1} aria-label={`Move ${title} down`}>
-                        <ArrowDown className="size-4" />
-                      </Button>
-                      <Button variant="ghost" size="icon-sm" onClick={() => editGuide(g.id, { stops: g.stops.filter((_, j) => j !== i) })} aria-label={`Remove ${title}`}>
-                        <X className="size-4" />
+                      <Button variant="ghost" size="icon-sm" onClick={() => move(i, 1)} disabled={i === g.stops.length - 1} aria-label={`Move ${title} down`} className="h-7 disabled:opacity-25">
+                        <ChevronDown className="size-4" />
                       </Button>
                     </div>
                   </li>
@@ -201,7 +209,7 @@ export function GuideEditor({
                     setConfirm(false);
                     if (!isSaved) onClose();
                   }}
-                  className={cn("gap-1.5 rounded-full", confirm ? "text-[#e5484d]" : "text-muted-foreground")}
+                  className={cn("gap-1.5 rounded-full", confirm ? "text-[#ff3b30] dark:text-[#ff453a]" : "text-muted-foreground")}
                 >
                   <Trash2 className="size-4" /> {confirm ? (isSaved ? "Remove all?" : "Delete this tour?") : isSaved ? "Remove all" : "Delete"}
                 </Button>
@@ -210,7 +218,7 @@ export function GuideEditor({
               {g.stops.length > 0 && (
                 <SharePopover getUrl={() => shareUrl(g)} title={g.title} label={`Share ${g.title}`} note="The whole tour, with your notes, is in the link." variant="subtle" size="icon" side="top" />
               )}
-              <Button onClick={() => onPlay(tour)} disabled={!stopsOf(tour, data).length} className="gap-1.5 rounded-full bg-[var(--accent)] px-4 text-white hover:bg-[var(--accent)]/90">
+              <Button onClick={() => onPlay(tour)} disabled={!stopsOf(tour, data).length} className="gap-1.5 px-5">
                 <Play className="size-4 fill-current" /> Play
               </Button>
             </div>

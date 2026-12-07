@@ -13,7 +13,7 @@ function Slider({ className, value, defaultValue, thumbLabels, ...props }: React
       {...props}
     >
       <SliderPrimitive.Track className="relative h-1 w-full grow overflow-hidden rounded-full bg-[var(--fill-strong)]">
-        <SliderPrimitive.Range className="absolute h-full bg-foreground/80" />
+        <SliderPrimitive.Range className="absolute h-full bg-[var(--accent)]" />
       </SliderPrimitive.Track>
       {values.map((_, i) => (
         <SliderPrimitive.Thumb

@@ -34,8 +34,8 @@ function StackedBar({ counts, scale, label, onTip }: { counts: Counts; scale: nu
 
 function Section({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-3xl bg-[var(--fill)] p-5">
-      <h3 className="text-[15px] font-semibold tracking-tight">{title}</h3>
+    <section className="border-t border-[var(--hairline)] pt-5">
+      <h3 className="text-[19px] font-semibold tracking-[-0.02em]">{title}</h3>
       {note && <p className="mt-0.5 text-[13px] leading-snug text-muted-foreground">{note}</p>}
       <div className="mt-4">{children}</div>
     </section>
@@ -126,15 +126,16 @@ export function InsightsDialog({
         {s && s.people === 0 && <p className="py-16 text-center text-muted-foreground">Nothing in view. Widen the filters to see insights.</p>}
 
         {s && s.people > 0 && (
-          <div className="mt-6 space-y-4">
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="mt-6 space-y-7">
+            {/* a row of figures, as at the top of an App Store page */}
+            <div className="grid grid-cols-2 gap-y-4 border-y border-[var(--hairline)] py-4 sm:grid-cols-4">
               {[
                 { v: fmtInt(s.innovations), l: "innovations" },
                 { v: fmtInt(s.people), l: "people and cultures credited" },
                 { v: `${pct(s.away, s.people)}%`, l: "did the work outside their heritage country" },
                 { v: `${pct(s.bornAway, s.withBirth)}%`, l: "were born outside their heritage country" },
               ].map((t) => (
-                <div key={t.l} className="rounded-3xl bg-[var(--fill)] px-4 py-3.5">
+                <div key={t.l} className="px-4 first:pl-0 sm:border-l sm:border-[var(--hairline)] sm:first:border-l-0">
                   <div className="font-display text-[28px] leading-none font-semibold tracking-tight tabular">{t.v}</div>
                   <div className="mt-1.5 text-[13px] leading-snug text-muted-foreground">{t.l}</div>
                 </div>
@@ -162,7 +163,7 @@ export function InsightsDialog({
               </div>
             </Section>
 
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="grid gap-x-10 gap-y-7 md:grid-cols-2">
               <Section title="Away from home" note="People who did their work outside their heritage country.">
                 <div className="space-y-2.5">
                   {s.eras.map((e) => {
@@ -171,7 +172,7 @@ export function InsightsDialog({
                       <div key={e.id} className="grid grid-cols-[92px_1fr_40px] items-center gap-3">
                         <span className="text-[13px]">{e.label}</span>
                         <div className="h-3 rounded-[4px] bg-[var(--fill)]" title={`${e.label}: ${fmtInt(e.away)} of ${fmtInt(e.n)} people`}>
-                          <div className="h-full rounded-[4px] bg-foreground/70" style={{ width: `${Math.max(p, 0.5)}%` }} />
+                          <div className="h-full rounded-[4px] bg-[var(--accent)]" style={{ width: `${Math.max(p, 0.5)}%` }} />
                         </div>
                         <span className="text-right text-[12px] text-muted-foreground tabular">{p}%</span>
                       </div>
@@ -193,7 +194,7 @@ export function InsightsDialog({
               </Section>
             </div>
 
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="grid gap-x-10 gap-y-7 md:grid-cols-2">
               <Section title="Longest journeys" note="From heritage to where the work was done. Select one to open it.">
                 <ol className="-mx-2">
                   {s.longest.map(({ d, km }) => (
@@ -238,7 +239,7 @@ export function InsightsDialog({
               )}
             </div>
 
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="grid gap-x-10 gap-y-7 md:grid-cols-2">
               {hasWomen && (
                 <Section title="Women credited" note={`${fmtInt(s.womenTotal)} of ${fmtInt(s.named)} named people in view (${pct(s.womenTotal, s.named)}%). Share by era:`}>
                   <div className="space-y-2.5">
@@ -248,7 +249,7 @@ export function InsightsDialog({
                         <div key={e.id} className="grid grid-cols-[92px_1fr_40px] items-center gap-3">
                           <span className="text-[13px]">{e.label}</span>
                           <div className="h-3 rounded-[4px] bg-[var(--fill)]" title={`${e.label}: ${fmtInt(e.women)} of ${fmtInt(e.named)} named people`}>
-                            <div className="h-full rounded-[4px] bg-foreground/70" style={{ width: `${Math.max(p, 0.5)}%` }} />
+                            <div className="h-full rounded-[4px] bg-[var(--accent)]" style={{ width: `${Math.max(p, 0.5)}%` }} />
                           </div>
                           <span className="text-right text-[12px] text-muted-foreground tabular">{Math.round(p)}%</span>
                         </div>

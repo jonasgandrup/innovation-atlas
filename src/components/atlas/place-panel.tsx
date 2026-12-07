@@ -185,8 +185,8 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
           </div>
 
           {total > 0 && (
-            <section className="mt-5 rounded-2xl bg-[var(--fill)] px-4 py-3.5" aria-label="Who worked here">
-              <h3 className="text-[15px] font-semibold">Who worked here</h3>
+            <section className="mt-7" aria-label="Who worked here">
+              <h3 className="text-[19px] font-semibold tracking-[-0.02em]">Who worked here</h3>
               <p className="mt-0.5 text-[13px] text-muted-foreground">
                 {fmtInt(info.people)} {info.people === 1 ? "person or culture" : "people and cultures"}, by heritage
               </p>
@@ -206,20 +206,21 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
               </ul>
               {info.known > 0 && (
                 <div className="mt-3 border-t border-[var(--hairline)] pt-3">
-                  <p className="text-[13px]">
+                  <p className="text-[14px] font-medium">
                     {info.elsewhere === 0
                       ? info.known === 1 ? "Born here too." : `All ${fmtInt(info.known)} were born here.`
                       : `${fmtInt(info.elsewhere)} of ${fmtInt(info.known)} came from elsewhere`}
                   </p>
                   {info.origins.length > 0 && (
-                    <div className="mt-2 flex flex-wrap gap-1.5">
-                      {info.origins.slice(0, 6).map(([c, n]) => (
-                        <span key={c} className="rounded-full bg-[var(--glass-strong)] px-2.5 py-1 text-[12px] shadow-[0_0_0_0.5px_var(--glass-border)]">
-                          {c} <span className="text-muted-foreground tabular">{n}</span>
+                    <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">
+                      {info.origins.slice(0, 6).map(([c, n], i) => (
+                        <span key={c}>
+                          {i > 0 && ", "}
+                          {c} <span className="tabular">{n}</span>
                         </span>
                       ))}
-                      {info.origins.length > 6 && <span className="px-1 py-1 text-[12px] text-muted-foreground">+{info.origins.length - 6} more</span>}
-                    </div>
+                      {info.origins.length > 6 && ` and ${info.origins.length - 6} more`}
+                    </p>
                   )}
                 </div>
               )}
@@ -227,8 +228,8 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
           )}
 
           {place.works.length >= 3 && (
-            <section className="mt-5" aria-label="When">
-              <h3 className="text-[15px] font-semibold">When</h3>
+            <section className="mt-8" aria-label="When">
+              <h3 className="text-[19px] font-semibold tracking-[-0.02em]">When</h3>
               <div className="mt-2 flex h-12 items-end gap-[2px]" aria-hidden>
                 {info.bins.map((n, i) => (
                   <span key={i} className="min-w-0 flex-1 rounded-[2px] bg-[var(--accent)]" style={{ height: n ? `${Math.max(10, (n / maxBin) * 100)}%` : 2, opacity: n ? 0.85 : 0.18 }} />
@@ -243,8 +244,8 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {place.works.length > 0 && (
             <>
-              <h3 className="mt-6 mb-1 text-[15px] font-semibold">
-                Innovations here <span className="font-normal text-muted-foreground tabular">· {fmtInt(place.works.length)}</span>
+              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+                Innovations here <span className="font-normal text-muted-foreground tabular">{fmtInt(place.works.length)}</span>
               </h3>
               <ul className="-mx-2">
                 {(allWorks ? place.works : place.works.slice(0, SHOW)).map((w) => (
@@ -271,8 +272,8 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {place.born.length > 0 && (
             <>
-              <h3 className="mt-6 mb-1 text-[15px] font-semibold">
-                Born here <span className="font-normal text-muted-foreground tabular">· {fmtInt(place.born.length)}</span>
+              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+                Born here <span className="font-normal text-muted-foreground tabular">{fmtInt(place.born.length)}</span>
               </h3>
               <ul className="-mx-2">
                 {(allBorn ? place.born : place.born.slice(0, SHOW)).map(({ person: p, works }) => {
@@ -304,7 +305,7 @@ export function PlaceBody({ place, data, images, wiki, isMobile, back, onClose, 
 
           {info.nearby.length > 0 && (
             <>
-              <h3 className="mt-6 mb-1 text-[15px] font-semibold">Nearby</h3>
+              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">Nearby</h3>
               <ul className="-mx-2">
                 {info.nearby.map(({ p, km }) => (
                   <li key={p.id}>

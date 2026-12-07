@@ -104,14 +104,14 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
 
         <div className="px-5">
           {info.prizes.length > 0 && (
-            <div className="mt-4 flex flex-wrap gap-1.5">
+            <ul className="mt-4 space-y-1.5">
               {info.prizes.map((a) => (
-                <span key={a.prize + a.year} className="inline-flex items-center gap-1 rounded-full bg-foreground px-2.5 py-1 text-[12px] font-medium text-background tabular">
-                  <AwardIcon className="size-3" aria-hidden />
-                  {PRIZE_BY_ID[a.prize]?.label} {a.year}
-                </span>
+                <li key={a.prize + a.year} className="flex items-center gap-2 text-[15px] font-medium tabular">
+                  <AwardIcon className="size-[18px] shrink-0 text-gold" strokeWidth={1.8} aria-hidden />
+                  {PRIZE_BY_ID[a.prize]?.label} <span className="font-normal text-muted-foreground">{a.year}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           )}
 
           <div className="mt-4 rounded-2xl bg-[var(--fill)] px-4 py-3 text-[14px] leading-snug">
@@ -148,8 +148,8 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
             {person.heritageNote && <p className="mt-2.5 border-t border-[var(--hairline)] pt-2.5 text-[13px] leading-relaxed text-muted-foreground">{person.heritageNote}</p>}
           </div>
 
-          <h3 className="mt-6 mb-1 text-[15px] font-semibold">
-            Work in the atlas <span className="font-normal text-muted-foreground tabular">· {fmtInt(works.length)}</span>
+          <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
+            Work in the atlas <span className="font-normal text-muted-foreground tabular">{fmtInt(works.length)}</span>
           </h3>
           <ul className="-mx-2">
             {works.map((w) => (
@@ -166,7 +166,7 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
 
           {info.coworkers.length > 0 && (
             <>
-              <h3 className="mt-6 mb-1 text-[15px] font-semibold">Worked with</h3>
+              <h3 className="mt-8 mb-1 text-[19px] font-semibold tracking-[-0.02em]">Worked with</h3>
               <ul className="-mx-2">
                 {info.coworkers.slice(0, 12).map(({ p, n }) => (
                   <li key={p.name}>

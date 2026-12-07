@@ -22,8 +22,9 @@ async function copyText(text: string, input: HTMLInputElement | null) {
  * Shows the URL in a field as well as copying it, so it still works where the clipboard is blocked.
  */
 export function SharePopover({
-  getUrl, label, variant = "glass", size = "icon", side = "bottom", align = "end", title, trigger, note = "Opens with the same view, filters and time range.",
+  getUrl, label, variant = "glass", size = "icon", side = "bottom", align = "end", title, trigger, className, note = "Opens with the same view, filters and time range.",
 }: {
+  className?: string;
   getUrl: () => string;
   label: string;
   variant?: "glass" | "ghost" | "subtle";
@@ -60,15 +61,15 @@ export function SharePopover({
         }}
       >
         {trigger ?? (
-          <Button variant={variant} size={size} aria-label={label} title={label}>
+          <Button variant={variant} size={size} aria-label={label} title={label} className={className}>
             <Link2 className={size === "icon-sm" ? "size-4" : undefined} />
           </Button>
         )}
       </PopoverTrigger>
-      <PopoverContent className="w-80" side={side} align={align}>
+      <PopoverContent className="w-80" side={side} align={align} onOpenAutoFocus={(e) => e.preventDefault()}>
         <div className="px-1.5 pt-1">
           <div className="flex items-center gap-1.5 text-[14px] font-semibold">
-            {copied ? <Check className="size-4" /> : <Link2 className="size-4" />}
+            {copied ? <Check className="size-4 text-[#30a14e] dark:text-[#32d74b]" /> : <Link2 className="size-4" />}
             {copied ? "Link copied" : label}
           </div>
           <p className="mt-0.5 text-[12px] text-muted-foreground">{note}</p>
@@ -77,7 +78,6 @@ export function SharePopover({
               ref={input}
               readOnly
               value={url}
-              onFocus={(e) => e.currentTarget.select()}
               className="h-8 min-w-0 flex-1 rounded-lg bg-[var(--fill)] px-2.5 text-[12px] text-muted-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
               aria-label="Link"
             />

@@ -9,7 +9,7 @@ import { Award, ChevronRight, MapPin } from "lucide-react";
 import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
 import { Portrait } from "./media";
 import { useThisYear } from "./this-year";
 
@@ -98,11 +98,23 @@ export function SearchDialog({
 
   return (
     <Dialog open={open} onOpenChange={(o) => { onOpenChange(o); if (!o) setQ(""); }}>
-      <DialogContent showClose={false} className="top-[12vh] max-w-xl translate-y-0 overflow-hidden p-0">
+      {/* a card under the toolbar on larger screens; on iPhone the whole screen, as search is in iOS */}
+      <DialogContent
+        showClose={false}
+        className="top-[12vh] max-w-xl translate-y-0 overflow-hidden p-0 max-sm:inset-0 max-sm:top-0 max-sm:left-0 max-sm:flex max-sm:h-dvh max-sm:w-full max-sm:max-w-none max-sm:translate-x-0 max-sm:flex-col max-sm:rounded-none max-sm:border-0 max-sm:bg-[var(--sheet)] max-sm:shadow-none max-sm:backdrop-blur-none max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=open]:slide-in-from-bottom-4"
+      >
         <DialogTitle className="sr-only">Search innovations, people and places</DialogTitle>
         <DialogPrimitive.Description className="sr-only">Search by innovation, person, ethnicity or place</DialogPrimitive.Description>
-        <Command shouldFilter={false} loop>
-          <CommandInput value={q} onValueChange={setQ} placeholder="Search innovations, people, heritage, places, prizes…" autoFocus />
+        <Command shouldFilter={false} loop className="max-sm:min-h-0 max-sm:flex-1">
+          <CommandInput
+            value={q}
+            onValueChange={setQ}
+            placeholder="Search the atlas"
+            autoFocus
+            cancel={
+              <DialogPrimitive.Close className="hidden shrink-0 text-[17px] text-[var(--accent)] outline-none max-sm:block">Cancel</DialogPrimitive.Close>
+            }
+          />
           <CommandList>
             <CommandEmpty>No matches for “{q}”.</CommandEmpty>
             {(() => {
@@ -132,7 +144,7 @@ export function SearchDialog({
                   )}
                   {topInv && (
                     <CommandGroup heading="Top hit">
-                      <InvRow inv={topInv} onSelect={onSelect} />
+                      <InvRow inv={topInv} images={images} onSelect={onSelect} />
                     </CommandGroup>
                   )}
                   {topPlace && (
@@ -164,14 +176,14 @@ export function SearchDialog({
                   {!q && thisYear.picks.length > 0 && (
                     <CommandGroup heading={`This year in history · ${thisYear.year}`}>
                       {thisYear.picks.map(({ years, inv }) => (
-                        <InvRow key={inv.id} inv={inv} onSelect={onSelect} right={`${years} years ago`} />
+                        <InvRow key={inv.id} inv={inv} images={images} onSelect={onSelect} right={`${years} years ago`} />
                       ))}
                     </CommandGroup>
                   )}
                   {restInv.length > 0 && (
                     <CommandGroup heading={q ? "Innovations" : "Most recent"}>
                       {restInv.map((inv) => (
-                        <InvRow key={inv.id} inv={inv} onSelect={onSelect} />
+                        <InvRow key={inv.id} inv={inv} images={images} onSelect={onSelect} />
                       ))}
                     </CommandGroup>
                   )}
@@ -213,15 +225,24 @@ function PlaceRow({ place, images, placeWiki, onPlace, big }: { place: PlaceInfo
   );
 }
 
-function InvRow({ inv, onSelect, right }: { inv: Innovation; onSelect: (id: string) => void; right?: string }) {
+function InvRow({ inv, images, onSelect, right }: { inv: Innovation; images: Images | null; onSelect: (id: string) => void; right?: string }) {
   const Icon = CATEGORY_BY_ID[inv.category]?.icon;
+  const img = inv.wiki ? images?.[inv.wiki] : undefined;
   return (
     <CommandItem value={`i:${inv.id}`} onSelect={() => onSelect(inv.id)}>
-      <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-[var(--fill)]">{Icon && <Icon className="size-4 text-muted-foreground" />}</span>
+      {/* the article's picture, as Spotlight shows a thumbnail; the field's symbol when there is none */}
+      <span className={cn("grid size-9 shrink-0 place-items-center overflow-hidden rounded-lg", img && !isPhoto(img) ? "bg-white shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.1)]" : "bg-[var(--fill)]")}>
+        {img ? (
+          // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
+          <img src={imageUrl(img, 72)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.hidden = true)} className={isPhoto(img) ? "size-full object-cover" : "size-full object-contain p-1"} />
+        ) : (
+          Icon && <Icon className="size-4 text-muted-foreground" />
+        )}
+      </span>
       <span className="min-w-0 flex-1">
         <span className="flex items-center gap-1.5 truncate font-medium">
           <span className="truncate">{inv.title}</span>
-          {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" /> : null}
+          {inv.awards?.length ? <Award className="size-3.5 shrink-0 text-gold" aria-label="Prize-winning" /> : null}
         </span>
         <span className="flex items-center gap-1.5 truncate text-[13px] text-muted-foreground">
           <span className="flex shrink-0 -space-x-0.5">

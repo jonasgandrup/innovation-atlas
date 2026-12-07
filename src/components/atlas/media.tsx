@@ -3,15 +3,25 @@ import { useState } from "react";
 import { commonsPage, imageUrl, isPhoto, type ImageEntry } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
-/** Lead image of a Wikipedia article, with its author and licence set small on the picture. */
+/** Who made a picture, and its licence: set small under it, as a caption, rather than on it. */
+export function ImageCredit({ entry, className }: { entry: ImageEntry; className?: string }) {
+  return (
+    <p className={cn("truncate text-[11px] text-muted-foreground", className)}>
+      <a href={commonsPage(entry)} target="_blank" rel="noopener noreferrer" className="hover:underline" title="Image on Wikimedia Commons">
+        {entry[3]}{entry[4] ? ` · ${entry[4]}` : ""}
+      </a>
+    </p>
+  );
+}
+
+/** Lead image of a Wikipedia article. Its credit goes under it (ImageCredit). */
 export function HeroImage({
-  entry, alt, className, width = 420, credit = true, label, onOpen,
+  entry, alt, className, width = 420, label, onOpen,
 }: {
   entry: ImageEntry;
   alt: string;
   className?: string;
   width?: number;
-  credit?: boolean;
   /** A name set on the picture (portrait tiles), in place of the credit. */
   label?: string;
   onOpen?: () => void;
@@ -25,7 +35,7 @@ export function HeroImage({
     <Tag
       onClick={onOpen}
       aria-label={onOpen ? label ?? alt : undefined}
-      className={cn("relative block overflow-hidden rounded-2xl bg-[var(--fill)] text-left", !photo && "bg-white", onOpen && "outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50", className)}
+      className={cn("relative block overflow-hidden rounded-2xl bg-[var(--fill)] text-left", !photo && "bg-white dark:bg-[#e8e8ed]", onOpen && "outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50", className)}
     >
       {/* eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnails in a static export */}
       <img
@@ -36,17 +46,10 @@ export function HeroImage({
         referrerPolicy="no-referrer"
         onLoad={() => setState("ok")}
         onError={() => setState("error")}
-        className={cn("size-full transition-opacity duration-500", photo ? "object-cover" : "object-contain p-4", state === "ok" ? "opacity-100" : "opacity-0")}
+        className={cn("size-full transition-opacity duration-500", photo ? "object-cover" : "object-contain p-4 dark:mix-blend-multiply", state === "ok" ? "opacity-100" : "opacity-0")}
       />
       {label && (
         <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-2 pt-6 pb-1.5 text-[12px] leading-tight font-semibold text-white">{label}</span>
-      )}
-      {credit && !label && state === "ok" && (
-        <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 to-transparent px-3 pt-6 pb-1.5 text-[11px] text-white/85">
-          <a href={commonsPage(entry)} target="_blank" rel="noopener noreferrer" className="pointer-events-auto hover:underline" title="Image on Wikimedia Commons">
-            {entry[3]}{entry[4] ? ` · ${entry[4]}` : ""} · Wikimedia Commons
-          </a>
-        </figcaption>
       )}
     </Tag>
   );
