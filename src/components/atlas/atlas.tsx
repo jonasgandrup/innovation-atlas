@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from "motion/react";
 import { fromTap, trackTaps } from "@/lib/origin";
 import { ContextMenu, ContextMenuContent, ContextMenuTrigger } from "@/components/ui/context-menu";
+import { FadeInImg } from "./media";
 import { ItemMenuItems, MapMenuItems, MenuProvider, type MenuActions } from "./item-menu";
 import { loadAtlas, type AtlasData } from "@/lib/data";
 import type { Dot, Innovation, Mode } from "@/lib/types";
@@ -1102,21 +1103,12 @@ export function Atlas() {
  * once it has loaded, so the caption never shows an empty box or changes size.
  */
 function CaptionThumb({ inv, image }: { inv: Innovation; image: ImageEntry | undefined }) {
-  const [loaded, setLoaded] = useState(false);
   const Icon = CATEGORY_BY_ID[inv.category]?.icon;
   return (
     <span className="relative grid size-12 shrink-0 place-items-center overflow-hidden rounded-xl bg-[var(--fill)]">
       {Icon && <Icon className="size-5" style={{ color: `var(--g-${inv.people[0].group})` }} aria-hidden />}
-      {image && (
-        // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
-        <img
-          src={imageUrl(image, 48)}
-          alt=""
-          referrerPolicy="no-referrer"
-          onLoad={() => setLoaded(true)}
-          className={cn("absolute inset-0 size-full transition-opacity duration-300", isPhoto(image) ? "object-cover" : "bg-white object-contain p-1", loaded ? "opacity-100" : "opacity-0")}
-        />
-      )}
+      {/* keyed so a new record starts hidden again instead of showing the last one's loaded state */}
+      {image && <FadeInImg key={inv.id} src={imageUrl(image, 48)} photo={isPhoto(image)} />}
     </span>
   );
 }

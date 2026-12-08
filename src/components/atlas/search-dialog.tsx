@@ -9,8 +9,8 @@ import { Award, ChevronRight, MapPin } from "lucide-react";
 import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { cn, fmtInt, fmtYearShort, lifespan, shortDate } from "@/lib/utils";
-import { Portrait } from "./media";
+import { fmtInt, fmtYearShort, lifespan, shortDate } from "@/lib/utils";
+import { FadeInImg, Portrait } from "./media";
 import { useThisYear } from "./this-year";
 import { ItemMenu } from "./item-menu";
 
@@ -246,14 +246,11 @@ function InvRow({ inv, images, onSelect, right }: { inv: Innovation; images: Ima
   return (
     <ItemMenu item={{ kind: "inv", id: inv.id }} title={inv.title}>
     <CommandItem value={`i:${inv.id}`} onSelect={() => onSelect(inv.id)}>
-      {/* the article's picture, as Spotlight shows a thumbnail; the field's symbol when there is none */}
-      <span className={cn("grid size-9 shrink-0 place-items-center overflow-hidden rounded-lg", img && !isPhoto(img) ? "bg-white shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.1)]" : "bg-[var(--fill)]")}>
-        {img ? (
-          // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
-          <img src={imageUrl(img, 72)} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.hidden = true)} className={isPhoto(img) ? "size-full object-cover" : "size-full object-contain p-1"} />
-        ) : (
-          Icon && <Icon className="size-4 text-muted-foreground" />
-        )}
+      {/* the article's picture, as Spotlight shows a thumbnail, over the field's symbol: the symbol shows
+          until the picture has loaded, and stays when there is none or it fails */}
+      <span className="relative grid size-9 shrink-0 place-items-center overflow-hidden rounded-lg bg-[var(--fill)]">
+        {Icon && <Icon className="size-4 text-muted-foreground" aria-hidden />}
+        {img && <FadeInImg src={imageUrl(img, 72)} photo={isPhoto(img)} />}
       </span>
       <span className="min-w-0 flex-1">
         <span className="flex items-center gap-1.5 truncate font-medium">

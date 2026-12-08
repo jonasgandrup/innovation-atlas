@@ -14,6 +14,23 @@ export function ImageCredit({ entry, className }: { entry: ImageEntry; className
   );
 }
 
+/** A small thumbnail laid over a placeholder (a field's symbol, say) that fades in once it has loaded, so a slow
+ *  or failed picture never leaves an empty square. Its parent must be `relative`. */
+export function FadeInImg({ src, photo, className }: { src: string; photo: boolean; className?: string }) {
+  const [loaded, setLoaded] = useState(false);
+  return (
+    // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
+    <img
+      src={src}
+      alt=""
+      loading="lazy"
+      referrerPolicy="no-referrer"
+      onLoad={() => setLoaded(true)}
+      className={cn("absolute inset-0 size-full transition-opacity duration-300", photo ? "object-cover" : "bg-white object-contain p-1", loaded ? "opacity-100" : "opacity-0", className)}
+    />
+  );
+}
+
 /** Lead image of a Wikipedia article. Its credit goes under it (ImageCredit). */
 export function HeroImage({
   entry, alt, className, width = 420, label, onOpen,
