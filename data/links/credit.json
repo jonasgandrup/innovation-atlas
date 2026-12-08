@@ -1,0 +1,1976 @@
+[
+  {
+    "kind": "independent",
+    "ids": [
+      "pulmonary-circulation-ibn-al-nafis",
+      "pulmonary-circulation-servetus-colombo"
+    ],
+    "note": "Ibn al-Nafis described pulmonary circulation in the 13th century; Servetus and Colombo rediscovered it independently in 16th-century Europe."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "burning-instruments-ibn-sahl",
+      "law-of-refraction-snell"
+    ],
+    "note": "Ibn Sahl stated the law of refraction in 984; Snellius found it again independently in 1621, and it is usually named after him."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cooke-wheatstone-telegraph",
+      "morse-telegraph"
+    ],
+    "note": "Cooke and Wheatstone in Britain and Samuel Morse in the US developed practical electric telegraphs independently in the late 1830s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "daguerreotype",
+      "calotype"
+    ],
+    "note": "Daguerre in France and Fox Talbot in Britain invented photographic processes independently; both were made public in 1839."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "friedmann-equations",
+      "expanding-universe"
+    ],
+    "note": "Friedmann (1922) and Lemaître (1927) independently derived expanding-universe solutions of Einstein's equations."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "palm-microscopy",
+      "storm-microscopy"
+    ],
+    "note": "PALM (Betzig, Hess) and STORM (Zhuang) were developed independently and published in 2006 as single-molecule super-resolution methods."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ivf",
+      "durga-ivf-kolkata"
+    ],
+    "note": "Subhash Mukhopadhyay achieved an IVF birth in Kolkata in 1978, 67 days after Louise Brown, using a method developed independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "calculating-clock-schickard",
+      "pascaline"
+    ],
+    "note": "Schickard's 1623 calculating clock, known only from letters lost until the 20th century, and Pascal's 1642 calculator were made independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cuneiform-writing",
+      "egyptian-hieroglyphs",
+      "oracle-bone-script",
+      "zapotec-writing"
+    ],
+    "note": "Writing is usually held to have been invented independently in Mesopotamia, Egypt, China and Mesoamerica; Egypt's independence is debated."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "xianrendong-earliest-pottery",
+      "ounjougou-early-african-pottery"
+    ],
+    "note": "Pottery seems to have been invented independently in East Asia and in Sub-Saharan Africa at the end of the last ice age."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "long-count-positional-zero",
+      "decimal-place-value-zero"
+    ],
+    "note": "A positional zero was developed independently in Mesoamerica (Long Count) and in Indian decimal notation."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "calculus"
+    ],
+    "people": [
+      "Isaac Newton",
+      "Gottfried Wilhelm Leibniz"
+    ],
+    "note": "Newton and Leibniz developed calculus independently; Newton's work dates from the 1660s, Leibniz's from the 1670s, published first in 1684."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "discovery-of-oxygen"
+    ],
+    "people": [
+      "Carl Wilhelm Scheele",
+      "Joseph Priestley"
+    ],
+    "note": "Scheele and Priestley discovered oxygen independently in the early 1770s; Priestley published first, in 1774."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "natural-selection"
+    ],
+    "people": [
+      "Charles Darwin",
+      "Alfred Russel Wallace"
+    ],
+    "note": "Darwin and Wallace arrived at the theory of evolution by natural selection independently; their papers were read together in 1858."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "logarithms"
+    ],
+    "people": [
+      "John Napier",
+      "Jost Bürgi"
+    ],
+    "note": "Napier (published 1614) and Bürgi (published 1620) devised logarithms independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "analytic-geometry"
+    ],
+    "people": [
+      "René Descartes",
+      "Pierre de Fermat"
+    ],
+    "note": "Descartes and Fermat developed analytic geometry independently in the 1630s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "non-euclidean-geometry"
+    ],
+    "people": [
+      "Nikolai Lobachevsky",
+      "János Bolyai"
+    ],
+    "note": "Lobachevsky and Bolyai published hyperbolic geometry independently around 1830 (Gauss had unpublished results)."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "electromagnetic-induction"
+    ],
+    "people": [
+      "Michael Faraday",
+      "Joseph Henry"
+    ],
+    "note": "Faraday (1831) and Joseph Henry discovered electromagnetic induction independently; Faraday published first."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "neptune-discovery"
+    ],
+    "people": [
+      "Urbain Le Verrier",
+      "John Couch Adams"
+    ],
+    "note": "Le Verrier and Adams independently predicted Neptune's position from irregularities in Uranus's orbit."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "mobius-strip"
+    ],
+    "people": [
+      "August Ferdinand Möbius",
+      "Johann Benedict Listing"
+    ],
+    "note": "Möbius and Listing independently discovered the one-sided strip in 1858."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "helium-discovery"
+    ],
+    "people": [
+      "Pierre Janssen",
+      "Norman Lockyer"
+    ],
+    "note": "Janssen and Lockyer independently observed the unknown yellow spectral line of helium in the Sun in 1868."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "periodic-table"
+    ],
+    "people": [
+      "Dmitri Mendeleev",
+      "Lothar Meyer"
+    ],
+    "note": "Mendeleev and Lothar Meyer arranged the elements in periodic tables independently around 1869."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "tetrahedral-carbon"
+    ],
+    "people": [
+      "Jacobus van 't Hoff",
+      "Joseph Achille Le Bel"
+    ],
+    "note": "Van 't Hoff and Le Bel proposed the tetrahedral carbon atom independently in 1874."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "hall-heroult-process"
+    ],
+    "people": [
+      "Charles Martin Hall",
+      "Paul Héroult"
+    ],
+    "note": "Hall in the US and Héroult in France invented electrolytic aluminium smelting independently in 1886."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "prime-number-theorem"
+    ],
+    "people": [
+      "Jacques Hadamard",
+      "Charles-Jean de la Vallée Poussin"
+    ],
+    "note": "Hadamard and de la Vallée Poussin proved the prime number theorem independently in 1896."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "chromosome-theory-of-inheritance"
+    ],
+    "people": [
+      "Walter Sutton",
+      "Theodor Boveri"
+    ],
+    "note": "Sutton and Boveri proposed the chromosome theory of inheritance independently in 1902–03."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "stratosphere-discovery"
+    ],
+    "people": [
+      "Léon Teisserenc de Bort",
+      "Richard Assmann"
+    ],
+    "note": "Teisserenc de Bort and Assmann discovered the stratosphere independently with balloon soundings, announced in 1902."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "hardy-weinberg-principle"
+    ],
+    "people": [
+      "G. H. Hardy",
+      "Wilhelm Weinberg"
+    ],
+    "note": "Hardy and Weinberg derived the principle independently in 1908."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "hertzsprung-russell-diagram"
+    ],
+    "people": [
+      "Ejnar Hertzsprung",
+      "Henry Norris Russell"
+    ],
+    "note": "Hertzsprung and Russell independently plotted stellar luminosity against colour or spectral type around 1910–13."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "phage-discovery"
+    ],
+    "people": [
+      "Frederick Twort",
+      "Félix d'Hérelle"
+    ],
+    "note": "Twort (1915) and d'Hérelle (1917) discovered bacteriophages independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "quantum-electrodynamics"
+    ],
+    "people": [
+      "Sin-Itiro Tomonaga",
+      "Julian Schwinger",
+      "Richard Feynman"
+    ],
+    "note": "Tomonaga, Schwinger and Feynman developed renormalised QED independently; Dyson then showed their approaches were equivalent."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "nuclear-magnetic-resonance"
+    ],
+    "people": [
+      "Felix Bloch",
+      "Edward Mills Purcell"
+    ],
+    "note": "Bloch and Purcell independently detected nuclear magnetic resonance in condensed matter in 1945–46."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "maser"
+    ],
+    "people": [
+      "Charles H. Townes",
+      "Nikolay Basov",
+      "Alexander Prokhorov"
+    ],
+    "note": "Townes's group in the US and Basov and Prokhorov in the USSR (working together) independently developed the maser principle."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "integrated-circuit"
+    ],
+    "people": [
+      "Jack Kilby",
+      "Robert Noyce"
+    ],
+    "note": "Kilby at Texas Instruments (1958) and Noyce at Fairchild (1959) invented the integrated circuit independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "packet-switching"
+    ],
+    "people": [
+      "Donald Davies",
+      "Paul Baran"
+    ],
+    "note": "Baran at RAND and Davies at NPL developed packet switching independently in the 1960s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "higgs-mechanism"
+    ],
+    "people": [
+      "Peter Higgs",
+      "François Englert"
+    ],
+    "note": "Englert (with Brout) and Higgs published the mechanism independently in 1964, as did Guralnik, Hagen and Kibble."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "reverse-transcriptase"
+    ],
+    "people": [
+      "Howard Temin",
+      "David Baltimore"
+    ],
+    "note": "Temin and Baltimore discovered reverse transcriptase independently; their papers appeared together in 1970."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "np-completeness"
+    ],
+    "people": [
+      "Stephen Cook",
+      "Leonid Levin"
+    ],
+    "note": "Cook (1971, US) and Levin (1973, USSR) proved the Cook–Levin theorem independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "asymptotic-freedom"
+    ],
+    "people": [
+      "David Gross",
+      "Frank Wilczek",
+      "H. David Politzer"
+    ],
+    "note": "Gross and Wilczek (together) and Politzer (separately) discovered asymptotic freedom independently in 1973."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "j-psi-charm-quark"
+    ],
+    "people": [
+      "Samuel C. C. Ting",
+      "Burton Richter"
+    ],
+    "note": "Ting's team at Brookhaven and Richter's at SLAC discovered the J/ψ particle independently, announcing it together in November 1974."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ribozymes"
+    ],
+    "people": [
+      "Thomas Cech",
+      "Sidney Altman"
+    ],
+    "note": "Cech and Altman independently discovered catalytic RNA in the early 1980s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "accelerating-universe"
+    ],
+    "people": [
+      "Saul Perlmutter",
+      "Brian Schmidt",
+      "Adam Riess"
+    ],
+    "note": "Two rival teams, Perlmutter's and the one of Schmidt and Riess, independently found the accelerating expansion in 1998."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "neutrino-oscillations"
+    ],
+    "people": [
+      "Takaaki Kajita",
+      "Arthur B. McDonald"
+    ],
+    "note": "Kajita's Super-Kamiokande and McDonald's SNO experiments independently demonstrated neutrino oscillations."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "galactic-centre-black-hole"
+    ],
+    "people": [
+      "Andrea Ghez",
+      "Reinhard Genzel"
+    ],
+    "note": "Genzel's and Ghez's teams independently tracked stars around the Galactic Centre, revealing a supermassive black hole."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "jet-engine"
+    ],
+    "people": [
+      "Frank Whittle",
+      "Hans von Ohain"
+    ],
+    "note": "Whittle in Britain and von Ohain in Germany developed jet engines independently in the 1930s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "incandescent-light-bulb"
+    ],
+    "people": [
+      "Thomas Edison",
+      "Joseph Swan"
+    ],
+    "note": "Swan in Britain and Edison in the US developed practical incandescent bulbs independently around 1878–79."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "lightning-rod"
+    ],
+    "people": [
+      "Benjamin Franklin",
+      "Prokop Diviš"
+    ],
+    "note": "Franklin and Prokop Diviš developed lightning conductors independently in the 1750s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "nebular-hypothesis"
+    ],
+    "people": [
+      "Immanuel Kant",
+      "Pierre-Simon Laplace"
+    ],
+    "note": "Kant (1755) and Laplace (1796) proposed the nebular origin of the Solar System independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "mendel-rediscovery"
+    ],
+    "people": [
+      "Hugo de Vries",
+      "Carl Correns",
+      "Erich von Tschermak"
+    ],
+    "note": "De Vries, Correns and von Tschermak each rediscovered Mendel's laws independently in 1900."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cubic-equation-solution"
+    ],
+    "people": [
+      "Scipione del Ferro",
+      "Niccolò Tartaglia"
+    ],
+    "note": "Scipione del Ferro (c. 1515) and Tartaglia (1535) found solutions of the cubic independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "rainbow-explanation"
+    ],
+    "people": [
+      "Kamal al-Din al-Farisi",
+      "Theodoric of Freiberg"
+    ],
+    "note": "Kamal al-Din al-Farisi and Theodoric of Freiberg explained the rainbow independently, at about the same time."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "phenakistoscope"
+    ],
+    "people": [
+      "Joseph Plateau",
+      "Simon von Stampfer"
+    ],
+    "note": "Plateau in Belgium and Stampfer in Austria invented the spinning-disc animation device independently in 1832–33."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "electric-arc-petrov"
+    ],
+    "people": [
+      "Vasily Vladimirovich Petrov",
+      "Humphry Davy"
+    ],
+    "note": "Petrov in Russia (1802) and Davy in Britain observed the electric arc independently; Petrov's work stayed little known abroad."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "miners-safety-lamp"
+    ],
+    "people": [
+      "Humphry Davy",
+      "George Stephenson"
+    ],
+    "note": "Davy and George Stephenson designed safety lamps independently in 1815."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "hypodermic-syringe"
+    ],
+    "people": [
+      "Alexander Wood",
+      "Charles Pravaz"
+    ],
+    "note": "Alexander Wood and Charles Pravaz developed the hypodermic syringe independently in 1853."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cholera-bacterium-pacini"
+    ],
+    "people": [
+      "Filippo Pacini",
+      "Robert Koch"
+    ],
+    "note": "Pacini described the cholera bacterium in 1854; Koch rediscovered it independently in 1883."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ring-armature-dynamo"
+    ],
+    "people": [
+      "Antonio Pacinotti",
+      "Zénobe Gramme"
+    ],
+    "note": "Pacinotti's ring armature (1860) was reinvented independently by Gramme for his 1871 dynamo."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "dry-cell-battery"
+    ],
+    "people": [
+      "Carl Gassner",
+      "Sakizō Yai"
+    ],
+    "note": "Gassner in Germany and Yai Sakizō in Japan developed dry cells independently in the 1880s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ac-induction-motor"
+    ],
+    "people": [
+      "Nikola Tesla",
+      "Galileo Ferraris"
+    ],
+    "note": "Tesla and Galileo Ferraris invented the induction motor independently in the late 1880s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "plague-bacterium"
+    ],
+    "people": [
+      "Alexandre Yersin",
+      "Kitasato Shibasaburō"
+    ],
+    "note": "Yersin and Kitasato identified the plague bacillus independently in Hong Kong in 1894."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "typhoid-vaccine"
+    ],
+    "people": [
+      "Almroth Wright",
+      "Richard Friedrich Johannes Pfeiffer",
+      "Wilhelm Kolle"
+    ],
+    "note": "Almroth Wright in Britain and Pfeiffer and Kolle (working together) in Germany developed typhoid vaccines independently in 1896."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "leishmania-leishman-donovan"
+    ],
+    "people": [
+      "William Boog Leishman",
+      "Charles Donovan"
+    ],
+    "note": "Leishman and Donovan independently described the Leishmania parasite in 1903."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "herbig-haro-objects"
+    ],
+    "people": [
+      "Guillermo Haro",
+      "George Herbig"
+    ],
+    "note": "Herbig and Haro independently identified these nebulous objects near young stars around 1950–52."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "split-genes"
+    ],
+    "people": [
+      "Richard J. Roberts",
+      "Phillip A. Sharp"
+    ],
+    "note": "Roberts's and Sharp's groups independently discovered split genes and RNA splicing in 1977."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ferrocene-sandwich-structure"
+    ],
+    "people": [
+      "Geoffrey Wilkinson",
+      "Ernst Otto Fischer"
+    ],
+    "note": "Wilkinson and Fischer independently worked out ferrocene's sandwich structure in 1952."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "asymmetric-organocatalysis"
+    ],
+    "people": [
+      "Benjamin List",
+      "David MacMillan"
+    ],
+    "note": "List and MacMillan independently introduced asymmetric organocatalysis in 2000."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "giant-magnetoresistance"
+    ],
+    "people": [
+      "Albert Fert",
+      "Peter Grünberg"
+    ],
+    "note": "Fert's and Grünberg's groups discovered giant magnetoresistance independently in 1988."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "experimental-quantum-teleportation"
+    ],
+    "people": [
+      "Anton Zeilinger",
+      "Sandu Popescu"
+    ],
+    "note": "Zeilinger's group in Innsbruck and a Rome group including Popescu independently demonstrated quantum teleportation in 1997."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cramer-rao-bound"
+    ],
+    "people": [
+      "C. R. Rao",
+      "Harald Cramér"
+    ],
+    "note": "Rao (1945) and Cramér (1946) derived the bound independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "rao-blackwell-theorem"
+    ],
+    "people": [
+      "David Blackwell",
+      "C. R. Rao"
+    ],
+    "note": "Rao (1945) and Blackwell (1947) proved the theorem independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "plateau-problem-solution"
+    ],
+    "people": [
+      "Jesse Douglas",
+      "Tibor Radó"
+    ],
+    "note": "Jesse Douglas and Tibor Radó solved Plateau's problem independently in 1930–31."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "bch-codes"
+    ],
+    "people": [
+      "R. C. Bose",
+      "D. K. Ray-Chaudhuri",
+      "Alexis Hocquenghem"
+    ],
+    "note": "Hocquenghem (1959) and Bose with Ray-Chaudhuri (1960) discovered these codes independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "model-checking"
+    ],
+    "people": [
+      "Edmund M. Clarke",
+      "E. Allen Emerson",
+      "Joseph Sifakis"
+    ],
+    "note": "Clarke and Emerson in the US and Queille and Sifakis in France developed model checking independently in the early 1980s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "seafloor-spreading"
+    ],
+    "people": [
+      "Harry Hammond Hess",
+      "Robert S. Dietz"
+    ],
+    "note": "Harry Hess and Robert Dietz proposed seafloor spreading independently in 1960–62."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "moog-synthesizer"
+    ],
+    "people": [
+      "Robert Moog",
+      "Don Buchla"
+    ],
+    "note": "Moog on the US East Coast and Buchla on the West Coast built modular voltage-controlled synthesizers independently in 1963–64."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "branched-chain-reactions"
+    ],
+    "people": [
+      "Nikolay Semenov",
+      "Cyril Hinshelwood"
+    ],
+    "note": "Semenov and Hinshelwood developed the theory of branched chain reactions independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "cortisone-therapy"
+    ],
+    "people": [
+      "Edward Kendall",
+      "Tadeus Reichstein"
+    ],
+    "note": "Kendall in the US and Reichstein in Switzerland independently isolated and characterised adrenal cortex hormones."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "bonded-wire-strain-gauge"
+    ],
+    "people": [
+      "Edward E. Simmons",
+      "Arthur Claude Ruge"
+    ],
+    "note": "Simmons at Caltech and Ruge at MIT invented the bonded wire strain gauge independently in 1936–38."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "auger-meitner-effect"
+    ],
+    "people": [
+      "Lise Meitner",
+      "Pierre Auger"
+    ],
+    "note": "Meitner (1922) and Auger (1923) discovered the effect independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "least-squares-method"
+    ],
+    "people": [
+      "Adrien-Marie Legendre",
+      "Carl Friedrich Gauss"
+    ],
+    "note": "Legendre (1805) and Gauss developed least squares independently; Gauss said he had used it since 1795."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "conservation-of-energy"
+    ],
+    "people": [
+      "Julius Robert von Mayer",
+      "James Prescott Joule",
+      "Hermann von Helmholtz"
+    ],
+    "note": "Mayer, Joule and Helmholtz arrived at the conservation of energy independently in the 1840s."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ether-anaesthesia"
+    ],
+    "people": [
+      "William T. G. Morton",
+      "Crawford Long"
+    ],
+    "note": "Crawford Long used ether in surgery in 1842 but did not publish until 1849; Morton's 1846 demonstration was independent."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "discovery-of-viruses"
+    ],
+    "people": [
+      "Dmitri Ivanovsky",
+      "Martinus Beijerinck"
+    ],
+    "note": "Beijerinck independently repeated Ivanovsky's filtration experiments in 1898 and later acknowledged Ivanovsky's priority."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "isotopes"
+    ],
+    "people": [
+      "Frederick Soddy",
+      "Kazimierz Fajans"
+    ],
+    "note": "Soddy and Fajans arrived independently at the radioactive displacement law in 1913."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "click-chemistry"
+    ],
+    "people": [
+      "K. Barry Sharpless",
+      "Morten Meldal"
+    ],
+    "note": "Sharpless's group and Meldal's group discovered copper-catalysed azide–alkyne coupling independently in 2002."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "ct-scanner"
+    ],
+    "people": [
+      "Godfrey Hounsfield",
+      "Allan Cormack"
+    ],
+    "note": "Cormack worked out the theory and Hounsfield built the first CT scanner independently of each other."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "electron-diffraction"
+    ],
+    "people": [
+      "Clinton Davisson",
+      "George Paget Thomson"
+    ],
+    "note": "Davisson (with Germer) in New York and G. P. Thomson in Aberdeen observed electron diffraction independently in 1927."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "nuclear-shell-model"
+    ],
+    "people": [
+      "Maria Goeppert Mayer",
+      "J. Hans D. Jensen"
+    ],
+    "note": "Goeppert Mayer in Chicago and Jensen (with Haxel and Suess) in Germany developed the shell model independently in 1949."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "quark-model"
+    ],
+    "people": [
+      "Murray Gell-Mann",
+      "George Zweig"
+    ],
+    "note": "Gell-Mann and Zweig proposed quarks ('aces' for Zweig) independently in 1964."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "electroweak-unification"
+    ],
+    "people": [
+      "Abdus Salam",
+      "Steven Weinberg"
+    ],
+    "note": "Weinberg (1967) and Salam (1968) independently built the electroweak theory on Glashow's 1961 model."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "plate-tectonics"
+    ],
+    "people": [
+      "Dan McKenzie",
+      "W. Jason Morgan"
+    ],
+    "note": "McKenzie (with Parker) and Morgan independently described rigid plates moving on a sphere in 1967."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "bose-einstein-condensate"
+    ],
+    "people": [
+      "Eric A. Cornell",
+      "Carl E. Wieman",
+      "Wolfgang Ketterle"
+    ],
+    "note": "Cornell and Wieman (together, JILA) and Ketterle (MIT) independently produced Bose–Einstein condensates in 1995."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "circadian-clock-genes"
+    ],
+    "people": [
+      "Jeffrey C. Hall",
+      "Michael Rosbash",
+      "Michael W. Young"
+    ],
+    "note": "Hall and Rosbash (together at Brandeis) and Young (Rockefeller) independently cloned the period gene in 1984."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "co2-greenhouse-effect"
+    ],
+    "people": [
+      "Eunice Newton Foote",
+      "John Tyndall"
+    ],
+    "note": "Tyndall's 1859 measurements do not cite Foote's 1856 paper; he appears to have been unaware of her work."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "bezier-curves"
+    ],
+    "people": [
+      "Pierre Bézier",
+      "Paul de Casteljau"
+    ],
+    "note": "De Casteljau at Citroën (1959, unpublished) and Bézier at Renault developed these curves independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "double-heterostructure-laser"
+    ],
+    "people": [
+      "Zhores Alferov",
+      "Herbert Kroemer"
+    ],
+    "note": "Kroemer and Alferov independently proposed the double-heterostructure laser in 1963."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "screw-propeller"
+    ],
+    "people": [
+      "Francis Pettit Smith",
+      "John Ericsson"
+    ],
+    "note": "Francis Pettit Smith and John Ericsson worked separately on the screw propeller and patented designs weeks apart in 1836."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "rack-railway"
+    ],
+    "people": [
+      "Sylvester Marsh",
+      "Niklaus Riggenbach"
+    ],
+    "note": "Riggenbach developed his rack system at about the same time as Marsh, but independently."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "multichannel-cochlear-implant"
+    ],
+    "people": [
+      "Graeme Clark",
+      "Ingeborg Hochmair"
+    ],
+    "note": "Clark's team in Australia and the Hochmairs in Austria independently developed multichannel cochlear implants."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "crispr-mammalian-cells"
+    ],
+    "people": [
+      "Feng Zhang",
+      "George Church"
+    ],
+    "note": "Zhang's and Church's groups independently showed CRISPR–Cas9 editing in human cells, in papers published together in January 2013."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "nitric-oxide-signalling"
+    ],
+    "people": [
+      "Robert F. Furchgott",
+      "Louis J. Ignarro"
+    ],
+    "note": "Furchgott and Ignarro independently identified the endothelial relaxing factor as nitric oxide in 1986."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "carbon-microphone"
+    ],
+    "people": [
+      "Emile Berliner",
+      "Thomas Edison"
+    ],
+    "note": "Berliner and Edison developed variable-contact microphones independently in 1877."
+  },
+  {
+    "kind": "independent",
+    "ids": [
+      "magnetic-core-memory"
+    ],
+    "people": [
+      "An Wang",
+      "Jay Forrester"
+    ],
+    "note": "An Wang at Harvard and Jay Forrester at MIT developed magnetic-core memory independently; a third team worked at RCA."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "telephone"
+    ],
+    "note": "Bell patented the telephone in 1876 hours before Elisha Gray filed a caveat; Antonio Meucci and Philipp Reis had built earlier devices, and priority was fought in many lawsuits."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "insulin"
+    ],
+    "note": "Banting and Macleod won the 1923 Nobel; Banting shared his award with Best, Macleod with Collip. Nicolae Paulescu and Georg Zuelzer had made earlier pancreatic extracts."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pulsars"
+    ],
+    "note": "The 1974 Nobel Prize went to Antony Hewish (with Martin Ryle) but not to Jocelyn Bell Burnell, who first noticed the pulsar signal; the omission was widely debated."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "dna-double-helix"
+    ],
+    "note": "Watson and Crick's model drew on Rosalind Franklin's X-ray data, including Photo 51, shown to them without her knowledge; how far she was credited is still debated."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "polio-vaccine-salk"
+    ],
+    "note": "Salk's team members, notably Julius Youngner, said their contributions went unacknowledged; Hilary Koprowski had demonstrated a live polio vaccine first, in 1950."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "oral-polio-vaccine"
+    ],
+    "note": "Hilary Koprowski tested a live oral polio vaccine in 1950, years before Sabin; Sabin's strains were adopted, and priority between them was long disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "marconi-wireless-telegraphy"
+    ],
+    "note": "Supporters of Lodge, Popov, Bose, Tesla and others dispute Marconi's priority for radio; in 1943 the US Supreme Court invalidated parts of a key Marconi patent."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "popov-radio-receiver"
+    ],
+    "note": "Russia has long credited Popov with inventing radio for his 1895 demonstration; elsewhere priority usually goes to Marconi, who patented first."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "wireless-telephony-landell-de-moura"
+    ],
+    "note": "Brazilian sources credit Landell de Moura with transmitting the voice by radio around 1900, before Fessenden; the claim is little recognised outside Brazil."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "airplane"
+    ],
+    "note": "The Wrights are generally credited with the first powered, controlled flight (1903); rival claims are made for Gustave Whitehead, Santos-Dumont and others."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "santos-dumont-14-bis"
+    ],
+    "note": "In Brazil and parts of Europe the 14-bis flight is hailed as the first true aeroplane flight, as it took off unaided; most historians credit the Wright brothers (1903)."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "calculus"
+    ],
+    "note": "A bitter priority dispute followed; a 1713 Royal Society report, steered by Newton, accused Leibniz of plagiarism. Historians now accept independent invention."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "neptune-discovery"
+    ],
+    "note": "Le Verrier's prediction led to Galle's 1846 sighting; British claims that Adams predicted it first caused an Anglo-French priority dispute."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "least-squares-method"
+    ],
+    "note": "Legendre published least squares in 1805; Gauss's 1809 claim to have used it since 1795 provoked a priority dispute."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "cubic-equation-solution"
+    ],
+    "note": "Tartaglia gave Cardano his method on a promise of secrecy; Cardano published it in 1545, crediting del Ferro and Tartaglia, and Tartaglia accused him of breaking his oath."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "elementary-proof-prime-number-theorem"
+    ],
+    "note": "Selberg and Erdős fell out over credit for the elementary proof and published separately; Selberg's Fields Medal citation mentioned it."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "ether-anaesthesia"
+    ],
+    "note": "Morton, Charles Jackson, Horace Wells and Crawford Long all claimed credit for surgical anaesthesia in a long dispute; Morton's 1846 demonstration made it known."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "miners-safety-lamp"
+    ],
+    "note": "Davy's supporters accused Stephenson of copying Davy's lamp; a Newcastle committee backed Stephenson as an independent inventor, and the dispute was bitter."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "incandescent-light-bulb"
+    ],
+    "note": "Edison and Swan both patented bulbs in 1879; Swan sued Edison in Britain and they formed the joint Ediswan company. Many earlier inventors made incandescent lamps."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "four-stroke-engine"
+    ],
+    "note": "Otto built the first working four-stroke engine in 1876, but Alphonse Beau de Rochas had patented the four-stroke cycle in 1862, and priority for the cycle is disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "electric-motor-faraday"
+    ],
+    "note": "Faraday published his 1821 electromagnetic rotation without acknowledging related work by Wollaston and Davy, causing a controversy at the Royal Society."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "audion-triode"
+    ],
+    "note": "De Forest claimed the Audion was independent of Fleming's valve, which Marconi's company said it infringed; de Forest and Armstrong also fought for years over regeneration."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "universal-gravitation-principia"
+    ],
+    "note": "Robert Hooke claimed in 1686 that Newton had taken the inverse-square law from him; Newton rejected this, and historians generally discount the claim."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "refracting-telescope-lipperhey"
+    ],
+    "note": "Lipperhey's 1608 patent was refused because others claimed the same invention; Jacob Metius applied weeks later, and Sacharias Janssen was later also named as inventor."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "general-relativity"
+    ],
+    "note": "Some have argued that David Hilbert reached the field equations before Einstein in November 1915; most historians credit Einstein, and the question has been debated."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "millikan-oil-drop"
+    ],
+    "note": "Harvey Fletcher, Millikan's student, suggested oil drops and did key work; by agreement Millikan was sole author of the charge paper. Fletcher's account appeared after his death."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "nuclear-fission"
+    ],
+    "note": "Hahn alone received the 1944 Nobel Prize for fission; Lise Meitner, who with Frisch gave its physical explanation, was not included, a widely criticised omission."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "parity-violation"
+    ],
+    "note": "The 1957 Nobel Prize went to Lee and Yang, who proposed parity violation, but not to Chien-Shiung Wu, whose experiment demonstrated it, an often-criticised omission."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "antiproton"
+    ],
+    "note": "Oreste Piccioni said he devised the method used to find the antiproton and sued Segrè and Chamberlain in 1972; the suit was dismissed because it was filed too late."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "graphene"
+    ],
+    "note": "Walt de Heer and others argued that earlier graphene work, including their own, was overlooked when Geim and Novoselov received the 2010 Nobel Prize."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "mri"
+    ],
+    "note": "Lauterbur and Mansfield shared the 2003 Nobel Prize; Raymond Damadian, who proposed NMR scanning for tumours and built an early scanner, publicly protested his exclusion."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "hiv-discovery"
+    ],
+    "note": "Robert Gallo's US group also claimed the virus in 1984; the dispute with the Pasteur team was settled by a 1987 US–French agreement. The 2008 Nobel went to the French team."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "streptomycin"
+    ],
+    "note": "Albert Schatz, who isolated streptomycin as Waksman's student, sued in 1950 and won recognition as co-discoverer and royalties; the 1952 Nobel went to Waksman alone."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "blalock-thomas-taussig-shunt"
+    ],
+    "note": "Vivien Thomas, Blalock's surgical technician, developed and taught the technique but went largely uncredited for decades; the procedure was long named only after Blalock and Taussig."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "heparin"
+    ],
+    "note": "Jay McLean later claimed credit for discovering heparin; the compound he isolated in 1916 differed from the polysaccharide Howell later developed under that name."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "malaria-mosquito-transmission"
+    ],
+    "note": "Ross showed mosquito transmission of malaria in birds; Grassi's team showed human transmission by Anopheles, and the two fought a bitter priority dispute. Ross alone won the 1902 Nobel."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "adrenaline-isolation"
+    ],
+    "note": "John Jacob Abel had prepared an adrenal extract he named epinephrine in 1897; the credit due to Abel, Cybulski and Takamine for isolating the hormone was long disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "aspirin"
+    ],
+    "note": "Bayer credits Felix Hoffmann with aspirin; Arthur Eichengrün said in 1949 that he had planned and directed the work, a claim some historians support and Bayer rejects."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "leprosy-bacillus"
+    ],
+    "note": "Albert Neisser stained the bacillus in 1879 using Hansen's samples and claimed the discovery, starting a priority dispute; Hansen's 1873 observation is now credited."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "vitamin-c-isolation"
+    ],
+    "note": "Charles Glen King's Pittsburgh group identified vitamin C almost simultaneously in 1932, and priority was disputed; the 1937 Nobel went to Szent-Györgyi alone."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "trisomy-21-down-syndrome"
+    ],
+    "note": "Marthe Gautier, who did the cell cultures, said Jérôme Lejeune took the credit for the 1959 discovery; the respective roles have been publicly disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "erythromycin"
+    ],
+    "note": "Abelardo Aguilar sent the soil sample to Eli Lilly, which developed and patented erythromycin; he said he received neither due credit nor royalties."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "dolly-cloned-sheep"
+    ],
+    "note": "In 2006 Ian Wilmut, the project's leader, said Keith Campbell deserved 66 per cent of the credit for Dolly; Campbell had the key cell-cycle idea."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "crispr-cas9-genome-editing"
+    ],
+    "note": "UC Berkeley (Doudna, Charpentier) and the Broad Institute (Feng Zhang) fought a long patent dispute; Virginijus Šikšnys reported similar findings in 2012."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "eniac"
+    ],
+    "note": "In Honeywell v. Sperry Rand (1973) a US court invalidated the ENIAC patent, ruling that Eckert and Mauchly derived ideas from John Atanasoff's earlier computer."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "stored-program-architecture"
+    ],
+    "note": "Von Neumann's 1945 EDVAC draft, circulated under his name alone, spread the stored-program idea; Eckert and Mauchly said they had developed it earlier."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "first-computer-program"
+    ],
+    "note": "Historians debate how much of the mathematics in Lovelace's 1843 notes was her own and how much came from Babbage."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "slide-rule"
+    ],
+    "note": "Oughtred accused his former pupil Richard Delamain of plagiarism after Delamain published a circular slide rule in 1630; the priority dispute was bitter."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "water-frame-factory-spinning"
+    ],
+    "note": "Arkwright's rollers were claimed to be Thomas Highs's invention, a claim tested in court; Arkwright's patents were annulled in 1785."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "vulcanized-rubber"
+    ],
+    "note": "Thomas Hancock patented vulcanisation in Britain in 1843, eight weeks before Goodyear's US patent, reportedly after studying Goodyear samples; priority was disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "bessemer-process"
+    ],
+    "note": "William Kelly of Kentucky claimed to have refined iron with an air blast before Bessemer and was granted a US patent in 1857 on grounds of priority."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pneumatic-tyre"
+    ],
+    "note": "Robert William Thomson had patented a pneumatic tyre in 1845; Dunlop's 1888 patent was later declared invalid because of this prior patent."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pedal-velocipede"
+    ],
+    "note": "Pierre Lallement, who took the only US patent (1866), and the Michaux family each claimed to have first fitted pedals to the front wheel; priority remains disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "sewing-machine"
+    ],
+    "note": "Howe's 1846 lockstitch patent led to the 'Sewing Machine War' with Singer and others, ended by a patent pool in 1856; Walter Hunt had built a lockstitch machine earlier."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "metronome"
+    ],
+    "note": "Winkel built the mechanism in 1814; Maelzel, incorporating Winkel's ideas, patented it in 1815 and sold it as Maelzel's Metronome, a practice Winkel contested."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "saccharin"
+    ],
+    "note": "Fahlberg and Remsen published the discovery jointly, but Fahlberg patented and profited from saccharin alone; Remsen resented the lack of credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "henry-fingerprint-classification"
+    ],
+    "note": "Azizul Haque and Hem Chandra Bose devised the classification under Edward Henry, who took the credit; their role was later acknowledged by the British government."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "wikipedia"
+    ],
+    "note": "Jimmy Wales has called himself Wikipedia's sole founder; Larry Sanger and early press releases describe both as co-founders."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "facebook-social-network"
+    ],
+    "note": "Cameron and Tyler Winklevoss and Divya Narendra of ConnectU sued Zuckerberg, claiming he stole their idea; the case was settled in 2008."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "dungeons-and-dragons"
+    ],
+    "note": "Dave Arneson sued Gary Gygax and TSR five times from 1979 over credit and royalties for Dungeons & Dragons; the disputes were settled out of court."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "walkman"
+    ],
+    "note": "Andreas Pavel patented a portable stereo cassette player in 1977; after long litigation Sony reached a cash settlement with him."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pong"
+    ],
+    "note": "Magnavox sued Atari for patent infringement, saying Pong copied the Odyssey's table-tennis game, which Bushnell had seen; Atari settled."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "atm-cash-machine"
+    ],
+    "note": "The 1967 Barclays machine is often called the first ATM, but Luther Simjian, Don Wetzel, James Goodfellow and others are also credited as its inventors."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "induction-railway-telegraph"
+    ],
+    "note": "Thomas Edison claimed ownership of the induction telegraph Woods had patented; Woods won the resulting patent cases."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "loading-coil"
+    ],
+    "note": "AT&T's George Campbell developed loading coils at the same time; the patent office awarded priority to Pupin, though historians often say Campbell's work came first."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "yagi-uda-antenna"
+    ],
+    "note": "Shintaro Uda did much of the research, but the antenna was long known only as the 'Yagi antenna' after Hidetsugu Yagi's English-language papers and patent."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "karaoke"
+    ],
+    "note": "Karaoke is credited to Daisuke Inoue in Japan or Roberto del Rosario in the Philippines, depending on the source."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "paper-bag-machine"
+    ],
+    "note": "Charles Annan claimed Knight's paper-bag machine as his own invention; Knight won the patent interference case in 1871."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "elements-104-105-berkeley"
+    ],
+    "note": "Berkeley and the Dubna laboratory both claimed elements 104 and 105 in the 'Transfermium Wars'; IUPAC's 1997 compromise named them rutherfordium and dubnium."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "technetium"
+    ],
+    "note": "Walter Noddack, Ida Tacke and Otto Berg claimed element 43 as 'masurium' in 1925; the claim was not accepted, and Perrier and Segrè are credited."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "vanadium-discovery"
+    ],
+    "note": "Del Río withdrew his 1801 claim after it was wrongly judged to be chromium; Nils Sefström rediscovered the element in 1830 and named it vanadium."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "expanding-universe"
+    ],
+    "note": "Hubble was long credited with the velocity–distance law, but Lemaître published it in 1927; in 2018 the IAU recommended calling it the Hubble–Lemaître law."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "image-dissector"
+    ],
+    "note": "RCA argued that Zworykin's 1923 patent application had priority over Farnsworth's electronic television; the US Patent Office awarded priority to Farnsworth in 1934."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "jupiter-moons-galileo"
+    ],
+    "note": "Simon Marius said he observed Jupiter's moons in late 1609, before Galileo; Galileo accused him of plagiarism. Marius's names for the moons are the ones used today."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "backpropagation"
+    ],
+    "note": "Rumelhart, Hinton and Williams popularised backpropagation in 1986; earlier formulations by Linnainmaa (1970), Werbos (1974) and others have led to disputes over credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "woodward-hoffmann-rules"
+    ],
+    "note": "In a 2004 memoir E. J. Corey claimed he suggested the key idea to Woodward in 1964 and was not credited; Hoffmann disputed his account."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "soft-laser-desorption-ionization"
+    ],
+    "note": "Tanaka shared the 2002 Nobel Prize; Franz Hillenkamp and Michael Karas, who developed the more widely used MALDI technique, were not included."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "twisted-nematic-lcd"
+    ],
+    "note": "James Fergason at Kent State filed an essentially identical patent at about the same time as Schadt and Helfrich, leading to rival claims to the TN display."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "carbon-nanotubes"
+    ],
+    "note": "Iijima's 1991 paper is widely credited, but hollow carbon nanotubes had been imaged earlier, notably by Radushkevich and Lukyanovich in 1952."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "toll-like-receptors"
+    ],
+    "note": "Bruno Lemaitre, first author of the 1996 fruit-fly Toll study, has argued that he did the key work and that Jules Hoffmann received undue credit, including the 2011 Nobel."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "cellular-oncogenes"
+    ],
+    "note": "Dominique Stéhelin, first author of the 1976 src paper, argued he should have shared the 1989 Nobel Prize awarded to Bishop and Varmus."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "nitric-oxide-signalling"
+    ],
+    "note": "Salvador Moncada's group also identified the relaxing factor as nitric oxide, but he was not included in the 1998 Nobel Prize, an omission many scientists criticised."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "kobayashi-maskawa-cp-violation"
+    ],
+    "note": "The 2008 Nobel went to Kobayashi and Maskawa but not to Nicola Cabibbo, whose quark-mixing angle their matrix extended, an omission many physicists criticised."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "kosterlitz-thouless-transition"
+    ],
+    "note": "Vadim Berezinskii described the same transition in 1970–71 but died in 1980; the 2016 Nobel went to Kosterlitz and Thouless. It is also called the BKT transition."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "seafloor-magnetic-stripes"
+    ],
+    "note": "Lawrence Morley reached the same explanation independently in 1963, but journals rejected his paper; the idea is now often called the Vine–Matthews–Morley hypothesis."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "durga-ivf-kolkata"
+    ],
+    "note": "A West Bengal government panel rejected Mukhopadhyay's claim; he died in 1981, and recognition came later after T. C. Anand Kumar reviewed his notes."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "ivf"
+    ],
+    "note": "Embryologist Jean Purdy was left off a 1980 commemorative plaque despite Edwards's protests; a 2015 blue plaque recognised all three IVF pioneers."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "smallpox-vaccination-jenner"
+    ],
+    "note": "Benjamin Jesty and others had inoculated people with cowpox before Jenner's 1796 experiment; Jenner's systematic study made vaccination known."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "yellow-fever-mosquito-hypothesis"
+    ],
+    "note": "Finlay proposed mosquito transmission in 1881, but Walter Reed's commission, which confirmed it in 1900, long received the credit; many historians stress Finlay's priority."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pap-smear"
+    ],
+    "note": "Aurel Babeș reported diagnosing cervical cancer from smears in 1927, independently of Papanicolaou; some argue he deserves at least shared credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "ice-age-theory"
+    ],
+    "note": "Karl Schimper coined the term ice age and discussed the idea with Agassiz, who published it and received most of the credit, to Schimper's dismay."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "conservation-of-energy"
+    ],
+    "note": "Mayer's 1842 statement of the equivalence of heat and work was long overlooked, with priority given to Joule; their supporters disputed credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "pcr"
+    ],
+    "note": "Kjell Kleppe and colleagues in Khorana's lab described a primer-based method to replicate DNA in 1971; the 1983 invention of PCR is generally credited to Mullis."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "calvin-cycle"
+    ],
+    "note": "The cycle bears Calvin's name, and he alone won the 1961 Nobel; many say this ignores Andrew Benson and James Bassham and call it the Calvin–Benson–Bassham cycle."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "european-hard-paste-porcelain"
+    ],
+    "note": "Böttger is usually credited with European porcelain, but Ehrenfried Walther von Tschirnhaus led the earlier research, and some historians credit him as the main inventor."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "landlords-game"
+    ],
+    "note": "Monopoly, which Charles Darrow sold to Parker Brothers in 1935 as his own invention, derived from Magie's game; her role was obscured for decades."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "tetra-pak-carton"
+    ],
+    "note": "Ruben Rausing is often named as the inventor, but the tetrahedral carton was devised by his lab employee Erik Wallenberg, whose role was long overlooked."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "penny-black-postage"
+    ],
+    "note": "Rowland Hill is usually credited with the adhesive postage stamp, but James Chalmers's son claimed that his father had proposed it first, in 1837."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "fitch-steamboat"
+    ],
+    "note": "John Fitch and James Rumsey each claimed to have invented the steamboat and fought over patents and priority in the 1780s."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "steam-hammer"
+    ],
+    "note": "François Bourdon built the first working steam hammer in 1840; in 1843 he and Nasmyth disputed priority, Nasmyth claiming it was copied from his design."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "carbon-microphone"
+    ],
+    "note": "Edison and Berliner fought a long US patent battle over the carbon transmitter; a federal court awarded it to Edison and ruled Berliner's patent invalid."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "roundhay-garden-scene"
+    ],
+    "note": "Le Prince's family argued that he, not Edison, invented cinematography; his son testified in Edison's 1898 case claiming to be the sole inventor."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "painted-road-centre-line"
+    ],
+    "note": "California credits June McCarroll with the idea of the painted centre line; the US Federal Highway Administration and Michigan credit Edward Hines's earlier Wayne County lines."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "diffie-hellman-key-exchange"
+    ],
+    "note": "Hellman has proposed calling it Diffie–Hellman–Merkle key exchange to credit Ralph Merkle; GCHQ's Malcolm Williamson had found it in secret years earlier."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "packet-switching"
+    ],
+    "note": "Leonard Kleinrock's claim that his early-1960s queueing work originated packet switching is disputed by others; this is known as the packet-switching 'paternity dispute'."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "reflecting-octant-hadley"
+    ],
+    "note": "Thomas Godfrey of Philadelphia developed an octant independently around 1730; both have a legitimate claim, but Hadley usually receives the greater share of credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "raman-effect"
+    ],
+    "note": "Landsberg and Mandelstam observed the effect independently in Moscow days after Raman and Krishnan; in Soviet literature Raman's credit was disputed."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "positron"
+    ],
+    "note": "Some argue that Chung-Yao Chao's 1930 Caltech measurements were the first experimental sign of positrons, and that he deserved a share of Anderson's 1936 Nobel Prize."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "electron-microscope"
+    ],
+    "note": "Reinhold Rüdenberg of Siemens patented an electron microscope in 1931 and is sometimes credited; who invented the transmission electron microscope remains controversial."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "v-minus-a-theory"
+    ],
+    "note": "Sudarshan and Marshak proposed V−A in 1957, before Feynman and Gell-Mann's better-known 1958 paper; Sudarshan long argued his priority was under-credited."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "serum-antitoxin-therapy"
+    ],
+    "note": "Behring alone received the first Nobel Prize in Medicine (1901) for serum therapy; Kitasato, co-author of the 1890 antitoxin paper, was not included."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "hpv-vaccine"
+    ],
+    "note": "Several groups claimed the HPV virus-like-particle technology; a 2007 settlement of the US patent dispute affirmed Frazer and Zhou's priority."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "cellular-pathology-virchow"
+    ],
+    "note": "Historian Paul Weindling and others argue that Virchow took the idea that all cells come from pre-existing cells from Robert Remak without credit."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "broca-area"
+    ],
+    "note": "Marc Dax linked left-hemisphere damage to loss of speech in an 1836 memoir published by his son in 1865; Broca never acknowledged Dax's priority."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "sex-chromosomes"
+    ],
+    "note": "E. B. Wilson reached a similar conclusion independently in 1905, and many accounts credited Wilson (or Morgan) rather than Stevens."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "genetic-code"
+    ],
+    "note": "Matthaei, who ran the 1961 poly-U experiment with Nirenberg, was not included in the 1968 Nobel Prize, which is counted among Nobel controversies."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "green-fluorescent-protein"
+    ],
+    "note": "Douglas Prasher cloned the GFP gene and shared it with Chalfie and Tsien but was left out of the 2008 Nobel; Chalfie said the prize could easily have gone to Prasher."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "nerve-growth-factor"
+    ],
+    "note": "Viktor Hamburger, in whose lab Levi-Montalcini began the work, was excluded from the 1986 Nobel Prize awarded to Levi-Montalcini and Cohen."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "rhenium-discovery"
+    ],
+    "note": "Masataka Ogawa claimed a new element, 'nipponium', in 1908 as element 43; later analysis suggests he had in fact found element 75, rhenium."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "isolation-of-aluminium"
+    ],
+    "note": "Ørsted announced aluminium in 1825; Wöhler, who made it by an improved method in 1827, was for many years credited as its discoverer."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "portland-cement"
+    ],
+    "note": "Joseph Aspdin patented Portland cement in 1824; Isaac Charles Johnson, who refined later versions, claimed to be the real father of Portland cement."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "diesel-engine"
+    ],
+    "note": "Critics such as Emil Capitaine said Diesel had not invented a new engine, and there is a dispute over whether it drew on Akroyd Stuart's hot-bulb engine."
+  },
+  {
+    "kind": "contested",
+    "ids": [
+      "transatlantic-radio"
+    ],
+    "note": "The coherer used to receive the 1901 signal was claimed for naval signalman Paolo Castelli and, by others, for J. C. Bose or Tommaso Tommasina."
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "navigation-treatise-ibn-majid",
+    "person": "Ahmad ibn Majid",
+    "set": {
+      "born": 1432,
+      "died": 1500
+    },
+    "reason": "Wikidata (Ahmad ibn Majid): born 1432, died 1500."
+  },
+  {
+    "id": "badianus-manuscript-aztec-herbal",
+    "person": "Juan Badiano",
+    "set": {
+      "born": 1484
+    },
+    "reason": "Wikidata (Juan Badiano): born 1484."
+  },
+  {
+    "id": "magic-squares-al-kishnawi",
+    "person": "Muhammad ibn Muhammad al-Fulani al-Kishnawi",
+    "set": {
+      "born": 1699
+    },
+    "reason": "Wikidata (Muhammad ibn Muhammad al-Kishnawi): born 1699."
+  },
+  {
+    "id": "vai-script",
+    "person": "Momolu Duwalu Bukele",
+    "set": {
+      "born": 1788,
+      "died": 1888
+    },
+    "reason": "Wikidata (Momolu Duwalu Bukele): born 1788, died 1888."
+  },
+  {
+    "id": "san-ildefonso-black-on-black-pottery",
+    "person": "Julian Martinez",
+    "set": {
+      "born": 1879
+    },
+    "reason": "Wikidata (Julian Martinez): born 1879."
+  },
+  {
+    "id": "mud1-multi-user-dungeon",
+    "person": "Roy Trubshaw",
+    "set": {
+      "born": 1959
+    },
+    "reason": "Wikidata (Roy Trubshaw): born 1959."
+  },
+  {
+    "id": "transformer-architecture",
+    "person": "Ashish Vaswani",
+    "set": {
+      "born": 1985
+    },
+    "reason": "Wikidata (Ashish Vaswani): born 1985."
+  }
+]

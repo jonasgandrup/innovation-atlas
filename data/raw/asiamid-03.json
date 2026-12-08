@@ -376,42 +376,6 @@
     "wiki": "Jun-ichi Nishizawa"
   },
   {
-    "id": "iron-chain-bridges-thangtong-gyalpo",
-    "title": "Iron-chain suspension bridges of Tibet",
-    "year": 1430,
-    "yearLabel": "15th century",
-    "category": "engineering",
-    "summary": "The Tibetan yogi and engineer Thangtong Gyalpo is said to have built 58 suspension bridges hung from forged iron chains across Himalayan rivers in Tibet and Bhutan; several are still in use.",
-    "location": {
-      "place": "Central Tibet",
-      "country": "China",
-      "iso2": "CN",
-      "lat": 29.65,
-      "lng": 91.1
-    },
-    "attribution": "individual",
-    "people": [
-      {
-        "name": "Thangtong Gyalpo",
-        "born": 1385,
-        "died": 1464,
-        "birthplace": null,
-        "ethnicity": "Tibetan",
-        "heritage": {
-          "place": "Tibet",
-          "country": "China",
-          "iso2": "CN",
-          "lat": 29.65,
-          "lng": 91.1,
-          "precision": "region"
-        },
-        "heritageNote": "Sources give 1385–1464 or 1361–1485; birthplace in Tibet not precisely documented.",
-        "wiki": "Thang Tong Gyalpo"
-      }
-    ],
-    "wiki": "Thang Tong Gyalpo"
-  },
-  {
     "id": "tripitaka-koreana",
     "title": "Tripitaka Koreana woodblocks",
     "year": 1251,

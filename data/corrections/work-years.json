@@ -1,0 +1,858 @@
+[
+  {
+    "id": "hagia-sophia-dome",
+    "person": "Anthemius of Tralles",
+    "set": {
+      "workYear": 532
+    },
+    "reason": "Commissioned by Justinian in 532 to design the new Hagia Sophia with Isidore; he died early in the building work"
+  },
+  {
+    "id": "virahanka-hemachandra-numbers",
+    "person": "Hemachandra",
+    "set": {
+      "workYear": 1150
+    },
+    "reason": "Restated the rule for counting metres of a given length, each the sum of the two before, c. 1150"
+  },
+  {
+    "id": "cubic-equation-solution",
+    "person": "Niccolò Tartaglia",
+    "set": {
+      "workYear": 1535
+    },
+    "reason": "Worked out how to solve cubic equations and used it to win his 1535 problem contest against Fior"
+  },
+  {
+    "id": "pulmonary-circulation-servetus-colombo",
+    "person": "Realdo Colombo",
+    "set": {
+      "workYear": 1559
+    },
+    "reason": "His De re anatomica, describing blood passing through the lungs, was published in 1559, the year he died"
+  },
+  {
+    "id": "gregorian-calendar",
+    "person": "Aloysius Lilius",
+    "set": {
+      "workYear": 1575
+    },
+    "reason": "His reform plan, presented by his brother Antonio, was put before the papal calendar commission in 1575; he died in 1576"
+  },
+  {
+    "id": "vietnamese-latin-alphabet",
+    "person": "Alexandre de Rhodes",
+    "set": {
+      "workYear": 1651
+    },
+    "reason": "Published his Dictionarium Annamiticum Lusitanum et Latinum in Rome, fixing the Latin-based Vietnamese script"
+  },
+  {
+    "id": "calculus",
+    "person": "Gottfried Wilhelm Leibniz",
+    "set": {
+      "workYear": 1675
+    },
+    "reason": "His notebooks show him using integral calculus, with the ∫ sign, on 11 November 1675; he published in 1684"
+  },
+  {
+    "id": "punched-paper-loom-control",
+    "person": "Jean-Baptiste Falcon",
+    "set": {
+      "workYear": 1728
+    },
+    "reason": "Improved Bouchon's loom control with a chain of linked punched cards"
+  },
+  {
+    "id": "sugar-from-beets",
+    "person": "Franz Karl Achard",
+    "set": {
+      "workYear": 1801
+    },
+    "reason": "Opened the first beet-sugar factory, at Kunern in Silesia"
+  },
+  {
+    "id": "nebular-hypothesis",
+    "person": "Pierre-Simon Laplace",
+    "set": {
+      "workYear": 1796
+    },
+    "reason": "Set out his nebular hypothesis in Exposition du système du monde"
+  },
+  {
+    "id": "the-iron-bridge",
+    "person": "Thomas Farnolls Pritchard",
+    "set": {
+      "workYear": 1773
+    },
+    "reason": "Proposed a cast-iron bridge over the Severn to John Wilkinson; he died in 1777 as building began"
+  },
+  {
+    "id": "deep-time-uniformitarianism",
+    "person": "Charles Lyell",
+    "set": {
+      "workYear": 1830
+    },
+    "reason": "Published volume 1 of Principles of Geology, arguing that slow present-day processes over vast time shaped the Earth"
+  },
+  {
+    "id": "hydraulic-ram-pump",
+    "person": "John Whitehurst",
+    "set": {
+      "workYear": 1772
+    },
+    "reason": "Built his 'pulsation engine', a forerunner of the hydraulic ram, at Oulton, Cheshire"
+  },
+  {
+    "id": "compound-steam-engine",
+    "person": "Jonathan Hornblower",
+    "set": {
+      "workYear": 1781
+    },
+    "reason": "Patented a two-cylinder compound steam engine"
+  },
+  {
+    "id": "least-squares-method",
+    "person": "Carl Friedrich Gauss",
+    "set": {
+      "workYear": 1809
+    },
+    "reason": "Published the method of least squares with a probabilistic justification in Theoria motus"
+  },
+  {
+    "id": "abel-ruffini-theorem",
+    "person": "Paolo Ruffini",
+    "set": {
+      "workYear": 1799
+    },
+    "reason": "Published an incomplete proof that the general quintic cannot be solved by radicals"
+  },
+  {
+    "id": "dinosaurs-recognised",
+    "person": "Richard Owen",
+    "set": {
+      "workYear": 1842
+    },
+    "reason": "Coined the name Dinosauria for Megalosaurus, Iguanodon and Hylaeosaurus as a distinct group"
+  },
+  {
+    "id": "tunnelling-shield",
+    "person": "Marc Isambard Brunel",
+    "set": {
+      "workYear": 1818
+    },
+    "reason": "Patented the tunnelling shield with Thomas Cochrane"
+  },
+  {
+    "id": "non-euclidean-geometry",
+    "person": "János Bolyai",
+    "set": {
+      "workYear": 1823
+    },
+    "reason": "Worked out his absolute geometry, telling his father in 1823 he had created 'a new, different world'; published 1832"
+  },
+  {
+    "id": "screw-propeller",
+    "person": "Josef Ressel",
+    "set": {
+      "workYear": 1827
+    },
+    "reason": "Received an Austrian patent for his screw propeller"
+  },
+  {
+    "id": "hookworm-dubini",
+    "person": "Arthur Looss",
+    "set": {
+      "workYear": 1896
+    },
+    "reason": "Infected himself by accident and showed that hookworm larvae enter the body through the skin"
+  },
+  {
+    "id": "baking-powder",
+    "person": "Eben Norton Horsford",
+    "set": {
+      "workYear": 1856
+    },
+    "reason": "Patented a baking powder made with monocalcium phosphate"
+  },
+  {
+    "id": "fax-transmission",
+    "person": "Giovanni Caselli",
+    "set": {
+      "workYear": 1856
+    },
+    "reason": "Showed a prototype of his pantelegraph to Grand Duke Leopold II of Tuscany"
+  },
+  {
+    "id": "ether-anaesthesia",
+    "person": "Crawford Long",
+    "set": {
+      "workYear": 1842
+    },
+    "reason": "Used ether to remove a neck tumour painlessly on 30 March 1842; he published only in 1849"
+  },
+  {
+    "id": "sewing-machine",
+    "person": "Barthélemy Thimonnier",
+    "set": {
+      "workYear": 1830
+    },
+    "reason": "Patented his chain-stitch sewing machine in France on 17 July 1830"
+  },
+  {
+    "id": "sewing-machine",
+    "person": "Isaac Singer",
+    "set": {
+      "workYear": 1851
+    },
+    "reason": "Received US patent 8294 for his improved sewing machine"
+  },
+  {
+    "id": "conservation-of-energy",
+    "person": "Julius Robert von Mayer",
+    "set": {
+      "workYear": 1842
+    },
+    "reason": "Published his statement of the conservation of energy, with a value for the mechanical equivalent of heat"
+  },
+  {
+    "id": "pin-tumbler-cylinder-lock",
+    "person": "Linus Yale Jr.",
+    "set": {
+      "workYear": 1861
+    },
+    "reason": "Patented his first pin-tumbler cylinder lock (US 31,278)"
+  },
+  {
+    "id": "cholera-bacterium-pacini",
+    "person": "Robert Koch",
+    "set": {
+      "workYear": 1884
+    },
+    "reason": "Isolated Vibrio cholerae in pure culture and identified it as the cause of cholera"
+  },
+  {
+    "id": "co2-greenhouse-effect",
+    "person": "John Tyndall",
+    "set": {
+      "workYear": 1859
+    },
+    "reason": "Measured how water vapour and carbon dioxide absorb infrared radiation"
+  },
+  {
+    "id": "heat-pump-rittinger",
+    "person": "William Thomson, Lord Kelvin",
+    "set": {
+      "workYear": 1852
+    },
+    "reason": "Described the theory of the heat pump, a 'warming machine' driven by work"
+  },
+  {
+    "id": "london-underground",
+    "person": "Charles Pearson",
+    "set": {
+      "workYear": 1858
+    },
+    "reason": "Arranged the deal by which the City of London bought £200,000 of Metropolitan Railway shares; he died in 1862 before it opened"
+  },
+  {
+    "id": "open-hearth-steelmaking",
+    "person": "Carl Wilhelm Siemens",
+    "set": {
+      "workYear": 1857
+    },
+    "reason": "Introduced the regenerative furnace, claiming fuel savings of 70–80%"
+  },
+  {
+    "id": "rack-railway",
+    "person": "Niklaus Riggenbach",
+    "set": {
+      "workYear": 1871
+    },
+    "reason": "Opened the Vitznau–Rigi line, Europe's first mountain rack railway, built to his design"
+  },
+  {
+    "id": "suez-canal",
+    "person": "Alois Negrelli",
+    "set": {
+      "workYear": 1856
+    },
+    "reason": "The international commission's December 1856 report followed his plan for the canal; he died in 1858"
+  },
+  {
+    "id": "ring-armature-dynamo",
+    "person": "Antonio Pacinotti",
+    "set": {
+      "workYear": 1860
+    },
+    "reason": "Built a dynamo with a ring-shaped armature"
+  },
+  {
+    "id": "telephone",
+    "person": "Johann Philipp Reis",
+    "set": {
+      "workYear": 1861
+    },
+    "reason": "Demonstrated his telephone, transmitting sound electrically"
+  },
+  {
+    "id": "telephone",
+    "person": "Antonio Meucci",
+    "set": {
+      "workYear": 1856
+    },
+    "reason": "Set up a voice-communicating apparatus by wire in his Staten Island home"
+  },
+  {
+    "id": "paracetamol",
+    "person": "Joseph von Mering",
+    "set": {
+      "workYear": 1887
+    },
+    "reason": "Gave paracetamol to patients for the first time"
+  },
+  {
+    "id": "paracetamol",
+    "person": "Bernard Beryl Brodie",
+    "set": {
+      "workYear": 1948
+    },
+    "reason": "With Axelrod showed that paracetamol is the main active metabolite of acetanilide"
+  },
+  {
+    "id": "paracetamol",
+    "person": "Julius Axelrod",
+    "set": {
+      "workYear": 1948
+    },
+    "reason": "With Brodie showed that paracetamol is the main active metabolite of acetanilide"
+  },
+  {
+    "id": "brooklyn-bridge",
+    "person": "John A. Roebling",
+    "set": {
+      "workYear": 1867
+    },
+    "reason": "Designed the bridge, presenting its master plan in September 1867; he died in 1869 as construction began"
+  },
+  {
+    "id": "ac-induction-motor",
+    "person": "Galileo Ferraris",
+    "set": {
+      "workYear": 1885
+    },
+    "reason": "Built and demonstrated a working motor driven by a rotating magnetic field"
+  },
+  {
+    "id": "discovery-of-viruses",
+    "person": "Martinus Beijerinck",
+    "set": {
+      "workYear": 1898
+    },
+    "reason": "Showed the tobacco mosaic agent passed filters and multiplied in living cells, calling it contagium vivum fluidum"
+  },
+  {
+    "id": "blood-pressure-cuff-sphygmomanometer",
+    "person": "Nikolai Korotkov",
+    "set": {
+      "workYear": 1905
+    },
+    "reason": "Described the sounds heard below the cuff with a stethoscope, the auscultatory method"
+  },
+  {
+    "id": "escalator",
+    "person": "Charles Seeberger",
+    "set": {
+      "workYear": 1900
+    },
+    "reason": "Showed the flat-step escalator he developed with Otis at the Paris Exposition"
+  },
+  {
+    "id": "painted-road-centre-line",
+    "person": "June McCarroll",
+    "set": {
+      "workYear": 1917
+    },
+    "reason": "Painted a white line down a highway near Indio, California, to separate traffic"
+  },
+  {
+    "id": "panama-canal",
+    "person": "John Frank Stevens",
+    "set": {
+      "workYear": 1906
+    },
+    "reason": "As chief engineer persuaded Roosevelt and Congress to build a lock canal instead of a sea-level one"
+  },
+  {
+    "id": "enzyme-crystallisation",
+    "person": "John H. Northrop",
+    "set": {
+      "workYear": 1929
+    },
+    "reason": "Crystallised pepsin and showed the crystals were protein"
+  },
+  {
+    "id": "geomagnetic-reversal",
+    "person": "Bernard Brunhes",
+    "set": {
+      "workYear": 1906
+    },
+    "reason": "Found rocks magnetised opposite to the present field, evidence that Earth's field had reversed"
+  },
+  {
+    "id": "vitamin-k",
+    "person": "Edward Doisy",
+    "set": {
+      "workYear": 1939
+    },
+    "reason": "Isolated vitamins K1 and K2 and worked out their chemical structures"
+  },
+  {
+    "id": "neoprene",
+    "person": "Julius Nieuwland",
+    "set": {
+      "workYear": 1920
+    },
+    "reason": "Polymerised acetylene into divinylacetylene, the chemistry DuPont later built neoprene on"
+  },
+  {
+    "id": "ocean-thermal-energy-conversion",
+    "person": "Jacques-Arsène d'Arsonval",
+    "set": {
+      "workYear": 1881
+    },
+    "reason": "Proposed making power from the temperature difference between warm surface and cold deep seawater"
+  },
+  {
+    "id": "iconoscope",
+    "person": "Kálmán Tihanyi",
+    "set": {
+      "workYear": 1926
+    },
+    "reason": "Filed his Radioskop patent for a charge-storage television camera tube on 20 March 1926"
+  },
+  {
+    "id": "practical-helicopter",
+    "person": "Igor Sikorsky",
+    "set": {
+      "workYear": 1939
+    },
+    "reason": "First flew his VS-300 single-rotor helicopter on 14 September 1939"
+  },
+  {
+    "id": "theory-of-distributions",
+    "person": "Sergei Sobolev",
+    "set": {
+      "workYear": 1935
+    },
+    "reason": "Introduced generalised functions to solve partial differential equations"
+  },
+  {
+    "id": "solid-body-electric-guitar",
+    "person": "Les Paul",
+    "set": {
+      "workYear": 1940
+    },
+    "reason": "Built 'The Log', a solid-body electric guitar made from a length of pine"
+  },
+  {
+    "id": "hydrogen-21-cm-line",
+    "person": "Hendrik C. van de Hulst",
+    "set": {
+      "workYear": 1944
+    },
+    "reason": "Predicted the 21 cm radio line of neutral hydrogen"
+  },
+  {
+    "id": "collective-model-nucleus",
+    "person": "James Rainwater",
+    "set": {
+      "workYear": 1950
+    },
+    "reason": "Proposed that atomic nuclei can be non-spherical, the start of the collective model"
+  },
+  {
+    "id": "kam-theorem",
+    "person": "Vladimir Arnold",
+    "set": {
+      "workYear": 1963
+    },
+    "reason": "Proved Kolmogorov's theorem on the persistence of invariant tori in Hamiltonian systems"
+  },
+  {
+    "id": "kam-theorem",
+    "person": "Jürgen Moser",
+    "set": {
+      "workYear": 1962
+    },
+    "reason": "Proved the invariant-curve theorem for smooth twist maps"
+  },
+  {
+    "id": "r-7-semyorka-rocket",
+    "person": "Mikhail Tikhonravov",
+    "set": {
+      "workYear": 1948
+    },
+    "reason": "Proposed the 'packet' rocket, with stages firing in parallel, at NII-4"
+  },
+  {
+    "id": "unimate-industrial-robot",
+    "person": "George Devol",
+    "set": {
+      "workYear": 1954
+    },
+    "reason": "Filed his patent for 'Programmed Article Transfer', the first industrial robot, on 10 December 1954"
+  },
+  {
+    "id": "lunar-orbit-rendezvous",
+    "person": "Yuri Kondratyuk",
+    "set": {
+      "workYear": 1919
+    },
+    "reason": "Worked out in his manuscript the plan of a lander leaving a craft in lunar orbit and rejoining it"
+  },
+  {
+    "id": "bezier-curves",
+    "person": "Paul de Casteljau",
+    "set": {
+      "workYear": 1959
+    },
+    "reason": "Developed his algorithm for drawing curves from control points at Citroën"
+  },
+  {
+    "id": "green-fluorescent-protein",
+    "person": "Martin Chalfie",
+    "set": {
+      "workYear": 1994
+    },
+    "reason": "Published his expression of GFP in E. coli and C. elegans, showing it works as a glowing tag in living cells"
+  },
+  {
+    "id": "green-fluorescent-protein",
+    "person": "Roger Y. Tsien",
+    "set": {
+      "workYear": 1994
+    },
+    "reason": "Explained how GFP's chromophore forms and began making brighter, colour-shifted variants"
+  },
+  {
+    "id": "electroweak-unification",
+    "person": "Sheldon Glashow",
+    "set": {
+      "workYear": 1961
+    },
+    "reason": "Proposed an SU(2)×U(1) gauge model combining the weak and electromagnetic forces"
+  },
+  {
+    "id": "double-heterostructure-laser",
+    "person": "Herbert Kroemer",
+    "set": {
+      "workYear": 1963
+    },
+    "reason": "Proposed the double-heterostructure semiconductor laser"
+  },
+  {
+    "id": "karaoke",
+    "person": "Roberto del Rosario",
+    "set": {
+      "workYear": 1975
+    },
+    "reason": "Invented his Sing-Along System"
+  },
+  {
+    "id": "ct-scanner",
+    "person": "Allan Cormack",
+    "set": {
+      "workYear": 1956
+    },
+    "reason": "Began working out the theory of X-ray tomography at Cape Town; published 1963–64"
+  },
+  {
+    "id": "automotive-catalytic-converter",
+    "person": "Eugène Houdry",
+    "set": {
+      "workYear": 1956
+    },
+    "reason": "Received US patent 2,742,437 for a catalytic converter for exhaust; he died in 1962"
+  },
+  {
+    "id": "atp-synthase-mechanism",
+    "person": "John E. Walker",
+    "set": {
+      "workYear": 1994
+    },
+    "reason": "Solved the atomic structure of the F1 part of ATP synthase"
+  },
+  {
+    "id": "c-elegans-cell-lineage",
+    "person": "John Sulston",
+    "set": {
+      "workYear": 1983
+    },
+    "reason": "Published the complete embryonic cell lineage of C. elegans"
+  },
+  {
+    "id": "cfc-ozone-depletion",
+    "person": "Paul Crutzen",
+    "set": {
+      "workYear": 1970
+    },
+    "reason": "Showed that nitrogen oxides catalyse the destruction of stratospheric ozone"
+  },
+  {
+    "id": "captopril",
+    "person": "Sérgio Ferreira",
+    "set": {
+      "workYear": 1968
+    },
+    "reason": "Isolated bradykinin-potentiating peptides from the venom of the jararaca pit viper"
+  },
+  {
+    "id": "hokulea-wayfinding-revival",
+    "person": "Nainoa Thompson",
+    "set": {
+      "workYear": 1980
+    },
+    "reason": "Navigated Hōkūleʻa to Tahiti and back without instruments"
+  },
+  {
+    "id": "palladium-cross-coupling",
+    "person": "Richard F. Heck",
+    "set": {
+      "workYear": 1968
+    },
+    "reason": "Published a series of seven papers on palladium-mediated coupling of arylmercury compounds with alkenes"
+  },
+  {
+    "id": "sudoku",
+    "person": "Maki Kaji",
+    "set": {
+      "workYear": 1984
+    },
+    "reason": "Named the puzzle Sudoku and published it in Japan"
+  },
+  {
+    "id": "quantum-dots",
+    "person": "Moungi Bawendi",
+    "set": {
+      "workYear": 1993
+    },
+    "reason": "Developed hot-injection synthesis giving quantum dots of near-uniform size"
+  },
+  {
+    "id": "bell-inequality-experiments",
+    "person": "John Stewart Bell",
+    "set": {
+      "workYear": 1964
+    },
+    "reason": "Derived Bell's inequality, showing local hidden variables conflict with quantum mechanics"
+  },
+  {
+    "id": "bell-inequality-experiments",
+    "person": "John Clauser",
+    "set": {
+      "workYear": 1972
+    },
+    "reason": "With Freedman made the first experimental test of Bell's inequality"
+  },
+  {
+    "id": "bell-inequality-experiments",
+    "person": "Anton Zeilinger",
+    "set": {
+      "workYear": 1998
+    },
+    "reason": "His group closed the locality loophole using fast random switching of settings"
+  },
+  {
+    "id": "lithium-ion-battery",
+    "person": "M. Stanley Whittingham",
+    "set": {
+      "workYear": 1976
+    },
+    "reason": "Made a rechargeable lithium battery with a titanium disulfide cathode"
+  },
+  {
+    "id": "lithium-ion-battery",
+    "person": "John B. Goodenough",
+    "set": {
+      "workYear": 1980
+    },
+    "reason": "Identified lithium cobalt oxide as a high-voltage cathode"
+  },
+  {
+    "id": "gene-targeting-mice",
+    "person": "Martin Evans",
+    "set": {
+      "workYear": 1981
+    },
+    "reason": "Isolated embryonic stem cells from mouse embryos"
+  },
+  {
+    "id": "hepatitis-c-virus",
+    "person": "Harvey J. Alter",
+    "set": {
+      "workYear": 1975
+    },
+    "reason": "His NIH team showed most transfusion hepatitis was neither hepatitis A nor B ('non-A, non-B')"
+  },
+  {
+    "id": "hepatitis-c-virus",
+    "person": "Charles M. Rice",
+    "set": {
+      "workYear": 1997
+    },
+    "reason": "Showed cloned hepatitis C virus RNA alone causes hepatitis in chimpanzees"
+  },
+  {
+    "id": "regulatory-t-cells",
+    "person": "Mary E. Brunkow",
+    "set": {
+      "workYear": 2001
+    },
+    "reason": "With Ramsdell found the Foxp3 gene mutated in scurfy mice"
+  },
+  {
+    "id": "regulatory-t-cells",
+    "person": "Fred Ramsdell",
+    "set": {
+      "workYear": 2001
+    },
+    "reason": "With Brunkow found the Foxp3 gene mutated in scurfy mice"
+  },
+  {
+    "id": "immune-checkpoint-inhibitors",
+    "person": "Tasuku Honjo",
+    "set": {
+      "workYear": 1992
+    },
+    "reason": "Discovered PD-1"
+  },
+  {
+    "id": "neutrino-oscillations",
+    "person": "Arthur B. McDonald",
+    "set": {
+      "workYear": 2001
+    },
+    "reason": "His Sudbury Neutrino Observatory showed solar neutrinos change flavour"
+  },
+  {
+    "id": "metal-organic-frameworks",
+    "person": "Richard Robson",
+    "set": {
+      "workYear": 1989
+    },
+    "reason": "Built spacious crystal frameworks from copper ions and tetrahedral linker molecules"
+  },
+  {
+    "id": "attosecond-light-pulses",
+    "person": "Anne L'Huillier",
+    "set": {
+      "workYear": 1987
+    },
+    "reason": "Discovered many high-order overtones when infrared laser light passed through a noble gas"
+  },
+  {
+    "id": "gaia-galaxy-census",
+    "person": "Lennart Lindegren",
+    "set": {
+      "workYear": 1993
+    },
+    "reason": "With Perryman proposed the Gaia astrometry mission to ESA"
+  },
+  {
+    "id": "gaia-galaxy-census",
+    "person": "Michael Perryman",
+    "set": {
+      "workYear": 1993
+    },
+    "reason": "With Lindegren proposed the Gaia astrometry mission to ESA"
+  },
+  {
+    "id": "nanopore-sequencing",
+    "person": "David W. Deamer",
+    "set": {
+      "workYear": 1989
+    },
+    "reason": "Sketched the idea of sequencing DNA by pulling it through a nanopore"
+  },
+  {
+    "id": "first-black-hole-image-eht",
+    "person": "Heino Falcke",
+    "set": {
+      "workYear": 2000
+    },
+    "reason": "Predicted that the shadow of the Sgr A* black hole could be imaged by mm-wave VLBI"
+  },
+  {
+    "id": "maglev-train",
+    "person": "Eric Laithwaite",
+    "set": {
+      "workYear": 1974
+    },
+    "reason": "With Fredrick Eastham designed the 'magnetic river', a linear motor giving maglev lift, stability and thrust"
+  },
+  {
+    "id": "cholesterol-biosynthesis",
+    "person": "Feodor Lynen",
+    "set": {
+      "workYear": 1951
+    },
+    "reason": "Isolated acetyl-coenzyme A, the 'activated acetate', from yeast"
+  },
+  {
+    "id": "measles-vaccine",
+    "person": "Thomas C. Peebles",
+    "set": {
+      "workYear": 1954
+    },
+    "reason": "Isolated the measles virus from pupils at Fay School, Massachusetts"
+  },
+  {
+    "id": "mrdp-theorem-hilberts-tenth",
+    "person": "Julia Robinson",
+    "set": {
+      "workYear": 1950
+    },
+    "reason": "Formulated the J.R. hypothesis: a Diophantine relation of exponential growth would settle the problem"
+  },
+  {
+    "id": "g-proteins",
+    "person": "Alfred G. Gilman",
+    "set": {
+      "workYear": 1980
+    },
+    "reason": "Found the G protein that carries the adrenaline receptor's signal to adenylate cyclase"
+  },
+  {
+    "id": "nitric-oxide-signalling",
+    "person": "Louis J. Ignarro",
+    "set": {
+      "workYear": 1986
+    },
+    "reason": "Presented experimental evidence that the endothelium-derived relaxing factor is nitric oxide"
+  },
+  {
+    "id": "molecular-machines",
+    "person": "J. Fraser Stoddart",
+    "set": {
+      "workYear": 1991
+    },
+    "reason": "Made the first 'molecular shuttle', a rotaxane ring moving between two stations"
+  },
+  {
+    "id": "molecular-machines",
+    "person": "Ben Feringa",
+    "set": {
+      "workYear": 1999
+    },
+    "reason": "Reported the first light-driven unidirectional molecular rotary motor"
+  },
+  {
+    "id": "spindletop-salt-dome-oil",
+    "person": "Pattillo Higgins",
+    "set": {
+      "workYear": 1892
+    },
+    "reason": "Convinced oil lay under the salt dome, co-founded the Gladys City company to drill there"
+  }
+]

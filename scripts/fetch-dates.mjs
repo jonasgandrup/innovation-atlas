@@ -129,7 +129,9 @@ async function wikitext(titles) {
   }
   return out;
 }
-function mentions(text, iso) {
+function mentions(raw, iso) {
+  // "16&nbsp;October", "[[16 October]] [[1843]]" and "the 16th of October 1843" all count
+  const text = raw.replace(/&nbsp;|\{\{nbsp\}\}|\u00a0/g, " ").replace(/\[\[|\]\]/g, "").replace(/(\d)(?:st|nd|rd|th) of /g, "$1 ");
   const [y, m, d] = iso.split("-").map(Number);
   const mon = MONTHS[m - 1];
   const pad = (n) => String(n).padStart(2, "0");
