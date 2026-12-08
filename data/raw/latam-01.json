@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "chankillo-solar-observatory",
+    "title": "Thirteen Towers solar observatory (Chankillo)",
+    "year": -250,
+    "yearLabel": "3rd century BCE",
+    "category": "astronomy",
+    "summary": "A line of thirteen towers on a ridge at Chankillo let observers follow the sunrise along the horizon from one solstice to the other, a solar calendar regarded as the earliest known solar observatory in the Americas.",
+    "location": {
+      "place": "Chankillo, Casma Valley, Áncash",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -9.56,
+      "lng": -78.24
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Casma/Sechín culture",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Casma/Sechín (ancient Peruvian)",
+        "heritage": {
+          "place": "Casma–Sechín basin, north coast of Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -9.56,
+          "lng": -78.24,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chanquillo"
+  },
+  {
+    "id": "inca-qullqa-storehouses",
+    "title": "Ventilated state storehouses (qullqa)",
+    "year": 1450,
+    "yearLabel": "c. 1438–1533",
+    "category": "agriculture",
+    "summary": "The Inca built thousands of stone storehouses on dry, windy hillsides, with under-floor air channels and roof vents, to keep maize, freeze-dried potatoes, cloth and weapons for years and supply armies, workers and the hungry in bad seasons.",
+    "location": {
+      "place": "Huánuco Pampa (Wanuku Pampa)",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -9.83,
+      "lng": -76.75
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Inca",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Inca (Quechua)",
+        "heritage": {
+          "place": "Cusco, Inca heartland",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -13.53,
+          "lng": -71.97,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Qullqa"
+  },
+  {
+    "id": "guinea-pig-domestication",
+    "title": "Domestication of the guinea pig",
+    "year": -5000,
+    "yearLabel": "c. 5000 BCE",
+    "category": "agriculture",
+    "summary": "Peoples of the Andes domesticated the wild cavy as a meat animal, the cuy, as early as 5000 BCE; it is still a staple and ritual food from southern Colombia to Bolivia and later spread worldwide as a pet and laboratory animal.",
+    "location": {
+      "place": "Andean highlands",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -11.25,
+      "lng": -75.88
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Andean highland peoples",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Andean (Archaic)",
+        "heritage": {
+          "place": "Central Andean highlands",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -11.25,
+          "lng": -75.88,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Guinea pig"
+  },
+  {
+    "id": "peanut-domestication",
+    "title": "Domestication of the peanut",
+    "year": -5600,
+    "yearLabel": "c. 5600 BCE",
+    "category": "agriculture",
+    "summary": "Peanut pods about 7,600 years old from Peru's Ñanchoc Valley are the oldest known; the domesticated peanut arose from wild Arachis plants east of the Andes, around southern Bolivia and north-western Argentina, and spread across South America.",
+    "location": {
+      "place": "Ñanchoc Valley, Cajamarca",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -6.97,
+      "lng": -79.24
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Preceramic farmers of the Ñanchoc Valley",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Andean (Preceramic)",
+        "heritage": {
+          "place": "Western Andean slopes, northern Peru",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -6.97,
+          "lng": -79.24,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Peanut"
+  },
+  {
+    "id": "common-bean-domestication",
+    "title": "Domestication of the common bean",
+    "year": -6000,
+    "yearLabel": "c. 6000 BCE",
+    "category": "agriculture",
+    "summary": "The common bean (Phaseolus vulgaris) was domesticated twice, in Mesoamerica and in the southern Andes, about 8,000 years ago, giving two distinct gene pools; beans became a main protein source of the Americas and are now eaten worldwide.",
+    "location": {
+      "place": "Mesoamerica (with a second centre in the southern Andes)",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 18.5,
+      "lng": -98.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Archaic farmers of Mesoamerica",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mesoamerican (Archaic)",
+        "heritage": {
+          "place": "Mesoamerica (central Mexico)",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 18.5,
+          "lng": -98.5,
+          "precision": "region"
+        }
+      },
+      {
+        "name": "Archaic farmers of the southern Andes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Andean (Archaic)",
+        "heritage": {
+          "place": "Southern Andes",
+          "country": "Bolivia",
+          "iso2": "BO",
+          "lat": -21.5,
+          "lng": -65,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Phaseolus vulgaris"
+  },
+  {
+    "id": "taino-hammock",
+    "title": "Hammock",
+    "year": 1492,
+    "yearLabel": "before 1492",
+    "category": "everyday",
+    "summary": "Indigenous peoples of the Caribbean and tropical South America slept in nets of cotton or fibre slung between posts; Columbus saw Taíno hammocks in 1492, and their word hamaka gave the object its name in Spanish and English.",
+    "location": {
+      "place": "Hispaniola and the Bahamas (Taíno lands)",
+      "country": "Dominican Republic",
+      "iso2": "DO",
+      "lat": 18.74,
+      "lng": -70.16
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Taíno",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Taíno (Arawakan)",
+        "heritage": {
+          "place": "Hispaniola, Taíno heartland",
+          "country": "Dominican Republic",
+          "iso2": "DO",
+          "lat": 18.74,
+          "lng": -70.16,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Hammock"
+  },
+  {
+    "id": "chapultepec-aqueduct",
+    "title": "Chapultepec aqueduct",
+    "year": 1418,
+    "yearLabel": "1418",
+    "category": "engineering",
+    "summary": "The Mexica brought spring water from Chapultepec across the lake to Tenochtitlan in clay-lined channels on artificial islands; the rebuilt aqueduct had twin channels so one could carry water while the other was cleaned.",
+    "location": {
+      "place": "Chapultepec to Tenochtitlan (Mexico City)",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.42,
+      "lng": -99.17
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mexica (Aztecs)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mexica (Nahua)",
+        "heritage": {
+          "place": "Tenochtitlan, Basin of Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Chapultepec aqueduct"
+  },
+  {
+    "id": "inca-yupana-counting-board",
+    "title": "Yupana counting board",
+    "year": 1450,
+    "yearLabel": "c. 1438–1533",
+    "category": "mathematics",
+    "summary": "Inca accountants did arithmetic on the yupana, a board of compartments in which seeds or pebbles were moved; José de Acosta (1596) and Guaman Poma (c. 1615) described it, but exactly how it represented numbers is still debated.",
+    "location": {
+      "place": "Cusco",
+      "country": "Peru",
+      "iso2": "PE",
+      "lat": -13.53,
+      "lng": -71.97
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Inca",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Inca (Quechua)",
+        "heritage": {
+          "place": "Cusco, Inca heartland",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -13.53,
+          "lng": -71.97,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Yupana"
+  },
+  {
+    "id": "robles-onchocerciasis-blindness",
+    "title": "Onchocerca worm linked to blindness (Robles disease)",
+    "year": 1915,
+    "yearLabel": "1915",
+    "category": "medicine",
+    "summary": "Studying coffee-plantation workers, Guatemalan physician Rodolfo Robles tied the parasitic worm Onchocerca volvulus to eye disease and blindness and proposed that day-biting black flies spread it, a route later confirmed by Donald Blacklock. The disease is now called river blindness.",
+    "location": {
+      "place": "Coffee plantations of Guatemala's central endemic zone",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "lat": 14.55,
+      "lng": -91.15
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rodolfo Robles",
+        "wiki": "Rodolfo Robles",
+        "born": 1878,
+        "died": 1939,
+        "birthplace": {
+          "place": "Quetzaltenango",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 14.83,
+          "lng": -91.52
+        },
+        "ethnicity": "Guatemalan",
+        "heritage": {
+          "place": "Quetzaltenango",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 14.83,
+          "lng": -91.52,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Onchocerciasis"
+  },
+  {
+    "id": "abreugraphy-mass-chest-radiography",
+    "title": "Mass miniature chest radiography (abreugraphy)",
+    "year": 1936,
+    "yearLabel": "1936",
+    "category": "medicine",
+    "summary": "In Rio de Janeiro, Manuel de Abreu photographed chest X-ray fluoroscope images on small rolls of film, a cheap, fast way to screen whole populations for tuberculosis that was adopted in many countries for decades.",
+    "location": {
+      "place": "Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.91,
+      "lng": -43.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Manuel de Abreu",
+        "wiki": "Manuel de Abreu",
+        "born": 1892,
+        "died": 1962,
+        "birthplace": {
+          "place": "São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.55,
+          "lng": -46.63
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.55,
+          "lng": -46.63,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Chest photofluorography"
+  },
+  {
+    "id": "paraconsistent-logic-da-costa",
+    "title": "Paraconsistent logic",
+    "year": 1963,
+    "yearLabel": "1963",
+    "category": "mathematics",
+    "summary": "In a 1963 thesis in Curitiba, Newton da Costa built formal logics that tolerate contradictions without letting everything follow from them; with Stanisław Jaśkowski's earlier work, this founded paraconsistent logic, later applied in philosophy, law and AI.",
+    "location": {
+      "place": "Curitiba",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -25.43,
+      "lng": -49.27
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Newton da Costa",
+        "wiki": "Newton da Costa",
+        "born": 1929,
+        "died": 2024,
+        "birthplace": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Curitiba",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -25.43,
+          "lng": -49.27,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Paraconsistent logic"
+  },
+  {
+    "id": "dimensional-regularization",
+    "title": "Dimensional regularization",
+    "year": 1972,
+    "yearLabel": "1971–1972",
+    "category": "physics",
+    "summary": "In La Plata, Carlos Bollini and Juan José Giambiagi tamed infinite integrals in quantum field theory by computing them in a non-integer number of dimensions near four. 't Hooft and Veltman found the same method independently and published first; it became a standard tool of particle physics.",
+    "location": {
+      "place": "National University of La Plata",
+      "country": "Argentina",
+      "iso2": "AR",
+      "lat": -34.91,
+      "lng": -57.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Carlos Guido Bollini",
+        "wiki": "Carlos Guido Bollini",
+        "born": 1926,
+        "died": 2009,
+        "birthplace": {
+          "place": "Lomas de Zamora",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.77,
+          "lng": -58.4
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Argentina",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -38.42,
+          "lng": -63.62,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Argentina not documented; plotted at his birth country."
+      },
+      {
+        "name": "Juan José Giambiagi",
+        "wiki": "Juan José Giambiagi",
+        "born": 1924,
+        "died": 1996,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Argentina",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -38.42,
+          "lng": -63.62,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Argentina not documented; plotted at his birth country."
+      }
+    ],
+    "wiki": "Dimensional regularization"
+  },
+  {
+    "id": "btz-black-hole",
+    "title": "BTZ black hole",
+    "year": 1992,
+    "yearLabel": "1992",
+    "category": "physics",
+    "summary": "Chilean physicists Máximo Bañados, Claudio Teitelboim (now Bunster) and Jorge Zanelli showed that gravity in two space dimensions with a negative cosmological constant has black-hole solutions, a simple model much used to study black-hole entropy and quantum gravity.",
+    "location": {
+      "place": "Santiago",
+      "country": "Chile",
+      "iso2": "CL",
+      "lat": -33.45,
+      "lng": -70.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Máximo Bañados",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chilean",
+        "heritage": {
+          "place": "Chile",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -35.68,
+          "lng": -71.54,
+          "precision": "country"
+        },
+        "heritageNote": "Birth details not documented in the sources checked; plotted in Chile."
+      },
+      {
+        "name": "Claudio Bunster",
+        "wiki": "Claudio Bunster",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Santiago",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -33.44,
+          "lng": -70.65
+        },
+        "ethnicity": "Chilean",
+        "heritage": {
+          "place": "Santiago",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -33.44,
+          "lng": -70.65,
+          "precision": "city"
+        },
+        "heritageNote": "Published as Claudio Teitelboim until 2005."
+      },
+      {
+        "name": "Jorge Zanelli",
+        "wiki": "Jorge Zanelli",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chilean",
+        "heritage": {
+          "place": "Chile",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -35.68,
+          "lng": -71.54,
+          "precision": "country"
+        },
+        "heritageNote": "Birth details not documented in the sources checked; plotted in Chile."
+      }
+    ],
+    "wiki": "BTZ black hole"
+  },
+  {
+    "id": "primordial-helium-abundance",
+    "title": "Primordial helium abundance from H II regions",
+    "year": 1974,
+    "yearLabel": "1974",
+    "category": "astronomy",
+    "summary": "Mexican astronomers Manuel Peimbert and Silvia Torres-Peimbert measured helium and heavier elements in ionised gas clouds (H II regions) of the Magellanic Clouds and extrapolated to gas free of heavy elements, estimating the helium made in the Big Bang.",
+    "location": {
+      "place": "Institute of Astronomy, UNAM, Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.33,
+      "lng": -99.18
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Manuel Peimbert",
+        "wiki": "Manuel Peimbert",
+        "born": 1941,
+        "died": null,
+        "birthplace": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13,
+          "precision": "city"
+        },
+        "heritageNote": "Great-grandson of the Mexican writer Justo Sierra."
+      },
+      {
+        "name": "Silvia Torres-Peimbert",
+        "wiki": "Silvia Torres-Peimbert",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Big Bang nucleosynthesis"
+  },
+  {
+    "id": "kelu-1-brown-dwarf",
+    "title": "Kelu-1, an early free-floating brown dwarf",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "astronomy",
+    "summary": "Searching La Silla photographic plates for faint, fast-moving stars, María Teresa Ruiz found Kelu-1, a very red, lithium-bearing object she identified as a brown dwarf; one of the first isolated brown dwarfs, it is sometimes treated as the prototype of the L class.",
+    "location": {
+      "place": "La Silla Observatory",
+      "country": "Chile",
+      "iso2": "CL",
+      "lat": -29.26,
+      "lng": -70.74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "María Teresa Ruiz",
+        "wiki": "María Teresa Ruiz",
+        "born": 1946,
+        "died": null,
+        "birthplace": {
+          "place": "Santiago",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -33.44,
+          "lng": -70.65
+        },
+        "ethnicity": "Chilean",
+        "heritage": {
+          "place": "Santiago",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -33.44,
+          "lng": -70.65,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Kelu-1"
+  },
+  {
+    "id": "gnome-desktop",
+    "title": "GNOME free desktop environment",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "computing",
+    "summary": "Mexican programmers Miguel de Icaza and Federico Mena started GNOME in August 1997 to build a completely free graphical desktop and applications for Linux and other Unix-like systems; it became one of the main Linux desktops.",
+    "location": {
+      "place": "Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Miguel de Icaza",
+        "wiki": "Miguel de Icaza",
+        "born": 1972,
+        "died": null,
+        "birthplace": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Mexico City to a physicist father and a biologist mother."
+      },
+      {
+        "name": "Federico Mena",
+        "born": 1976,
+        "died": null,
+        "birthplace": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13
+        },
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Mexico City",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.43,
+          "lng": -99.13,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "GNOME"
+  },
+  {
+    "id": "free-radical-oxygen-toxicity",
+    "title": "Free radicals behind oxygen toxicity",
+    "year": 1954,
+    "yearLabel": "1954",
+    "category": "biology",
+    "summary": "Argentine physiologist Rebeca Gerschman proposed that oxygen poisoning and X-ray damage share one mechanism, oxygen free radicals. Ignored at first, the idea inspired the free-radical theory of aging and was borne out by the discovery of superoxide dismutase in 1969.",
+    "location": {
+      "place": "University of Rochester, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 43.13,
+      "lng": -77.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rebeca Gerschman",
+        "wiki": "Rebeca Gerschman",
+        "born": 1903,
+        "died": 1986,
+        "birthplace": {
+          "place": "Carlos Casares, Buenos Aires Province",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -35.62,
+          "lng": -61.37
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Argentina",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -38.42,
+          "lng": -63.62,
+          "precision": "country"
+        },
+        "heritageNote": "Born to a ranching family in Buenos Aires Province; ancestry beyond Argentina not documented."
+      }
+    ],
+    "wiki": "Rebeca Gerschman"
+  },
+  {
+    "id": "zika-microcephaly-link",
+    "title": "Zika virus linked to microcephaly",
+    "year": 2015,
+    "yearLabel": "2015–2016",
+    "category": "medicine",
+    "summary": "When babies with abnormally small heads surged in Pernambuco, epidemiologist Celina Turchi led Fiocruz's Microcephaly Epidemic Research Group in Recife, which tied the outbreak to Zika virus infection during pregnancy.",
+    "location": {
+      "place": "Aggeu Magalhães Institute (Fiocruz), Recife",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -8.05,
+      "lng": -34.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Celina Turchi",
+        "wiki": "Celina Turchi",
+        "born": 1952,
+        "died": null,
+        "birthplace": {
+          "place": "Goiânia",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -16.68,
+          "lng": -49.26
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Brazil not documented; plotted at her birth country."
+      }
+    ],
+    "wiki": "2015–16 Zika virus epidemic"
+  },
+  {
+    "id": "incaparina",
+    "title": "Incaparina, low-cost vegetable protein food",
+    "year": 1960,
+    "yearLabel": "1960s",
+    "category": "agriculture",
+    "summary": "At the Institute of Nutrition of Central America and Panama, Ricardo Bressani's research produced Incaparina, a cheap gruel mix of maize, cottonseed and soy flours, yeast and added vitamins, made to fight protein malnutrition in children.",
+    "location": {
+      "place": "INCAP, Guatemala City",
+      "country": "Guatemala",
+      "iso2": "GT",
+      "lat": 14.64,
+      "lng": -90.51
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Ricardo Bressani",
+        "wiki": "Ricardo Bressani",
+        "born": 1926,
+        "died": 2015,
+        "birthplace": {
+          "place": "Guatemala City",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 14.64,
+          "lng": -90.51
+        },
+        "ethnicity": "Guatemalan",
+        "heritage": {
+          "place": "Guatemala",
+          "country": "Guatemala",
+          "iso2": "GT",
+          "lat": 15.78,
+          "lng": -90.23,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Guatemala not documented; plotted at his birth country."
+      }
+    ],
+    "wiki": "Institute of Nutrition of Central America and Panama"
+  },
+  {
+    "id": "lucio-diffuse-leprosy",
+    "title": "Diffuse leprosy and Lucio's phenomenon described",
+    "year": 1852,
+    "yearLabel": "1851–1852",
+    "category": "medicine",
+    "summary": "At Mexico City's San Lázaro hospital, Rafael Lucio and Ignacio Alvarado described 'spotted leprosy', a diffuse form without nodules, and its ulcerating skin reaction; re-identified by Fernando Latapí in 1936, it is now called Lucio–Latapí leprosy.",
+    "location": {
+      "place": "San Lázaro Hospital, Mexico City",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rafael Lucio Nájera",
+        "wiki": "Rafael Lucio Nájera",
+        "born": 1819,
+        "died": 1886,
+        "birthplace": {
+          "place": "Xalapa, Veracruz",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.53,
+          "lng": -96.92
+        },
+        "ethnicity": "Mexican (Spanish father)",
+        "heritage": {
+          "place": "Xalapa, Veracruz",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 19.53,
+          "lng": -96.92,
+          "precision": "city"
+        },
+        "heritageNote": "Son of a Spanish merchant and a Veracruz mother; plotted at his Mexican birthplace."
+      }
+    ],
+    "wiki": "Diffuse leprosy of Lucio and Latapí"
+  },
+  {
+    "id": "peixoto-theorem-structural-stability",
+    "title": "Peixoto's theorem on structural stability",
+    "year": 1962,
+    "yearLabel": "1959–1962",
+    "category": "mathematics",
+    "summary": "Maurício and Marília Chaves Peixoto characterised which flows on surfaces keep their form under small perturbations and showed such stable flows are typical, the first global result of its kind; it inspired Stephen Smale's work on dynamical systems.",
+    "location": {
+      "place": "Rio de Janeiro",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.91,
+      "lng": -43.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Maurício Peixoto",
+        "wiki": "Maurício Peixoto",
+        "born": 1921,
+        "died": 2019,
+        "birthplace": {
+          "place": "Fortaleza",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -3.73,
+          "lng": -38.53
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Fortaleza",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -3.73,
+          "lng": -38.53,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Marília Chaves Peixoto",
+        "wiki": "Marília Chaves Peixoto",
+        "born": 1921,
+        "died": 1961,
+        "birthplace": {
+          "place": "Santana do Livramento",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -30.89,
+          "lng": -55.53
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Santana do Livramento",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -30.89,
+          "lng": -55.53,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Peixoto's theorem"
+  },
+  {
+    "id": "florence-photography-brazil",
+    "title": "Independent invention of photography in Brazil",
+    "year": 1833,
+    "yearLabel": "1833",
+    "category": "communication",
+    "summary": "In Campinas, French-born artist Hércules Florence fixed camera images on paper treated with silver nitrate and called the process 'photographie'. Unpublished in his lifetime, it was an isolated invention of photography, after Niépce but before Daguerre's 1839 announcement.",
+    "location": {
+      "place": "Campinas, São Paulo",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -22.9,
+      "lng": -47.06
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hércules Florence",
+        "wiki": "Hércules Florence",
+        "born": 1804,
+        "died": 1879,
+        "birthplace": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Nice",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 43.7,
+          "lng": 7.27,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Nice and raised in Monaco; moved to Brazil and settled in Campinas."
+      }
+    ],
+    "wiki": "Hércules Florence"
+  },
+  {
+    "id": "petalite-discovery",
+    "title": "Petalite, the mineral in which lithium was found",
+    "year": 1800,
+    "yearLabel": "1800",
+    "category": "chemistry",
+    "summary": "On a mineralogical journey through Sweden, Brazilian naturalist José Bonifácio de Andrada e Silva described the new minerals petalite and spodumene from Utö island; in 1817 Swedish chemists discovered the element lithium in his petalite.",
+    "location": {
+      "place": "Utö, Stockholm archipelago",
+      "country": "Sweden",
+      "iso2": "SE",
+      "lat": 58.93,
+      "lng": 18.25
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "José Bonifácio de Andrada e Silva",
+        "wiki": "José Bonifácio de Andrada e Silva",
+        "born": 1763,
+        "died": 1838,
+        "birthplace": {
+          "place": "Santos, São Paulo",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -23.93,
+          "lng": -46.33
+        },
+        "ethnicity": "Brazilian (Luso-Brazilian)",
+        "heritage": {
+          "place": "Brazil",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -14.24,
+          "lng": -51.93,
+          "precision": "country"
+        },
+        "heritageNote": "Born in colonial Brazil, then part of the Portuguese Empire; family ancestry not documented in the sources checked, so plotted in Brazil."
+      }
+    ],
+    "wiki": "Petalite"
+  },
+  {
+    "id": "ayahuasca-maoi-brew",
+    "title": "Ayahuasca: an MAO-inhibitor plant brew",
+    "year": 1000,
+    "yearLabel": "by c. 1000 CE",
+    "category": "medicine",
+    "summary": "Indigenous healers learned to brew the Banisteriopsis caapi vine, whose harmala alkaloids block the enzyme MAO, with DMT-bearing leaves, making DMT active when swallowed; a ritual bundle from a cave in south-western Bolivia dated to about 1000 CE held both compounds.",
+    "location": {
+      "place": "Cueva del Chileno, south-western Bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "lat": -21.5,
+      "lng": -67
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Indigenous peoples of the Amazon and Andes",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Amazonian and Andean Indigenous",
+        "heritage": {
+          "place": "Western Amazon basin",
+          "country": "Peru",
+          "iso2": "PE",
+          "lat": -8.4,
+          "lng": -74.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Ayahuasca"
+  },
+  {
+    "id": "canasol-cannabis-glaucoma",
+    "title": "Canasol cannabis eye drops for glaucoma",
+    "year": 1987,
+    "yearLabel": "1964–1987",
+    "category": "medicine",
+    "summary": "Studying traditional cannabis use in Jamaica from 1964, pharmacologist Manley West and Albert Lockhart developed Canasol, a cannabis-extract eye medicine for glaucoma; approved for sale in 1987, it was one of the first cannabis-based pharmaceuticals.",
+    "location": {
+      "place": "University of the West Indies, Mona, Kingston",
+      "country": "Jamaica",
+      "iso2": "JM",
+      "lat": 18.01,
+      "lng": -76.75
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Manley West",
+        "wiki": "Manley West",
+        "born": 1929,
+        "died": 2012,
+        "birthplace": {
+          "place": "Fairy Hill, Portland Parish",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.17,
+          "lng": -76.39
+        },
+        "ethnicity": "Jamaican",
+        "heritage": {
+          "place": "Jamaica",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.11,
+          "lng": -77.3,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Jamaica not documented; plotted at his birth country."
+      },
+      {
+        "name": "Albert Lockhart",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Jamaican",
+        "heritage": {
+          "place": "Jamaica",
+          "country": "Jamaica",
+          "iso2": "JM",
+          "lat": 18.11,
+          "lng": -77.3,
+          "precision": "country"
+        },
+        "heritageNote": "Birth details not documented in the sources checked; plotted in Jamaica."
+      }
+    ],
+    "wiki": "Manley West"
+  },
+  {
+    "id": "purkinje-dendritic-calcium-spikes",
+    "title": "Dendritic calcium spikes and the P-type calcium channel",
+    "year": 1980,
+    "yearLabel": "1980–1989",
+    "category": "biology",
+    "summary": "Recording from cerebellar Purkinje cells in vitro, Colombian neuroscientist Rodolfo Llinás and Mutsuyuki Sugimori showed that their dendrites fire calcium-driven spikes; the channel responsible was named the P-type calcium channel in 1989.",
+    "location": {
+      "place": "New York University, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.73,
+      "lng": -74
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rodolfo Llinás",
+        "wiki": "Rodolfo Llinás",
+        "born": 1934,
+        "died": null,
+        "birthplace": {
+          "place": "Bogotá",
+          "country": "Colombia",
+          "iso2": "CO",
+          "lat": 4.61,
+          "lng": -74.08
+        },
+        "ethnicity": "Colombian",
+        "heritage": {
+          "place": "Bogotá",
+          "country": "Colombia",
+          "iso2": "CO",
+          "lat": 4.61,
+          "lng": -74.08,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "P-type calcium channel"
+  },
+  {
+    "id": "ncep-ncar-reanalysis",
+    "title": "NCEP/NCAR global atmospheric reanalysis",
+    "year": 1996,
+    "yearLabel": "1996",
+    "category": "physics",
+    "summary": "Eugenia Kalnay's team at the US National Centers for Environmental Prediction ran one fixed weather model over decades of observations back to 1948, giving a consistent record of the global atmosphere; their 1996 paper is one of the most cited in the geosciences.",
+    "location": {
+      "place": "NCEP Environmental Modeling Center, Camp Springs, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.81,
+      "lng": -76.92
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Eugenia Kalnay",
+        "wiki": "Eugenia Kalnay",
+        "born": 1942,
+        "died": 2024,
+        "birthplace": {
+          "place": "Buenos Aires",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -34.6,
+          "lng": -58.38
+        },
+        "ethnicity": "Argentine",
+        "heritage": {
+          "place": "Argentina",
+          "country": "Argentina",
+          "iso2": "AR",
+          "lat": -38.42,
+          "lng": -63.62,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry beyond Argentina not documented; plotted at her birth country."
+      }
+    ],
+    "wiki": "NCEP/NCAR Reanalysis"
+  },
+  {
+    "id": "project-cybersyn",
+    "title": "Project Cybersyn",
+    "year": 1971,
+    "yearLabel": "1971–1973",
+    "category": "computing",
+    "summary": "Chile's government, led by engineer Fernando Flores with British cybernetician Stafford Beer, linked state factories by a telex network to a mainframe and an operations room to manage the economy in near real time; the system helped during a 1972 strike and ended with the 1973 coup.",
+    "location": {
+      "place": "Santiago",
+      "country": "Chile",
+      "iso2": "CL",
+      "lat": -33.45,
+      "lng": -70.67
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Fernando Flores",
+        "wiki": "Fernando Flores",
+        "born": 1943,
+        "died": null,
+        "birthplace": {
+          "place": "Talca",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -35.43,
+          "lng": -71.67
+        },
+        "ethnicity": "Chilean",
+        "heritage": {
+          "place": "Talca",
+          "country": "Chile",
+          "iso2": "CL",
+          "lat": -35.43,
+          "lng": -71.67,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Stafford Beer",
+        "wiki": "Stafford Beer",
+        "born": 1926,
+        "died": 2002,
+        "birthplace": {
+          "place": "Fulham, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.47,
+          "lng": -0.2
+        },
+        "ethnicity": "English",
+        "heritage": {
+          "place": "Fulham, London",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 51.47,
+          "lng": -0.2,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Project Cybersyn"
+  },
+  {
+    "id": "freire-adult-literacy-method",
+    "title": "Freire method of adult literacy",
+    "year": 1962,
+    "yearLabel": "1962–1963",
+    "category": "communication",
+    "summary": "Paulo Freire, founder of critical pedagogy, developed an adult-literacy method rooted in learners' own social reality; in a 1962 trial 300 sugarcane harvesters learned to read and write in 45 days, and his methods were adopted across the developing world.",
+    "location": {
+      "place": "University of Recife, Pernambuco",
+      "country": "Brazil",
+      "iso2": "BR",
+      "lat": -8.05,
+      "lng": -34.95
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Paulo Freire",
+        "wiki": "Paulo Freire",
+        "born": 1921,
+        "died": 1997,
+        "birthplace": {
+          "place": "Recife",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -8.05,
+          "lng": -34.88
+        },
+        "ethnicity": "Brazilian",
+        "heritage": {
+          "place": "Recife",
+          "country": "Brazil",
+          "iso2": "BR",
+          "lat": -8.05,
+          "lng": -34.88,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Paulo Freire"
+  },
+  {
+    "id": "chicxulub-crater-discovery",
+    "title": "Discovery of the Chicxulub impact crater",
+    "year": 1978,
+    "yearLabel": "1978–1991",
+    "category": "physics",
+    "summary": "On a Pemex magnetic survey of Yucatán, geophysicists Antonio Camargo and Glen Penfield found a buried ring 180 km wide and in 1981 proposed an impact crater; with Alan Hildebrand, drill cores confirmed it in 1991 as the crater of the asteroid that ended the Cretaceous.",
+    "location": {
+      "place": "Chicxulub, Yucatán",
+      "country": "Mexico",
+      "iso2": "MX",
+      "lat": 21.14,
+      "lng": -89.52
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Antonio Camargo",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Mexican",
+        "heritage": {
+          "place": "Mexico",
+          "country": "Mexico",
+          "iso2": "MX",
+          "lat": 23.63,
+          "lng": -102.55,
+          "precision": "country"
+        },
+        "heritageNote": "Birth details not documented in the sources checked; plotted in Mexico."
+      },
+      {
+        "name": "Glen Penfield",
+        "wiki": "Glen Penfield",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "American",
+        "heritage": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58,
+          "precision": "country"
+        },
+        "heritageNote": "Birth details and ancestry not documented; plotted in the United States."
+      }
+    ],
+    "wiki": "Chicxulub crater"
+  }
+]
