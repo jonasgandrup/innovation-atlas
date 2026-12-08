@@ -1,7 +1,7 @@
 "use client";
 import { useMemo } from "react";
 import type { AtlasData } from "@/lib/data";
-import { anniversaries, highlights } from "@/lib/anniversaries";
+import { anniversaries, highlights, thisWeek } from "@/lib/anniversaries";
 import { imageUrl, isPhoto, type Images } from "@/lib/images";
 import { CATEGORY_BY_ID } from "@/lib/taxonomy";
 import { ItemMenu } from "./item-menu";
@@ -11,7 +11,7 @@ export function useThisYear(data: AtlasData, k: number, images?: Images | null) 
   return useMemo(() => {
     const year = new Date().getFullYear();
     const all = anniversaries(data.innovations, year, images ? (i) => (i.wiki && images[i.wiki] ? 3 : 0) : undefined);
-    return { year, all, picks: highlights(all, k) };
+    return { year, all, picks: highlights(all, k), week: thisWeek(data.innovations).slice(0, 4) };
   }, [data, k, images]);
 }
 

@@ -10,10 +10,10 @@ import type { Dot, Innovation, Mode } from "@/lib/types";
 import type { PlaceInfo } from "@/lib/places";
 import { TOUR_BY_ID, stopRef, type Tour } from "@/lib/tours";
 import { createGuide, decodeGuide, encodeGuide, getLibrary, guideTour, sharedTour, useLibrary, type Guide, type ItemRef } from "@/lib/library";
-import { AWARD_FILTERS, CATEGORIES, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
+import { AWARD_FILTERS, CATEGORIES, CATEGORY_BY_ID, GROUPS, type AwardFilterId, type CategoryId, type GroupId } from "@/lib/taxonomy";
 import { MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
 import { awardMatches, cn, fmtInt, fmtYear } from "@/lib/utils";
-import { useImages, usePlaceWiki, imageUrl } from "@/lib/images";
+import { useImages, usePlaceWiki, imageUrl, isPhoto, type ImageEntry } from "@/lib/images";
 import { decodeHash, encodeState, type ViewState } from "@/lib/url-state";
 import { usePalette } from "@/hooks/use-palette";
 import { useMediaQuery } from "@/hooks/use-media-query";
@@ -108,7 +108,8 @@ function nearFocus(data: AtlasData, near: Nearby): MapFocus {
   // one marker per place, named with what happened there (no journeys: they would pull the map round the world)
   const trips = near.places.flatMap(({ p }) => p.works.map((inv) => ({ inv, people: [] })));
   const fit = [near.here, ...near.places.slice(0, 6).map(({ p }) => ({ lng: p.lng, lat: p.lat }))];
-  return { trips, lit, fit };
+  // zoomed in past the usual region view, to the country round you
+  return { trips, lit, fit, maxZoom: 12 };
 }
 
 /** The side panel on larger screens: one card on the right. It grows out of what opened it (a dot, a search
@@ -661,6 +662,8 @@ export function Atlas() {
     return () => window.removeEventListener("resize", on);
   }, []);
   const sheetPeek = peekH + 20;
+  // where the map buttons end on iPhone: the map is fitted below them
+  const [capsuleBottom, setCapsuleBottom] = useState(0);
   const sheetW = floating ? Math.min(420, Math.round(vw * 0.5)) : 0;
   // shown by hand while a card is open on a narrower screen (it steps aside for the card otherwise)
   const [sidebarForced, setSidebarForced] = useState(false);
@@ -684,12 +687,12 @@ export function Atlas() {
           ? { top: 64, right: 0, bottom: sheetPeek + FLOAT_GAP, left: 0, float: true }
           : { top: 64, right: 0, bottom: 0, left: sheetW + FLOAT_GAP, float: true }
         : isMobile
-        ? { top: 64, right: 0, bottom: detentHeight(detent === "full" ? "half" : detent, vh, sheetPeek), left: 0 }
+        ? { top: Math.max(64, capsuleBottom + 10), right: 0, bottom: detentHeight(detent === "full" ? "half" : detent, vh, sheetPeek), left: 0 }
         : touring
           // a tour: its card bottom left, the stop's card on the right, the map between them
           ? { top: 84, right: panelOpen ? 436 : 0, bottom: 24, left: 424 }
           : { top: 84, right: panelOpen ? 436 : 0, bottom: 150, left: showSidebar ? 320 : 0 },
-    [isMobile, floating, sheetW, panelOpen, vh, detent, sheetPeek, showSidebar, touring],
+    [isMobile, floating, sheetW, panelOpen, vh, detent, sheetPeek, showSidebar, touring, capsuleBottom],
   );
   const focus = useMemo(
     () => (!data ? null : person ? personFocus(data, person) : placeInfo ? placeFocus(data, placeInfo) : nearOpen && near ? nearFocus(data, near) : null),
@@ -886,7 +889,7 @@ export function Atlas() {
 
         {isMobile ? (
           <>
-            <MapCapsule onInsights={() => setInsightsOpen(true)} onAbout={() => setAboutOpen(true)} journeys={journeys} onJourneys={() => setJourneys((j) => !j)} onNear={() => openNear()} nearOn={nearOpen} />
+            <MapCapsule onInsights={() => setInsightsOpen(true)} onAbout={() => setAboutOpen(true)} journeys={journeys} onJourneys={() => setJourneys((j) => !j)} onNear={() => openNear()} nearOn={nearOpen} onBottom={floating ? undefined : setCapsuleBottom} />
             <Sheet
               key={tourInSheet || cardOpen ? "card" : "home"}
               width={floating ? sheetW : undefined}
@@ -1019,12 +1022,7 @@ export function Atlas() {
               </div>
               {caption && (
                 <div className="mt-2.5 flex items-center gap-3">
-                  {captionImage ? (
-                    // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
-                    <img src={imageUrl(captionImage, 48)} alt="" referrerPolicy="no-referrer" className="size-12 shrink-0 rounded-xl bg-[var(--fill)] object-cover" />
-                  ) : (
-                    <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${caption.people[0].group})` }} />
-                  )}
+                  <CaptionThumb key={caption.id} inv={caption} image={captionImage} />
                   <div className="min-w-0">
                     <div className="text-[0.9375rem] leading-snug font-semibold">
                       {caption.title}
@@ -1096,5 +1094,29 @@ export function Atlas() {
     </TooltipProvider>
     </MenuProvider>
     </MotionConfig>
+  );
+}
+
+/**
+ * The playback caption's picture: the field's symbol on a tile straight away, and the photo fading in over it
+ * once it has loaded, so the caption never shows an empty box or changes size.
+ */
+function CaptionThumb({ inv, image }: { inv: Innovation; image: ImageEntry | undefined }) {
+  const [loaded, setLoaded] = useState(false);
+  const Icon = CATEGORY_BY_ID[inv.category]?.icon;
+  return (
+    <span className="relative grid size-12 shrink-0 place-items-center overflow-hidden rounded-xl bg-[var(--fill)]">
+      {Icon && <Icon className="size-5" style={{ color: `var(--g-${inv.people[0].group})` }} aria-hidden />}
+      {image && (
+        // eslint-disable-next-line @next/next/no-img-element -- remote Commons thumbnail
+        <img
+          src={imageUrl(image, 48)}
+          alt=""
+          referrerPolicy="no-referrer"
+          onLoad={() => setLoaded(true)}
+          className={cn("absolute inset-0 size-full transition-opacity duration-300", isPhoto(image) ? "object-cover" : "bg-white object-contain p-1", loaded ? "opacity-100" : "opacity-0")}
+        />
+      )}
+    </span>
   );
 }

@@ -93,10 +93,31 @@ export function ageIn(p: { born: number | null; died: number | null }, year: num
  * "aged 39", "aged about 46" (birth years before 1500 are rarely exact), or "after their death" for a work that
  * came out once they had died (Bayes' theorem, say). Works that took years to finish only get an age.
  */
-export function ageLabel(p: { born: number | null; died: number | null }, inv: { year: number; yearLabel: string }): string | null {
-  if (p.born != null && p.died != null && inv.year > p.died) return /[–-]\s*\d/.test(inv.yearLabel) ? null : "after their death";
-  const a = ageIn(p, inv.year);
-  return a == null ? null : p.born! < 1500 ? `aged about ${a}` : `aged ${a}`;
+export function ageLabel(p: { born: number | null; died: number | null; workYear?: number }, inv: { year: number; yearLabel: string }): string | null {
+  // a person's own part can come years before or after the record's year
+  const own = p.workYear != null && p.workYear !== inv.year ? p.workYear : null;
+  const year = own ?? inv.year;
+  if (p.born != null && p.died != null && year > p.died) return own == null && /[–-]\s*\d/.test(inv.yearLabel) ? null : "after their death";
+  const a = ageIn(p, year);
+  const age = a == null ? null : p.born! < 1500 ? `aged about ${a}` : `aged ${a}`;
+  return own == null ? age : age ? `in ${fmtYear(own)}, ${age}` : `in ${fmtYear(own)}`;
+}
+
+/** "December 17, 1903" from "1903-12-17". */
+export function fmtDate(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+}
+
+/** "Dec 17, 1903" from "1903-12-17". */
+export function shortDate(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
+}
+
+/** The when of an innovation: its exact day when known, else its year label. */
+export function whenLabel(inv: { date?: string; yearLabel: string }) {
+  return inv.date ? fmtDate(inv.date) : inv.yearLabel;
 }
 
 /** "Paris, France", without repeating the country. */

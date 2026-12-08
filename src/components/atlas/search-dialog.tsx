@@ -9,7 +9,7 @@ import { Award, ChevronRight, MapPin } from "lucide-react";
 import { CATEGORY_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
-import { cn, fmtInt, fmtYearShort, lifespan } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort, lifespan, shortDate } from "@/lib/utils";
 import { Portrait } from "./media";
 import { useThisYear } from "./this-year";
 import { ItemMenu } from "./item-menu";
@@ -127,7 +127,7 @@ export function SearchDialog({
               const topInv = !topPerson && !topPlace && q && results[0] ? results[0] : null;
               const restPeople = peopleHits.filter((p) => p !== topPerson).slice(0, 5);
               const restPlaces = placeHits.map((h) => h.p).filter((p) => p !== topPlace).slice(0, 3);
-              const restInv = results.filter((r) => r !== topInv && (q || !thisYear.picks.some((a) => a.inv === r)));
+              const restInv = results.filter((r) => r !== topInv && (q || (!thisYear.picks.some((a) => a.inv === r) && !thisYear.week.some((a) => a.inv === r))));
               return (
                 <>
                   {topPerson && (
@@ -176,6 +176,13 @@ export function SearchDialog({
                     <CommandGroup heading="Places">
                       {restPlaces.map((p) => (
                         <PlaceRow key={p.id} place={p} images={images} placeWiki={placeWiki} onPlace={onPlace} />
+                      ))}
+                    </CommandGroup>
+                  )}
+                  {!q && thisYear.week.length > 0 && (
+                    <CommandGroup heading="This week in history">
+                      {thisYear.week.map(({ inv }) => (
+                        <InvRow key={inv.id} inv={inv} images={images} onSelect={onSelect} right={shortDate(inv.date!)} />
                       ))}
                     </CommandGroup>
                   )}

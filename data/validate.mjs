@@ -69,6 +69,7 @@ for (const f of process.argv.slice(2)) {
       if (r.attribution !== "culture") {
         if (p.born != null && !Number.isInteger(p.born)) err(f, pid, "born must be integer or null");
         if (p.died != null && !Number.isInteger(p.died)) err(f, pid, "died must be integer or null");
+        if (p.workYear !== undefined && !Number.isInteger(p.workYear)) err(f, pid, "workYear (the year of this person's own part) must be an integer");
         if (p.birthplace !== null) checkPlace(f, pid, p.birthplace, "birthplace", true);
       }
       checkPlace(f, pid, p.heritage, "heritage", true);

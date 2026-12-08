@@ -12,6 +12,8 @@ export type AtlasData = {
   dots: Dot[];
   /** Every city, lab or site where work happened or someone was born. */
   places: PlaceIndex;
+  /** The other side of `builtOn`: later innovations that built on each one, oldest first. */
+  ledTo: Map<string, { id: string; note: string }[]>;
   project: (lng: number, lat: number) => [number, number];
 };
 
@@ -70,5 +72,7 @@ export async function loadAtlas(onProgress?: (bytes: number) => void): Promise<A
       if (list) { if (!list.includes(inv)) list.push(inv); } else byPerson.set(p.name, [inv]);
     }
   }
-  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), byPerson, dots, places: buildPlaces(innovations), project };
+  const ledTo = new Map<string, { id: string; note: string }[]>();
+  for (const inv of innovations) for (const b of inv.builtOn ?? []) ledTo.set(b.id, [...(ledTo.get(b.id) ?? []), { id: inv.id, note: b.note }]);
+  return { geo, innovations, byId: new Map(innovations.map((i) => [i.id, i])), byPerson, dots, places: buildPlaces(innovations), project, ledTo };
 }

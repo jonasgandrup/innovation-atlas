@@ -5,13 +5,14 @@ import type { AtlasData } from "@/lib/data";
 import type { Innovation, Person } from "@/lib/types";
 import type { Images } from "@/lib/images";
 import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt, fmtYearShort, ageLabel, haversineKm, hostOf, lifespan, personAwards, placeLine, wikiSearchUrl, wikiUrl } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort, ageLabel, haversineKm, hostOf, lifespan, personAwards, placeLine, whenLabel, wikiSearchUrl, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
 import { HeroImage, ImageCredit, Portrait } from "./media";
 import { BackButton, type Back } from "./place-panel";
 import { ItemMenu } from "./item-menu";
+import { CreditNotes, Lineage } from "./lineage";
 
 type PlaceLink = { data: AtlasData; onPlace: (id: string) => void };
 
@@ -261,6 +262,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
 
   const rest = (
     <>
+      <CreditNotes inv={inv} data={data} onSelect={onSelect} />
       <h3 className="mt-8 mb-3 text-[1.1875rem] font-semibold tracking-[-0.02em]">
         {inv.attribution === "culture" ? "Credited to" : inv.people.length > 1 ? "The people" : "The person"}
       </h3>
@@ -269,6 +271,8 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
           <PersonCard key={`${p.name}-${i}`} person={p} inv={inv} data={data} images={images} onSelect={onSelect} onPerson={onPerson} onPlace={onPlace} />
         ))}
       </div>
+
+      <Lineage key={inv.id} inv={inv} data={data} onSelect={onSelect} />
 
       {related.length > 0 && (
         <>
@@ -309,7 +313,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
               <div className="min-w-0 flex-1">
                 <h2 className="font-display text-[1.625rem] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
                 <p className="mt-1 text-[0.9375rem] text-muted-foreground">
-                  {cat?.label} · <span className="tabular">{inv.yearLabel}</span> · <PlaceName p={inv.location} data={data} onPlace={onPlace} />
+                  {cat?.label} · <span className="tabular">{whenLabel(inv)}</span> · <PlaceName p={inv.location} data={data} onPlace={onPlace} />
                 </p>
               </div>
               <Button variant="subtle" size="icon-sm" onClick={onClose} aria-label="Close" className="mt-0.5">
@@ -388,7 +392,7 @@ export function DetailBody({ inv, data, images, isMobile, onClose, onSelect, onP
           <Icon className="size-3.5" aria-hidden />
           <span>{cat?.label}</span>
           <span aria-hidden>·</span>
-          <span className="tabular">{inv.yearLabel}</span>
+          <span className="tabular">{whenLabel(inv)}</span>
         </div>
         <h2 className="mt-2.5 font-display text-[1.75rem] leading-[1.08] font-semibold tracking-[-0.025em] [text-wrap:balance]">{inv.title}</h2>
         <p className="mt-3 text-[0.9375rem] leading-relaxed text-foreground/85">{inv.summary}</p>

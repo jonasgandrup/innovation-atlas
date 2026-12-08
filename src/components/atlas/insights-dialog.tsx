@@ -131,7 +131,7 @@ export function InsightsDialog({
       innovations.add(inv.id);
       const era = eras.find((e) => inv.year >= e.from && inv.year <= e.to);
       const isAway = inv.location.iso2 !== p.heritage.iso2;
-      const age = inv.attribution === "culture" ? null : ageIn(p, inv.year);
+      const age = inv.attribution === "culture" ? null : ageIn(p, p.workYear ?? inv.year);
       if (era) {
         era.counts[d.groupOrder]++; era.n++;
         if (isAway) era.away++;
@@ -353,7 +353,7 @@ export function InsightsDialog({
             {s.ages.length > 0 && (
               <Section
                 title="Age at the time"
-                note={`How old people were in the year of their work: ${s.ageMedian} at the median, across ${fmtInt(s.ageN)} credits with a known birth year. Bars span the middle half of ages; dots mark the median.`}
+                note={`How old people were when they did their part: ${s.ageMedian} at the median, across ${fmtInt(s.ageN)} credits with a known birth year. Bars span the middle half of ages; dots mark the median.`}
               >
                 <AgeChart rows={s.ages} onTip={setTip} />
               </Section>

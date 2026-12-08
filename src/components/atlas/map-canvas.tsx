@@ -53,6 +53,8 @@ export type MapFocus = {
   anchor?: { lng: number; lat: number; title: string; sub: string };
   /** Fit these instead of every place in the trips (near you: you and the closest places, not where everyone came from). */
   fit?: { lng: number; lat: number }[];
+  /** How far in a flight may zoom (default 4.5, a region): Near you goes closer. */
+  maxZoom?: number;
 };
 
 /** What the pointer is over: one person's dot, or a grouped circle of several. */
@@ -119,7 +121,9 @@ type Engine = {
   /** callouts drawn this frame that open a place page when clicked */
   labelHits: { px: number; py: number; w: number; h: number; refs: PlaceRef[] }[];
   /** fit animation when the sidebar opens or closes */
-  fitFrom: [number, number, number] | null; fitTo: [number, number, number] | null; fitT0: number; fitLeft: number;
+  fitFrom: [number, number, number] | null; fitTo: [number, number, number] | null; fitT0: number; fitLeft: number; fitTop: number;
+  /** how much bigger dots are drawn when only a few are showing (eased) */
+  boost: number;
   landCanvas: HTMLCanvasElement | null;
   landKey: string;
   landPath: Path2D | null;
@@ -173,7 +177,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       grid: new Map(), hover: -1,
       was: new Uint8Array(n), born: new Float64Array(n),
       beadMix: 1, beads: [], beadKey: "", hoverBead: -1, labelHits: [],
-      fitFrom: null, fitTo: null, fitT0: 0, fitLeft: -1,
+      fitFrom: null, fitTo: null, fitT0: 0, fitLeft: -1, fitTop: -1, boost: 1,
       landCanvas: null, landKey: "", landPath: null, bordersPath: null,
       glow: new Map(), sprites: new Map(), spriteKey: "", raf: 0, last: 0, selStart: 0, initialized: false, mode: null,
     };
@@ -247,7 +251,8 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
   const refit = useRef<() => void>(() => {});
   useEffect(() => {
     const e = engRef.current!;
-    if (e.fitLeft >= 0 && e.fitLeft !== fitLeftOf(props.insets)) refit.current();
+    // so does the map's top edge moving (on iPhone it sits under the map buttons, measured once they're drawn)
+    if ((e.fitLeft >= 0 && e.fitLeft !== fitLeftOf(props.insets)) || (e.fitTop >= 0 && e.fitTop !== props.insets.top)) refit.current();
     else kick.current();
   }, [props.insets]);
 
@@ -273,10 +278,21 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       canvas.style.height = `${e.H}px`;
       e.fitTo = null;
       e.fitLeft = fitLeftOf(insets);
+      e.fitTop = insets.top;
       applyFit(computeFit());
       kick.current();
     };
 
+    // how far the dots reach across the map, in any view (the land runs a little further, into the Pacific)
+    let span: { dots: unknown; x: [number, number] } | null = null;
+    const dataSpan = (width: number): [number, number] => {
+      const { dots } = propsRef.current;
+      if (span?.dots === dots) return span.x;
+      let x0 = width, x1 = 0;
+      for (const d of dots) for (const m of ["heritage", "birthplace", "location"] as const) { const x = d.pos[m][0]; if (x < x0) x0 = x; if (x > x1) x1 = x; }
+      span = { dots, x: x1 > x0 ? [Math.max(0, x0 - 8), Math.min(width, x1 + 8)] : [0, width] };
+      return span.x;
+    };
     // the whole world, centred in the space the panels leave free
     const computeFit = (): [number, number, number] => {
       const { geo, insets } = propsRef.current;
@@ -288,6 +304,12 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         const availW = Math.max(200, e.W - left - 32);
         s0 = Math.min(availW / geo.width, availH / geo.height);
         ox = left + 16 + (availW - geo.width * s0) / 2;
+      } else if (e.W / geo.width < Math.min((e.H * 0.5) / geo.height, availH / geo.height)) {
+        // portrait (iPhone, iPad upright): every dot from the Americas to Japan across the width, only empty
+        // ocean past the edges
+        const [x0, x1] = dataSpan(geo.width);
+        s0 = (e.W - 24) / (x1 - x0);
+        ox = 12 - x0 * s0;
       } else {
         s0 = Math.max(e.W / geo.width, Math.min((e.H * 0.5) / geo.height, availH / geo.height));
         if (geo.height * s0 > availH && e.W / geo.width < s0) s0 = Math.max(e.W / geo.width, availH / geo.height);
@@ -312,6 +334,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       e.fitTo = computeFit();
       e.fitT0 = performance.now();
       e.fitLeft = fitLeftOf(propsRef.current.insets);
+      e.fitTop = propsRef.current.insets.top;
       kick.current();
     };
 
@@ -560,7 +583,13 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
 
       const k = e.t.k;
       const lk = Math.log2(k);
-      const r = clamp(2.3 + lk * 0.62, 2.3, 5.2);
+      // a filter that leaves only a few dots draws them bigger, so they don't vanish at world zoom
+      let nVis = 0;
+      for (let i = 0; i < e.n; i++) nVis += visible[i];
+      const boostTo = nVis >= 300 ? 1 : 1 + 0.75 * (1 - Math.sqrt(nVis / 300));
+      if (Math.abs(e.boost - boostTo) > 0.004) { e.boost += (boostTo - e.boost) * (1 - Math.exp(-dt / 140)); animating = true; }
+      else e.boost = boostTo;
+      const r = clamp(2.3 + lk * 0.62, 2.3, 5.2) * e.boost;
       const spacing = (r * 2 + 1.2) / 1.75;
       // pre-rendered dot sprites (ring + fill) per group colour at the current radius
       const spriteKey = `${r.toFixed(2)}@${e.dpr}|${pal.ring}|${Object.values(pal.groups).join()}`;
@@ -937,7 +966,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     };
     const pickBead = (x: number, y: number) => {
       if (e.beadMix < 0.5) return -1;
-      const r = clamp(2.3 + Math.log2(e.t.k) * 0.62, 2.3, 5.2);
+      const r = clamp(2.3 + Math.log2(e.t.k) * 0.62, 2.3, 5.2) * e.boost;
       let best = -1, bd = Infinity;
       e.beads.forEach((b, i) => {
         const d = Math.hypot(b.x + e.t.x - x, b.y + e.t.y - y);
@@ -1039,7 +1068,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     kick.current();
   }, [props.palette]);
 
-  const flyToPoints = (pts: [number, number][]) => {
+  const flyToPoints = (pts: [number, number][], maxK = 4.5) => {
     const sel = selRef.current, zb = zoomRef.current, e = engRef.current;
     if (!sel || !zb || !e) return;
     const { insets } = propsRef.current;
@@ -1051,7 +1080,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const availW = Math.max(200, e.W - insets.left - insets.right - 120);
     const availH = Math.max(160, e.H - insets.top - insets.bottom - 120);
     const fit = Math.min(availW / Math.max(1, x1 - x0), availH / Math.max(1, y1 - y0));
-    const k = clamp(fit, Math.min(1, e.kMin), 4.5);
+    const k = clamp(fit, Math.min(1, e.kMin), Math.min(maxK, MAX_ZOOM));
     const cxs = insets.left + (e.W - insets.left - insets.right) / 2;
     const cys = insets.top + (e.H - insets.top - insets.bottom) / 2;
     const t = zoomIdentity.translate(cxs - k * (x0 + x1) / 2, cys - k * (y0 + y1) / 2).scale(k);
@@ -1082,7 +1111,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     flyToFocus(focus) {
       const { project } = propsRef.current;
       if (focus.fit?.length) {
-        flyToPoints(focus.fit.map((p) => project(p.lng, p.lat)));
+        flyToPoints(focus.fit.map((p) => project(p.lng, p.lat)), focus.maxZoom);
         return;
       }
       const pts: [number, number][] = focus.anchor ? [project(focus.anchor.lng, focus.anchor.lat)] : [];

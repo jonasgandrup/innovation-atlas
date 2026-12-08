@@ -92,10 +92,21 @@ export function MobileHome({
 }
 
 /** The small map buttons in one capsule, top right, as in Maps, with the location arrow at the bottom. */
-export function MapCapsule({ onInsights, onAbout, journeys, onJourneys, onNear, nearOn }: { onInsights: () => void; onAbout: () => void; journeys: boolean; onJourneys: () => void; onNear: () => void; nearOn: boolean }) {
+export function MapCapsule({ onInsights, onAbout, journeys, onJourneys, onNear, nearOn, onBottom }: { onInsights: () => void; onAbout: () => void; journeys: boolean; onJourneys: () => void; onNear: () => void; nearOn: boolean; onBottom?: (px: number) => void }) {
+  // the map keeps its dots and callouts below the capsule, so it reports where the capsule ends
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !onBottom) return;
+    const report = () => onBottom(Math.round(el.getBoundingClientRect().bottom));
+    report();
+    const ro = new ResizeObserver(report);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [onBottom]);
   const btn = "grid size-11 place-items-center text-foreground/80 outline-none focus-visible:bg-[var(--glass-hover)] focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:ring-inset";
   return (
-    <div className="glass absolute top-[max(12px,env(safe-area-inset-top))] right-3 z-20 flex flex-col overflow-hidden rounded-[14px]">
+    <div ref={ref} className="glass absolute top-[max(12px,env(safe-area-inset-top))] right-3 z-20 flex flex-col overflow-hidden rounded-[14px]">
       <button className={btn} onClick={onInsights} aria-label="Insights: charts of the data"><ChartNoAxesColumn className="size-[18px]" /></button>
       <span className="mx-2 h-px bg-[var(--hairline)]" />
       <button className={cn(btn, journeys && "text-[var(--accent)]")} onClick={onJourneys} aria-pressed={journeys} aria-label="Show journeys from heritage to where the work happened"><Waypoints className="size-[18px]" /></button>

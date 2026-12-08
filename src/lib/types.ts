@@ -23,6 +23,8 @@ export type Person = {
   woman?: true;
   /** Exact title of the person's English Wikipedia article. */
   wiki?: string;
+  /** The year of this person's own part, where it differs from the innovation's (a later refinement, an earlier idea). */
+  workYear?: number;
 };
 
 export type Source = { title: string; url: string };
@@ -44,7 +46,19 @@ export type Innovation = {
   wiki?: string;
   /** Further references (https only). */
   sources?: Source[];
+  /** The exact day, "YYYY-MM-DD", where Wikidata records one (a first flight, a launch, a publication). */
+  date?: string;
+  /** Earlier innovations in the atlas this one directly built on, each with what it took from them. */
+  builtOn?: { id: string; note: string }[];
+  /** How the credit is shared or argued over. */
+  credit?: CreditNote[];
 };
+
+/**
+ * "independent": found independently, by people in this record (`people`) or in other records (`with`).
+ * "contested": the credit or priority is disputed.
+ */
+export type CreditNote = { kind: "independent" | "contested"; note: string; with?: string[]; people?: string[] };
 
 export type Mode = "heritage" | "birthplace" | "location";
 

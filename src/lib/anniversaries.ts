@@ -32,3 +32,22 @@ export function highlights(all: Anniversary[], k: number): Anniversary[] {
     for (const list of by.values()) if (list[round] && picks.length < k) picks.push(list[round]);
   return picks.sort((a, b) => STEPS.indexOf(a.years) - STEPS.indexOf(b.years));
 }
+
+/** Days between two month-days, across the turn of the year (Dec 30 to Jan 2 is 3). */
+function dayGap(a: Date, m: number, d: number) {
+  const y = a.getFullYear();
+  const t = Date.UTC(y, a.getMonth(), a.getDate());
+  return Math.min(...[y - 1, y, y + 1].map((yy) => Math.abs(Date.UTC(yy, m - 1, d) - t) / 86400000));
+}
+
+/** Work dated to the day, within `days` of today's date in any year: "This week in history", nearest day first. */
+export function thisWeek(innovations: Innovation[], today = new Date(), days = 4): { inv: Innovation; gap: number }[] {
+  const out: { inv: Innovation; gap: number }[] = [];
+  for (const inv of innovations) {
+    if (!inv.date) continue;
+    const [, m, d] = inv.date.split("-").map(Number);
+    const gap = dayGap(today, m, d);
+    if (gap <= days) out.push({ inv, gap });
+  }
+  return out.sort((a, b) => a.gap - b.gap || b.inv.year - a.inv.year);
+}

@@ -160,7 +160,11 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
                     <span className="w-12 shrink-0 text-right text-[0.8125rem] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-[0.9375rem] leading-snug font-medium">{w.title}</span>
-                      {w.attribution !== "culture" && ageLabel(person, w) && <span className="block text-[0.8125rem] text-muted-foreground first-letter:uppercase">{ageLabel(person, w)}</span>}
+                      {(() => {
+                        // this person's own entry on that work: their part may have its own year
+                        const age = w.attribution === "culture" ? null : ageLabel(w.people.find((p) => p.name === name) ?? person, w);
+                        return age && <span className="block text-[0.8125rem] text-muted-foreground first-letter:uppercase">{age}</span>;
+                      })()}
                     </span>
                     {personAwards(w, name).length > 0 && <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" />}
                     <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />

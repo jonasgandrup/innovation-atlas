@@ -120,6 +120,17 @@ const readMap = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")
 const wikiRecords = readMap(path.resolve(RAW, "../sources/records.json"));
 const wikiPeople = readMap(path.resolve(RAW, "../sources/people.json"));
 
+// exact dates from Wikidata (scripts/fetch-dates.mjs): data/sources/dates.json { id: "YYYY-MM-DD" }
+const exactDates = readMap(path.resolve(RAW, "../sources/dates.json"));
+
+// lineage and credit stories between records, data/links/:
+// built-on.json [{ from, to, note }] (checked against Wikipedia by scripts/check-links.mjs) and
+// credit.json [{ kind: "independent" | "contested", ids, people?, note }]
+const LINKS_DIR = path.resolve(RAW, "../links");
+const readList = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : []);
+const builtOn = readList(path.join(LINKS_DIR, "built-on.json"));
+const creditNotes = readList(path.join(LINKS_DIR, "credit.json"));
+
 const AWARDS_DIR = path.resolve(RAW, "../awards");
 const awardTags = fs.existsSync(AWARDS_DIR)
   ? fs.readdirSync(AWARDS_DIR).filter((f) => f.endsWith(".json")).sort().flatMap((f) => JSON.parse(fs.readFileSync(path.join(AWARDS_DIR, f), "utf8")))
@@ -154,7 +165,9 @@ for (const f of files) {
     if (prior) { report.dupes.push(`${r.id} (${f}) ~ ${prior.id}`); continue; }
     corrected.push(r);
     const rec = {
-      id: r.id, title: r.title, year: r.year, yearLabel: r.yearLabel, category: r.category,
+      id: r.id, title: r.title, year: r.year, yearLabel: r.yearLabel,
+      ...(exactDates[r.id] ? { date: exactDates[r.id] } : {}),
+      category: r.category,
       summary: r.summary, attribution: r.attribution, location: cleanPlace(r.location),
       ...((r.wiki || wikiRecords[r.id]) ? { wiki: r.wiki || wikiRecords[r.id] } : {}),
       ...(r.sources?.length ? { sources: r.sources } : {}),
@@ -167,6 +180,7 @@ for (const f of files) {
 
         return {
           name: p.name, born: p.born ?? null, died: p.died ?? null,
+          ...(Number.isInteger(p.workYear) && p.workYear !== r.year ? { workYear: p.workYear } : {}),
           birthplace: p.birthplace ? cleanPlace(p.birthplace) : null,
           ethnicity: p.ethnicity, heritage: cleanPlace(p.heritage), group,
           ...(p.heritageNote ? { heritageNote: p.heritageNote } : {}),
@@ -197,6 +211,26 @@ if (corrections.length && VALIDATOR) {
     process.exit(1);
   }
 }
+// attach lineage and credit notes; anything naming a record that isn't there is reported, not kept
+for (const l of builtOn) {
+  const from = byId.get(l.from), to = byId.get(l.to);
+  if (!from || !to) { report.skipped.push(`built-on link ${l.from} -> ${l.to}: unknown record`); continue; }
+  (to.builtOn ??= []).push({ id: from.id, note: l.note });
+}
+for (const c of creditNotes) {
+  const recs = c.ids.map((id) => byId.get(id));
+  if (recs.some((r) => !r)) { report.skipped.push(`credit note for unknown record in ${c.ids.join(", ")}`); continue; }
+  for (const r of recs) {
+    const people = c.people?.filter((n) => r.people.some((p) => p.name === n));
+    (r.credit ??= []).push({
+      kind: c.kind,
+      note: c.note,
+      ...(c.ids.length > 1 ? { with: c.ids.filter((id) => id !== r.id) } : {}),
+      ...(people?.length ? { people } : {}),
+    });
+  }
+}
+
 all.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
 fs.writeFileSync(OUT, "[\n" + all.map((r) => JSON.stringify(r)).join(",\n") + "\n]\n");
 const people = all.reduce((n, r) => n + r.people.length, 0);
