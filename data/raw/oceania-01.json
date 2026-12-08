@@ -1,0 +1,524 @@
+[
+  {
+    "id": "arctic-snow-goggles",
+    "title": "Snow goggles",
+    "year": -200,
+    "yearLabel": "c. 200 BCE–500 CE",
+    "category": "everyday",
+    "summary": "Arctic peoples carved slit goggles of bone, antler, ivory or wood that cut glare from snow and ice and prevented snow blindness. They appear among Old Bering Sea-stage tools (c. 200 BCE–500 CE), though some accounts date Inuit snow goggles only from the 13th century.",
+    "location": { "place": "St. Lawrence Island, Alaska", "country": "United States", "iso2": "US", "lat": 63.50, "lng": -170.45 },
+    "wiki": "Snow goggles",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Old Bering Sea people (ancestral Inuit and Yupik)",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Inuit and Yupik (Old Bering Sea stage)",
+        "heritage": { "place": "Bering Strait islands, Alaska", "country": "United States", "iso2": "US", "lat": 63.50, "lng": -170.45, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "newark-earthworks-lunar-alignment",
+    "title": "Lunar-cycle alignments of the Newark Earthworks",
+    "year": -100,
+    "yearLabel": "c. 100 BCE–400 CE",
+    "category": "astronomy",
+    "summary": "Hopewell builders raised vast geometric earthen enclosures at Newark, Ohio. Researchers since 1982 have argued that the Octagon's walls point to the moonrise and moonset extremes of the 18.6-year lunar cycle, making it a lunar observatory.",
+    "location": { "place": "Newark, Ohio", "country": "United States", "iso2": "US", "lat": 40.04, "lng": -82.43 },
+    "wiki": "Newark Earthworks",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Hopewell culture",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Hopewell (Indigenous North American)",
+        "heritage": { "place": "Ohio River valley", "country": "United States", "iso2": "US", "lat": 40.04, "lng": -82.43, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "latte-stone-pillars",
+    "title": "Latte stone house pillars",
+    "year": 900,
+    "yearLabel": "c. 900 CE",
+    "category": "engineering",
+    "summary": "The Chamorro of the Mariana Islands raised buildings on paired stone pillars topped by hemispherical capstones, which also kept rats from climbing up. Used from about 900 CE until Spanish colonisation; the largest still standing, on Tinian, is 5 m tall.",
+    "location": { "place": "Guam, Mariana Islands", "country": "Guam", "iso2": "GU", "lat": 13.50, "lng": 144.80 },
+    "wiki": "Latte stone",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancient Chamorro",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Chamorro (Micronesian)",
+        "heritage": { "place": "Mariana Islands", "country": "Guam", "iso2": "GU", "lat": 13.50, "lng": 144.80, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "monks-mound-cahokia",
+    "title": "Monks Mound (Cahokia)",
+    "year": 900,
+    "yearLabel": "c. 900–1100 CE",
+    "category": "engineering",
+    "summary": "Mississippian builders at Cahokia carried earth in baskets to raise a terraced platform mound about 30 m high, begun around 900–955 CE and largely complete by about 1100. It is the largest pre-Columbian earthwork in the Americas, with a base about the size of the Great Pyramid's.",
+    "location": { "place": "Cahokia, near Collinsville, Illinois", "country": "United States", "iso2": "US", "lat": 38.66, "lng": -90.06 },
+    "wiki": "Monks Mound",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mississippian people of Cahokia",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Mississippian (Indigenous North American)",
+        "heritage": { "place": "Cahokia, American Bottom", "country": "United States", "iso2": "US", "lat": 38.66, "lng": -90.06, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "cahokia-woodhenge",
+    "title": "Cahokia Woodhenge timber circles",
+    "year": 1000,
+    "yearLabel": "c. 900–1100 CE",
+    "category": "astronomy",
+    "summary": "West of Monks Mound, Cahokia's builders raised a succession of ever-larger circles of tall wooden posts. Archaeologist Warren Wittry, who found them in the 1960s, interpreted them as a solar calendar marking solstices and equinoxes; this remains an interpretation.",
+    "location": { "place": "Cahokia, near Collinsville, Illinois", "country": "United States", "iso2": "US", "lat": 38.66, "lng": -90.07 },
+    "wiki": "Cahokia Woodhenge",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Mississippian people of Cahokia",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Mississippian (Indigenous North American)",
+        "heritage": { "place": "Cahokia, American Bottom", "country": "United States", "iso2": "US", "lat": 38.66, "lng": -90.06, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "polynesian-sweet-potato",
+    "title": "Sweet potato cultivation in Polynesia",
+    "year": 1000,
+    "yearLabel": "c. 1000–1100 CE",
+    "category": "agriculture",
+    "summary": "Polynesians were growing the American sweet potato (kumara) by about 1000–1100 CE, first found on Mangaia in the Cook Islands, and made it a staple in Hawaiʻi, Rapa Nui and Aotearoa. How it crossed the Pacific, possibly via voyaging contact with South America, is debated.",
+    "location": { "place": "Mangaia, Cook Islands", "country": "Cook Islands", "iso2": "CK", "lat": -21.92, "lng": -157.92 },
+    "wiki": "Sweet potato cultivation in Polynesia",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Central Polynesian farmers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Polynesian",
+        "heritage": { "place": "Southern Cook Islands", "country": "Cook Islands", "iso2": "CK", "lat": -21.92, "lng": -157.92, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "cliff-palace-mesa-verde",
+    "title": "Cliff Palace cliff dwelling (Mesa Verde)",
+    "year": 1200,
+    "yearLabel": "c. 1200–1300 CE",
+    "category": "engineering",
+    "summary": "Ancestral Puebloans built North America's largest cliff dwelling in a sandstone alcove at Mesa Verde, from shaped sandstone, mortar of soil, water and ash, and wooden beams, with 21 kivas. It housed about 100–120 people from about 1200 until it was abandoned by 1300.",
+    "location": { "place": "Mesa Verde, Colorado", "country": "United States", "iso2": "US", "lat": 37.17, "lng": -108.47 },
+    "wiki": "Cliff Palace",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ancestral Puebloans of Mesa Verde",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancestral Puebloan",
+        "heritage": { "place": "Mesa Verde, Four Corners region", "country": "United States", "iso2": "US", "lat": 37.17, "lng": -108.47, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "rapa-nui-moai",
+    "title": "Moai monolithic statues",
+    "year": 1250,
+    "yearLabel": "c. 1250–1500",
+    "category": "engineering",
+    "summary": "The Rapa Nui carved more than 900 monolithic statues, mostly from volcanic tuff at the Rano Raraku quarry, and moved hundreds across the island to stone platforms (ahu). How they were moved is debated; most scholars now think they were 'walked' upright with ropes.",
+    "location": { "place": "Rano Raraku, Easter Island", "country": "Chile", "iso2": "CL", "lat": -27.12, "lng": -109.29 },
+    "wiki": "Moai",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Rapa Nui",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Rapa Nui (Polynesian)",
+        "heritage": { "place": "Rapa Nui (Easter Island)", "country": "Chile", "iso2": "CL", "lat": -27.12, "lng": -109.35, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "sakman-flying-proa",
+    "title": "Flying proa (sakman)",
+    "year": 1521,
+    "yearLabel": "by 1521",
+    "category": "transport",
+    "summary": "Chamorro outrigger sailing boats with a crab-claw sail and a hull identical at both ends, so they could reverse direction (shunt) and keep the outrigger to windward. Magellan's crew admired their speed in 1521; Anson's men in 1742 put it at about 20 mph (32 km/h).",
+    "location": { "place": "Guam, Mariana Islands", "country": "Guam", "iso2": "GU", "lat": 13.50, "lng": 144.80 },
+    "wiki": "Sakman",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Chamorro seafarers",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Chamorro (Micronesian)",
+        "heritage": { "place": "Mariana Islands", "country": "Guam", "iso2": "GU", "lat": 13.50, "lng": 144.80, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "annedda-scurvy-remedy",
+    "title": "Annedda remedy for scurvy",
+    "year": 1536,
+    "yearLabel": "1535–1536",
+    "category": "medicine",
+    "summary": "When scurvy struck Jacques Cartier's crew wintering at Stadacona, Domagaya of the St. Lawrence Iroquoians told him of a drink made from the evergreen annedda, which cured the men. The tree is usually identified as eastern white cedar, though balsam fir has been argued.",
+    "location": { "place": "Stadacona (now Quebec City)", "country": "Canada", "iso2": "CA", "lat": 46.82, "lng": -71.24 },
+    "wiki": "Aneda",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "St. Lawrence Iroquoians of Stadacona",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "St. Lawrence Iroquoian (Indigenous North American)",
+        "heritage": { "place": "St. Lawrence valley (Stadacona)", "country": "Canada", "iso2": "CA", "lat": 46.82, "lng": -71.24, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "plains-indian-sign-language",
+    "title": "Plains Indian Sign Language (Hand Talk)",
+    "year": 1541,
+    "yearLabel": "by 1541",
+    "category": "communication",
+    "summary": "A sign language shared by many nations of the Great Plains and beyond served as a lingua franca for trade and diplomacy among peoples with unrelated spoken languages. Spanish explorers Cabeza de Vaca and Coronado found signing already in use; some 110,000 people signed in 1885.",
+    "location": { "place": "Southern Plains and Gulf Coast, Texas", "country": "United States", "iso2": "US", "lat": 31.00, "lng": -100.00 },
+    "wiki": "Plains Indian Sign Language",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Indigenous nations of the Great Plains",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Indigenous North American (Plains nations)",
+        "heritage": { "place": "Great Plains", "country": "United States", "iso2": "US", "lat": 41.00, "lng": -100.00, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "anishinaabe-birch-bark-scrolls",
+    "title": "Birch bark scrolls (wiigwaasabak)",
+    "year": 1560,
+    "yearLabel": "c. 1560 (oldest dated scroll)",
+    "category": "communication",
+    "summary": "Anishinaabe peoples, including the Ojibwe, scratched pictographic and geometric symbols into birch bark to record histories, stories, ceremonial teachings and routes, helping Midewiwin members memorise complex teachings. One surviving scroll has been dated to about 1560, give or take 70 years.",
+    "location": { "place": "Head-of-the-Lakes region, Lake Superior, Ontario", "country": "Canada", "iso2": "CA", "lat": 48.38, "lng": -89.25 },
+    "wiki": "Wiigwaasabak",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Anishinaabe (Ojibwe and related peoples)",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Anishinaabe (Ojibwe)",
+        "heritage": { "place": "Upper Great Lakes", "country": "Canada", "iso2": "CA", "lat": 48.38, "lng": -89.25, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "yap-rai-stone-money",
+    "title": "Rai stone money (Yap)",
+    "year": 1700,
+    "yearLabel": "by c. 1700 (debated)",
+    "category": "everyday",
+    "summary": "Yapese voyagers quarried great limestone discs in Palau and shipped them home as rai, a currency whose ownership passed by shared oral record even when a stone never moved. Quarrying at one Palauan site seems to have begun around 1700; older origins are uncertain.",
+    "location": { "place": "Yap", "country": "Micronesia (Federated States of)", "iso2": "FM", "lat": 9.53, "lng": 138.12 },
+    "wiki": "Rai stones",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Yapese",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Yapese (Micronesian)",
+        "heritage": { "place": "Yap", "country": "Micronesia (Federated States of)", "iso2": "FM", "lat": 9.53, "lng": 138.12, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "tupaia-pacific-chart",
+    "title": "Tupaia's chart of the Pacific islands",
+    "year": 1769,
+    "yearLabel": "1769",
+    "category": "transport",
+    "summary": "Raʻiātean navigator and priest Tupaia drew for James Cook's expedition a chart of about 130 islands within some 3,200 km, naming 74. It put Polynesian navigational knowledge on paper; recent studies read it as a map of voyaging routes across the Polynesian Triangle.",
+    "location": { "place": "Society Islands (aboard HMS Endeavour)", "country": "French Polynesia", "iso2": "PF", "lat": -16.82, "lng": -151.44 },
+    "wiki": "Tupaia (navigator)",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tupaia",
+        "born": 1725, "died": 1770,
+        "birthplace": { "place": "Haʻamanino Harbour, Raʻiātea", "country": "French Polynesia", "iso2": "PF", "lat": -16.82, "lng": -151.44 },
+        "ethnicity": "Raʻiātean (Polynesian)",
+        "heritage": { "place": "Raʻiātea, Society Islands", "country": "French Polynesia", "iso2": "PF", "lat": -16.82, "lng": -151.44, "precision": "city" },
+        "heritageNote": "Born c. 1725 on Raʻiātea; died in Batavia in 1770 during the Endeavour voyage.",
+        "wiki": "Tupaia (navigator)"
+      }
+    ]
+  },
+  {
+    "id": "red-river-cart",
+    "title": "Red River cart",
+    "year": 1801,
+    "yearLabel": "1801",
+    "category": "transport",
+    "summary": "Métis builders of the Red River country made large two-wheeled carts entirely of non-metal materials, repairable on the open prairie and able to carry up to about 450 kg. First recorded at Pembina in 1801, they freed the bison hunt and fur trade from river routes.",
+    "location": { "place": "Pembina, North Dakota", "country": "United States", "iso2": "US", "lat": 48.97, "lng": -97.25 },
+    "wiki": "Red River cart",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Métis of the Red River",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Métis (Indigenous, First Nations and European descent)",
+        "heritage": { "place": "Red River country (Manitoba)", "country": "Canada", "iso2": "CA", "lat": 49.90, "lng": -97.14, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "cree-syllabics",
+    "title": "Cree syllabics",
+    "year": 1840,
+    "yearLabel": "1840",
+    "category": "communication",
+    "summary": "At Norway House, missionary James Evans, probably working with Cree and Ojibwe speakers, created a script in which a glyph's shape gives the consonant and its orientation the vowel. Adapted for other languages, it is used by some 70,000 people; Cree oral tradition credits it to Calling Badger.",
+    "location": { "place": "Norway House, Manitoba", "country": "Canada", "iso2": "CA", "lat": 53.99, "lng": -97.82 },
+    "wiki": "Cree syllabics",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "James Evans",
+        "born": 1801, "died": 1846,
+        "birthplace": { "place": "Kingston upon Hull", "country": "United Kingdom", "iso2": "GB", "lat": 53.74, "lng": -0.33 },
+        "ethnicity": "English",
+        "heritage": { "place": "Kingston upon Hull", "country": "United Kingdom", "iso2": "GB", "lat": 53.74, "lng": -0.33, "precision": "city" },
+        "wiki": "James Evans (linguist)"
+      }
+    ]
+  },
+  {
+    "id": "marn-grook",
+    "title": "Marn Grook football",
+    "year": 1841,
+    "yearLabel": "described c. 1841",
+    "category": "everyday",
+    "summary": "Aboriginal peoples of south-eastern Australia played kick-and-catch football with a ball of possum skin, sometimes with more than 100 players. Protector William Thomas saw Wurundjeri people play east of Melbourne around 1841; its influence on Australian rules football is debated.",
+    "location": { "place": "Wurundjeri country, east of Melbourne, Victoria", "country": "Australia", "iso2": "AU", "lat": -37.80, "lng": 145.20 },
+    "wiki": "Marn Grook",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Kulin and other Aboriginal peoples of Victoria",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Aboriginal Australian (Kulin, Djabwurrung and others)",
+        "heritage": { "place": "Western and central Victoria", "country": "Australia", "iso2": "AU", "lat": -37.50, "lng": 144.50, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "rongorongo",
+    "title": "Rongorongo glyphs",
+    "year": 1864,
+    "yearLabel": "before 1864 (origin debated)",
+    "category": "communication",
+    "summary": "Rapa Nui carved rows of glyphs on wooden tablets in alternating directions. Still undeciphered, it may be one of the few independent inventions of writing; first reported in 1864, its age is debated, though wood from one tablet dates to the mid-15th century.",
+    "location": { "place": "Easter Island (Rapa Nui)", "country": "Chile", "iso2": "CL", "lat": -27.12, "lng": -109.35 },
+    "wiki": "Rongorongo",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Rapa Nui",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Rapa Nui (Polynesian)",
+        "heritage": { "place": "Rapa Nui (Easter Island)", "country": "Chile", "iso2": "CL", "lat": -27.12, "lng": -109.35, "precision": "region" }
+      }
+    ]
+  },
+  {
+    "id": "ammassalik-wooden-maps",
+    "title": "Ammassalik carved wooden maps",
+    "year": 1885,
+    "yearLabel": "1885",
+    "category": "communication",
+    "summary": "Kunit, an East Greenland Inuk from Umivik, carved three-dimensional wooden maps of the coast near Ammassalik that can be read by touch, and sold them to Danish explorer Gustav Holm in 1885. A contemporary critic doubted they were Inuit work; Holm rebutted him.",
+    "location": { "place": "Ammassalik (now Tasiilaq)", "country": "Greenland", "iso2": "GL", "lat": 65.61, "lng": -37.64 },
+    "wiki": "Ammassalik wooden maps",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Kunit",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Inuit (Tunumiit, East Greenlandic)",
+        "heritage": { "place": "Umivik, Ammassalik Fjord", "country": "Greenland", "iso2": "GL", "lat": 65.65, "lng": -37.20, "precision": "city" },
+        "heritageNote": "Described as a native of Umivik; birth and death years are not recorded."
+      }
+    ]
+  },
+  {
+    "id": "hawaiian-steel-guitar",
+    "title": "Steel guitar (Hawaiian slide playing)",
+    "year": 1889,
+    "yearLabel": "c. 1889",
+    "category": "everyday",
+    "summary": "Joseph Kekuku, then a student at Honolulu's Kamehameha School for Boys, is generally credited with inventing the steel guitar style, sliding a polished steel bar along the strings of a guitar to make its gliding Hawaiian sound. The technique spread worldwide and led to the lap and pedal steel.",
+    "location": { "place": "Honolulu, Oʻahu", "country": "United States", "iso2": "US", "lat": 21.30, "lng": -157.86 },
+    "wiki": "Steel guitar",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Joseph Kekuku",
+        "born": 1874, "died": 1932,
+        "birthplace": { "place": "Lāʻie, Oʻahu", "country": "United States", "iso2": "US", "lat": 21.65, "lng": -157.93 },
+        "ethnicity": "Native Hawaiian",
+        "heritage": { "place": "Lāʻie, Oʻahu", "country": "United States", "iso2": "US", "lat": 21.65, "lng": -157.93, "precision": "city" },
+        "heritageNote": "Born in the Hawaiian Kingdom; birth year given as 1874 or 1875.",
+        "wiki": "Joseph Kekuku"
+      }
+    ]
+  },
+  {
+    "id": "yugtun-script",
+    "title": "Yugtun script (Yup'ik syllabary)",
+    "year": 1900,
+    "yearLabel": "c. 1900",
+    "category": "communication",
+    "summary": "Uyaquq, a Yup'ik Moravian helper who never learned to read English, devised a script for Yup'ik that evolved over about five years from mnemonic pictographs into a full syllabary. His notebooks record each stage, a rare documented case of writing being invented.",
+    "location": { "place": "Lower Kuskokwim River (Bethel), Alaska", "country": "United States", "iso2": "US", "lat": 60.79, "lng": -161.76 },
+    "wiki": "Yugtun script",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Uyaquq",
+        "born": 1865, "died": 1924,
+        "birthplace": { "place": "Lower Kuskokwim River valley, Alaska", "country": "United States", "iso2": "US", "lat": 60.79, "lng": -161.76 },
+        "ethnicity": "Central Alaskan Yup'ik (Indigenous Alaskan)",
+        "heritage": { "place": "Lower Kuskokwim River valley, Alaska", "country": "United States", "iso2": "US", "lat": 60.79, "lng": -161.76, "precision": "region" },
+        "heritageNote": "Born in the mid-1860s (some sources say c. 1860) into a family of shamans; also known as Helper Neck.",
+        "wiki": "Uyaquq"
+      }
+    ]
+  },
+  {
+    "id": "choctaw-code-talkers",
+    "title": "Choctaw code talking",
+    "year": 1918,
+    "yearLabel": "1918",
+    "category": "communication",
+    "summary": "From October 1918, Choctaw soldiers of the US 142nd Infantry in France passed field messages by telephone in their own language, which German wiretappers could not follow, coining terms such as 'big gun' for artillery. They pioneered Native American languages as military code.",
+    "location": { "place": "Chufilly–Chardeny sector, Ardennes", "country": "France", "iso2": "FR", "lat": 49.42, "lng": 4.60 },
+    "wiki": "Choctaw code talkers",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Choctaw code talkers of the 142nd Infantry",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Choctaw (Native American)",
+        "heritage": { "place": "Choctaw Nation (south-eastern Oklahoma)", "country": "United States", "iso2": "US", "lat": 34.40, "lng": -95.50, "precision": "region" },
+        "heritageNote": "All were born in the Choctaw Nation of Indian Territory, now south-eastern Oklahoma."
+      }
+    ]
+  },
+  {
+    "id": "language-nest-kohanga-reo",
+    "title": "Language nest (kōhanga reo)",
+    "year": 1982,
+    "yearLabel": "1982",
+    "category": "communication",
+    "summary": "Māori elders and educators created kōhanga reo, early-childhood centres run entirely in Māori where fluent elders raise children in the language. From the first, in Wainuiomata in 1982 (some accounts say 1981), the model spread across New Zealand and to Hawaiʻi and beyond.",
+    "location": { "place": "Wainuiomata, Wellington region", "country": "New Zealand", "iso2": "NZ", "lat": -41.26, "lng": 174.95 },
+    "wiki": "Language nest",
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Jean Puketapu",
+        "born": 1931, "died": 2012,
+        "birthplace": null,
+        "ethnicity": "Māori (Ngāi Tūhoe)",
+        "heritage": { "place": "Te Urewera (Lake Waikaremoana)", "country": "New Zealand", "iso2": "NZ", "lat": -38.77, "lng": 177.08, "precision": "region" },
+        "heritageNote": "Ngāi Tūhoe; raised in Te Urewera near Lake Waikaremoana. Co-founder of the first kōhanga reo; exact birthplace not documented.",
+        "wiki": "Jean Puketapu"
+      },
+      {
+        "name": "Iritana Tāwhiwhirangi",
+        "born": 1929, "died": 2025,
+        "birthplace": { "place": "Hicks Bay", "country": "New Zealand", "iso2": "NZ", "lat": -37.59, "lng": 178.29 },
+        "ethnicity": "Māori (Ngāti Porou, Ngāti Kahungunu, Ngāpuhi)",
+        "heritage": { "place": "Hicks Bay", "country": "New Zealand", "iso2": "NZ", "lat": -37.59, "lng": 178.29, "precision": "city" },
+        "heritageNote": "Of Ngāti Porou, Ngāti Kahungunu and Ngāpuhi descent, with some Canadian and English ancestry; led the movement's national spread.",
+        "wiki": "Iritana Tāwhiwhirangi"
+      }
+    ]
+  },
+  {
+    "id": "kaktovik-numerals",
+    "title": "Kaktovik Iñupiaq numerals",
+    "year": 1994,
+    "yearLabel": "1994",
+    "category": "mathematics",
+    "summary": "Iñupiaq middle-school students in Kaktovik, Alaska, created base-20 digits whose shapes mirror their language's counting in fives and twenties, with a zero of crossed arms. Taken up in other schools and immersion programmes, the digits were added to Unicode in 2022.",
+    "location": { "place": "Kaktovik, Barter Island, Alaska", "country": "United States", "iso2": "US", "lat": 70.13, "lng": -143.61 },
+    "wiki": "Kaktovik numerals",
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Iñupiaq students of Kaktovik",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Iñupiat (Inuit)",
+        "heritage": { "place": "North Slope, Alaska", "country": "United States", "iso2": "US", "lat": 70.13, "lng": -143.61, "precision": "region" },
+        "heritageNote": "Nine pupils at Harold Kaveolook School, guided by their teacher William Bartley; the students are not individually named in sources."
+      }
+    ]
+  },
+  {
+    "id": "osage-script",
+    "title": "Osage script",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "communication",
+    "summary": "Herman Mongrain Lookout, director of the Osage Language Program, created a distinct alphabet for Osage by modifying and fusing Latin letters, so learners would not read it with English sound habits. Revised in 2012–2014, it was added to Unicode in 2016.",
+    "location": { "place": "Osage Nation (Pawhuska), Oklahoma", "country": "United States", "iso2": "US", "lat": 36.67, "lng": -96.33 },
+    "wiki": "Osage script",
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Herman Mongrain Lookout",
+        "born": null, "died": null,
+        "birthplace": null,
+        "ethnicity": "Osage (Native American)",
+        "heritage": { "place": "Osage Nation, Oklahoma", "country": "United States", "iso2": "US", "lat": 36.67, "lng": -96.33, "precision": "region" },
+        "heritageNote": "Osage language teacher; birth year and birthplace are not publicly documented."
+      }
+    ]
+  }
+]
