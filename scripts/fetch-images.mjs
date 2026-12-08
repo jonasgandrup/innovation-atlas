@@ -9,6 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { buildPlaces, cleanPlaceName } from "../src/lib/places.ts";
+import { cleanCredit } from "./credit-text.mjs";
 
 const API = "https://en.wikipedia.org/w/api.php";
 const UA = "InnovationAtlas/1.0 (static site build script)";
@@ -114,8 +115,8 @@ for (const [n, batch] of chunk(files, 50).entries()) {
     if (!ii?.url?.includes("/wikipedia/commons/")) continue;
     const rel = ii.url.split("/wikipedia/commons/")[1].split("?")[0];
     const m = ii.extmetadata ?? {};
-    let credit = strip(m.Artist?.value) || strip(m.Credit?.value) || "Wikimedia Commons";
-    if (credit.length > 80) credit = credit.slice(0, 79).trimEnd() + "…";
+    // who made it, without upload notes, signatures or links (scripts/credit-text.mjs)
+    const credit = cleanCredit(strip(m.Artist?.value)) || cleanCredit(strip(m.Credit?.value)) || "Wikimedia Commons";
     info.set(back.get(p.title) ?? p.title.replace(/^File:/, ""), [rel, ii.width, ii.height, credit, strip(m.LicenseShortName?.value) || ""]);
   }
   process.stdout.write(`\rimage info ${n + 1}/${Math.ceil(files.length / 50)}`);

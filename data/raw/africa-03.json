@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "dufuna-canoe",
+    "title": "Dufuna dugout canoe",
+    "year": -6000,
+    "yearLabel": "c. 6500–6000 BCE",
+    "category": "transport",
+    "summary": "An 8.4 m dugout canoe found in 1987 near Dufuna in north-east Nigeria; charcoal near it dates it to 8,500–8,000 years ago, making it Africa's oldest known boat and the second-oldest known in the world.",
+    "location": {
+      "place": "Dufuna, Yobe State",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 12.28,
+      "lng": 11.18
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Early Holocene fishers of the Lake Chad basin",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Holocene peoples of the Lake Chad basin",
+        "heritage": {
+          "place": "Komadugu Gana valley, Lake Chad basin",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 12.28,
+          "lng": 11.18,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dufuna canoe"
+  },
+  {
+    "id": "western-deffufa-kerma",
+    "title": "Western Deffufa mud-brick temple",
+    "year": -1750,
+    "yearLabel": "c. 1750 BCE",
+    "category": "engineering",
+    "summary": "A temple of sun-dried mud brick about 20 m high at Kerma, capital of the Nubian Kerma kingdom; one of the oldest known monumental structures in the Nile Valley, it replaced an earlier temple begun around 2400–2000 BCE.",
+    "location": {
+      "place": "Kerma",
+      "country": "Sudan",
+      "iso2": "SD",
+      "lat": 19.6,
+      "lng": 30.41
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Kerma culture (Kushites)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Nubian (Kerma culture)",
+        "heritage": {
+          "place": "Kerma, Upper Nubia",
+          "country": "Sudan",
+          "iso2": "SD",
+          "lat": 19.6,
+          "lng": 30.41,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Western Deffufa"
+  },
+  {
+    "id": "dhar-tichitt-stone-villages",
+    "title": "Dry-stone villages of Dhar Tichitt",
+    "year": -1400,
+    "yearLabel": "c. 1400 BCE",
+    "category": "engineering",
+    "summary": "Walled compounds of dry-stone masonry with houses, granaries and street layouts, built by herders and pearl-millet farmers on the Tichitt cliffs; among the earliest large, complex settlements in West Africa.",
+    "location": {
+      "place": "Dhar Tichitt",
+      "country": "Mauritania",
+      "iso2": "MR",
+      "lat": 18.36,
+      "lng": -9.15
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Tichitt tradition people (ancestral Soninke)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Proto-Mande (ancestral Soninke)",
+        "heritage": {
+          "place": "Dhar Tichitt",
+          "country": "Mauritania",
+          "iso2": "MR",
+          "lat": 18.36,
+          "lng": -9.15,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Dhar Tichitt"
+  },
+  {
+    "id": "teff-domestication",
+    "title": "Domestication of teff",
+    "year": -1000,
+    "yearLabel": "by c. 1000 BCE",
+    "category": "agriculture",
+    "summary": "Teff, a tiny-grained lovegrass, was domesticated in the highlands of Ethiopia and Eritrea by about 1000 BCE and possibly as early as 4000 BCE; it remains one of the region's most important staple crops.",
+    "location": {
+      "place": "Ethiopian Highlands",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 10.0,
+      "lng": 38.5
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Highland farmers of Ethiopia and Eritrea",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Ancient Horn of Africa highlanders",
+        "heritage": {
+          "place": "Ethiopian Highlands",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 10.0,
+          "lng": 38.5,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Teff"
+  },
+  {
+    "id": "swahili-coral-stone-building",
+    "title": "Coral-stone building on the Swahili coast",
+    "year": 950,
+    "yearLabel": "10th century",
+    "category": "engineering",
+    "summary": "Swahili builders cut Porites coral from the sea bed and laid it with lime to build mosques, tombs and houses, first at Shanga in the 10th century; the technique produced the stone towns of Kilwa, Gedi, Lamu and Zanzibar.",
+    "location": {
+      "place": "Shanga, Pate Island",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": -2.1,
+      "lng": 41.05
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Swahili coastal builders",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Swahili",
+        "heritage": {
+          "place": "Lamu archipelago, Swahili coast",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -2.1,
+          "lng": 41.05,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Swahili architecture"
+  },
+  {
+    "id": "sudano-sahelian-mud-brick-mosques",
+    "title": "Sudano-Sahelian mud-brick mosque architecture",
+    "year": 1250,
+    "yearLabel": "c. 13th century",
+    "category": "engineering",
+    "summary": "Monumental mosques of sun-dried earth brick and plaster, studded with palm-wood toron that act as permanent scaffolding for communal replastering; Djenné's first great mosque dates to about the 13th century.",
+    "location": {
+      "place": "Djenné",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 13.9,
+      "lng": -4.55
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Masons of Djenné and the Middle Niger",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Peoples of the Middle Niger",
+        "heritage": {
+          "place": "Inland Niger Delta",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 13.9,
+          "lng": -4.55,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Sudano-Sahelian architecture"
+  },
+  {
+    "id": "ife-naturalistic-copper-heads",
+    "title": "Naturalistic copper-alloy heads of Ife",
+    "year": 1400,
+    "yearLabel": "14th–15th century",
+    "category": "engineering",
+    "summary": "Life-size heads of kings cast in copper alloy at Ile-Ife with striking realism and technical skill; when unearthed in 1938 they overturned Western assumptions about African art, and the tradition influenced Benin casting.",
+    "location": {
+      "place": "Ile-Ife",
+      "country": "Nigeria",
+      "iso2": "NG",
+      "lat": 7.47,
+      "lng": 4.56
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Ife metalworkers (ancestral Yoruba)",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Yoruba",
+        "heritage": {
+          "place": "Ile-Ife",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 7.47,
+          "lng": 4.56,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Bronze Head from Ife"
+  },
+  {
+    "id": "akan-goldweights",
+    "title": "Akan goldweights",
+    "year": 1400,
+    "yearLabel": "c. 1400",
+    "category": "mathematics",
+    "summary": "Small cast-brass weights, geometric from about 1400 and figurative from about 1600, used by Akan traders as a precise standard for weighing gold dust; most were within 3% of their intended mass.",
+    "location": {
+      "place": "Akan forest region",
+      "country": "Ghana",
+      "iso2": "GH",
+      "lat": 6.69,
+      "lng": -1.62
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Akan goldsmiths and traders",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Akan",
+        "heritage": {
+          "place": "Akan forest region",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 6.69,
+          "lng": -1.62,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Akan goldweights"
+  },
+  {
+    "id": "engaruka-irrigation",
+    "title": "Irrigated terraces of Engaruka",
+    "year": 1450,
+    "yearLabel": "15th century",
+    "category": "agriculture",
+    "summary": "An Iron Age farming town on the Rift Valley escarpment in Tanzania that led mountain streams through stone-lined canals to terraced fields manured by stall-fed cattle; it was farmed from the 15th to the 18th century.",
+    "location": {
+      "place": "Engaruka",
+      "country": "Tanzania",
+      "iso2": "TZ",
+      "lat": -2.98,
+      "lng": 35.95
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Engaruka farmers",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Rift Valley farmers (ancestors of the Iraqw or Sonjo, debated)",
+        "heritage": {
+          "place": "Engaruka, Rift Valley",
+          "country": "Tanzania",
+          "iso2": "TZ",
+          "lat": -2.98,
+          "lng": 35.95,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Engaruka"
+  },
+  {
+    "id": "kente-silk-weaving",
+    "title": "Kente strip-woven silk cloth",
+    "year": 1700,
+    "yearLabel": "c. 1700",
+    "category": "everyday",
+    "summary": "Asante weavers of Bonwire wove narrow strips on looms, unravelling imported silk to create brightly patterned cloth sewn into large wraps; by the late 18th century silk kente was the prestige cloth of the Asante court.",
+    "location": {
+      "place": "Bonwire",
+      "country": "Ghana",
+      "iso2": "GH",
+      "lat": 6.78,
+      "lng": -1.47
+    },
+    "attribution": "culture",
+    "people": [
+      {
+        "name": "Asante weavers of Bonwire",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Asante (Akan)",
+        "heritage": {
+          "place": "Bonwire, Ashanti",
+          "country": "Ghana",
+          "iso2": "GH",
+          "lat": 6.78,
+          "lng": -1.47,
+          "precision": "region"
+        }
+      }
+    ],
+    "wiki": "Kente cloth"
+  },
+  {
+    "id": "mende-kikakui-script",
+    "title": "Mende Kikakui script",
+    "year": 1917,
+    "yearLabel": "c. 1917",
+    "category": "communication",
+    "summary": "A syllabary for the Mende language of Sierra Leone, devised by the Islamic scholar Mohamed Turay and expanded and spread by Kisimi Kamara; in the 1920s–30s it was widely used for letters, accounts and court records.",
+    "location": {
+      "place": "Maka, Barri Chiefdom",
+      "country": "Sierra Leone",
+      "iso2": "SL",
+      "lat": 7.46,
+      "lng": -11.43
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Mohamed Turay",
+        "born": 1850,
+        "died": 1923,
+        "birthplace": null,
+        "ethnicity": "Sierra Leonean",
+        "heritage": {
+          "place": "Sierra Leone",
+          "country": "Sierra Leone",
+          "iso2": "SL",
+          "lat": 8.46,
+          "lng": -11.78,
+          "precision": "country"
+        },
+        "heritageNote": "Islamic scholar of southern Sierra Leone, born c. 1850; birthplace not documented."
+      },
+      {
+        "name": "Kisimi Kamara",
+        "born": 1890,
+        "died": 1962,
+        "birthplace": null,
+        "ethnicity": "Kuranko",
+        "heritage": {
+          "place": "Sierra Leone",
+          "country": "Sierra Leone",
+          "iso2": "SL",
+          "lat": 8.46,
+          "lng": -11.78,
+          "precision": "country"
+        },
+        "heritageNote": "Kuranko nephew and son-in-law of Mohamed Turay; birthplace not documented.",
+        "wiki": "Kisimi Kamara"
+      }
+    ],
+    "wiki": "Mende Kikakui script"
+  },
+  {
+    "id": "wigner-wilkins-neutron-spectrum",
+    "title": "Wigner–Wilkins neutron energy spectrum",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "physics",
+    "summary": "A mathematical treatment of how neutrons slow down and approach thermal equilibrium in a reactor moderator, worked out by Wilkins and Eugene Wigner on the Manhattan Project; the approach became a basis of nuclear reactor design.",
+    "location": {
+      "place": "Metallurgical Laboratory, University of Chicago",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.79,
+      "lng": -87.6
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "J. Ernest Wilkins Jr.",
+        "born": 1923,
+        "died": 2011,
+        "birthplace": {
+          "place": "Chicago, Illinois",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.88,
+          "lng": -87.63
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "J. Ernest Wilkins Jr."
+      },
+      {
+        "name": "Eugene Wigner",
+        "born": 1902,
+        "died": 1995,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian Jewish (Ashkenazi)",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Born to a Jewish family in Budapest; moved to the United States in 1930.",
+        "wiki": "Eugene Wigner"
+      }
+    ],
+    "wiki": "J. Ernest Wilkins Jr."
+  },
+  {
+    "id": "shock-resistant-resistor-boykin",
+    "title": "Shock-resistant precision resistor",
+    "year": 1961,
+    "yearLabel": "1961",
+    "category": "engineering",
+    "summary": "An inexpensive, easily made electrical resistor built to withstand extreme acceleration, shock and temperature change; variants of Boykin's resistors went into guided missiles, computers and pacemaker control units.",
+    "location": {
+      "place": "Chicago, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Otis Boykin",
+        "born": 1920,
+        "died": 1982,
+        "birthplace": {
+          "place": "Dallas, Texas",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 32.78,
+          "lng": -96.81
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "Otis Boykin"
+      }
+    ],
+    "wiki": "Otis Boykin",
+    "sources": [
+      {
+        "title": "National Inventors Hall of Fame: Otis Boykin",
+        "url": "https://www.invent.org/inductees/otis-boykin"
+      }
+    ]
+  },
+  {
+    "id": "firefly-atp-bacteria-test",
+    "title": "Firefly bioluminescence test for bacteria",
+    "year": 1968,
+    "yearLabel": "1968",
+    "category": "biology",
+    "summary": "Used firefly luciferin and luciferase, which glow in the presence of ATP, to detect and count bacteria quickly; developed with Gilbert Levin for detecting life on Mars, it led to rapid tests for bacteria in urine and water.",
+    "location": {
+      "place": "Washington, D.C. area (Hazleton Laboratories and NASA)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Emmett Chappelle",
+        "born": 1925,
+        "died": 2019,
+        "birthplace": {
+          "place": "Phoenix, Arizona",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 33.45,
+          "lng": -112.07
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "Emmett Chappelle"
+      }
+    ],
+    "wiki": "Emmett Chappelle"
+  },
+  {
+    "id": "spin-flip-raman-laser",
+    "title": "Spin-flip Raman tunable laser",
+    "year": 1970,
+    "yearLabel": "1970",
+    "category": "physics",
+    "summary": "An infrared laser tuned continuously by a magnetic field, based on Raman scattering from conduction electrons whose spins flip in indium antimonide; developed at Bell Labs, it gave spectroscopists a widely tunable infrared source.",
+    "location": {
+      "place": "Murray Hill, New Jersey (Bell Labs)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.68,
+      "lng": -74.4
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "C. Kumar N. Patel",
+        "born": 1938,
+        "died": null,
+        "birthplace": {
+          "place": "Baramati",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 18.15,
+          "lng": 74.58
+        },
+        "ethnicity": "Indian",
+        "heritage": {
+          "place": "Baramati",
+          "country": "India",
+          "iso2": "IN",
+          "lat": 18.15,
+          "lng": 74.58,
+          "precision": "city"
+        },
+        "wiki": "C. Kumar N. Patel"
+      },
+      {
+        "name": "Earl D. Shaw",
+        "born": 1937,
+        "died": null,
+        "birthplace": {
+          "place": "Clarksdale, Mississippi",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.2,
+          "lng": -90.57
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "Earl D. Shaw"
+      }
+    ],
+    "wiki": "Earl D. Shaw"
+  },
+  {
+    "id": "knm-er-1470-homo-rudolfensis",
+    "title": "Skull KNM-ER 1470 (Homo rudolfensis)",
+    "year": 1972,
+    "yearLabel": "1972",
+    "category": "biology",
+    "summary": "A large-brained early Homo skull about 2 million years old, found by Bernard Ngeneo at Koobi Fora near Lake Turkana; it showed that big-brained Homo lived alongside other hominins and is the lectotype of Homo rudolfensis.",
+    "location": {
+      "place": "Koobi Fora, Lake Turkana",
+      "country": "Kenya",
+      "iso2": "KE",
+      "lat": 3.95,
+      "lng": 36.19
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Bernard Ngeneo",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Kenyan",
+        "heritage": {
+          "place": "Kenya",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -0.02,
+          "lng": 37.91,
+          "precision": "country"
+        },
+        "heritageNote": "Local Kenyan fossil hunter on Richard Leakey's team; birth details not documented."
+      },
+      {
+        "name": "Richard Leakey",
+        "born": 1944,
+        "died": 2022,
+        "birthplace": {
+          "place": "Nairobi",
+          "country": "Kenya",
+          "iso2": "KE",
+          "lat": -1.29,
+          "lng": 36.82
+        },
+        "ethnicity": "Kenyan (English descent)",
+        "heritage": {
+          "place": "England",
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "lat": 52.36,
+          "lng": -1.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Nairobi to Louis and Mary Leakey; the paternal line descends from English missionaries.",
+        "wiki": "Richard Leakey"
+      }
+    ],
+    "wiki": "Homo rudolfensis"
+  },
+  {
+    "id": "mandombe-script",
+    "title": "Mandombe script",
+    "year": 1978,
+    "yearLabel": "1978",
+    "category": "communication",
+    "summary": "A script built from a few 'sacred shapes', created at Mbanza-Ngungu by the Kimbanguist teacher Wabeladio Payi to write Kikongo, Lingala, Tshiluba and Swahili; it is taught in church schools in Angola and both Congos.",
+    "location": {
+      "place": "Mbanza-Ngungu",
+      "country": "DR Congo",
+      "iso2": "CD",
+      "lat": -5.25,
+      "lng": 14.87
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wabeladio Payi",
+        "born": 1957,
+        "died": 2013,
+        "birthplace": {
+          "place": "Ngombe Lutete, Kongo Central",
+          "country": "DR Congo",
+          "iso2": "CD",
+          "lat": -5.82,
+          "lng": 13.48
+        },
+        "ethnicity": "Congolese (Bas-Congo)",
+        "heritage": {
+          "place": "Kongo Central (Bas-Congo)",
+          "country": "DR Congo",
+          "iso2": "CD",
+          "lat": -5.82,
+          "lng": 13.48,
+          "precision": "region"
+        },
+        "heritageNote": "Born at Ngombe Lutete in Bas-Congo (now Kongo Central); coordinates are for the province."
+      }
+    ],
+    "wiki": "Mandombe script"
+  },
+  {
+    "id": "imaging-x-ray-spectrometer",
+    "title": "Imaging X-ray spectrometer",
+    "year": 1984,
+    "yearLabel": "1984",
+    "category": "physics",
+    "summary": "An X-ray spectrometer that also forms images, invented by Alcorn at NASA; it won NASA Goddard's Inventor of the Year award in 1984 and earned him a place in the National Inventors Hall of Fame.",
+    "location": {
+      "place": "Goddard Space Flight Center, Greenbelt, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.99,
+      "lng": -76.85
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "George Edward Alcorn Jr.",
+        "born": 1940,
+        "died": 2024,
+        "birthplace": {
+          "place": "Indianapolis, Indiana",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.77,
+          "lng": -86.16
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "George Edward Alcorn Jr."
+      }
+    ],
+    "wiki": "George Edward Alcorn Jr."
+  },
+  {
+    "id": "hiv-2-identification",
+    "title": "Identification of HIV-2",
+    "year": 1985,
+    "yearLabel": "1985",
+    "category": "medicine",
+    "summary": "Blood samples collected by Souleymane Mboup from women in Dakar revealed a second human immunodeficiency virus, closer to monkey SIV; with Phyllis Kanki and Max Essex at Harvard he reported it in 1985. It became known as HIV-2.",
+    "location": {
+      "place": "Dakar",
+      "country": "Senegal",
+      "iso2": "SN",
+      "lat": 14.69,
+      "lng": -17.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Souleymane Mboup",
+        "born": 1951,
+        "died": null,
+        "birthplace": {
+          "place": "Dakar",
+          "country": "Senegal",
+          "iso2": "SN",
+          "lat": 14.69,
+          "lng": -17.44
+        },
+        "ethnicity": "Senegalese",
+        "heritage": {
+          "place": "Dakar",
+          "country": "Senegal",
+          "iso2": "SN",
+          "lat": 14.69,
+          "lng": -17.44,
+          "precision": "city"
+        },
+        "wiki": "Souleymane Mboup"
+      }
+    ],
+    "wiki": "Subtypes of HIV"
+  },
+  {
+    "id": "herto-man",
+    "title": "Herto Man (early Homo sapiens)",
+    "year": 1997,
+    "yearLabel": "1997 (described 2003)",
+    "category": "biology",
+    "summary": "Skulls of early Homo sapiens 154,000–160,000 years old, found in 1997 at Herto in Ethiopia's Middle Awash; when described in 2003 they were the oldest well-dated modern human fossils, supporting an African origin of our species.",
+    "location": {
+      "place": "Herto, Middle Awash, Afar Region",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 10.0,
+      "lng": 40.0
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Berhane Asfaw",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Ethiopia",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.15,
+          "lng": 40.49
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Ethiopia",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.15,
+          "lng": 40.49,
+          "precision": "country"
+        },
+        "heritageNote": "Raised in Gondar, where his father was a city official; exact birthplace not documented.",
+        "wiki": "Berhane Asfaw"
+      },
+      {
+        "name": "Tim D. White",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles County, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented in the sources checked; heritage set to birthplace country.",
+        "wiki": "Tim D. White"
+      }
+    ],
+    "wiki": "Herto Man"
+  },
+  {
+    "id": "australopithecus-garhi",
+    "title": "Australopithecus garhi",
+    "year": 1999,
+    "yearLabel": "1999",
+    "category": "biology",
+    "summary": "A 2.5-million-year-old hominin from the Bouri Formation of Ethiopia, described in 1999 by Berhane Asfaw, Tim White and colleagues from a skull found by Yohannes Haile-Selassie; butchered bones found nearby made it the first pre-Homo hominin proposed as a toolmaker.",
+    "location": {
+      "place": "Bouri, Middle Awash, Afar Region",
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "lat": 10.0,
+      "lng": 40.0
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Berhane Asfaw",
+        "born": 1954,
+        "died": null,
+        "birthplace": {
+          "place": "Ethiopia",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.15,
+          "lng": 40.49
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Ethiopia",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 9.15,
+          "lng": 40.49,
+          "precision": "country"
+        },
+        "heritageNote": "Raised in Gondar, where his father was a city official; exact birthplace not documented.",
+        "wiki": "Berhane Asfaw"
+      },
+      {
+        "name": "Tim D. White",
+        "born": 1950,
+        "died": null,
+        "birthplace": {
+          "place": "Los Angeles County, California",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 34.05,
+          "lng": -118.24
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented in the sources checked; heritage set to birthplace country.",
+        "wiki": "Tim D. White"
+      },
+      {
+        "name": "Yohannes Haile-Selassie",
+        "born": 1961,
+        "died": null,
+        "birthplace": {
+          "place": "Adigrat",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.28,
+          "lng": 39.46
+        },
+        "ethnicity": "Ethiopian",
+        "heritage": {
+          "place": "Adigrat",
+          "country": "Ethiopia",
+          "iso2": "ET",
+          "lat": 14.28,
+          "lng": 39.46,
+          "precision": "city"
+        },
+        "wiki": "Yohannes Haile-Selassie"
+      }
+    ],
+    "wiki": "Australopithecus garhi"
+  },
+  {
+    "id": "sahelanthropus-toumai",
+    "title": "Sahelanthropus tchadensis (Toumaï)",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "biology",
+    "summary": "A nearly complete skull about 7 million years old, found by Ahounta Djimdoumalbaye and colleagues of the Franco-Chadian mission led by Michel Brunet in Chad's Djurab Desert; it is among the oldest possible hominins, though its status is debated.",
+    "location": {
+      "place": "Toros-Menalla, Djurab Desert",
+      "country": "Chad",
+      "iso2": "TD",
+      "lat": 17.0,
+      "lng": 18.0
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Ahounta Djimdoumalbaye",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Chadian",
+        "heritage": {
+          "place": "Chad",
+          "country": "Chad",
+          "iso2": "TD",
+          "lat": 15.45,
+          "lng": 18.73,
+          "precision": "country"
+        },
+        "heritageNote": "Chadian member of the Franco-Chadian Palaeoanthropological Mission; birth details not documented."
+      },
+      {
+        "name": "Michel Brunet",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Magné",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.36,
+          "lng": 0.39
+        },
+        "ethnicity": "French",
+        "heritage": {
+          "place": "Magné",
+          "country": "France",
+          "iso2": "FR",
+          "lat": 46.36,
+          "lng": 0.39,
+          "precision": "city"
+        },
+        "wiki": "Michel Brunet (paleontologist)"
+      }
+    ],
+    "wiki": "Sahelanthropus"
+  },
+  {
+    "id": "chloroquine-resistance-marker-pfcrt",
+    "title": "Molecular marker for chloroquine-resistant malaria",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "medicine",
+    "summary": "Studies in Mali showed that the K76T mutation in the parasite gene pfcrt predicts chloroquine treatment failure, the first molecular marker of resistance; such surveillance helped change first-line malaria treatment in Africa.",
+    "location": {
+      "place": "Bamako",
+      "country": "Mali",
+      "iso2": "ML",
+      "lat": 12.64,
+      "lng": -8.0
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Abdoulaye Djimdé",
+        "born": null,
+        "died": null,
+        "birthplace": null,
+        "ethnicity": "Malian",
+        "heritage": {
+          "place": "Mali",
+          "country": "Mali",
+          "iso2": "ML",
+          "lat": 17.57,
+          "lng": -3.99,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Mali; birth year and town not documented.",
+        "wiki": "Abdoulaye Djimdé"
+      }
+    ],
+    "wiki": "Abdoulaye Djimdé"
+  },
+  {
+    "id": "gando-primary-school",
+    "title": "Gando Primary School",
+    "year": 2001,
+    "yearLabel": "2001",
+    "category": "engineering",
+    "summary": "Kéré's first building, a school in his home village in Burkina Faso built by villagers from local mud bricks under a wide raised metal roof that lets air flow through; it stays cooler than concrete schools and won a 2004 Aga Khan Award.",
+    "location": {
+      "place": "Gando",
+      "country": "Burkina Faso",
+      "iso2": "BF",
+      "lat": 11.84,
+      "lng": -0.49
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Diébédo Francis Kéré",
+        "born": 1965,
+        "died": null,
+        "birthplace": {
+          "place": "Gando",
+          "country": "Burkina Faso",
+          "iso2": "BF",
+          "lat": 11.84,
+          "lng": -0.49
+        },
+        "ethnicity": "Burkinabé",
+        "heritage": {
+          "place": "Gando",
+          "country": "Burkina Faso",
+          "iso2": "BF",
+          "lat": 11.84,
+          "lng": -0.49,
+          "precision": "city"
+        },
+        "heritageNote": "Son of Gando's village chief.",
+        "wiki": "Diébédo Francis Kéré"
+      }
+    ],
+    "wiki": "Diébédo Francis Kéré"
+  },
+  {
+    "id": "vertical-axis-wind-farm-dabiri",
+    "title": "Fish-schooling-inspired vertical-axis wind farm",
+    "year": 2011,
+    "yearLabel": "2011",
+    "category": "energy",
+    "summary": "Field tests at Caltech showed that closely packed, counter-rotating vertical-axis turbines, arranged like the vortex patterns behind schooling fish, could raise wind-farm power per unit of land area by more than tenfold.",
+    "location": {
+      "place": "Pasadena, California (Caltech)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.14,
+      "lng": -118.13
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "John Dabiri",
+        "born": 1980,
+        "died": null,
+        "birthplace": {
+          "place": "Toledo, Ohio",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 41.65,
+          "lng": -83.54
+        },
+        "ethnicity": "Nigerian American",
+        "heritage": {
+          "place": "Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 9.08,
+          "lng": 8.68,
+          "precision": "country"
+        },
+        "heritageNote": "Raised in Toledo, Ohio, by Nigerian immigrant parents.",
+        "wiki": "John Dabiri"
+      }
+    ],
+    "wiki": "John Dabiri"
+  },
+  {
+    "id": "cancer-imaging-goggles",
+    "title": "Cancer-imaging surgical goggles",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "medicine",
+    "summary": "A head-mounted display that, with a near-infrared dye taken up by tumours, lets surgeons see cancer cells glow during an operation; first used in surgery at Washington University in St. Louis in February 2014.",
+    "location": {
+      "place": "St. Louis, Missouri (Washington University)",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 38.64,
+      "lng": -90.26
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Samuel Achilefu",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Northern Nigeria",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 11.0,
+          "lng": 8.0
+        },
+        "ethnicity": "Nigerian (Igbo)",
+        "heritage": {
+          "place": "Obingwa, Abia State",
+          "country": "Nigeria",
+          "iso2": "NG",
+          "lat": 5.16,
+          "lng": 7.46,
+          "precision": "city"
+        },
+        "heritageNote": "Born in northern Nigeria; his parents' hometown is Osaa-Ukwu in Obingwa, Abia State.",
+        "wiki": "Samuel Achilefu"
+      }
+    ],
+    "wiki": "Samuel Achilefu",
+    "sources": [
+      {
+        "title": "Washington University: Special glasses help surgeons 'see' cancer (2014)",
+        "url": "https://source.washu.edu/2014/02/special-glasses-help-surgeons-ee-cancer/"
+      }
+    ]
+  },
+  {
+    "id": "mrna-1273-moderna-vaccine",
+    "title": "Moderna mRNA-1273 COVID-19 vaccine design",
+    "year": 2020,
+    "yearLabel": "2020",
+    "category": "medicine",
+    "summary": "An NIH Vaccine Research Center team led by Kizzmekia Corbett and Barney Graham designed the stabilised spike antigen for Moderna's mRNA vaccine within days of the virus genome's release; the vaccine entered human trials 66 days after the sequence was published.",
+    "location": {
+      "place": "Vaccine Research Center, Bethesda, Maryland",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 39.0,
+      "lng": -77.1
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Kizzmekia Corbett",
+        "born": 1986,
+        "died": null,
+        "birthplace": {
+          "place": "Hurdle Mills, North Carolina",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 36.27,
+          "lng": -79.05
+        },
+        "ethnicity": "African American",
+        "heritage": {
+          "place": "West & Central Africa (ancestral)",
+          "country": "West Africa",
+          "iso2": "XA",
+          "lat": 8.0,
+          "lng": 0.0,
+          "precision": "region"
+        },
+        "heritageNote": "African American; specific African origin not documented.",
+        "wiki": "Kizzmekia Corbett-Helaire"
+      },
+      {
+        "name": "Barney S. Graham",
+        "born": 1953,
+        "died": null,
+        "birthplace": {
+          "place": "Kansas City, Missouri",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.1,
+          "lng": -94.58
+        },
+        "ethnicity": "American",
+        "heritage": {
+          "place": "United States",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 39.83,
+          "lng": -98.58,
+          "precision": "country"
+        },
+        "heritageNote": "Ancestry not documented in the sources checked; heritage set to birthplace country.",
+        "wiki": "Barney S. Graham"
+      }
+    ],
+    "wiki": "Moderna COVID-19 vaccine",
+    "sources": [
+      {
+        "title": "NIH Intramural Research Program: Rapid development of safe and effective COVID-19 vaccines",
+        "url": "https://irp.nih.gov/accomplishments/rapid-development-of-safe-and-effective-covid-19-vaccines"
+      }
+    ]
+  },
+  {
+    "id": "omicron-variant-identification",
+    "title": "Identification of the Omicron variant",
+    "year": 2021,
+    "yearLabel": "2021",
+    "category": "medicine",
+    "summary": "In November 2021 Sikhulile Moyo's laboratory in Gaborone was the first to identify the heavily mutated Omicron variant of SARS-CoV-2, found almost simultaneously by South African genomic surveillance; it soon dominated worldwide.",
+    "location": {
+      "place": "Botswana Harvard HIV Reference Laboratory, Gaborone",
+      "country": "Botswana",
+      "iso2": "BW",
+      "lat": -24.65,
+      "lng": 25.91
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sikhulile Moyo",
+        "born": null,
+        "died": null,
+        "birthplace": {
+          "place": "Zimbabwe",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -19.02,
+          "lng": 29.15
+        },
+        "ethnicity": "Zimbabwean",
+        "heritage": {
+          "place": "Zimbabwe",
+          "country": "Zimbabwe",
+          "iso2": "ZW",
+          "lat": -19.02,
+          "lng": 29.15,
+          "precision": "country"
+        },
+        "heritageNote": "Zimbabwean-born virologist working in Botswana; birth year and town not documented.",
+        "wiki": "Sikhulile Moyo"
+      }
+    ],
+    "wiki": "SARS-CoV-2 Omicron variant"
+  }
+]
