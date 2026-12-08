@@ -5,7 +5,7 @@ import type { AtlasData } from "@/lib/data";
 import type { Person } from "@/lib/types";
 import { imageUrl, isPhoto, type Images } from "@/lib/images";
 import { GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt, fmtYearShort, lifespan, personAwards, placeLine, wikiUrl } from "@/lib/utils";
+import { ageLabel, cn, fmtInt, fmtYearShort, lifespan, personAwards, placeLine, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
@@ -158,7 +158,10 @@ export function PersonBody({ name, data, images, isMobile, back, onClose, onSele
                 <ItemMenu item={{ kind: "inv", id: w.id }} title={w.title}>
                   <button onClick={() => onSelect(w.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-[var(--fill)]">
                     <span className="w-12 shrink-0 text-right text-[0.8125rem] text-muted-foreground tabular">{fmtYearShort(w.year)}</span>
-                    <span className="min-w-0 flex-1 text-[0.9375rem] leading-snug font-medium">{w.title}</span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[0.9375rem] leading-snug font-medium">{w.title}</span>
+                      {w.attribution !== "culture" && ageLabel(person, w) && <span className="block text-[0.8125rem] text-muted-foreground first-letter:uppercase">{ageLabel(person, w)}</span>}
+                    </span>
                     {personAwards(w, name).length > 0 && <AwardIcon className="size-3.5 shrink-0 text-muted-foreground" aria-label="Prize-winning" />}
                     <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" aria-hidden />
                   </button>

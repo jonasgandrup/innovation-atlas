@@ -78,6 +78,27 @@ export function lifespan(p: { born: number | null; died: number | null }) {
   return `${b} – ${fmtYear(p.died)}`;
 }
 
+/**
+ * How old someone was in the year of a work, in whole years. Null when the birth year isn't known, the work came
+ * after their death, or the dates don't add up (credit shared across a long story can list someone for a year
+ * before their part in it).
+ */
+export function ageIn(p: { born: number | null; died: number | null }, year: number): number | null {
+  if (p.born == null || (p.died != null && year > p.died)) return null;
+  const a = year - p.born;
+  return a >= 10 && a <= 100 ? a : null;
+}
+
+/**
+ * "aged 39", "aged about 46" (birth years before 1500 are rarely exact), or "after their death" for a work that
+ * came out once they had died (Bayes' theorem, say). Works that took years to finish only get an age.
+ */
+export function ageLabel(p: { born: number | null; died: number | null }, inv: { year: number; yearLabel: string }): string | null {
+  if (p.born != null && p.died != null && inv.year > p.died) return /[–-]\s*\d/.test(inv.yearLabel) ? null : "after their death";
+  const a = ageIn(p, inv.year);
+  return a == null ? null : p.born! < 1500 ? `aged about ${a}` : `aged ${a}`;
+}
+
 /** "Paris, France", without repeating the country. */
 export function placeLine(p: { place: string; country: string }) {
   if (!p.place || p.place === p.country) return p.country;

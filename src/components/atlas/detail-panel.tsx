@@ -5,7 +5,7 @@ import type { AtlasData } from "@/lib/data";
 import type { Innovation, Person } from "@/lib/types";
 import type { Images } from "@/lib/images";
 import { CATEGORY_BY_ID, GROUP_BY_ID, PRIZE_BY_ID } from "@/lib/taxonomy";
-import { cn, fmtInt, fmtYearShort, haversineKm, hostOf, lifespan, personAwards, placeLine, wikiSearchUrl, wikiUrl } from "@/lib/utils";
+import { cn, fmtInt, fmtYearShort, ageLabel, haversineKm, hostOf, lifespan, personAwards, placeLine, wikiSearchUrl, wikiUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { SharePopover } from "./share-popover";
 import { SaveButton } from "./library-ui";
@@ -63,6 +63,7 @@ function Journey({ person, inv, data, onPlace }: { person: Person; inv: Innovati
 function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: { person: Person; inv: Innovation; data: AtlasData; images: Images | null; onSelect: (id: string) => void; onPerson: (name: string) => void; onPlace: (id: string) => void }) {
   const g = GROUP_BY_ID[person.group];
   const life = lifespan(person);
+  const age = inv.attribution === "culture" ? null : ageLabel(person, inv);
   const won = personAwards(inv, person.name);
   const isCulture = inv.attribution === "culture";
   const also = isCulture ? [] : (data.byPerson.get(person.name) ?? []).filter((o) => o.id !== inv.id);
@@ -86,7 +87,12 @@ function PersonCard({ person, inv, data, images, onSelect, onPerson, onPlace }: 
               </button>
             )}
           </h3>
-          {life && <p className="text-[0.8125rem] text-muted-foreground tabular">{life}</p>}
+          {life && (
+            <p className="text-[0.8125rem] text-muted-foreground tabular">
+              {life}
+              {age && ` · ${age}`}
+            </p>
+          )}
         </div>
         {person.wiki && (
           <a

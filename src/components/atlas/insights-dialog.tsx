@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import type { Dot } from "@/lib/types";
 import { ERAS, GROUPS } from "@/lib/taxonomy";
-import { fmtInt, haversineKm } from "@/lib/utils";
+import { ageIn, cn, fmtInt, haversineKm } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
 type Tip = { x: number; y: number; title: string; body: string } | null;
@@ -30,6 +30,60 @@ function StackedBar({ counts, scale, label, onTip }: { counts: Counts; scale: nu
           />
         ) : null,
       )}
+    </div>
+  );
+}
+
+/** The value a share q of the way through sorted numbers. */
+const quantile = (xs: number[], q: number) => {
+  const i = (xs.length - 1) * q, lo = Math.floor(i);
+  return Math.round(xs[lo] + (xs[Math.ceil(i)] - xs[lo]) * (i - lo));
+};
+
+const AGE_MIN = 10, AGE_MAX = 90;
+const ageX = (a: number) => `${((Math.min(AGE_MAX, Math.max(AGE_MIN, a)) - AGE_MIN) / (AGE_MAX - AGE_MIN)) * 100}%`;
+
+type AgeRow = { id: string; label: string; n: number; q1: number; med: number; q3: number };
+
+/** Per era, how old people were: a bar over the middle half of ages and a dot at the median, on one shared axis. */
+function AgeChart({ rows, onTip }: { rows: AgeRow[]; onTip: (t: Tip) => void }) {
+  const cols = "grid grid-cols-[92px_1fr_40px] items-center gap-3 sm:grid-cols-[110px_1fr_72px]";
+  return (
+    <div>
+      <div className="space-y-3">
+        {rows.map((r) => {
+          const tip = (e: React.PointerEvent) =>
+            onTip({ x: e.clientX, y: e.clientY, title: r.label, body: `Median age ${r.med} · middle half ${r.q1}–${r.q3} · ${fmtInt(r.n)} credits` });
+          return (
+            <div key={r.id} className={cols}>
+              <span className="text-[0.8125rem] font-medium">{r.label}</span>
+              {/* the hit area is the whole row's height, bigger than the marks */}
+              <div
+                className="relative h-5"
+                role="img"
+                aria-label={`${r.label}: median age ${r.med}, middle half ${r.q1} to ${r.q3}, ${r.n} credits`}
+                onPointerMove={tip}
+                onPointerDown={tip}
+                onPointerLeave={(e) => { if (e.pointerType === "mouse") onTip(null); }}
+              >
+                <div className="absolute inset-x-0 top-1/2 h-px bg-[var(--hairline)]" />
+                <div className="absolute top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-[var(--accent)] opacity-35" style={{ left: ageX(r.q1), width: `calc(${ageX(r.q3)} - ${ageX(r.q1)})` }} />
+                <div className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--accent)] shadow-[0_0_0_2px_var(--sheet)]" style={{ left: ageX(r.med) }} />
+              </div>
+              <span className="text-right text-[0.75rem] text-muted-foreground tabular">{r.med}</span>
+            </div>
+          );
+        })}
+      </div>
+      <div className={cn(cols, "mt-1.5")} aria-hidden>
+        <span />
+        <div className="relative h-4 text-[0.6875rem] text-muted-foreground tabular">
+          {[20, 40, 60, 80].map((a) => (
+            <span key={a} className="absolute -translate-x-1/2" style={{ left: ageX(a) }}>{a}</span>
+          ))}
+        </div>
+        <span className="text-right text-[0.6875rem] text-muted-foreground">median</span>
+      </div>
     </div>
   );
 }
@@ -64,7 +118,7 @@ export function InsightsDialog({
   const s = useMemo(() => {
     if (!open) return null;
     const vis = dots.filter((d) => visible[d.index]);
-    const eras = ERAS.filter((e) => e.id !== "all").map((e) => ({ ...e, counts: new Array<number>(GROUPS.length).fill(0), away: 0, n: 0, named: 0, women: 0 }));
+    const eras = ERAS.filter((e) => e.id !== "all").map((e) => ({ ...e, counts: new Array<number>(GROUPS.length).fill(0), away: 0, n: 0, named: 0, women: 0, ages: [] as number[] }));
     const byPerson = new Map<string, { d: Dot; ids: Set<string> }>();
     const places = new Map<string, Counts>();
     const prize = new Array<number>(GROUPS.length).fill(0);
@@ -77,9 +131,11 @@ export function InsightsDialog({
       innovations.add(inv.id);
       const era = eras.find((e) => inv.year >= e.from && inv.year <= e.to);
       const isAway = inv.location.iso2 !== p.heritage.iso2;
+      const age = inv.attribution === "culture" ? null : ageIn(p, inv.year);
       if (era) {
         era.counts[d.groupOrder]++; era.n++;
         if (isAway) era.away++;
+        if (age != null) era.ages.push(age);
       }
       if (inv.attribution !== "culture") {
         const e = byPerson.get(p.name) ?? { d, ids: new Set<string>() };
@@ -110,8 +166,17 @@ export function InsightsDialog({
       if (era) { era.named++; if (d.person.woman) era.women++; }
     }
     const named = eras.reduce((a, e) => a + e.named, 0), womenTotal = eras.reduce((a, e) => a + e.women, 0);
+    // ages: only eras with enough birth years to say something
+    const allAges = eras.flatMap((e) => e.ages).sort((a, b) => a - b);
+    const ages: AgeRow[] = eras
+      .filter((e) => e.ages.length >= 5)
+      .map((e) => {
+        const xs = e.ages.sort((a, b) => a - b);
+        return { id: e.id, label: e.label, n: xs.length, q1: quantile(xs, 0.25), med: quantile(xs, 0.5), q3: quantile(xs, 0.75) };
+      });
     return {
       people: vis.length, innovations: innovations.size, away, bornAway, withBirth,
+      ages, ageMedian: allAges.length ? quantile(allAges, 0.5) : 0, ageN: allAges.length,
       eras: eras.filter((e) => e.n > 0), womenEras: eras.filter((e) => e.named > 0), topPlaces, longest, prize, prizeTotal: prizePeople.size, prolific, named, womenTotal,
     };
   }, [open, dots, visible, visibleAll]);
@@ -284,6 +349,15 @@ export function InsightsDialog({
                 )}
               </Section>
             </div>
+
+            {s.ages.length > 0 && (
+              <Section
+                title="Age at the time"
+                note={`How old people were in the year of their work: ${s.ageMedian} at the median, across ${fmtInt(s.ageN)} credits with a known birth year. Bars span the middle half of ages; dots mark the median.`}
+              >
+                <AgeChart rows={s.ages} onTip={setTip} />
+              </Section>
+            )}
 
             <p className="px-1 text-[0.75rem] leading-relaxed text-muted-foreground">
               These charts count who was documented and credited, which leans towards Europe and towards named individuals. Read them as a picture of the historical record, not of human ability.
