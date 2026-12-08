@@ -173,7 +173,8 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
                 <span className="size-2.5 shrink-0 rounded-full shadow-[0_0_0_2px_var(--glass)]" style={{ background: `var(--g-${g.id})` }} />
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="flex items-baseline justify-between gap-2">
-                    <span className="truncate text-[0.8125rem] leading-5">{g.label}</span>
+                    {/* a group with nobody in the current view reads as secondary, still there to switch off */}
+                    <span className={cn("truncate text-[0.8125rem] leading-5", on && !n && "text-muted-foreground")}>{g.label}</span>
                     <span className="text-[0.75rem] text-muted-foreground tabular">{fmtInt(n)}</span>
                   </span>
                   <span className="mt-0.5 h-[3px] overflow-hidden rounded-full">
@@ -231,7 +232,7 @@ export function SheetFilters(p: Common) {
               className={cn("flex h-11 min-w-0 items-center gap-2 rounded-xl bg-[var(--fill)] px-3 text-left text-[0.8125rem] transition-opacity", !on && "opacity-40")}
             >
               <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${g.id})` }} />
-              <span className="min-w-0 flex-1 truncate">{g.short}</span>
+              <span className={cn("min-w-0 flex-1 truncate", on && !p.stats.perGroup[g.id] && "text-muted-foreground")}>{g.short}</span>
               <span className="text-muted-foreground tabular">{fmtInt(p.stats.perGroup[g.id])}</span>
             </button>
           );
