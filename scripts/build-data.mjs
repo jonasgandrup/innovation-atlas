@@ -34,7 +34,7 @@ const SETTLER = new Set(["US", "CA", "AU", "NZ"]);
 const ETHNIC_RULES = [
   [/native american|american indian|indigenous|first nations|salish|kwakwaka|haida|tlingit|o'odham|tewa\b|thule|ngarrindjeri|gunditjmara|guaran|mapuche|pueblo|anasazi|hohokam|mississippian|cahokia|hopewell|iroquois|haudenosaunee|cherokee|navajo|lakota|ojibwe|inuit|yupik|aleut|māori|maori|aboriginal|torres strait|hawaiian|polynesian|micronesian|melanesian|mestizo|\bmaya|aztec|nahua|mexica|\binca|quechua|aymara|olmec|zapotec|mixtec|toltec|tiwanaku|moche|nazca|chimú|chimu|taíno|taino|guaraní|guarani|mapuche/i, G.AM],
   [/\barab|berber|amazigh|tunisian|algerian|moroccan|libyan|\bmoor|persian|iranian|\bturk|turco|ottoman|kurd|armenian|assyrian|egyptian|coptic|phoenician|carthaginian|babylonian|sumerian|akkadian|elamite|hittite|levantine|lebanese|syrian|iraqi|palestinian|jordanian|saudi|yemeni|hebrew|israelite|mizrahi|north african|central asian|uzbek|tajik|khwarazm|sogdian|bactrian|parthian|azerbaijani|azeri|georgian|afghan|pashtun|kazakh|kyrgyz|turkmen|nabataean|mesopotamian/i, G.ME],
-  [/african|\bblack\b|yoruba|igbo|akan|ashanti|zulu|xhosa|hausa|fulani|mandinka|malian|ghanaian|nigerian|kenyan|ethiopian|amhara|tigray|agaw|aksumite|somali|swahili|nubian|kushite|bantu|shona|congolese|ugandan|tanzanian|senegalese|cameroonian|zimbabwean|malagasy|sudanese|surinamese|haitian|jamaican|afro-|creole/i, G.AF],
+  [/african|\bblack\b|yoruba|igbo|akan|ashanti|zulu|xhosa|hausa|fulani|mandinka|malian|ghanaian|nigerian|kenyan|ethiopian|amhara|tigray|agaw|aksumite|somali|swahili|nubian|kushite|bantu|shona|congolese|ugandan|tanzanian|senegalese|cameroonian|zimbabwean|malagasy|sudanese|surinamese|haitian|jamaican|trinidadian|barbadian|bahamian|afro-|creole/i, G.AF],
   [/\bindian\b|indo-|pakistani|bengali|bangladeshi|tamil|punjabi|gujarati|sindhi|telugu|marathi|kannad|malayali|kashmiri|sri lankan|sinhalese|nepali|bihari|rajput|odia|harappan|vedic|mauryan|gupta/i, G.SA],
   [/chinese|\bhan\b|japanese|korean|vietnamese|filipin|\bthai\b|khmer|\bmalay\b|malaysian|indonesian|javanese|balinese|taiwanese|mongol|tibetan|manchu|burmese|cantonese|hakka|singaporean|\bsilla|goryeo|joseon/i, G.EA],
   [/italian|sicilian|venetian|florentine|genoese|tuscan|lombard|neapolitan|\broman\b|etruscan|spanish|castilian|catalan|basque|galician|portuguese|greek|hellen|byzantine|maltese|cypriot|sardinian|andalusian/i, G.SE],
@@ -64,7 +64,7 @@ function ethnicGroup(eth) {
 function groupFor(p) {
   const iso = p.heritage?.iso2;
   let eg = ethnicGroup(p.ethnicity || "");
-  // "Jamaican (white Jamaican)": a Caribbean nationality stands for African descent only when nothing says otherwise
+  // "Jamaican (white Jamaican)": an English-, French- or Dutch-speaking Caribbean nationality stands for African descent only when nothing says otherwise
   if (eg?.g === G.AF && /\bwhite\b/i.test(p.ethnicity || "")) eg = null;
   const ig = iso && !SETTLER.has(iso) ? isoToGroup[iso] : null;
   if (ig && eg?.strong && eg.g !== ig) {
