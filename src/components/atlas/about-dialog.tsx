@@ -82,14 +82,19 @@ export function AboutDialog({ open, onOpenChange, total, people, onIntro }: { op
             </p>
           </section>
 
-          <section className="rounded-2xl bg-[var(--fill)] p-4 text-[0.875rem]">
-            <h3 className="mb-2 font-semibold">Shortcuts</h3>
-            <div className="grid gap-y-1.5 sm:grid-cols-2">
+          {/* phones have no keyboard to use them with */}
+          <section className="rounded-2xl bg-[var(--fill)] p-4 text-[0.875rem] max-sm:hidden">
+            <h3 className="mb-2 font-semibold">Keyboard shortcuts</h3>
+            <div className="grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
               <span><Kbd>⌘K</Kbd> or <Kbd>/</Kbd> search</span>
               <span><Kbd>1</Kbd> <Kbd>2</Kbd> <Kbd>3</Kbd> switch view</span>
               <span><Kbd>←</Kbd> <Kbd>→</Kbd> previous or next</span>
+              <span><Kbd>T</Kbd> tours · <Kbd>Space</Kbd> play or pause a tour</span>
               <span><Kbd>J</Kbd> journeys · <Kbd>I</Kbd> insights</span>
+              <span><Kbd>L</Kbd> what happened near you</span>
               <span><Kbd>R</Kbd> surprise me · <Kbd>?</Kbd> this page</span>
+              <span><Kbd>⌃⌘S</Kbd> show or hide the sidebar</span>
+              <span><Kbd>Esc</Kbd> close</span>
               <span><Kbd>⌥</Kbd>-click a colour to show only that group</span>
             </div>
           </section>

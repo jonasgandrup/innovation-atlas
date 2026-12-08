@@ -43,7 +43,8 @@ export function IntroDialog({
         showClose={false}
         onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
       >
-        <div className="thin-scroll overflow-y-auto px-8 pt-10 pb-2 sm:px-10">
+        {/* on a small screen the list scrolls under a soft edge rather than stopping mid-line */}
+        <div className="thin-scroll overflow-y-auto px-8 pt-10 pb-6 [mask-image:linear-gradient(to_bottom,#000_calc(100%-24px),transparent)] sm:px-10">
           <DialogPrimitive.Title className="text-center font-display text-[1.875rem] leading-[1.1] font-bold tracking-[-0.025em] [text-wrap:balance]">
             Welcome to Innovation Atlas
           </DialogPrimitive.Title>
@@ -62,7 +63,7 @@ export function IntroDialog({
             ))}
           </ul>
         </div>
-        <div className="px-8 pt-6 pb-7 sm:px-10">
+        <div className="px-8 pt-2 pb-7 sm:px-10">
           <Button onClick={() => close(false)} className="h-12 w-full text-[1rem] font-semibold">
             Continue
           </Button>

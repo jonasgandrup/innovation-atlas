@@ -6,7 +6,8 @@ import { MAX_YEAR, MIN_YEAR } from "./timescale";
  * The view lives in the URL hash so any view can be shared or bookmarked:
  * #v=birthplace&t=1900,1950&f=physics,chemistry&g=nw-europe,e-asia&p=nobel&w=1&i=transistor
  * and #n=John%20Bardeen (a person), #at=paris (a place) or #tour=to-space&stop=3 (a tour, at its third stop);
- * #guide=…&stop=1 holds a whole tour someone made (src/lib/library.ts).
+ * #guide=…&stop=1 holds a whole tour someone made (src/lib/library.ts). #near=1 is the "Near you" card: only that
+ * it is open, never where you are, so Back can return to it and no link ever carries a location.
  * Defaults are left out, so the plain page has no hash. A bare #id (older links) selects that innovation.
  */
 export type ViewState = {
@@ -26,6 +27,8 @@ export type ViewState = {
   stop: number;
   /** A tour from someone's link, encoded whole (its tour id is then "shared"). */
   guide?: string | null;
+  /** The "Near you" card is open. */
+  near?: boolean;
 };
 
 const ALL_CATS = CATEGORIES.map((c) => c.id as CategoryId);
@@ -42,6 +45,7 @@ export function encodeState(s: ViewState) {
   if (s.id) q.push(`i=${encodeURIComponent(s.id)}`);
   if (s.person) q.push(`n=${encodeURIComponent(s.person)}`);
   if (s.place) q.push(`at=${encodeURIComponent(s.place)}`);
+  if (s.near) q.push("near=1");
   if (s.guide) q.push(`guide=${s.guide}`, `stop=${s.stop + 1}`);
   else if (s.tour) q.push(`tour=${encodeURIComponent(s.tour)}`, `stop=${s.stop + 1}`);
   return q.join("&");
@@ -71,6 +75,7 @@ export function decodeHash(hash: string): Partial<ViewState> {
     else if (k === "i" && v) out.id = v;
     else if (k === "n" && v) out.person = v;
     else if (k === "at" && v) out.place = v;
+    else if (k === "near" && v === "1") out.near = true;
     else if (k === "tour" && v) out.tour = v;
     else if (k === "guide" && /^[\w-]+$/.test(v)) {
       out.guide = v;

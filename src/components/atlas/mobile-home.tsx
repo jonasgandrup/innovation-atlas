@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, type ComponentProps, type ReactNode } from "react";
-import { ChartNoAxesColumn, Info, Search, Shuffle, Waypoints } from "lucide-react";
+import { ChartNoAxesColumn, Info, Navigation, Search, Shuffle, Waypoints } from "lucide-react";
 import type { Mode } from "@/lib/types";
 import { MODES } from "@/lib/taxonomy";
 import { cn, fmtInt } from "@/lib/utils";
@@ -91,9 +91,9 @@ export function MobileHome({
   );
 }
 
-/** Two or three small map buttons in one capsule, top right, as in Maps. */
-export function MapCapsule({ onInsights, onAbout, journeys, onJourneys }: { onInsights: () => void; onAbout: () => void; journeys: boolean; onJourneys: () => void }) {
-  const btn = "grid size-11 place-items-center text-foreground/80 outline-none focus-visible:bg-[var(--glass-hover)]";
+/** The small map buttons in one capsule, top right, as in Maps, with the location arrow at the bottom. */
+export function MapCapsule({ onInsights, onAbout, journeys, onJourneys, onNear, nearOn }: { onInsights: () => void; onAbout: () => void; journeys: boolean; onJourneys: () => void; onNear: () => void; nearOn: boolean }) {
+  const btn = "grid size-11 place-items-center text-foreground/80 outline-none focus-visible:bg-[var(--glass-hover)] focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:ring-inset";
   return (
     <div className="glass absolute top-[max(12px,env(safe-area-inset-top))] right-3 z-20 flex flex-col overflow-hidden rounded-[14px]">
       <button className={btn} onClick={onInsights} aria-label="Insights: charts of the data"><ChartNoAxesColumn className="size-[18px]" /></button>
@@ -101,6 +101,8 @@ export function MapCapsule({ onInsights, onAbout, journeys, onJourneys }: { onIn
       <button className={cn(btn, journeys && "text-[var(--accent)]")} onClick={onJourneys} aria-pressed={journeys} aria-label="Show journeys from heritage to where the work happened"><Waypoints className="size-[18px]" /></button>
       <span className="mx-2 h-px bg-[var(--hairline)]" />
       <button className={btn} onClick={onAbout} aria-label="About this map"><Info className="size-[18px]" /></button>
+      <span className="mx-2 h-px bg-[var(--hairline)]" />
+      <button className={cn(btn, nearOn && "text-[var(--accent)]")} onClick={onNear} aria-label="What happened near you"><Navigation className={cn("size-[17px]", nearOn && "fill-current")} /></button>
     </div>
   );
 }

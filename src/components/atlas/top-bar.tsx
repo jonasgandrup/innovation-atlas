@@ -6,6 +6,7 @@ import { cn, fmtInt } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { useMediaQuery } from "@/hooks/use-media-query";
 import { Segmented } from "./segmented";
 import { SharePopover } from "./share-popover";
 import type { Stats } from "./atlas";
@@ -32,8 +33,12 @@ export function TopBar({
   /** A tour is running: the sidebar stays out of the way until it ends. */
   touring: boolean;
 }) {
+  // a Mac toolbar compacts as the window narrows: the search field becomes a button, then the long view name shortens
+  const narrow = useMediaQuery("(max-width: 1279px)");
+  const tight = useMediaQuery("(max-width: 1179px)");
   return (
-    <header className="pointer-events-none absolute inset-x-0 top-0 z-20 grid grid-cols-[1fr_auto_1fr] items-center gap-4 px-5 pt-4">
+    // the view switch stays centred while both sides fit; when the tools need more room it moves aside rather than overlap
+    <header className="pointer-events-none absolute inset-x-0 top-0 z-20 grid grid-cols-[minmax(0,1fr)_auto_minmax(auto,1fr)] items-center gap-4 px-5 pt-4">
       <div className="glass pointer-events-auto flex min-w-0 items-center gap-1 justify-self-start rounded-2xl py-1.5 pr-4 pl-1.5">
         <Tooltip>
           <TooltipTrigger asChild>
@@ -58,16 +63,22 @@ export function TopBar({
         </div>
       </div>
       <div className="pointer-events-auto">
-        <Segmented value={mode} onChange={onMode} options={MODES.map((m) => ({ id: m.id, label: m.label, title: `${m.long} (${MODES.indexOf(m) + 1})` }))} />
+        <Segmented value={mode} onChange={onMode} options={MODES.map((m) => ({ id: m.id, label: tight && m.id === "location" ? "Where made" : m.label, title: `${m.long} (${MODES.indexOf(m) + 1})` }))} />
       </div>
       <div className="flex justify-end">
         <div className="pointer-events-auto flex shrink-0 items-center gap-2">
           <Tooltip>
             <TooltipTrigger asChild>
-              <Button variant="glass" onClick={onSearch} className="w-44 justify-start pl-3.5 text-muted-foreground hover:text-foreground">
-                <Search />
-                <span className="text-[0.875rem] font-normal">Search</span>
-              </Button>
+              {narrow ? (
+                <Button variant="glass" size="icon" onClick={onSearch} aria-label="Search" className="size-10 text-muted-foreground hover:text-foreground">
+                  <Search className="size-[18px]" />
+                </Button>
+              ) : (
+                <Button variant="glass" onClick={onSearch} className="w-44 justify-start pl-3.5 text-muted-foreground hover:text-foreground">
+                  <Search />
+                  <span className="text-[0.875rem] font-normal">Search</span>
+                </Button>
+              )}
             </TooltipTrigger>
             <TooltipContent>Search <Kbd className="ml-1">⌘K</Kbd></TooltipContent>
           </Tooltip>

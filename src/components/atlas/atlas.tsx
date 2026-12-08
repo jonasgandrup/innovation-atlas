@@ -24,8 +24,10 @@ import { Timeline } from "./timeline";
 import { DetailBody } from "./detail-panel";
 import { PersonBody } from "./person-panel";
 import { PlaceBody, type Back } from "./place-panel";
+import { NearBody, type LocateState } from "./near-panel";
+import { nearby, type LngLat, type Nearby } from "@/lib/nearby";
 import { ListBody } from "./list-panel";
-import { Sheet, detentHeight, type Detent } from "./sheet";
+import { FLOAT_GAP, Sheet, detentHeight, type Detent } from "./sheet";
 import { MobileHome, MapCapsule } from "./mobile-home";
 import { HoverCard } from "./hover-card";
 import { SearchDialog } from "./search-dialog";
@@ -55,8 +57,8 @@ const SIDEBAR_KEY = "innovation-atlas:sidebar";
 const PLAY_WINDOW = 0.06;
 const PLAY_MS = 26000;
 
-/** One card: an innovation, a person or a place. Cards opened from another card can go back to it. */
-type Card = { kind: "inv" | "person" | "place"; id: string };
+/** One card: an innovation, a person, a place or what's near you. Cards opened from another card can go back to it. */
+type Card = { kind: "inv" | "person" | "place" | "near"; id: string };
 /** reset: a fresh start (from the map, search or a tour); push: from another card, which Back returns to; keep: history. */
 type Nav = "reset" | "push" | "keep";
 const sameCard = (a: Card | null | undefined, b: Card | null | undefined) => !!a && !!b && a.kind === b.kind && a.id === b.id;
@@ -97,6 +99,18 @@ function placeFocus(data: AtlasData, place: PlaceInfo): MapFocus {
   return { trips, lit, anchor: { lng: place.lng, lat: place.lat, title: place.name, sub } };
 }
 
+/** Near you on the map: the closest places marked and named, every dot from them lit, the map fitted to you and them. */
+function nearFocus(data: AtlasData, near: Nearby): MapFocus {
+  const here = new Set(near.works);
+  const born = new Set(near.born.map((b) => b.person.name));
+  const lit = new Set<number>();
+  for (const d of data.dots) if (here.has(d.innovation) || (born.has(d.person.name) && d.innovation.attribution !== "culture")) lit.add(d.index);
+  // one marker per place, named with what happened there (no journeys: they would pull the map round the world)
+  const trips = near.places.flatMap(({ p }) => p.works.map((inv) => ({ inv, people: [] })));
+  const fit = [near.here, ...near.places.slice(0, 6).map(({ p }) => ({ lng: p.lng, lat: p.lat }))];
+  return { trips, lit, fit };
+}
+
 /** The side panel on larger screens: one card on the right. It grows out of what opened it (a dot, a search
  * result, a tile) and shrinks back there when it closes; opened from the keyboard, it slides in. */
 function SidePanel({ label, children }: { label: string; children: React.ReactNode }) {
@@ -126,7 +140,14 @@ export function Atlas() {
   const [error, setError] = useState<string | null>(null);
   const [bytes, setBytes] = useState(0);
   const palette = usePalette();
-  const isMobile = useMediaQuery("(max-width: 720px)");
+  // Three layouts, as in Maps: iPhone has one sheet across the bottom; iPad in portrait (or a narrow window) has the
+  // same sheet floating as a card at the left; larger screens have the toolbar, sidebar and a card on the right.
+  const isMobile = useMediaQuery("(max-width: 1023px)");
+  const isPhone = useMediaQuery("(max-width: 720px)");
+  const floating = isMobile && !isPhone;
+  // below this width a card and the sidebar together leave too little map: the sidebar steps aside for the card
+  const roomy = useMediaQuery("(min-width: 1200px)");
+  const finePointer = useMediaQuery("(hover: hover) and (pointer: fine)");
   useEffect(trackTaps, []);
   // offline support for the site (public/sw.js); not in development, nor in the single-page artifact build
   useEffect(() => {
@@ -145,12 +166,16 @@ export function Atlas() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [person, setPerson] = useState<string | null>(null);
   const [place, setPlace] = useState<string | null>(null);
+  // Near you: whether its card is open, the visitor's location once found (kept in memory only), and the search for it
+  const [nearOpen, setNearOpen] = useState(false);
+  const [here, setHere] = useState<LngLat | null>(null);
+  const [locating, setLocating] = useState<LocateState>("idle");
   /** Cards this one was opened from, newest last, for the back button. */
   const [trail, setTrail] = useState<Card[]>([]);
   const [tour, setTour] = useState<{ id: string; stop: number } | null>(null);
   // the tour plays by itself, stop after stop, as in Stories
   const [tourAuto, setTourAuto] = useState(false);
-  const [panel, setPanel] = useState<"detail" | "list" | "person" | "place" | null>(null);
+  const [panel, setPanel] = useState<"detail" | "list" | "person" | "place" | "near" | null>(null);
   const [hover, setHover] = useState<(HoverTarget & { x: number; y: number }) | null>(null);
   // the sidebar choice is remembered (the server render is the loading screen, so reading storage here is safe)
   const [sidebar, setSidebar] = useState(() => {
@@ -182,9 +207,10 @@ export function Atlas() {
   const selected: Innovation | null = (selectedId && data?.byId.get(selectedId)) || null;
   const placeInfo: PlaceInfo | null = (place && data?.places.byId.get(place)) || null;
   const current: Card | null = useMemo(
-    () => (selectedId ? { kind: "inv", id: selectedId } : person ? { kind: "person", id: person } : place ? { kind: "place", id: place } : null),
-    [selectedId, person, place],
+    () => (selectedId ? { kind: "inv", id: selectedId } : person ? { kind: "person", id: person } : place ? { kind: "place", id: place } : nearOpen ? { kind: "near", id: "here" } : null),
+    [selectedId, person, place, nearOpen],
   );
+  const near = useMemo(() => (data && here ? nearby(data.places, here) : null), [data, here]);
 
   // ---- filtering ---------------------------------------------------------------------------
   const awardFamilies = AWARD_FILTERS.find((a) => a.id === award)?.match ?? null;
@@ -257,6 +283,7 @@ export function Atlas() {
         setSelectedId(null);
         setPerson(null);
         setPlace(null);
+        setNearOpen(false);
         setTrail([]);
         setPanel((p) => (p === "list" ? p : null));
         setDetent("peek");
@@ -268,6 +295,7 @@ export function Atlas() {
       setSelectedId(id);
       setPerson(null);
       setPlace(null);
+      setNearOpen(false);
       if (opts.ensureVisible) {
         if (inv.year < range[0] || inv.year > range[1]) setRange([MIN_YEAR, MAX_YEAR]);
         if (!cats.has(inv.category)) setCats(new Set(ALL_CATS));
@@ -292,6 +320,7 @@ export function Atlas() {
       setPerson(name);
       setSelectedId(null);
       setPlace(null);
+      setNearOpen(false);
       setHover(null);
       setPanel("person");
       setDetent((d) => (d === "full" ? d : "half"));
@@ -317,6 +346,7 @@ export function Atlas() {
       setPlace(id);
       setSelectedId(null);
       setPerson(null);
+      setNearOpen(false);
       setHover(null);
       setPanel("place");
       setDetent((d) => (d === "full" ? d : "half"));
@@ -331,10 +361,43 @@ export function Atlas() {
     [data, current, navTrail, inFilter],
   );
 
+  // Near you: asks the browser where the visitor is (it asks them first), once per visit
+  const locate = useCallback(() => {
+    if (!("geolocation" in navigator)) { setLocating("unavailable"); return; }
+    setLocating("locating");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => { setHere({ lat: pos.coords.latitude, lng: pos.coords.longitude }); setLocating("idle"); },
+      (err) => setLocating(err.code === err.PERMISSION_DENIED ? "denied" : "unavailable"),
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 10 * 60 * 1000 },
+    );
+  }, []);
+  const openNear = useCallback(
+    (opts: { nav?: Nav } = {}) => {
+      // already open: the button re-centres the map, as Maps' location button does
+      if (nearOpen && here && data) { mapRef.current?.flyToFocus(nearFocus(data, nearby(data.places, here))); return; }
+      navTrail(opts.nav ?? "reset", current, { kind: "near", id: "here" });
+      setNearOpen(true);
+      setSelectedId(null);
+      setPerson(null);
+      setPlace(null);
+      setHover(null);
+      setPanel("near");
+      setDetent((d) => (d === "full" ? d : "half"));
+      if (!here && locating !== "locating") locate();
+    },
+    [data, current, navTrail, nearOpen, here, locating, locate],
+  );
+  // the location arrives a moment after the card opens: then the map flies to it
+  const nearShown = nearOpen && !!near;
+  useEffect(() => {
+    if (nearShown && data && near) mapRef.current?.flyToFocus(nearFocus(data, near));
+  }, [nearShown, near]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const closeAll = useCallback(() => {
     setSelectedId(null);
     setPerson(null);
     setPlace(null);
+    setNearOpen(false);
     setTrail([]);
     setPanel(null);
     setDetent("peek");
@@ -365,8 +428,9 @@ export function Atlas() {
     if (panel === "place" && place) return data.places.byId.get(place)?.name ?? "";
     if (panel === "person" && person) return person;
     if (panel === "detail" && selectedId) return data.byId.get(selectedId)?.title ?? "";
+    if (panel === "near" && nearOpen) return "Near you";
     return "";
-  }, [data, tourDef, tour, tourStops, panel, place, person, selectedId]);
+  }, [data, tourDef, tour, tourStops, panel, place, person, selectedId, nearOpen]);
   useEffect(() => {
     if (spoken) say(spoken);
   }, [spoken, say]);
@@ -399,13 +463,14 @@ export function Atlas() {
   // Opening a card or a tour stop adds a history entry, so Back returns to the one before, as in any app (the
   // back button on a card is the same Back); filter and time changes replace the current entry.
   const viewState: ViewState = useMemo(
-    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId, person, place, tour: tour?.id ?? null, stop: tour?.stop ?? 0, guide: tour?.id === "shared" ? shared?.code ?? null : null }),
-    [mode, range, cats, groups, award, women, selectedId, person, place, tour, shared],
+    () => ({ mode, range, cats: [...cats], groups: [...groups], award, women, id: selectedId, person, place, tour: tour?.id ?? null, stop: tour?.stop ?? 0, guide: tour?.id === "shared" ? shared?.code ?? null : null, near: nearOpen }),
+    [mode, range, cats, groups, award, women, selectedId, person, place, tour, shared, nearOpen],
   );
   const pageUrl = () => location.href.split("#")[0];
   // share pages (/i/…, /at/…, /tour/…) give links their own preview; the single-file build has none
   const hasPages = () => document.querySelector('meta[name="atlas:pages"]')?.getAttribute("content") === "1";
-  const bare = { id: null, person: null, place: null, tour: null, stop: 0, guide: null };
+  // what a shared link leaves out: whatever is open (and Near you never travels in a link)
+  const bare = { id: null, person: null, place: null, tour: null, stop: 0, guide: null, near: false };
   const shareView = useCallback(() => {
     const h = encodeState({ ...viewState, ...bare });
     return pageUrl() + (h ? "#" + h : "");
@@ -433,12 +498,12 @@ export function Atlas() {
     return pageUrl() + "#" + encodeState({ ...viewState, ...bare, tour: tour.id, stop: 0 });
   }, [viewState, tour, shareView, shared, library, shareGuide]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const openKey = (s: { id?: string | null; person?: string | null; place?: string | null; tour?: string | null; stop?: number }) =>
-    `${s.id ?? ""}|${s.person ?? ""}|${s.place ?? ""}|${s.tour ? `${s.tour}:${s.stop ?? 0}` : ""}`;
+  const openKey = (s: { id?: string | null; person?: string | null; place?: string | null; tour?: string | null; stop?: number; near?: boolean }) =>
+    `${s.id ?? ""}|${s.person ?? ""}|${s.place ?? ""}|${s.tour ? `${s.tour}:${s.stop ?? 0}` : ""}${s.near ? "|near" : ""}`;
   const hydrated = useRef(false);
   const lastOpen = useRef("|||");
-  const latest = useRef({ select, openPerson, openPlace, closeAll, goStop });
-  useEffect(() => { latest.current = { select, openPerson, openPlace, closeAll, goStop }; });
+  const latest = useRef({ select, openPerson, openPlace, openNear, closeAll, goStop });
+  useEffect(() => { latest.current = { select, openPerson, openPlace, openNear, closeAll, goStop }; });
   useEffect(() => {
     if (!data) return;
     const apply = (full: boolean) => {
@@ -462,9 +527,11 @@ export function Atlas() {
       if (s.person && data.byPerson.has(s.person)) card = { kind: "person", id: s.person };
       else if (s.place && data.places.byId.has(s.place)) card = { kind: "place", id: s.place };
       else if (s.id && data.byId.has(s.id)) card = { kind: "inv", id: s.id };
+      else if (s.near) card = { kind: "near", id: "here" };
       const L = latest.current;
       if (card?.kind === "person") L.openPerson(card.id, { nav: "keep" });
       else if (card?.kind === "place") L.openPlace(card.id, { nav: "keep" });
+      else if (card?.kind === "near") L.openNear({ nav: "keep" });
       else if (card) L.select(card.id, { fly: true, ensureVisible: legacy, nav: "keep" });
       else if (t) L.goStop(t, s.stop ?? 0); // a link to a tour opens its stop
       else if (full) L.closeAll();
@@ -487,7 +554,7 @@ export function Atlas() {
       const h = encodeState(viewState);
       const url = h ? "#" + h : location.pathname + location.search;
       try {
-        if (open !== lastOpen.current && (selectedId || person || place || tour)) history.pushState(null, "", url);
+        if (open !== lastOpen.current && (selectedId || person || place || tour || nearOpen)) history.pushState(null, "", url);
         else history.replaceState(null, "", url);
       } catch {}
       lastOpen.current = open;
@@ -495,11 +562,11 @@ export function Atlas() {
     if (open !== lastOpen.current) { write(); return; }
     const t = setTimeout(write, 350);
     return () => clearTimeout(t);
-  }, [viewState, selectedId, person, place, tour]);
+  }, [viewState, selectedId, person, place, tour, nearOpen]);
 
   // the card's back button: the browser's Back, which also restores that card's view
   const titleOf = (c: Card) =>
-    c.kind === "inv" ? data?.byId.get(c.id)?.title ?? "Back" : c.kind === "place" ? data?.places.byId.get(c.id)?.name ?? "Back" : c.id;
+    c.kind === "inv" ? data?.byId.get(c.id)?.title ?? "Back" : c.kind === "place" ? data?.places.byId.get(c.id)?.name ?? "Back" : c.kind === "near" ? "Near you" : c.id;
   const back: Back = trail.length ? { label: titleOf(trail[trail.length - 1]), onBack: () => history.back() } : null;
 
   // step through visible innovations chronologically
@@ -521,6 +588,7 @@ export function Atlas() {
   }, [visibleInnovations, selectedId, select]);
 
   // keyboard shortcuts
+  const sidebarKey = useRef<() => void>(() => {});
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const typing = (e.target as HTMLElement)?.closest?.("input, textarea, [contenteditable]");
@@ -531,9 +599,11 @@ export function Atlas() {
       }
       if (e.ctrlKey && e.metaKey && e.key.toLowerCase() === "s") {
         e.preventDefault();
-        toggleSidebar();
+        sidebarKey.current();
         return;
       }
+      // a control that used the key itself (a segmented control's arrows, a slider's) keeps it
+      if (e.defaultPrevented) return;
       if (typing || searchOpen || aboutOpen || insightsOpen || introOpen || toursOpen || editing) return;
       if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (e.key === "Escape") { if (current) closeAll(); else if (tour) endTour(); else if (panel) setPanel(null); else if (playing) setPlaying(false); }
@@ -548,11 +618,12 @@ export function Atlas() {
       else if (e.key.toLowerCase() === "r" && !e.metaKey && !e.ctrlKey) surprise();
       else if (e.key.toLowerCase() === "i" && !e.metaKey && !e.ctrlKey) setInsightsOpen(true);
       else if (e.key.toLowerCase() === "t" && !e.metaKey && !e.ctrlKey) setToursOpen(true);
+      else if (e.key.toLowerCase() === "l" && !e.metaKey && !e.ctrlKey) openNear();
       else if (e.key === "?") setAboutOpen(true);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [searchOpen, aboutOpen, insightsOpen, introOpen, toursOpen, editing, current, selectedId, tour, tourDef, panel, playing, step, surprise, toggleSidebar, closeAll, endTour, goStop]);
+  }, [searchOpen, aboutOpen, insightsOpen, introOpen, toursOpen, editing, current, selectedId, tour, tourDef, panel, playing, step, surprise, closeAll, endTour, goStop, openNear]);
 
   // ---- play through time ---------------------------------------------------------------------
   const rangeRef = useRef(range);
@@ -582,27 +653,47 @@ export function Atlas() {
   const touring = !!tourDef && tourStops.length > 0;
   const panelOpen = !!panel && !isMobile;
   const [vh, setVh] = useState(800);
+  const [vw, setVw] = useState(1200);
   useEffect(() => {
-    const on = () => setVh(window.innerHeight);
+    const on = () => { setVh(window.innerHeight); setVw(window.innerWidth); };
     on();
     window.addEventListener("resize", on);
     return () => window.removeEventListener("resize", on);
   }, []);
   const sheetPeek = peekH + 20;
-  const showSidebar = sidebar && !touring;
+  const sheetW = floating ? Math.min(420, Math.round(vw * 0.5)) : 0;
+  // shown by hand while a card is open on a narrower screen (it steps aside for the card otherwise)
+  const [sidebarForced, setSidebarForced] = useState(false);
+  const [wasPanelOpen, setWasPanelOpen] = useState(panelOpen);
+  if (panelOpen !== wasPanelOpen) {
+    setWasPanelOpen(panelOpen);
+    if (!panelOpen) setSidebarForced(false);
+  }
+  const sidebarStepsAside = sidebar && !roomy && panelOpen && !sidebarForced;
+  const showSidebar = sidebar && !touring && !sidebarStepsAside;
+  const onSidebarButton = () => {
+    if (sidebarStepsAside) setSidebarForced(true);
+    else { setSidebarForced(false); toggleSidebar(); }
+  };
+  useEffect(() => { sidebarKey.current = onSidebarButton; });
   const insets: Insets = useMemo(
     () =>
-      isMobile
+      floating
+        // iPad: the card floats at the bottom left; once it's pulled up, flights land beside it
+        ? detent === "peek"
+          ? { top: 64, right: 0, bottom: sheetPeek + FLOAT_GAP, left: 0, float: true }
+          : { top: 64, right: 0, bottom: 0, left: sheetW + FLOAT_GAP, float: true }
+        : isMobile
         ? { top: 64, right: 0, bottom: detentHeight(detent === "full" ? "half" : detent, vh, sheetPeek), left: 0 }
         : touring
           // a tour: its card bottom left, the stop's card on the right, the map between them
           ? { top: 84, right: panelOpen ? 436 : 0, bottom: 24, left: 424 }
           : { top: 84, right: panelOpen ? 436 : 0, bottom: 150, left: showSidebar ? 320 : 0 },
-    [isMobile, panelOpen, vh, detent, sheetPeek, showSidebar, touring],
+    [isMobile, floating, sheetW, panelOpen, vh, detent, sheetPeek, showSidebar, touring],
   );
   const focus = useMemo(
-    () => (!data ? null : person ? personFocus(data, person) : placeInfo ? placeFocus(data, placeInfo) : null),
-    [person, placeInfo, data],
+    () => (!data ? null : person ? personFocus(data, person) : placeInfo ? placeFocus(data, placeInfo) : nearOpen && near ? nearFocus(data, near) : null),
+    [person, placeInfo, data, nearOpen, near],
   );
 
   // while playing: a caption names the latest notable work in the window, like a title card in Memories
@@ -671,10 +762,11 @@ export function Atlas() {
   };
   const personProps = !person ? null : { name: person, data, images, isMobile, back, onClose: closeAll, onSelect: cardSelect, onPerson: cardPerson, onPlace: cardPlace, shareUrl: sharePerson };
   const placeProps = !placeInfo ? null : { place: placeInfo, data, images, wiki: placeWiki?.[placeInfo.id] ?? null, isMobile, back, onClose: closeAll, onSelect: cardSelect, onPerson: cardPerson, onPlace: cardPlace, shareUrl: sharePlace };
+  const nearProps = { near, state: locating, data, isMobile, back, onClose: closeAll, onRetry: locate, onSelect: cardSelect, onPerson: cardPerson, onPlace: cardPlace };
   const listProps = { items: visibleInnovations, selectedId, onSelect: (id: string) => select(id, { fly: true }) };
   const captionImage = caption?.wiki ? images?.[caption.wiki] : undefined;
-  const cardOpen = (panel === "detail" && !!selected) || (panel === "person" && !!person) || (panel === "place" && !!placeInfo);
-  const cardLabel = panel === "detail" && selected ? selected.title : panel === "person" && person ? person : panel === "place" && placeInfo ? placeInfo.name : "";
+  const cardOpen = (panel === "detail" && !!selected) || (panel === "person" && !!person) || (panel === "place" && !!placeInfo) || (panel === "near" && nearOpen);
+  const cardLabel = panel === "detail" && selected ? selected.title : panel === "person" && person ? person : panel === "place" && placeInfo ? placeInfo.name : panel === "near" && nearOpen ? "Near you" : "";
   const tourRunning = tourAuto && !!current && !!stopCard && sameCard(current, stopCard) && !searchOpen && !aboutOpen && !insightsOpen;
   const tourProps = touring
     ? {
@@ -774,6 +866,8 @@ export function Atlas() {
           onHover={(t, x, y) => setHover(t ? { ...t, x, y } : null)}
           onSelect={(dot) => (dot ? select(dot.innovation.id, { fly: false }) : person || place ? closeAll() : select(null))}
           hasPlace={(p) => !!data.places.of(p)}
+          me={here}
+          onMe={() => openNear({ nav: current && current.kind !== "near" ? "push" : "reset" })}
           onPlace={(p) => {
             const info = data.places.of(p);
             if (info && info.id !== place) openPlace(info.id, { nav: current ? "push" : "reset" });
@@ -792,9 +886,10 @@ export function Atlas() {
 
         {isMobile ? (
           <>
-            <MapCapsule onInsights={() => setInsightsOpen(true)} onAbout={() => setAboutOpen(true)} journeys={journeys} onJourneys={() => setJourneys((j) => !j)} />
+            <MapCapsule onInsights={() => setInsightsOpen(true)} onAbout={() => setAboutOpen(true)} journeys={journeys} onJourneys={() => setJourneys((j) => !j)} onNear={() => openNear()} nearOn={nearOpen} />
             <Sheet
               key={tourInSheet || cardOpen ? "card" : "home"}
+              width={floating ? sheetW : undefined}
               label={tourInSheet ? `Tour: ${tourDef!.title}` : cardOpen ? cardLabel : "Search, views and timeline"}
               vh={vh}
               peek={sheetPeek}
@@ -815,6 +910,8 @@ export function Atlas() {
                 <PersonBody key={person} {...personProps!} />
               ) : panel === "place" && placeInfo ? (
                 <PlaceBody key={placeInfo.id} {...placeProps!} />
+              ) : panel === "near" && nearOpen ? (
+                <NearBody {...nearProps} />
               ) : (
                 <MobileHome
                   detent={detent}
@@ -849,7 +946,7 @@ export function Atlas() {
               shareUrl={shareView}
               onSurprise={surprise}
               sidebar={showSidebar}
-              onSidebar={toggleSidebar}
+              onSidebar={onSidebarButton}
               filtersActive={filtersActive}
               onTours={() => setToursOpen(true)}
               touring={touring}
@@ -864,6 +961,8 @@ export function Atlas() {
               onReset={() => mapRef.current?.reset()}
               journeys={journeys}
               onJourneys={() => setJourneys((j) => !j)}
+              onNear={() => openNear()}
+              nearOn={nearOpen}
             />
             {!touring && <Timeline {...timelineProps} />}
             <AnimatePresence>{touring && <TourCard key="tour" {...tourProps!} />}</AnimatePresence>
@@ -883,6 +982,11 @@ export function Atlas() {
                   <PlaceBody key={placeInfo.id} {...placeProps!} />
                 </SidePanel>
               )}
+              {panel === "near" && nearOpen && (
+                <SidePanel key="near" label="Near you">
+                  <NearBody {...nearProps} />
+                </SidePanel>
+              )}
               {panel === "list" && (
                 <SidePanel key="list" label="List of innovations">
                   <ListBody {...listProps} onClose={() => setPanel(null)} />
@@ -892,9 +996,9 @@ export function Atlas() {
           </>
         )}
 
-        <Hint hidden={!!current || !!panel || playing || introOpen || touring} isMobile={isMobile} bottom={isMobile ? sheetPeek + 12 : 170} />
+        <Hint hidden={!!current || !!panel || playing || introOpen || touring} isMobile={isMobile} bottom={isMobile ? sheetPeek + 12 + (floating ? FLOAT_GAP : 0) : 170} />
 
-        {hover && !isMobile && <HoverCard dot={hover.dot} group={hover.group} x={hover.x} y={hover.y} mode={mode} />}
+        {hover && (!isMobile || finePointer) && <HoverCard dot={hover.dot} group={hover.group} x={hover.x} y={hover.y} mode={mode} />}
 
         <AnimatePresence>
           {playing && (
@@ -905,7 +1009,7 @@ export function Atlas() {
               exit={{ opacity: 0, y: 8 }}
               className={
                 isMobile
-                  ? "glass-strong pointer-events-none absolute top-[max(12px,env(safe-area-inset-top))] left-3 z-20 w-[calc(100%-80px)] rounded-3xl px-4 py-3"
+                  ? "glass-strong pointer-events-none absolute top-[max(12px,env(safe-area-inset-top))] left-3 z-20 w-[calc(100%-80px)] max-w-[420px] rounded-3xl px-4 py-3"
                   : "glass-strong pointer-events-none absolute bottom-[164px] left-4 z-20 w-[380px] rounded-3xl px-5 py-4"
               }
               aria-live="polite"
@@ -924,7 +1028,7 @@ export function Atlas() {
                   <div className="min-w-0">
                     <div className="text-[0.9375rem] leading-snug font-semibold">
                       {caption.title}
-                      {caption.yearLabel !== fmtYear(range[1]) && <span className="font-normal text-muted-foreground tabular"> · {caption.yearLabel}</span>}
+                      {caption.yearLabel !== fmtYear(range[1]) && <span className="font-normal whitespace-nowrap text-muted-foreground tabular"> · {caption.yearLabel}</span>}
                     </div>
                     <div className="truncate text-[0.8125rem] text-muted-foreground">{caption.people.map((p) => p.name).join(", ")}</div>
                   </div>
@@ -976,6 +1080,7 @@ export function Atlas() {
           hasWomen={womenCount > 0}
           visibleAll={visibleAll}
           onSelect={(id) => { setInsightsOpen(false); select(id, { fly: true, ensureVisible: true }); }}
+          onPerson={(name) => { setInsightsOpen(false); openPerson(name); }}
         />
         <IntroDialog
           open={introOpen}

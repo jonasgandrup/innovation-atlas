@@ -7,6 +7,8 @@ export type Detent = "peek" | "half" | "full";
 
 const SPRING = { type: "spring", stiffness: 420, damping: 42 } as const;
 const TOP_GAP = 56; // the map stays visible above a full-height sheet
+/** On iPad the sheet floats as a card, this far from the left and bottom edges, as in Maps. */
+export const FLOAT_GAP = 12;
 
 /** How much of the screen the sheet covers at each height. */
 export function detentHeight(d: Detent, vh: number, peek: number) {
@@ -19,9 +21,10 @@ export function detentHeight(d: Detent, vh: number, peek: number) {
  * The iPhone sheet, as in Maps: one card at the bottom, at three heights. Drag the grabber, or swipe anywhere
  * on it, to move between heights; at full height its content scrolls, and pulling down from the top shrinks
  * it again. Swiping down past the lowest height dismisses it when `onDismiss` is given.
+ * With `width` (iPad, or a narrow window) it floats as a card at the bottom left instead of spanning the screen.
  */
 export function Sheet({
-  detent, detents, onDetent, onDismiss, vh, peek, children, label, className,
+  detent, detents, onDetent, onDismiss, vh, peek, children, label, className, width,
 }: {
   detent: Detent;
   detents: Detent[];
@@ -32,9 +35,12 @@ export function Sheet({
   children: ReactNode;
   label: string;
   className?: string;
+  /** Floating card width on larger screens; full width when left out. */
+  width?: number;
 }) {
-  const H = vh - TOP_GAP;
-  const yOf = (d: Detent) => H - detentHeight(d, vh, peek);
+  const gap = width ? FLOAT_GAP : 0;
+  const H = vh - TOP_GAP - gap;
+  const yOf = (d: Detent) => Math.max(0, H - detentHeight(d, vh, peek));
   const y = useMotionValue(yOf(detent));
   const scroller = useRef<HTMLDivElement>(null);
   const first = useRef(true);
@@ -145,8 +151,12 @@ export function Sheet({
   return (
     <motion.section
       aria-label={label}
-      className={cn("sheet absolute inset-x-0 bottom-0 z-30 flex flex-col overflow-hidden rounded-t-[28px] select-none", className)}
-      style={{ height: H, y }}
+      className={cn(
+        "absolute z-30 flex flex-col overflow-hidden select-none",
+        width ? "sheet-float rounded-[26px]" : "sheet inset-x-0 bottom-0 rounded-t-[28px]",
+        className,
+      )}
+      style={width ? { height: H, y, width, left: gap, bottom: gap } : { height: H, y }}
       onPointerDown={onPointerDown}
       onClickCapture={(e) => { if (suppressClick.current) { e.stopPropagation(); e.preventDefault(); } }}
     >
@@ -164,7 +174,7 @@ export function Sheet({
       </div>
       <div
         ref={scroller}
-        className={cn("thin-scroll min-h-0 flex-1 overscroll-contain pb-[max(16px,env(safe-area-inset-bottom))]", detent === "full" ? "overflow-y-auto" : "touch-pan-x overflow-hidden")}
+        className={cn("thin-scroll min-h-0 flex-1 overscroll-contain", width ? "pb-4" : "pb-[max(16px,env(safe-area-inset-bottom))]", detent === "full" ? "overflow-y-auto" : "touch-pan-x overflow-hidden")}
       >
         {children}
       </div>

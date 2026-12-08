@@ -4,7 +4,7 @@ import { Pause, Play } from "lucide-react";
 import type { Dot } from "@/lib/types";
 import { ERAS, GROUPS } from "@/lib/taxonomy";
 import { AXIS_TICKS, MAX_YEAR, MIN_YEAR, tToYear, yearToT } from "@/lib/timescale";
-import { cn, fmtInt, fmtYearShort as yearShort } from "@/lib/utils";
+import { cn, fmtInt, fmtYear, fmtYearShort as yearShort } from "@/lib/utils";
 import { Slider } from "@/components/ui/slider";
 import { Button } from "@/components/ui/button";
 import type { Stats } from "./atlas";
@@ -15,7 +15,8 @@ const BINS = 110;
 export function EraChips({ range, onRange, inSheet = false }: { range: [number, number]; onRange: (r: [number, number]) => void; inSheet?: boolean }) {
   const activeEra = ERAS.find((e) => e.from === range[0] && e.to === range[1])?.id ?? (range[0] === MIN_YEAR && range[1] === MAX_YEAR ? "all" : null);
   return (
-    <div className={cn("-my-1 flex min-w-0 flex-1 gap-1 overflow-x-auto py-1 scrollbar-none", inSheet && "-mx-4 gap-1.5 px-4")}>
+    // when the row is narrower than its chips it scrolls, and its far edge fades instead of cutting a chip in half
+    <div className={cn("-my-1 flex min-w-0 flex-1 gap-1 overflow-x-auto py-1 scrollbar-none", inSheet ? "-mx-4 gap-1.5 px-4" : "pr-6 [mask-image:linear-gradient(to_right,#000_calc(100%-24px),transparent)]")}>
       {ERAS.map((e) => (
         <button
           key={e.id}
@@ -207,6 +208,7 @@ export function Timeline({
           value={[Math.round(t0 * 1000), Math.round(t1 * 1000)]}
           onValueChange={(v) => onRange([tToYear(v[0] / 1000), tToYear(v[1] / 1000)])}
           thumbLabels={["Start year", "End year"]}
+          valueText={(v) => fmtYear(tToYear(v / 1000))}
         />
         <div ref={axisRef} className={cn("relative mt-1.5 h-4 text-[0.6875rem] text-muted-foreground tabular", inSheet && "hidden")}>
           {ticks.map((t) => (

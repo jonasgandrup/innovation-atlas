@@ -20,7 +20,13 @@ export type MapPalette = {
   groups: Record<GroupId, string>;
 };
 
-export type Insets = { top: number; right: number; bottom: number; left: number };
+/**
+ * Space the panels take from each side. `float`: the left panel floats over the map (the iPad sheet), so the
+ * world isn't refitted beside it; it only keeps flights and callouts clear of it.
+ */
+export type Insets = { top: number; right: number; bottom: number; left: number; float?: boolean };
+/** How far from the left the whole world is fitted. */
+const fitLeftOf = (i: Insets) => (i.float ? 0 : i.left);
 
 export type MapHandle = {
   zoomBy: (factor: number) => void;
@@ -45,6 +51,8 @@ export type MapFocus = {
   trips: { inv: Innovation; people: Person[] }[];
   lit: Set<number>;
   anchor?: { lng: number; lat: number; title: string; sub: string };
+  /** Fit these instead of every place in the trips (near you: you and the closest places, not where everyone came from). */
+  fit?: { lng: number; lat: number }[];
 };
 
 /** What the pointer is over: one person's dot, or a grouped circle of several. */
@@ -70,6 +78,10 @@ type Props = {
   /** Whether a callout's place has a page, and opening it. */
   hasPlace: (p: PlaceRef) => boolean;
   onPlace: (p: PlaceRef) => void;
+  /** The visitor's location, once they've asked for what happened near them: the blue dot, as in Maps. */
+  me?: { lng: number; lat: number } | null;
+  /** Tapping the blue dot. */
+  onMe?: () => void;
 };
 
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
@@ -77,6 +89,8 @@ const TAU = Math.PI * 2;
 const MAX_ZOOM = 16;
 const FONT = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, 'Segoe UI', Roboto, sans-serif";
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+/** The location blue, as in Maps (it reads on both the light and the dark map). */
+const ME_BLUE = "#0a84ff";
 
 type Bead = { x: number; y: number; n: number; g: number[]; ids: number[] };
 
@@ -228,12 +242,12 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     kick.current();
   }, [props.selected, props.focus]);
 
-  useEffect(() => { kick.current(); }, [props.emphasis, props.palette, props.journeys]);
+  useEffect(() => { kick.current(); }, [props.emphasis, props.palette, props.journeys, props.me]);
   // the sidebar opening or closing refits the world beside it
   const refit = useRef<() => void>(() => {});
   useEffect(() => {
     const e = engRef.current!;
-    if (e.fitLeft >= 0 && e.fitLeft !== props.insets.left) refit.current();
+    if (e.fitLeft >= 0 && e.fitLeft !== fitLeftOf(props.insets)) refit.current();
     else kick.current();
   }, [props.insets]);
 
@@ -258,7 +272,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       canvas.style.width = `${e.W}px`;
       canvas.style.height = `${e.H}px`;
       e.fitTo = null;
-      e.fitLeft = insets.left;
+      e.fitLeft = fitLeftOf(insets);
       applyFit(computeFit());
       kick.current();
     };
@@ -267,12 +281,13 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     const computeFit = (): [number, number, number] => {
       const { geo, insets } = propsRef.current;
       const availH = Math.max(120, e.H - insets.top - insets.bottom);
+      const left = fitLeftOf(insets);
       let s0: number, ox: number;
-      if (insets.left > 0) {
+      if (left > 0) {
         // beside the sidebar: fit whole, so nothing hides under it
-        const availW = Math.max(200, e.W - insets.left - 32);
+        const availW = Math.max(200, e.W - left - 32);
         s0 = Math.min(availW / geo.width, availH / geo.height);
-        ox = insets.left + 16 + (availW - geo.width * s0) / 2;
+        ox = left + 16 + (availW - geo.width * s0) / 2;
       } else {
         s0 = Math.max(e.W / geo.width, Math.min((e.H * 0.5) / geo.height, availH / geo.height));
         if (geo.height * s0 > availH && e.W / geo.width < s0) s0 = Math.max(e.W / geo.width, availH / geo.height);
@@ -296,7 +311,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       e.fitFrom = [e.s0, e.ox, e.oy];
       e.fitTo = computeFit();
       e.fitT0 = performance.now();
-      e.fitLeft = propsRef.current.insets.left;
+      e.fitLeft = fitLeftOf(propsRef.current.insets);
       kick.current();
     };
 
@@ -521,7 +536,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
 
     const render = (now: number) => {
       e.raf = 0;
-      const { dots, visible, emphasis, selected, focus, palette: pal, journeys, pulse } = propsRef.current;
+      const { dots, visible, emphasis, selected, focus, palette: pal, journeys, pulse, me } = propsRef.current;
       const project = propsRef.current.project;
       const dt = e.last ? Math.min(64, now - e.last) : 16;
       e.last = now;
@@ -841,6 +856,31 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
         }
       }
 
+      // you are here: a blue dot in a white ring with a soft halo, on top of everything as in Maps
+      if (me) {
+        const [mx0, my0] = project(me.lng, me.lat);
+        const mx = toScreenX(mx0), my = toScreenY(my0);
+        ctx.fillStyle = ME_BLUE;
+        ctx.globalAlpha = 0.18;
+        ctx.beginPath();
+        ctx.arc(mx, my, 17, 0, TAU);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.35)";
+        ctx.shadowBlur = 6;
+        ctx.shadowOffsetY = 1;
+        ctx.fillStyle = "#ffffff";
+        ctx.beginPath();
+        ctx.arc(mx, my, 8.5, 0, TAU);
+        ctx.fill();
+        ctx.restore();
+        ctx.fillStyle = ME_BLUE;
+        ctx.beginPath();
+        ctx.arc(mx, my, 6, 0, TAU);
+        ctx.fill();
+      }
+
       // hover ring
       if (e.beadMix < 0.5 && e.hover >= 0 && e.alpha[e.hover] > 0.5) {
         const x = e.sx[e.hover], y = e.sy[e.hover];
@@ -914,7 +954,7 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       const onLabel = !ev.buttons && !!pickLabel(x, y);
       const bi = ev.buttons || onLabel ? -1 : pickBead(x, y);
       const i = ev.buttons || onLabel || bi >= 0 || e.beadMix >= 0.5 ? -1 : pick(x, y);
-      canvas.style.cursor = onLabel || i >= 0 || bi >= 0 ? "pointer" : "grab";
+      canvas.style.cursor = onLabel || i >= 0 || bi >= 0 || (!ev.buttons && onMe(x, y)) ? "pointer" : "grab";
       if (i !== e.hover || bi !== e.hoverBead) {
         e.hover = i;
         e.hoverBead = bi;
@@ -931,9 +971,16 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
       kick.current();
       propsRef.current.onHover(null, 0, 0);
     };
+    const onMe = (x: number, y: number) => {
+      const { me, project } = propsRef.current;
+      if (!me) return false;
+      const [mx, my] = project(me.lng, me.lat);
+      return Math.hypot(toScreenX(mx) - x, toScreenY(my) - y) < 14;
+    };
     const onClick = (ev: MouseEvent) => {
       const rect = canvas.getBoundingClientRect();
       const x = ev.clientX - rect.left, y = ev.clientY - rect.top;
+      if (onMe(x, y)) { propsRef.current.onMe?.(); return; }
       const label = pickLabel(x, y);
       if (label) { propsRef.current.onPlace(label.refs[0]); return; }
       const bi = pickBead(x, y);
@@ -1034,6 +1081,10 @@ export const MapCanvas = forwardRef<MapHandle, Props>(function MapCanvas(props, 
     },
     flyToFocus(focus) {
       const { project } = propsRef.current;
+      if (focus.fit?.length) {
+        flyToPoints(focus.fit.map((p) => project(p.lng, p.lat)));
+        return;
+      }
       const pts: [number, number][] = focus.anchor ? [project(focus.anchor.lng, focus.anchor.lat)] : [];
       for (const { inv, people } of focus.trips) {
         pts.push(project(inv.location.lng, inv.location.lat));

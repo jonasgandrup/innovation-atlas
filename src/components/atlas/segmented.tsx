@@ -13,8 +13,18 @@ export function Segmented<T extends string>({
   size?: "sm" | "md";
 }) {
   const id = useId();
+  // a radio group is one stop for Tab; the arrow keys move the choice, as in a native segmented control
+  const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const dir = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+    if (!dir) return;
+    e.preventDefault();
+    const i = options.findIndex((o) => o.id === value);
+    const next = options[(i + dir + options.length) % options.length];
+    onChange(next.id);
+    (e.currentTarget.querySelector(`[data-seg="${next.id}"]`) as HTMLElement | null)?.focus();
+  };
   return (
-    <div role="radiogroup" className={cn("glass relative flex items-center rounded-full p-1", size === "md" && "w-max", className)}>
+    <div role="radiogroup" onKeyDown={onKeyDown} className={cn("glass relative flex items-center rounded-full p-1", size === "md" && "w-max", className)}>
       {options.map((o) => {
         const active = o.id === value;
         return (
@@ -22,6 +32,8 @@ export function Segmented<T extends string>({
             key={o.id}
             role="radio"
             aria-checked={active}
+            tabIndex={active ? 0 : -1}
+            data-seg={o.id}
             title={o.title}
             onClick={() => onChange(o.id)}
             className={cn(

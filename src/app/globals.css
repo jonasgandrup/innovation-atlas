@@ -183,6 +183,12 @@ body {
   background: var(--sheet);
   box-shadow: 0 -1px 0 var(--glass-border), 0 -8px 40px rgba(0, 0, 0, 0.18);
 }
+/* the iPad sheet: the same surface, floating as a card over the map */
+@utility sheet-float {
+  background: var(--sheet);
+  border: 0.5px solid var(--glass-border);
+  box-shadow: 0 10px 44px rgba(0, 0, 0, 0.22), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
 @utility tabular { font-variant-numeric: tabular-nums; }
 @utility scrollbar-none {
   scrollbar-width: none;
@@ -193,7 +199,14 @@ body {
   scrollbar-color: var(--fill-strong) transparent;
 }
 
-:focus-visible { outline: none; }
+/* Keyboard focus is always visible, as with Full Keyboard Access: anything without a ring of its own gets this one.
+   It sits in the base layer so a component's own outline-none and focus ring (utilities) still win. */
+@layer base {
+  :where(a, button, [role="button"], [role="radio"], [role="tab"], [role="switch"], [role="menuitemcheckbox"], [role="menuitemradio"], summary, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }

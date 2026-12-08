@@ -37,7 +37,7 @@ export function Hint({ hidden, isMobile, bottom }: { hidden: boolean; isMobile: 
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 8 }}
           transition={{ type: "spring", stiffness: 300, damping: 30 }}
-          className="glass-strong absolute left-1/2 z-20 flex max-w-[calc(100%-24px)] -translate-x-1/2 items-center gap-3 rounded-full py-2 pr-2 pl-4 text-[0.8125rem] shadow-lg"
+          className="glass-strong absolute inset-x-0 z-20 mx-auto flex w-fit max-w-[min(560px,calc(100%-24px))] items-center gap-3 rounded-[22px] py-2 pr-2 pl-4 text-[0.8125rem] leading-snug shadow-lg [text-wrap:pretty]"
           style={{ bottom }}
           role="status"
         >

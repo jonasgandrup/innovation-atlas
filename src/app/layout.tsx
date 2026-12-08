@@ -52,7 +52,8 @@ const DYNAMIC_TYPE = `(function(){try{var n=navigator;if(!/iP(hone|ad|od)/.test(
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    // the Dynamic Type script sets the root font size before React hydrates: the DOM wins
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: DYNAMIC_TYPE }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />

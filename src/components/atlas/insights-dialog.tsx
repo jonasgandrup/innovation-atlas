@@ -24,7 +24,9 @@ function StackedBar({ counts, scale, label, onTip }: { counts: Counts; scale: nu
             className="h-full min-w-[2px] transition-opacity hover:opacity-80"
             style={{ flex: c, background: `var(--g-${GROUPS[g].id})` }}
             onPointerMove={(e) => onTip({ x: e.clientX, y: e.clientY, title: GROUPS[g].label, body: `${label}: ${pct(c, total)}% · ${fmtInt(c)} of ${fmtInt(total)} people` })}
-            onPointerLeave={() => onTip(null)}
+            // a tap shows the numbers too, where there is no pointer to hover with
+            onPointerDown={(e) => onTip({ x: e.clientX, y: e.clientY, title: GROUPS[g].label, body: `${label}: ${pct(c, total)}% · ${fmtInt(c)} of ${fmtInt(total)} people` })}
+            onPointerLeave={(e) => { if (e.pointerType === "mouse") onTip(null); }}
           />
         ) : null,
       )}
@@ -43,7 +45,7 @@ function Section({ title, note, children }: { title: string; note?: string; chil
 }
 
 export function InsightsDialog({
-  open, onOpenChange, dots, visible, visibleAll, filtersActive, hasWomen, onSelect,
+  open, onOpenChange, dots, visible, visibleAll, filtersActive, hasWomen, onSelect, onPerson,
 }: {
   open: boolean;
   onOpenChange: (o: boolean) => void;
@@ -54,6 +56,8 @@ export function InsightsDialog({
   filtersActive: boolean;
   hasWomen: boolean;
   onSelect: (id: string) => void;
+  /** Open a person's page. */
+  onPerson: (name: string) => void;
 }) {
   const [tip, setTip] = useState<Tip>(null);
 
@@ -117,7 +121,8 @@ export function InsightsDialog({
 
   return (
     <Dialog open={open} onOpenChange={(o) => { onOpenChange(o); if (!o) setTip(null); }}>
-      <DialogContent className="thin-scroll max-h-[90vh] max-w-4xl overflow-y-auto p-6 sm:p-8">
+      {/* a tapped segment's numbers stay until the next tap or a scroll */}
+      <DialogContent className="thin-scroll max-h-[90vh] max-w-4xl overflow-y-auto p-6 sm:p-8" onPointerDownCapture={() => setTip(null)} onScroll={() => setTip(null)}>
         <DialogTitle className="pr-10 font-display text-[1.75rem] leading-tight tracking-[-0.025em]">Insights</DialogTitle>
         <DialogDescription className="mt-1 text-[0.9375rem]">
           {filtersActive ? "For the innovations in the current view. Change the filters or time range to compare." : "Across the whole atlas. Filter by time, field, heritage or prize to compare."}
@@ -135,7 +140,7 @@ export function InsightsDialog({
                 { v: `${pct(s.away, s.people)}%`, l: "did the work outside their heritage country" },
                 { v: `${pct(s.bornAway, s.withBirth)}%`, l: "were born outside their heritage country" },
               ].map((t) => (
-                <div key={t.l} className="px-4 first:pl-0 sm:border-l sm:border-[var(--hairline)] sm:first:border-l-0">
+                <div key={t.l} className="px-4 odd:pl-0 sm:odd:pl-4 sm:first:pl-0 sm:border-l sm:border-[var(--hairline)] sm:first:border-l-0">
                   <div className="font-display text-[1.75rem] leading-none font-semibold tracking-tight tabular">{t.v}</div>
                   <div className="mt-1.5 text-[0.8125rem] leading-snug text-muted-foreground">{t.l}</div>
                 </div>
@@ -151,7 +156,7 @@ export function InsightsDialog({
               ))}
             </ul>
 
-            <Section title="Who was credited, era by era" note="Share of credited people by heritage. Hover a segment for the numbers.">
+            <Section title="Who was credited, era by era" note="Share of credited people by heritage. Point at or tap a segment for the numbers.">
               <div className="space-y-3">
                 {s.eras.map((e) => (
                   <div key={e.id} className="grid grid-cols-[92px_1fr_64px] items-center gap-3 sm:grid-cols-[110px_1fr_72px]">
@@ -258,14 +263,14 @@ export function InsightsDialog({
                   </div>
                 </Section>
               )}
-              <Section title="Most credited people" note="People credited with more than one innovation in view.">
+              <Section title="Most credited people" note="People credited with more than one innovation in view. Select one to open their page.">
                 {s.prolific.length === 0 ? (
                   <p className="text-[0.8125rem] text-muted-foreground">No one appears more than once in this view.</p>
                 ) : (
                   <ol className="-mx-2">
                     {s.prolific.map(({ d, ids }) => (
                       <li key={d.person.name}>
-                        <button onClick={() => onSelect(d.innovation.id)} className="flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left hover:bg-[var(--fill-strong)]">
+                        <button onClick={() => onPerson(d.person.name)} className="flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left hover:bg-[var(--fill-strong)]">
                           <span className="size-2.5 shrink-0 rounded-full" style={{ background: `var(--g-${d.group})` }} />
                           <span className="min-w-0 flex-1">
                             <span className="block truncate text-[0.8125rem] font-medium">{d.person.name}</span>

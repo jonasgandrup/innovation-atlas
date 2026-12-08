@@ -102,6 +102,7 @@ export function SearchDialog({
       {/* a card under the toolbar on larger screens; on iPhone the whole screen, as search is in iOS */}
       <DialogContent
         showClose={false}
+        sheet={false}
         className="top-[12vh] max-w-xl translate-y-0 overflow-hidden p-0 max-sm:inset-0 max-sm:top-0 max-sm:left-0 max-sm:flex max-sm:h-dvh max-sm:w-full max-sm:max-w-none max-sm:translate-x-0 max-sm:flex-col max-sm:rounded-none max-sm:border-0 max-sm:bg-[var(--sheet)] max-sm:shadow-none max-sm:backdrop-blur-none max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=open]:slide-in-from-bottom-4"
       >
         <DialogTitle className="sr-only">Search innovations, people and places</DialogTitle>
@@ -113,7 +114,7 @@ export function SearchDialog({
             placeholder="Search the atlas"
             autoFocus
             cancel={
-              <DialogPrimitive.Close className="hidden shrink-0 text-[1.0625rem] text-[var(--accent)] outline-none max-sm:block">Cancel</DialogPrimitive.Close>
+              <DialogPrimitive.Close className="hidden shrink-0 text-[1.0625rem] rounded-md text-[var(--accent)] outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 max-sm:block">Cancel</DialogPrimitive.Close>
             }
           />
           <CommandList>

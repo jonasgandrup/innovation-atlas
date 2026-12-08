@@ -144,14 +144,15 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
       animate={{ x: 0, opacity: 1 }}
       exit={{ x: -24, opacity: 0 }}
       transition={{ type: "spring", stiffness: 420, damping: 38 }}
-      className="glass absolute top-[88px] left-4 z-10 w-[292px] rounded-3xl p-2 pt-3"
+      // on a short screen it stops above the timeline and its list scrolls
+      className="glass absolute top-[88px] left-4 z-10 flex max-h-[max(220px,calc(100dvh-260px))] w-[292px] flex-col rounded-3xl p-2 pt-3"
       aria-label="Heritage legend and filters"
     >
-      <div className="flex items-baseline justify-between px-3 pb-1.5">
+      <div className="flex shrink-0 items-baseline justify-between px-3 pb-1.5">
         <h2 className="text-[0.8125rem] font-semibold">Heritage</h2>
         <span className="text-[0.75rem] text-muted-foreground">people</span>
       </div>
-      <ul onMouseLeave={() => onEmphasis(null)}>
+      <ul onMouseLeave={() => onEmphasis(null)} className="thin-scroll -mx-1 min-h-0 overflow-y-auto px-1 pb-4 [mask-image:linear-gradient(to_bottom,#000_calc(100%-16px),transparent)]">
         {GROUPS.map((g) => {
           const on = p.groups.has(g.id);
           const n = p.stats.perGroup[g.id];
@@ -184,9 +185,9 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
           );
         })}
       </ul>
-      <div className="mt-1.5 space-y-1.5 border-t border-[var(--hairline)] px-1 pt-2">
+      <div className="-mt-2.5 shrink-0 space-y-1.5 border-t border-[var(--hairline)] px-1 pt-2">
         <FieldsFilter cats={p.cats} onCats={p.onCats} />
-        <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center gap-1.5">
           <AwardsFilter award={p.award} onAward={p.onAward} counts={p.awardCounts} />
           <WomenToggle women={p.women} onWomen={p.onWomen} count={p.womenCount} />
           {p.filtersActive && (
@@ -196,7 +197,7 @@ export function LegendPanel({ onEmphasis, ...p }: Common & { emphasis: GroupId |
           )}
         </div>
       </div>
-      <MadeBy className="mt-2 border-t border-[var(--hairline)] px-2 pt-2.5 pb-0.5 text-[0.75rem]" />
+      <MadeBy className="mt-2 shrink-0 border-t border-[var(--hairline)] px-2 pt-2.5 pb-0.5 text-[0.75rem]" />
     </motion.aside>
   );
 }
