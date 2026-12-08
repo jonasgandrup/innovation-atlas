@@ -209,6 +209,7 @@ export function Timeline({
           onValueChange={(v) => onRange([tToYear(v[0] / 1000), tToYear(v[1] / 1000)])}
           thumbLabels={["Start year", "End year"]}
           valueText={(v) => fmtYear(tToYear(v / 1000))}
+          bubble={(v) => yearShort(tToYear(v / 1000))}
         />
         <div ref={axisRef} className={cn("relative mt-1.5 h-4 text-[0.6875rem] text-muted-foreground tabular", inSheet && "hidden")}>
           {ticks.map((t) => (
