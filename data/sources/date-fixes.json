@@ -1,0 +1,13 @@
+[
+  { "id": "bleriot-channel-crossing", "date": "1909-07-25", "reason": "The record is the Channel crossing; Wikidata's date is the Blériot XI's first flight (23 January 1909)." },
+  { "id": "luna-2-lunar-impact", "date": "1959-09-13", "reason": "Reached the Moon on 13 September 1959 (UTC); 12 September is the launch." },
+  { "id": "luna-3-far-side-photographs", "date": "1959-10-07", "reason": "The far-side photographs were taken on 7 October 1959; 4 October is the launch." },
+  { "id": "luna-9-lunar-soft-landing", "date": "1966-02-03", "reason": "Landed on 3 February 1966; 31 January is the launch." },
+  { "id": "luna-16-robotic-sample-return", "date": "1970-09-24", "reason": "The sample capsule came back to Earth on 24 September 1970; 12 September is the launch." },
+  { "id": "venera-7-venus-landing", "date": "1970-12-15", "reason": "Landed on Venus on 15 December 1970; 17 August is the launch." },
+  { "id": "chandrayaan-1-lunar-water", "date": "2009-09-24", "reason": "Water on the Moon was announced on 24 September 2009; 28 August is when the probe fell silent." },
+  { "id": "explorer-1-van-allen-belts", "date": "1958-01-31", "reason": "Launched on the evening of 31 January 1958 local time, as the record says (1 February in UTC)." },
+  { "id": "halley-comet-return-prediction", "date": null, "reason": "25 December 1758 is when the comet was sighted again, not when its return was predicted." },
+  { "id": "colossus-computer", "date": null, "reason": "1 June 1944 is the Mark 2; the first Colossus worked months earlier." },
+  { "id": "montgolfier-hot-air-balloon", "date": null, "reason": "The record covers both the June 1783 public flight and the November crewed flight." }
+]

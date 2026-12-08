@@ -2,7 +2,10 @@
 // - data/sources/dates.json { id: "YYYY-MM-DD" }: the day an innovation happened, when Wikidata records it to the
 //   day (first flight, launch, publication, opening…), in the Gregorian calendar and in the record's own year;
 //   else when the lead of its Wikipedia article gives exactly one full date in that year.
+//   A Wikidata day is kept only when the record's own Wikipedia article (text or infobox) gives the same day.
 //   Items about a person are skipped: a person's article stands in for many records and its dates are theirs.
+//   data/sources/date-fixes.json then sets or removes dates by hand, each with its reason: mostly records whose
+//   article is about a craft or object while the record is one event in its life (a landing, not the launch).
 // - data/corrections/wikidata-born.json: birth and death years for credited people the atlas had without one
 //   (from 1400 on: earlier ones are mostly estimates).
 // Run after `npm run data`, then run `npm run data` again; safe to re-run.
@@ -100,6 +103,53 @@ for (const r of data) {
 const WIKI = "https://en.wikipedia.org/w/api.php";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DATE_RE = new RegExp(`\\b(?:(\\d{1,2}) (${MONTHS.join("|")}),? (\\d{4})|(${MONTHS.join("|")}) (\\d{1,2}),? (\\d{4}))\\b`, "g");
+// Corroborate each Wikidata day against the article's wikitext: prose ("17 December 1903", "December 17, 1903")
+// or an infobox template ("{{Start date|1903|12|17}}", "1903-12-17").
+async function wikitext(titles) {
+  const out = new Map();
+  for (const part of chunk(titles, 10)) {
+    let cont = {};
+    for (let page = 0; page < 10; page++) {
+      const url = `${WIKI}?${new URLSearchParams({ action: "query", prop: "revisions", rvprop: "content", rvslots: "main", titles: part.join("|"), format: "json", formatversion: "2", ...cont })}`;
+      let j = null;
+      for (let attempt = 0; attempt < 6 && !j; attempt++) {
+        const res = await fetch(url, { headers: { "User-Agent": UA, "Api-User-Agent": UA } });
+        if (res.ok) j = await res.json();
+        else await sleep(2000 * 2 ** attempt);
+      }
+      if (!j) throw new Error(`gave up on wikitext: ${part.join(", ")}`);
+      for (const pg of j.query?.pages ?? []) {
+        const c = pg.revisions?.[0]?.slots?.main?.content;
+        if (c) out.set(pg.title, c);
+      }
+      if (!j.continue) break;
+      cont = j.continue;
+    }
+    await sleep(250);
+  }
+  return out;
+}
+function mentions(text, iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const mon = MONTHS[m - 1];
+  const pad = (n) => String(n).padStart(2, "0");
+  return new RegExp(
+    [`\\b${d}(?:st|nd|rd|th)? ${mon},? ${y}\\b`, `\\b${mon} ${d}(?:st|nd|rd|th)?,? ${y}\\b`, `\\b${y}-${pad(m)}-${pad(d)}\\b`, `\\|\\s*${y}\\s*\\|\\s*0?${m}\\s*\\|\\s*0?${d}\\s*[|}]`].join("|"),
+  ).test(text);
+}
+const fromWikidata = Object.keys(dates);
+const texts = await wikitext([...new Set(fromWikidata.map((id) => data.find((r) => r.id === id).wiki))]);
+let uncorroborated = 0;
+for (const id of fromWikidata) {
+  const r = data.find((x) => x.id === id);
+  const text = texts.get(r.wiki);
+  if (text && mentions(text, dates[id])) continue;
+  console.log(`  dropped ${id} ${dates[id]}: not in "${r.wiki}"`);
+  delete dates[id];
+  uncorroborated++;
+}
+byProp["dropped, not in the article"] = uncorroborated;
+
 const leadFor = [...new Set(data.filter((r) => r.wiki && !dates[r.id] && r.year >= 1583 && r.yearLabel === String(r.year)).map((r) => r.wiki))]
   .filter((t) => { const c = items.get(t); return c && !isHuman(c); });
 const leads = new Map();
@@ -127,6 +177,14 @@ for (const r of data) {
   fromLead++;
 }
 byProp["Wikipedia lead"] = fromLead;
+
+const FIXES = path.resolve("data/sources/date-fixes.json");
+const ids = new Set(data.map((r) => r.id));
+for (const f of fs.existsSync(FIXES) ? JSON.parse(fs.readFileSync(FIXES, "utf8")) : []) {
+  if (!ids.has(f.id)) { console.log(`  date fix for unknown record ${f.id}`); continue; }
+  if (f.date) dates[f.id] = f.date;
+  else delete dates[f.id];
+}
 
 const born = [];
 for (const { id, p } of missing) {

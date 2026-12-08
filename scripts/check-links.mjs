@@ -2,8 +2,10 @@
 // Reads drafts from data/links/built-on-*.json (and the current built-on.json, so a re-run re-checks it).
 // A link is kept when:
 // - both records exist, they aren't the same record, and the earlier one is no later than the one built on it;
-// - Wikipedia backs it: one record's article links to the other's (redirects resolved). Records that share an
-//   article (often their inventor's) or have none can't be checked this way and are dropped.
+// - Wikipedia backs it: one record's article links to the other's (redirects resolved). Where that can't settle it
+//   (a record has no article of its own, or both share one), the articles of the people credited stand in for the
+//   record: the link holds if an article on one side links to one on the other. Articles both sides share don't
+//   count. Links with nothing left to check on a side are dropped.
 // Drafts are removed once merged. Run after `npm run data`, then run `npm run data` again; safe to re-run.
 import fs from "node:fs";
 import os from "node:os";
@@ -44,6 +46,7 @@ async function linksOf(title) {
     await sleep(80);
   }
   cache[title] = [...out];
+  await sleep(200);
   return out;
 }
 
@@ -54,6 +57,7 @@ const seen = new Set();
 const kept = [], dropped = { unknown: 0, order: 0, unverifiable: 0, unlinked: 0, dupe: 0 };
 const titles = new Set();
 const candidates = [];
+const articles = (r) => new Set([r.wiki, ...r.people.map((p) => p.wiki)].filter(Boolean));
 for (const l of proposed) {
   const key = `${l.from}>${l.to}`;
   if (seen.has(key)) { dropped.dupe++; continue; }
@@ -61,9 +65,12 @@ for (const l of proposed) {
   const a = byId.get(l.from), b = byId.get(l.to);
   if (!a || !b || a === b) { dropped.unknown++; continue; }
   if (a.year > b.year) { dropped.order++; continue; }
-  if (!a.wiki || !b.wiki || a.wiki === b.wiki) { dropped.unverifiable++; continue; }
-  titles.add(a.wiki).add(b.wiki);
-  candidates.push({ l, a, b });
+  const direct = a.wiki && b.wiki && a.wiki !== b.wiki;
+  const A = articles(a), B = articles(b);
+  for (const t of [...A]) if (B.has(t)) { A.delete(t); B.delete(t); }
+  if (!direct && (!A.size || !B.size)) { dropped.unverifiable++; continue; }
+  for (const t of direct ? [a.wiki, b.wiki] : [...A, ...B]) titles.add(t);
+  candidates.push({ l, a, b, A, B, direct });
 }
 console.log(`${proposed.length} proposed, checking ${candidates.length} against ${titles.size} Wikipedia articles…`);
 let n = 0;
@@ -72,11 +79,18 @@ for (const t of titles) {
   if (++n % 100 === 0) { console.log(`  ${n}/${titles.size}`); fs.writeFileSync(CACHE, JSON.stringify(cache)); }
 }
 fs.writeFileSync(CACHE, JSON.stringify(cache));
-for (const { l, a, b } of candidates) {
-  const ok = (await linksOf(b.wiki)).has(a.wiki) || (await linksOf(a.wiki)).has(b.wiki);
+const linked = async (x, y) => (await linksOf(x)).has(y) || (await linksOf(y)).has(x);
+let viaPeople = 0;
+for (const { l, a, b, A, B, direct } of candidates) {
+  let ok = direct && (await linked(a.wiki, b.wiki));
+  if (!ok && !direct) {
+    for (const x of A) { for (const y of B) if (await linked(x, y)) { ok = true; break; } if (ok) break; }
+    if (ok) viaPeople++;
+  }
   if (ok) kept.push({ from: l.from, to: l.to, note: String(l.note ?? "").trim() });
   else dropped.unlinked++;
 }
+console.log(`${viaPeople} of them checked through the people's articles`);
 kept.sort((x, y) => x.to.localeCompare(y.to) || x.from.localeCompare(y.from));
 fs.writeFileSync(OUT, "[\n" + kept.map((l) => "  " + JSON.stringify(l)).join(",\n") + "\n]\n");
 for (const f of drafts) fs.rmSync(path.join(DIR, f));
