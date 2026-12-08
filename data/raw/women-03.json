@@ -1,0 +1,1291 @@
+[
+  {
+    "id": "zubaidah-mecca-water-works",
+    "title": "Zubaidah's aqueduct and pilgrim-road water works",
+    "year": 800,
+    "yearLabel": "c. 800",
+    "category": "engineering",
+    "summary": "Abbasid princess Zubaidah paid for an aqueduct from the spring of Hunayn, 95 km away, to Mecca and Arafat, and for wells and reservoirs along the pilgrim road from Kufa, later called the Darb Zubaidah, which served pilgrims for centuries.",
+    "location": {
+      "place": "Mecca",
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "lat": 21.42,
+      "lng": 39.83
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Zubaidah bint Ja'far",
+        "wiki": "Zubaidah bint Ja'far",
+        "born": null,
+        "died": 831,
+        "birthplace": null,
+        "ethnicity": "Arab (Abbasid)",
+        "heritage": {
+          "place": "Baghdad (Abbasid Iraq)",
+          "country": "Iraq",
+          "iso2": "IQ",
+          "lat": 33.31,
+          "lng": 44.36,
+          "precision": "region"
+        },
+        "heritageNote": "Abbasid princess, granddaughter of Caliph al-Mansur and wife of Harun al-Rashid; birth date and place are not firmly recorded."
+      }
+    ],
+    "wiki": "Zubaidah bint Ja'far"
+  },
+  {
+    "id": "anatomical-wax-models-morandi",
+    "title": "Anatomical wax models of Anna Morandi Manzolini",
+    "year": 1755,
+    "yearLabel": "c. 1755",
+    "category": "medicine",
+    "summary": "Working from her own dissections in Bologna, Anna Morandi Manzolini modelled human anatomy in wax so faithfully that her models taught students across Europe; she was the first to reproduce fine structures such as capillaries and nerves in wax.",
+    "location": {
+      "place": "Bologna",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 44.49,
+      "lng": 11.34
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Anna Morandi Manzolini",
+        "wiki": "Anna Morandi Manzolini",
+        "born": 1714,
+        "died": 1774,
+        "birthplace": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Bologna",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 44.49,
+          "lng": 11.34,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Anna Morandi Manzolini"
+  },
+  {
+    "id": "lunar-eclipse-explanation-wang-zhenyi",
+    "title": "Explanation of lunar eclipses (Wang Zhenyi)",
+    "year": 1790,
+    "yearLabel": "c. 1790",
+    "category": "astronomy",
+    "summary": "In her essay Explanation of Lunar Eclipses, Qing scholar Wang Zhenyi traced eclipses to the motions of Sun, Earth and Moon and modelled them with a lamp, a round table and a mirror; she also argued for a spherical Earth.",
+    "location": {
+      "place": "Jiangning (now Nanjing)",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wang Zhenyi (astronomer)",
+        "wiki": "Wang Zhenyi (astronomer)",
+        "born": 1768,
+        "died": 1797,
+        "birthplace": {
+          "place": "Jiangning County (now part of Nanjing)",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.95,
+          "lng": 118.83
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Anhui province",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 31.86,
+          "lng": 117.28,
+          "precision": "region"
+        },
+        "heritageNote": "Ancestral home in Anhui; her grandfather's family moved to Jiangning (Nanjing)."
+      }
+    ],
+    "wiki": "Wang Zhenyi (astronomer)"
+  },
+  {
+    "id": "montessori-method",
+    "title": "Montessori method of education",
+    "year": 1907,
+    "yearLabel": "1907",
+    "category": "everyday",
+    "summary": "Physician Maria Montessori opened the first Casa dei Bambini in Rome's San Lorenzo district in 1907, letting young children learn through self-chosen activity with purpose-made materials; her method spread to schools worldwide.",
+    "location": {
+      "place": "San Lorenzo, Rome",
+      "country": "Italy",
+      "iso2": "IT",
+      "lat": 41.9,
+      "lng": 12.52
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Maria Montessori",
+        "wiki": "Maria Montessori",
+        "born": 1870,
+        "died": 1952,
+        "birthplace": {
+          "place": "Chiaravalle, Ancona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.6,
+          "lng": 13.33
+        },
+        "ethnicity": "Italian",
+        "heritage": {
+          "place": "Chiaravalle, Ancona",
+          "country": "Italy",
+          "iso2": "IT",
+          "lat": 43.6,
+          "lng": 13.33,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Montessori education"
+  },
+  {
+    "id": "carthamin-constitution-kuroda",
+    "title": "Chemical constitution of carthamin, the safflower red",
+    "year": 1929,
+    "yearLabel": "1929",
+    "category": "chemistry",
+    "summary": "Commissioned by RIKEN in 1924, chemist Chika Kuroda analysed carthamin, the red safflower dye long used for Japanese silk and cosmetics; her thesis The Constitution of Carthamin (1929) was an early Japanese structural study of a natural pigment.",
+    "location": {
+      "place": "Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Chika Kuroda",
+        "wiki": "Chika Kuroda",
+        "born": 1884,
+        "died": 1968,
+        "birthplace": {
+          "place": "Saga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.25,
+          "lng": 130.3
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Saga",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 33.25,
+          "lng": 130.3,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Chika Kuroda"
+  },
+  {
+    "id": "recursive-function-theory-peter",
+    "title": "Theory of recursive functions (Rózsa Péter)",
+    "year": 1932,
+    "yearLabel": "1932",
+    "category": "mathematics",
+    "summary": "Rózsa Péter presented her work on recursive functions at the 1932 International Congress of Mathematicians and built it into a systematic theory, helping found recursion theory, a basis of computability; her book Rekursive Funktionen followed in 1951.",
+    "location": {
+      "place": "Budapest",
+      "country": "Hungary",
+      "iso2": "HU",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Rózsa Péter",
+        "wiki": "Rózsa Péter",
+        "born": 1905,
+        "died": 1977,
+        "birthplace": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04
+        },
+        "ethnicity": "Hungarian Jewish",
+        "heritage": {
+          "place": "Budapest",
+          "country": "Hungary",
+          "iso2": "HU",
+          "lat": 47.5,
+          "lng": 19.04,
+          "precision": "city"
+        },
+        "heritageNote": "Born Rózsa Politzer to a Jewish family in Budapest."
+      }
+    ],
+    "wiki": "Rózsa Péter"
+  },
+  {
+    "id": "krustozin-soviet-penicillin",
+    "title": "Krustozin, the first Soviet penicillin",
+    "year": 1942,
+    "yearLabel": "1942",
+    "category": "medicine",
+    "summary": "In wartime Moscow, Tamara Balezina and Zinaida Yermolyeva isolated a penicillin-producing strain of Penicillium crustosum and made krustozin, the Soviet Union's own penicillin, first used in its hospitals in 1943.",
+    "location": {
+      "place": "Moscow",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Zinaida Yermolyeva",
+        "wiki": "Zinaida Yermolyeva",
+        "born": 1898,
+        "died": 1974,
+        "birthplace": {
+          "place": "Frolovo",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 49.77,
+          "lng": 43.66
+        },
+        "ethnicity": "Don Cossack (Russian)",
+        "heritage": {
+          "place": "Frolovo",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 49.77,
+          "lng": 43.66,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Tamara Balezina",
+        "wiki": "Tamara Iosifovna Balezina",
+        "born": 1913,
+        "died": 2010,
+        "birthplace": {
+          "place": "Starobilsk",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 49.28,
+          "lng": 38.9
+        },
+        "ethnicity": "Soviet",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Starobilsk (now Ukraine) to a family of physicians; ethnic origin not documented, so the birth country is used."
+      }
+    ],
+    "wiki": "Zinaida Yermolyeva"
+  },
+  {
+    "id": "molecular-excitons-prykhotko",
+    "title": "Experimental discovery of molecular excitons",
+    "year": 1944,
+    "yearLabel": "1944",
+    "category": "physics",
+    "summary": "Antonina Prykhotko found that absorption bands of naphthalene crystals split into components polarised along the crystal axes, proving that excitation spreads through the crystal: the first convincing observation of excitons, which spurred Davydov's theory.",
+    "location": {
+      "place": "Kharkiv",
+      "country": "Ukraine",
+      "iso2": "UA",
+      "lat": 49.99,
+      "lng": 36.23
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Antonina Prykhotko",
+        "wiki": "Antonina Prykhotko",
+        "born": 1906,
+        "died": 1995,
+        "birthplace": {
+          "place": "Pyatigorsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 44.03,
+          "lng": 43.05
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Pyatigorsk (Russia); worked in Kharkiv and Kyiv. Family origin not documented; heritage follows her Ukrainian surname."
+      }
+    ],
+    "wiki": "Antonina Prykhotko"
+  },
+  {
+    "id": "koyama-sunspot-record",
+    "title": "Koyama's sunspot sketches",
+    "year": 1947,
+    "yearLabel": "1947–1984",
+    "category": "astronomy",
+    "summary": "At the Tokyo Science Museum, Hisako Koyama sketched the Sun with the same 20 cm telescope and method for decades, logging over 8,000 sunspot groups from 1947 to 1984; her consistent record became a backbone for recalibrating 400 years of sunspot counts.",
+    "location": {
+      "place": "National Museum of Nature and Science, Tokyo",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.72,
+      "lng": 139.78
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hisako Koyama",
+        "wiki": "Hisako Koyama",
+        "born": 1916,
+        "died": 1997,
+        "birthplace": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Tokyo",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.68,
+          "lng": 139.77,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Hisako Koyama"
+  },
+  {
+    "id": "rasiowa-sikorski-lemma",
+    "title": "Rasiowa–Sikorski lemma",
+    "year": 1950,
+    "yearLabel": "1950",
+    "category": "mathematics",
+    "summary": "Helena Rasiowa and Roman Sikorski gave an algebraic proof of Gödel's completeness theorem using Boolean algebras; its key step, the Rasiowa–Sikorski lemma on generic filters, became one of the basic tools of forcing in set theory.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Helena Rasiowa",
+        "wiki": "Helena Rasiowa",
+        "born": 1917,
+        "died": 1994,
+        "birthplace": {
+          "place": "Vienna",
+          "country": "Austria",
+          "iso2": "AT",
+          "lat": 48.21,
+          "lng": 16.37
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Poland",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.92,
+          "lng": 19.15,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Vienna to Polish parents; the family settled in Warsaw in 1918."
+      },
+      {
+        "name": "Roman Sikorski",
+        "wiki": "Roman Sikorski",
+        "born": 1920,
+        "died": 1983,
+        "birthplace": {
+          "place": "Mszczonów",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.97,
+          "lng": 20.53
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Mszczonów",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 51.97,
+          "lng": 20.53,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Rasiowa–Sikorski lemma"
+  },
+  {
+    "id": "abelian-groups-decidability-szmielew",
+    "title": "Decidability of the theory of abelian groups",
+    "year": 1955,
+    "yearLabel": "1955",
+    "category": "mathematics",
+    "summary": "Working largely alone in occupied Warsaw, Wanda Szmielew found a quantifier-elimination procedure proving the first-order theory of abelian groups decidable; it became her 1950 Berkeley thesis and was published in 1955.",
+    "location": {
+      "place": "Warsaw",
+      "country": "Poland",
+      "iso2": "PL",
+      "lat": 52.23,
+      "lng": 21.01
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Wanda Szmielew",
+        "wiki": "Wanda Szmielew",
+        "born": 1918,
+        "died": 1976,
+        "birthplace": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01
+        },
+        "ethnicity": "Polish",
+        "heritage": {
+          "place": "Warsaw",
+          "country": "Poland",
+          "iso2": "PL",
+          "lat": 52.23,
+          "lng": 21.01,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Wanda Szmielew"
+  },
+  {
+    "id": "navier-stokes-2d-ladyzhenskaya",
+    "title": "Global solvability of the 2D Navier–Stokes equations",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "mathematics",
+    "summary": "Olga Ladyzhenskaya proved that the Navier–Stokes equations of viscous incompressible flow in two space dimensions have unique solutions for all time, a cornerstone of mathematical fluid dynamics; the 3D case is still a Millennium Prize problem.",
+    "location": {
+      "place": "Leningrad (now Saint Petersburg)",
+      "country": "Russia",
+      "iso2": "RU",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Olga Ladyzhenskaya",
+        "wiki": "Olga Ladyzhenskaya",
+        "born": 1922,
+        "died": 2004,
+        "birthplace": {
+          "place": "Kologriv",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.83,
+          "lng": 44.31
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Kologriv",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 58.83,
+          "lng": 44.31,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Olga Ladyzhenskaya"
+  },
+  {
+    "id": "monocrystalline-silicon-china",
+    "title": "China's first monocrystalline silicon",
+    "year": 1958,
+    "yearLabel": "1958",
+    "category": "engineering",
+    "summary": "Back from the US, semiconductor physicist Lin Lanying adapted the crystal-growing process to the equipment available under embargo and produced China's first single-crystal silicon in 1958, laying a base for the country's microelectronics.",
+    "location": {
+      "place": "Beijing",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Lin Lanying",
+        "wiki": "Lin Lanying",
+        "born": 1918,
+        "died": 2003,
+        "birthplace": {
+          "place": "Putian, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.44,
+          "lng": 119.01
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Putian, Fujian",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 25.44,
+          "lng": 119.01,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Lin Lanying"
+  },
+  {
+    "id": "maya-inscriptions-historical-proskouriakoff",
+    "title": "Historical content of Maya inscriptions",
+    "year": 1960,
+    "yearLabel": "1960",
+    "category": "communication",
+    "summary": "Studying the dates on monuments at Piedras Negras, Tatiana Proskouriakoff showed in 1960 that Maya inscriptions record the births, accessions and deaths of real rulers, which opened Maya dynastic history to decipherment.",
+    "location": {
+      "place": "Cambridge, Massachusetts",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tatiana Proskouriakoff",
+        "wiki": "Tatiana Proskouriakoff",
+        "born": 1909,
+        "died": 1985,
+        "birthplace": {
+          "place": "Tomsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.49,
+          "lng": 84.95
+        },
+        "ethnicity": "Russian",
+        "heritage": {
+          "place": "Tomsk",
+          "country": "Russia",
+          "iso2": "RU",
+          "lat": 56.49,
+          "lng": 84.95,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Tomsk; her family moved to the United States in 1915."
+      }
+    ],
+    "wiki": "Tatiana Proskouriakoff"
+  },
+  {
+    "id": "comet-67p-discovery",
+    "title": "Discovery of comet 67P/Churyumov–Gerasimenko",
+    "year": 1969,
+    "yearLabel": "1969",
+    "category": "astronomy",
+    "summary": "Svetlana Gerasimenko photographed comet Comas Solà at the Alma-Ata observatory in September 1969; examining her plates in Kyiv, Klim Churyumov found a second, unknown comet, later the target of ESA's Rosetta mission.",
+    "location": {
+      "place": "Alma-Ata (now Almaty)",
+      "country": "Kazakhstan",
+      "iso2": "KZ",
+      "lat": 43.24,
+      "lng": 76.89
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Svetlana Gerasimenko",
+        "wiki": "Svetlana Gerasimenko",
+        "born": 1945,
+        "died": 2025,
+        "birthplace": {
+          "place": "Baryshivka, Kyiv Oblast",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.37,
+          "lng": 31.33
+        },
+        "ethnicity": "Ukrainian",
+        "heritage": {
+          "place": "Baryshivka, Kyiv Oblast",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 50.37,
+          "lng": 31.33,
+          "precision": "city"
+        },
+        "heritageNote": "Ukrainian father and Polish mother; later worked in Dushanbe, Tajikistan."
+      },
+      {
+        "name": "Klim Churyumov",
+        "wiki": "Klim Churyumov",
+        "born": 1937,
+        "died": 2016,
+        "birthplace": {
+          "place": "Mykolaiv",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 46.98,
+          "lng": 32
+        },
+        "ethnicity": "Ukrainian (Soviet)",
+        "heritage": {
+          "place": "Ukraine",
+          "country": "Ukraine",
+          "iso2": "UA",
+          "lat": 48.38,
+          "lng": 31.17,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Mykolaiv; ethnic origin not documented, so the birth country is used."
+      }
+    ],
+    "wiki": "67P/Churyumov–Gerasimenko"
+  },
+  {
+    "id": "nearly-neutral-theory",
+    "title": "Nearly neutral theory of molecular evolution",
+    "year": 1973,
+    "yearLabel": "1973",
+    "category": "biology",
+    "summary": "Tomoko Ohta extended Kimura's neutral theory, showing that slightly harmful mutations behave almost neutrally in small populations and can be fixed by genetic drift, so population size shapes the pace of molecular evolution.",
+    "location": {
+      "place": "National Institute of Genetics, Mishima, Shizuoka",
+      "country": "Japan",
+      "iso2": "JP",
+      "lat": 35.12,
+      "lng": 138.92
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Tomoko Ohta",
+        "wiki": "Tomoko Ohta",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Miyoshi, Aichi",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.09,
+          "lng": 137.07
+        },
+        "ethnicity": "Japanese",
+        "heritage": {
+          "place": "Miyoshi, Aichi",
+          "country": "Japan",
+          "iso2": "JP",
+          "lat": 35.09,
+          "lng": 137.07,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Nearly neutral theory of molecular evolution"
+  },
+  {
+    "id": "gr-categories-hoang-xuan-sinh",
+    "title": "Gr-categories",
+    "year": 1975,
+    "yearLabel": "1975",
+    "category": "mathematics",
+    "summary": "Supervised by Alexander Grothendieck partly by post during the Vietnam War, Hoàng Xuân Sính wrote a handwritten thesis on Gr-categories, group-like categories whose laws hold only up to isomorphism, prefiguring the theory of 2-groups.",
+    "location": {
+      "place": "Hanoi",
+      "country": "Vietnam",
+      "iso2": "VN",
+      "lat": 21.03,
+      "lng": 105.85
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Hoàng Xuân Sính",
+        "wiki": "Hoàng Xuân Sính",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Cót, Từ Liêm (now Hanoi)",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 21.04,
+          "lng": 105.77
+        },
+        "ethnicity": "Vietnamese (Kinh)",
+        "heritage": {
+          "place": "Cót, Từ Liêm (now Hanoi)",
+          "country": "Vietnam",
+          "iso2": "VN",
+          "lat": 21.04,
+          "lng": 105.77,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Hoàng Xuân Sính"
+  },
+  {
+    "id": "naloxone-reversed-stimulation-analgesia",
+    "title": "Naloxone-reversible stimulation-produced analgesia",
+    "year": 1976,
+    "yearLabel": "1976",
+    "category": "biology",
+    "summary": "At UCLA, Huda Akil, David Mayer and John Liebeskind showed that pain relief from electrical stimulation of the rat midbrain is partly blocked by the opiate antagonist naloxone, early evidence that the brain makes its own morphine-like substances.",
+    "location": {
+      "place": "University of California, Los Angeles",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 34.07,
+      "lng": -118.44
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Huda Akil",
+        "wiki": "Huda Akil",
+        "born": 1945,
+        "died": null,
+        "birthplace": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29
+        },
+        "ethnicity": "Syrian Arab",
+        "heritage": {
+          "place": "Damascus",
+          "country": "Syria",
+          "iso2": "SY",
+          "lat": 33.51,
+          "lng": 36.29,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Huda Akil"
+  },
+  {
+    "id": "gluon-discovery-three-jet-events",
+    "title": "Discovery of the gluon (three-jet events)",
+    "year": 1979,
+    "yearLabel": "1979",
+    "category": "physics",
+    "summary": "At DESY's PETRA collider, Sau Lan Wu and Georg Zobernig devised the analysis that picked out three-jet events, in which a quark radiates a gluon; TASSO reported them in June 1979, the first direct evidence of the gluon, soon confirmed by other PETRA experiments.",
+    "location": {
+      "place": "DESY, Hamburg",
+      "country": "Germany",
+      "iso2": "DE",
+      "lat": 53.58,
+      "lng": 9.88
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Sau Lan Wu",
+        "wiki": "Sau Lan Wu",
+        "born": 1940,
+        "died": null,
+        "birthplace": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.32,
+          "lng": 114.17
+        },
+        "ethnicity": "Han Chinese (Hong Kong)",
+        "heritage": {
+          "place": "Hong Kong",
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "lat": 22.32,
+          "lng": 114.17,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Bjørn Wiik",
+        "wiki": "Bjørn Wiik",
+        "born": 1937,
+        "died": 1999,
+        "birthplace": {
+          "place": "Bruvik",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 5.65
+        },
+        "ethnicity": "Norwegian",
+        "heritage": {
+          "place": "Bruvik",
+          "country": "Norway",
+          "iso2": "NO",
+          "lat": 60.47,
+          "lng": 5.65,
+          "precision": "city"
+        }
+      },
+      {
+        "name": "Paul Söding",
+        "wiki": "Paul Söding",
+        "born": 1933,
+        "died": null,
+        "birthplace": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74
+        },
+        "ethnicity": "German",
+        "heritage": {
+          "place": "Dresden",
+          "country": "Germany",
+          "iso2": "DE",
+          "lat": 51.05,
+          "lng": 13.74,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Gluon"
+  },
+  {
+    "id": "li-artificial-liver-support-system",
+    "title": "Li's artificial liver support system (Li-NBAL)",
+    "year": 1986,
+    "yearLabel": "1986",
+    "category": "medicine",
+    "summary": "Li Lanjuan's team in Hangzhou developed a non-biological artificial liver that detoxifies the blood of patients in acute liver failure, mostly from hepatitis B, until the liver recovers or a transplant is found; she shared it free with over 300 Chinese hospitals.",
+    "location": {
+      "place": "Hangzhou",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 30.27,
+      "lng": 120.16
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Li Lanjuan",
+        "wiki": "Li Lanjuan",
+        "born": 1947,
+        "died": null,
+        "birthplace": {
+          "place": "Shaoxing, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30,
+          "lng": 120.58
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Shaoxing, Zhejiang",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 30,
+          "lng": 120.58,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Li Lanjuan"
+  },
+  {
+    "id": "phi29-dna-polymerase-amplification",
+    "title": "φ29 DNA polymerase for DNA amplification",
+    "year": 1989,
+    "yearLabel": "1989",
+    "category": "biology",
+    "summary": "Margarita Salas's group in Madrid found that the DNA polymerase of bacteriophage φ29 copies very long DNA stretches accurately while displacing the strand ahead; patented in 1989, it underpins multiple displacement amplification of trace and single-cell DNA.",
+    "location": {
+      "place": "Madrid",
+      "country": "Spain",
+      "iso2": "ES",
+      "lat": 40.42,
+      "lng": -3.7
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Margarita Salas",
+        "wiki": "Margarita Salas",
+        "born": 1938,
+        "died": 2019,
+        "birthplace": {
+          "place": "Canero, Valdés, Asturias",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.54,
+          "lng": -6.46
+        },
+        "ethnicity": "Spanish (Asturian)",
+        "heritage": {
+          "place": "Canero, Valdés, Asturias",
+          "country": "Spain",
+          "iso2": "ES",
+          "lat": 43.54,
+          "lng": -6.46,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Margarita Salas"
+  },
+  {
+    "id": "quantum-threshold-theorem",
+    "title": "Quantum threshold theorem",
+    "year": 1997,
+    "yearLabel": "1997",
+    "category": "computing",
+    "summary": "Dorit Aharonov and Michael Ben-Or proved that a quantum computer whose parts fail less often than a fixed threshold can compute reliably for arbitrarily long using error correction; Knill, Laflamme and Zurek, and Kitaev proved it independently.",
+    "location": {
+      "place": "Hebrew University of Jerusalem",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.77,
+      "lng": 35.2
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Dorit Aharonov",
+        "wiki": "Dorit Aharonov",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Washington, D.C.",
+          "country": "United States",
+          "iso2": "US",
+          "lat": 38.9,
+          "lng": -77.04
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Born in Washington, D.C., to an Israeli family and raised in Haifa; the family's earlier homeland is not documented."
+      },
+      {
+        "name": "Michael Ben-Or",
+        "wiki": "Michael Ben-Or",
+        "born": 1955,
+        "died": null,
+        "birthplace": {
+          "place": "Jerusalem",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.78,
+          "lng": 35.23
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      }
+    ],
+    "wiki": "Threshold theorem"
+  },
+  {
+    "id": "drosha-microrna-processing",
+    "title": "Drosha and the two-step microRNA processing pathway",
+    "year": 2003,
+    "yearLabel": "2003",
+    "category": "biology",
+    "summary": "V. Narry Kim's lab in Seoul showed that microRNAs mature in two steps and that the nuclear enzyme Drosha makes the first cut of the primary transcript before Dicer acts in the cytoplasm; the model guided the design of RNA-interference tools.",
+    "location": {
+      "place": "Seoul National University, Seoul",
+      "country": "South Korea",
+      "iso2": "KR",
+      "lat": 37.46,
+      "lng": 126.95
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "V. Narry Kim",
+        "wiki": "V. Narry Kim",
+        "born": 1969,
+        "died": null,
+        "birthplace": {
+          "place": "Yeonggwang County, South Jeolla",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.27,
+          "lng": 126.51
+        },
+        "ethnicity": "Korean",
+        "heritage": {
+          "place": "Yeonggwang County, South Jeolla",
+          "country": "South Korea",
+          "iso2": "KR",
+          "lat": 35.27,
+          "lng": 126.51,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "V. Narry Kim"
+  },
+  {
+    "id": "md5-sha1-collision-attacks",
+    "title": "Collisions in the MD5 and SHA-1 hash functions",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "computing",
+    "summary": "Wang Xiaoyun and colleagues at Shandong University demonstrated collisions in the MD5 hash function in 2004 and a far faster method for SHA-1 in 2005, showing that two widely used cryptographic standards were no longer secure.",
+    "location": {
+      "place": "Shandong University, Jinan",
+      "country": "China",
+      "iso2": "CN",
+      "lat": 36.65,
+      "lng": 117.12
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Wang Xiaoyun",
+        "wiki": "Wang Xiaoyun",
+        "born": 1966,
+        "died": null,
+        "birthplace": {
+          "place": "Zhucheng, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36,
+          "lng": 119.42
+        },
+        "ethnicity": "Han Chinese",
+        "heritage": {
+          "place": "Zhucheng, Shandong",
+          "country": "China",
+          "iso2": "CN",
+          "lat": 36,
+          "lng": 119.42,
+          "precision": "city"
+        }
+      }
+    ],
+    "wiki": "Wang Xiaoyun"
+  },
+  {
+    "id": "slot-waveguide",
+    "title": "Slot waveguide",
+    "year": 2004,
+    "yearLabel": "2004",
+    "category": "engineering",
+    "summary": "Michal Lipson's group at Cornell showed that light can be guided and concentrated in a nanometre-wide slot of low-index material between two silicon strips; the slot waveguide became a building block of silicon-photonic sensors and modulators.",
+    "location": {
+      "place": "Cornell University, Ithaca, New York",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.45,
+      "lng": -76.48
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Michal Lipson",
+        "wiki": "Michal Lipson",
+        "born": 1970,
+        "died": null,
+        "birthplace": {
+          "place": "Haifa",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 32.82,
+          "lng": 35
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      }
+    ],
+    "wiki": "Slot-waveguide"
+  },
+  {
+    "id": "pcp-theorem-combinatorial-proof",
+    "title": "Combinatorial proof of the PCP theorem",
+    "year": 2006,
+    "yearLabel": "2006",
+    "category": "computing",
+    "summary": "Irit Dinur gave a new and much simpler proof of the PCP theorem, which says any proof can be rewritten so that checking a few random bits suffices; her gap-amplification method used expander graphs.",
+    "location": {
+      "place": "Jerusalem",
+      "country": "Israel",
+      "iso2": "IL",
+      "lat": 31.77,
+      "lng": 35.21
+    },
+    "attribution": "individual",
+    "people": [
+      {
+        "name": "Irit Dinur",
+        "wiki": "Irit Dinur",
+        "born": 1973,
+        "died": null,
+        "birthplace": {
+          "place": "Jerusalem",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.78,
+          "lng": 35.23
+        },
+        "ethnicity": "Israeli Jewish",
+        "heritage": {
+          "place": "Israel",
+          "country": "Israel",
+          "iso2": "IL",
+          "lat": 31.05,
+          "lng": 34.85,
+          "precision": "country"
+        },
+        "heritageNote": "Israeli-born; the family's pre-migration homeland is not documented, so the birth country is used."
+      }
+    ],
+    "wiki": "PCP theorem"
+  },
+  {
+    "id": "conformal-piezoelectric-organ-harvester",
+    "title": "Conformal piezoelectric energy harvester for internal organs",
+    "year": 2014,
+    "yearLabel": "2014",
+    "category": "energy",
+    "summary": "Canan Dağdeviren, in John Rogers's lab at Illinois, built thin, flexible piezoelectric patches that conform to the beating heart and other organs and turn their motion into electricity, a route to powering implants without battery-replacement surgery.",
+    "location": {
+      "place": "Urbana, Illinois",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 40.11,
+      "lng": -88.21
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Canan Dağdeviren",
+        "wiki": "Canan Dağdeviren",
+        "born": 1985,
+        "died": null,
+        "birthplace": {
+          "place": "Istanbul",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 41.01,
+          "lng": 28.96
+        },
+        "ethnicity": "Turkish",
+        "heritage": {
+          "place": "Sivas",
+          "country": "Turkey",
+          "iso2": "TR",
+          "lat": 39.75,
+          "lng": 37.02,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Istanbul; her family is originally from Sivas."
+      }
+    ],
+    "wiki": "Canan Dağdeviren"
+  },
+  {
+    "id": "ligo-squeezed-light",
+    "title": "Squeezed light in the LIGO detectors",
+    "year": 2019,
+    "yearLabel": "2019",
+    "category": "physics",
+    "summary": "Nergis Mavalvala's MIT group developed squeezed states of light that lower quantum noise in gravitational-wave detectors; injected into both LIGO interferometers from their third observing run in 2019, squeezing raised their sensitivity.",
+    "location": {
+      "place": "Massachusetts Institute of Technology, Cambridge",
+      "country": "United States",
+      "iso2": "US",
+      "lat": 42.36,
+      "lng": -71.09
+    },
+    "attribution": "team",
+    "people": [
+      {
+        "name": "Nergis Mavalvala",
+        "wiki": "Nergis Mavalvala",
+        "born": 1968,
+        "died": null,
+        "birthplace": {
+          "place": "Lahore",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 31.55,
+          "lng": 74.34
+        },
+        "ethnicity": "Parsi (Pakistani)",
+        "heritage": {
+          "place": "Lahore",
+          "country": "Pakistan",
+          "iso2": "PK",
+          "lat": 31.55,
+          "lng": 74.34,
+          "precision": "city"
+        },
+        "heritageNote": "Born in Lahore to a Parsi Zoroastrian family and raised in Karachi."
+      }
+    ],
+    "wiki": "Nergis Mavalvala"
+  }
+]

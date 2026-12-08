@@ -63,7 +63,9 @@ function ethnicGroup(eth) {
 
 function groupFor(p) {
   const iso = p.heritage?.iso2;
-  const eg = ethnicGroup(p.ethnicity || "");
+  let eg = ethnicGroup(p.ethnicity || "");
+  // "Jamaican (white Jamaican)": a Caribbean nationality stands for African descent only when nothing says otherwise
+  if (eg?.g === G.AF && /\bwhite\b/i.test(p.ethnicity || "")) eg = null;
   const ig = iso && !SETTLER.has(iso) ? isoToGroup[iso] : null;
   if (ig && eg?.strong && eg.g !== ig) {
     // "Kenyan (English descent)": the parenthetical confirms the heritage country, so the nationality doesn't override it

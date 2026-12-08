@@ -31,7 +31,11 @@ export function cleanCredit(raw = "") {
   s = s.replace(/\s*\(\s*(?:https?:|www\.)[^)]*\)/gi, "");
   // wiki signatures and talk-page links
   s = s.replace(/\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)/g, "");
-  s = s.replace(/\s*\(\s*talk\s*\)/gi, "").replace(/\s*\(\s*contribs?\s*\)/gi, "");
+  s = s.replace(/\s*\(\s*talk(?:\s*[·|]\s*contribs?)?\s*\)/gi, "").replace(/\s*\(\s*contribs?\s*\)/gi, "");
+  s = s.replace(/\s*[/,]?\s*\*?derivative (?:work|of)\b.*$/i, "").replace(/\s+original(?:ly)? uploade[rd] (?:was|by)\b.*$/i, "");
+  s = s.replace(/:\s*who is the uploader.*$/i, "").replace(/\s+uploader$/i, "").replace(/\s+-\s+\(WT-shared\).*$/i, "");
+  s = s.replace(/\s+an? (?:US|U\.S\.) government organi[sz]ation$/i, "");
+  if (/no (?:photo|image) credit/i.test(s)) return "";
   s = s.replace(/\b(?:user|benutzer|utilisateur|usuario):/gi, "").replace(/^user\s+/i, "");
   s = s.replace(/[;,]\s*(?:original(?:ly)? uploade[rd]|retouched|restored|cropped|edited|modified|vectori[sz]ed|colou?ri[sz]ed|cleaned up|with modifications)\b.*$/i, "");
   // transfer notes and "with thanks to" tails
@@ -61,6 +65,8 @@ export function cleanCredit(raw = "") {
   if (/^(?:unknown|anonymous|not known|photographer (?:not known|unknown))\b|^original (?:photo|image) is anonymous/i.test(s)) return "Unknown author";
   if (/^(?:the|this|these|it|i|imagen|image|photo from|picture|digiti[sz]ed)\b/i.test(s) && !/^the (?:\w+ )?(?:institute|library|museum|university|archives?|national|royal|society|trustees)/i.test(s)) return "";
   s = s.replace(/\s+([.,;:])/g, "$1").replace(/[;,:]+$/, "").trim();
+  // a second sentence is about the picture, not its maker: "Agence de presse Meurisse. Agence photographique"
+  s = s.replace(/(\p{Ll}{3})\. \p{Lu}.*$/u, "$1");
   if (s.length > MAX) s = s.replace(/\s*\([^)]*\)?/g, "").trim();
   if (s.length > MAX) {
     const parts = s.split(/\s*,\s*/);
